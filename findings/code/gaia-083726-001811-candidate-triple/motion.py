@@ -126,6 +126,7 @@ for y0 in [y,u]:
   for k in np.unique(g):
    keep=g!=k;b=np.linalg.lstsq(X[keep],diff[keep],rcond=None)[0]
    res.extend((diff-X@b)[~keep])
+  if y0 is y and len(y)==51:print('Absolute errors by scan (mas)',tag,np.round(np.abs(res),3))
   print('grouped test',tag,round(np.sqrt(np.mean(np.square(res))),3))
 print('matched interval',t.min()+2017.5,t.max()+2017.5)
 

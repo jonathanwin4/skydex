@@ -7,7 +7,7 @@ claim_type: link
 kind: candidate co-moving companion
 moving: false
 discoverer: Jonathan Win (@jonathanwin4)
-discovered_date: '2026-12-13'
+discovered_date: '2026-12-20'
 coords:
   ra_deg: 129.3613350721
   dec_deg: 0.3031529033
@@ -22,43 +22,232 @@ viewer: data-plot
 images:
   survey: legacy
   fov_arcsec: 70
-  cutout: null
+  cutout: findings/assets/gaia-083726-001811-candidate-triple/cutout.webp
+  cutout_label: Subaru HSC-SSP PDR3 · g + r
+  crosshair: false
 summary_rows:
-- label: Inner separation
+- label: Estimated distance
+  value: ~980 light-years
+- label: A–B angular separation
   value: 0.784 arcsec
-- label: Projected outer separation
-  value: 8,000 AU
-  dim: assuming 300 pc
+- label: A–B projected separation
+  value: ~236 AU
+- label: AB–C projected separation
+  value: ~8,000 AU
 viewer_data:
   plot:
     mode: scatter
-    x_label: PSF template (same image per band)
-    y_label: Fitted A-B separation (arcsec)
+    x_label: Gaia scan in time order
+    y_label: Absolute prediction error (mas)
     series:
-    - label: Subaru HSC g
+    - label: Zero proper motion for B
       points:
       - - 1
-        - 0.7781
+        - 36.427
       - - 2
-        - 0.7775
+        - 70.925
       - - 3
-        - 0.7792
+        - 83.052
       - - 4
-        - 0.7791
+        - 18.818
       - - 5
-        - 0.7786
-    - label: Subaru HSC r
+        - 26.632
+      - - 6
+        - 31.429
+      - - 7
+        - 56.102
+      - - 8
+        - 53.347
+      - - 9
+        - 54.432
+      - - 10
+        - 26.529
+      - - 11
+        - 24.449
+      - - 12
+        - 37.193
+      - - 13
+        - 33.916
+      - - 14
+        - 38.132
+      - - 15
+        - 38.191
+      - - 16
+        - 7.567
+      - - 17
+        - 6.432
+      - - 18
+        - 7.931
+      - - 19
+        - 8.443
+      - - 20
+        - 6.308
+      - - 21
+        - 32.813
+      - - 22
+        - 8.543
+      - - 23
+        - 11.602
+      - - 24
+        - 0.071
+      - - 25
+        - 3.051
+      - - 26
+        - 9.976
+      - - 27
+        - 6.404
+      - - 28
+        - 15.503
+      - - 29
+        - 9.83
+      - - 30
+        - 10.629
+      - - 31
+        - 16.217
+      - - 32
+        - 20.589
+      - - 33
+        - 6.462
+      - - 34
+        - 8.058
+      - - 35
+        - 23.386
+      - - 36
+        - 13.465
+      - - 37
+        - 19.903
+      - - 38
+        - 23.29
+      - - 39
+        - 2.273
+      - - 40
+        - 21.179
+      - - 41
+        - 26.429
+      - - 42
+        - 14.784
+      - - 43
+        - 15.551
+      - - 44
+        - 54.989
+      - - 45
+        - 29.187
+      - - 46
+        - 32.078
+      - - 47
+        - 85.919
+      - - 48
+        - 80.461
+      - - 49
+        - 84.52
+      - - 50
+        - 18.387
+      - - 51
+        - 99.78
+    - label: Shared motion
       points:
       - - 1
-        - 0.785
+        - 0.301
       - - 2
-        - 0.7833
+        - 0.944
       - - 3
-        - 0.7817
+        - 8.0
       - - 4
-        - 0.7794
+        - 0.595
       - - 5
-        - 0.7856
+        - 2.648
+      - - 6
+        - 1.93
+      - - 7
+        - 0.493
+      - - 8
+        - 3.28
+      - - 9
+        - 2.268
+      - - 10
+        - 1.28
+      - - 11
+        - 3.381
+      - - 12
+        - 1.647
+      - - 13
+        - 1.318
+      - - 14
+        - 3.654
+      - - 15
+        - 4.038
+      - - 16
+        - 1.054
+      - - 17
+        - 0.098
+      - - 18
+        - 1.348
+      - - 19
+        - 1.832
+      - - 20
+        - 0.384
+      - - 21
+        - 0.255
+      - - 22
+        - 1.427
+      - - 23
+        - 4.458
+      - - 24
+        - 2.989
+      - - 25
+        - 0.186
+      - - 26
+        - 3.827
+      - - 27
+        - 0.776
+      - - 28
+        - 3.756
+      - - 29
+        - 2.019
+      - - 30
+        - 0.872
+      - - 31
+        - 1.023
+      - - 32
+        - 3.066
+      - - 33
+        - 2.505
+      - - 34
+        - 0.84
+      - - 35
+        - 1.739
+      - - 36
+        - 8.005
+      - - 37
+        - 5.349
+      - - 38
+        - 1.247
+      - - 39
+        - 1.687
+      - - 40
+        - 0.765
+      - - 41
+        - 2.608
+      - - 42
+        - 0.638
+      - - 43
+        - 2.458
+      - - 44
+        - 0.403
+      - - 45
+        - 4.41
+      - - 46
+        - 1.614
+      - - 47
+        - 3.695
+      - - 48
+        - 1.607
+      - - 49
+        - 0.612
+      - - 50
+        - 1.356
+      - - 51
+        - 1.272
 reproduce:
   command: python3 findings/code/gaia-083726-001811-candidate-triple/analyze.py
   files:
@@ -94,7 +283,7 @@ credit:
 data:
   survey: Gaia and Subaru HSC-SSP
   release: Gaia DR4 and HSC PDR3
-  usage_rules: Public survey data. Credit Gaia/DPAC and HSC-SSP. Original image linked at source.
+  usage_rules: Gaia/DPAC and HSC-SSP. Subaru g and r data via Legacy Surveys. Annotated false-color composite, north up and east left.
 known_check:
   date: '2026-12-20'
   sources:
@@ -114,13 +303,15 @@ known_check:
   result: All three sources and A-C are known. No prior explicit A-B association or triple found in the records checked. Priority unresolved.
 reported_to: not yet
 uat:
-- Multiple stars
-- Astrometry
+- Trinary stars
+- Wide binary stars
+- Proper motions
+- Space astrometry
 ---
 
 ## Plain-language summary
 
-A faint blue source sits less than an arcsecond from one member of a known wide pair. Five years of Gaia measurements suggest the source moves with its close neighbor.
+Nearly 1,000 light-years from Earth, a known wide binary may have a third star. Subaru images distinguish two close sources, and five years of Gaia measurements suggest they move together.
 
 ## Introduction
 
@@ -128,11 +319,11 @@ A faint blue source sits less than an arcsecond from one member of a known wide 
 
 ## Methods
 
-We fitted two sources to [Subaru images](https://www.legacysurvey.org/viewer?ra=129.361335&dec=0.303153&layer=hsc-dr3&zoom=18) using five nearby stars as alternative image profiles. We tested shared motion on 51 Gaia scans measuring both stars, withholding groups of scans in turn.
+We fitted two sources to [Subaru images](https://www.legacysurvey.org/viewer?ra=129.361335&dec=0.303153&layer=hsc-dr3&zoom=18) using five nearby stars as alternative image profiles. We used 51 Gaia scans to compare two predictions for B. It could move with A or have zero proper motion while A moves past it. We allowed for annual parallax in both models and held out groups of scans to test the predictions.
 
 ## Results
 
-Subaru gives 0.7775–0.7856 arcsec across g and r templates, consistent with Gaia’s 0.784 arcsec. B moves relative to A by +0.38 ± 0.54 east and +0.06 ± 0.37 north in mas per year (jackknife errors). Shared motion predicts withheld positions with 2.75 mas RMS error versus 37.95 mas for a background source with zero proper motion.
+Subaru gives 0.7775–0.7856 arcsec across g and r templates, consistent with Gaia’s 0.784 arcsec. B moves relative to A by +0.38 ± 0.54 east and +0.06 ± 0.37 north in mas per year (jackknife errors). The root-mean-square prediction error for the relative positions was about 14 times larger for the stationary background model (37.95 mas) than for shared motion (2.75 mas).
 
 ## Discussion
 
