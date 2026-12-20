@@ -1,7 +1,7 @@
 ---
 id: gaia-083726-001811-candidate-triple
 name: Candidate co-moving third star near 2MASS J08372671+0018119
-short_description: A faint blue source may belong to a known wide pair.
+short_description: A known binary may actually be a triple star system
 claim: Gaia DR4 3078230862366830848 (B) is a candidate co-moving companion to 3078230858072354432 (A) and possible third member of the published pair with 3078230931087078016 (C).
 claim_type: link
 kind: candidate co-moving companion
