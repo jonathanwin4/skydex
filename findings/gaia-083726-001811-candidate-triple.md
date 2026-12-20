@@ -22,7 +22,7 @@ viewer: data-plot
 images:
   survey: legacy
   fov_arcsec: 70
-  cutout: findings/assets/gaia-083726-001811-candidate-triple/cutout.webp
+  cutout: https://raw.githubusercontent.com/macrogrants/skydex/8427469f96e620efefa608ec98dc4d031b75f49b/findings/assets/gaia-083726-001811-candidate-triple/cutout.webp
   cutout_label: Subaru HSC-SSP PDR3 · g + r
   crosshair: false
 summary_rows:
