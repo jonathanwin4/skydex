@@ -22,9 +22,9 @@ viewer: data-plot
 images:
   survey: legacy
   fov_arcsec: 70
-  cutout: https://raw.githubusercontent.com/macrogrants/skydex/8427469f96e620efefa608ec98dc4d031b75f49b/findings/assets/gaia-083726-001811-candidate-triple/cutout.webp
-  cutout_label: Subaru HSC-SSP PDR3 · g + r
-  crosshair: false
+  cutout: https://skydex.org/api/cutout?ra=129.3613350721&dec=0.3031529033&fov=70&survey=legacy&v=2
+  cutout_label: Centered on A+B (2MASS J08372671+0018119). C (2MASS J08372496+0018059) is the bright star at lower right. Legacy Survey DR10, north up, east left.
+  crosshair: true
 summary_rows:
 - label: Estimated distance
   value: ~980 light-years
@@ -283,7 +283,7 @@ credit:
 data:
   survey: Gaia and Subaru HSC-SSP
   release: Gaia DR4 and HSC PDR3
-  usage_rules: Gaia/DPAC and HSC-SSP. Subaru g and r data via Legacy Surveys. Annotated false-color composite, north up and east left.
+  usage_rules: Gaia/DPAC and HSC-SSP. Subaru g and r data via Legacy Surveys. Legacy Survey DR10 image via SkyDex.
 known_check:
   date: '2026-12-20'
   sources:
