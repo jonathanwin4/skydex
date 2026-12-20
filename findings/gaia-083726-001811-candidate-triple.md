@@ -315,7 +315,7 @@ Nearly 1,000 light-years from Earth, a known wide binary may have a third star. 
 
 ## Introduction
 
-[El-Badry et al.](https://arxiv.org/abs/2101.05282) ([catalogue row 413048](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/506/2269/catalog&recno=413048&-out.all)) and [Shariat et al.](https://zenodo.org/records/17957444) already link A and C. The proposed addition is B, blended with A in 2MASS.
+[El-Badry et al. (2021, MNRAS)](https://academic.oup.com/mnras/article/506/2/2269/6131876) list C and A as Source1 and Source2 in [VizieR catalogue J/MNRAS/506/2269, row 413048](https://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-source=J%2FMNRAS%2F506%2F2269%2Fcatalog&recno=413048&-out=Source1,Source2). [Shariat et al.](https://zenodo.org/records/17957444) also link A and C. The proposed addition is B, blended with A in 2MASS.
 
 Gaia DR4 positions in ICRS at epoch J2017.5, in decimal degrees.
 
