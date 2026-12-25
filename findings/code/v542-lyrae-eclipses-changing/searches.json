@@ -1,0 +1,180 @@
+{
+ "object": "V542 Lyrae = HD 176318 = HR 7174 = HIP 93104 = TIC 120258315 = Gaia DR4 2100107208087937152",
+ "position_deg": [
+  284.50791,
+  38.26619
+ ],
+ "date": "2026-12-23",
+ "searches": [
+  {
+   "where": "VSX (VizieR B/vsx)",
+   "how": "position, 60 arcsec",
+   "result": "V0542 Lyr, EA, 5.830 to 5.950 (Hp), period 5.823 d, B7IV"
+  },
+  {
+   "where": "GCVS (VizieR B/gcvs)",
+   "how": "position, 10 arcsec",
+   "result": "V0542 Lyr, EA, 5.830, no period"
+  },
+  {
+   "where": "Hipparcos main catalogue and variability annex (I/239, I/311)",
+   "how": "HIP 93104",
+   "result": "New eclipsing binary, 5.8230 d, 5.86 to 5.95 mag; 128 single measurements used here; Tycho epoch photometry of the same star"
+  },
+  {
+   "where": "SB9 (B/sb9)",
+   "how": "position",
+   "result": "System 1108: P 2.9116 d, periastron JD 2432721.793, e 0.17, omega 92.5 deg, K1 76.5 km/s; reference 1971JRASC..65..277G (Gorza)"
+  },
+  {
+   "where": "SB9, file of notes (VizieR mirror, B/sb9/notes.txt)",
+   "how": "System 1108",
+   "result": "Two earlier investigations: P. Bacchus (Ann. Astrophys. 13, 89, 1950) and D. P. Hube (JRASC 64, 98, 1970); changes in some orbital elements not confirmed by Gorza 'except for the possibility that omega is changing with time'"
+  },
+  {
+   "where": "Eclipsing binaries with eccentric orbits (Bulut & Demircan 2007, J/MNRAS/378/179)",
+   "how": "position, 30 arcsec",
+   "result": "V542 Lyr: periastron JD 2430001.83, period 2.911711 d, e 0.17 +- 0.009, omega 15 +- 3 deg, apsidal motion period 137 +- 2 years; reference Monet 1980, ApJ 237, 513 ('A discussion of apsidal motion detected in selected spectroscopic binary systems'); nothing on changing eclipses"
+  },
+  {
+   "where": "Bright Star Catalogue, notes (V/50)",
+   "how": "HR 7174",
+   "result": "SB, 2.911557 d, K 76.5 km/s, 'Secondary may be neutron star. Masses 5 and 2 Suns.'"
+  },
+  {
+   "where": "Index of the Journal of the Royal Astronomical Society of Canada, volume 65 (archive.org)",
+   "how": "text search 176318",
+   "result": "Gorza, Walter L.: The Spectroscopic Orbits of the Binary Systems H.D. 91948 and H.D. 176318; the paper itself is lending-only there and was not read"
+  },
+  {
+   "where": "TESS eclipsing binaries, sectors 1-26 (J/ApJS/258/16)",
+   "how": "position",
+   "result": "P 2.9115348 d, two eclipses (0.055 and 0.020), second at 0.3925"
+  },
+  {
+   "where": "TESS OBA eclipsing binaries (J/A+A/652/A120, table eb-cat)",
+   "how": "position",
+   "result": "P 2.91142 d, depths 0.043 and 0.018"
+  },
+  {
+   "where": "TESS OBAF eclipsing binaries (J/A+A/691/A242)",
+   "how": "TIC",
+   "result": "P 2.9116 d; no remark on a change"
+  },
+  {
+   "where": "ASAS-SN variable stars (II/366)",
+   "how": "position",
+   "result": "J185801.98+381558.8, type GCAS (probability 0.26), no period, 6.53 mag: overexposed"
+  },
+  {
+   "where": "ZTF periodic variables (J/ApJS/249/18, tables 2 and 3)",
+   "how": "position, 10 and 30 arcsec",
+   "result": "Not listed (too bright); nearest entry is another star 28 arcsec away"
+  },
+  {
+   "where": "Eccentric eclipsing binaries (J/ApJS/235/41); Seven binaries with changing depths (J/AJ/170/331)",
+   "how": "position; first table opened as a control",
+   "result": "Not listed"
+  },
+  {
+   "where": "Catalogue of eclipsing variables (J/A+A/446/785)",
+   "how": "position",
+   "result": "EA, amplitude 0.12 mag, no period"
+  },
+  {
+   "where": "WDS (B/wds)",
+   "how": "position",
+   "result": "Only wide companions, the nearest 33 arcsec away at 14.6 mag; none within 1 arcsec"
+  },
+  {
+   "where": "Gaia DR4 (ESA archive)",
+   "how": "source_id in gaia_source, vari_classifier_result, vari_eclipsing_binary, nss_two_body_orbit, nss_multiplicity, nss_masses, nss_acceleration_astro, nss_non_linear_spectro, rvs_two_body_orbit, resolved_pair_orbit, optical_pair",
+   "result": "G 5.894, RUWE 0.94, parallax 4.744 mas, flagged VARIABLE without a clear class; no entry in the tables of eclipsing binaries, orbits or companions. Single measurements: server error 500, also for a control star"
+  },
+  {
+   "where": "Zenodo 25292580 (tables A, B, C), 25451082 (catalogue), 25013090 (descriptions)",
+   "how": "source_id, TIC and position in the tables",
+   "result": "Not listed"
+  },
+  {
+   "where": "Zenodo",
+   "how": "exact phrases \"V542 Lyr\", \"V542 Lyrae\", \"HD 176318\", \"HR 7174\", \"HIP 93104\", \"TIC 120258315\"",
+   "result": "0 records each"
+  },
+  {
+   "where": "arXiv",
+   "how": "all fields: \"V542 Lyr\", \"HD 176318\", \"HR 7174\", \"HIP 93104\"",
+   "result": "0 records each (titles and abstracts only)"
+  },
+  {
+   "where": "Crossref and a web search",
+   "how": "star names with eclipsing, spectroscopic, apsidal",
+   "result": "Nothing on this star"
+  },
+  {
+   "where": "Skydex main, copy of 2026-12-23 10:42 UTC",
+   "how": "position against 3.9 million positions in all text files; control TIC 333716609 found; pull requests by name",
+   "result": "Not listed"
+  },
+  {
+   "where": "Kepler target search (MAST)",
+   "how": "KIC 3094033",
+   "result": "No rows: not observed as a target"
+  },
+  {
+   "where": "DASCH DR7 (Harvard plates)",
+   "how": "light curve of the star, 4,878 plates with good times",
+   "result": "Overexposed; no eclipse seen, no conclusion (see README)"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD and its mirrors (no answer), so no complete list of papers on the star",
+  "The papers of 1950, 1970, 1971 and 1980 on the orbit",
+  "KWS (under maintenance)",
+  "Single Gaia DR4 measurements (server error)",
+  "ASAS-SN photometry",
+  "SMEI, BRITE and MASCARA archives were not searched"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"V542 Lyr\" OR full:\"V0542 Lyr\" OR full:\"V542 Lyrae\" OR full:\"HD 176318\" OR full:\"HR 7174\" OR full:\"HIP 93104\") AND database:astronomy",
+    "papers": 16
+   },
+   {
+    "query": "(full:\"J185801\" OR full:\"J185802\" OR full:\"J18580189\" OR full:\"J185801.89\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "((full:\"J1858+3815\" OR full:\"J1858+3816\") OR (full:J185801* AND full:3815*) OR (full:J185802* AND full:3815*) OR (full:\"18 58 01\" AND full:\"38 15 58\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"V542 Lyr\" OR full:\"HD 176318\" OR full:\"HR 7174\" OR full:\"176318\") AND year:1900-1995",
+    "papers": 23
+   },
+   {
+    "query": "bibcode:(\"1980ApJ...237..513M\" OR \"1971JRASC..65..277G\" OR \"1970JRASC..64...98H\" OR \"1950AnAp...13...89B\")",
+    "papers": 4
+   },
+   {
+    "query": "(citations(bibcode:\"1980ApJ...237..513M\") OR bibcode:\"1980ApJ...237..513M\")",
+    "papers": 37
+   },
+   {
+    "query": "(citations(bibcode:\"1971JRASC..65..277G\") OR bibcode:\"1971JRASC..65..277G\")",
+    "papers": 5
+   },
+   {
+    "query": "(full:\"V542 Lyr\" OR full:\"HD 176318\" OR full:\"HR 7174\") AND (full:\"eclipse\" OR full:\"eclipses\" OR full:\"eclipsing\" OR full:\"apsidal\")",
+    "papers": 7
+   },
+   {
+    "query": "(full:\"TIC 120258315\" OR full:\"TIC120258315\" OR full:\"120258315\" OR full:\"2100107208087937152\" OR full:\"BD+38 3373\" OR full:\"TYC 3119-2541-1\" OR full:\"2MASS J18580189+3815582\" OR full:\"AllWISE J185801.89+381558.3\" OR full:\"KIC 3094033\" OR full:\"J18580189+3815582\" OR full:\"J185801.89+381558.3\" OR full:\"1282-0354439\" OR full:\"GSC 03119-02541\" OR full:\"GSC 3119-2541\" OR full:\"UCAC4 642-063191\")",
+    "papers": 0
+   }
+  ]
+ }
+}

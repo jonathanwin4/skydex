@@ -1,0 +1,164 @@
+{
+ "object": "VIRAC2 13521881016575 = [DWC2011] 5, RA 266.55405, Dec -28.82024",
+ "date": "2026-12-23 (UTC)",
+ "questions": "What type of star is it? Has anyone reported that it varies or has faded?",
+ "answer": "A known hydrogen emission-line star without a published spectral type that we could find. No report of variability or fading found. What was not covered is listed at the end.",
+ "searches": [
+  {
+   "service": "SIMBAD (Harvard and IDIA copies)",
+   "query": "position, 4 arcsec; name",
+   "result": "[DWC2011] 5 at 0.4 arcsec: emission-line object, no spectral type, three references: 2011MNRAS.417..114D, 2012MNRAS.425..884D, 2018MNRAS.480.1507T. The next object, [MKN2009] 1171, is 4.2 arcsec away"
+  },
+  {
+   "service": "Hubble Paschen-alpha survey, J/MNRAS/417/114 and arXiv:1105.1703 (Table 3)",
+   "query": "position, 2 arcsec",
+   "result": "source 37821 at 0.38 arcsec: F187N 2796 and F190N 2534 microjansky, observed 27 February 2008; number 5 of the primary Paschen-alpha list, H 14.1, K 12.2 (blended ground-based values), no counterpart, no type"
+  },
+  {
+   "service": "Massive stars in the Galactic Centre, arXiv:1204.6298 (MNRAS 425, 884), Table 2",
+   "query": "source number and position",
+   "result": "P5: J 17.5, H 14.4, K 12.5 (+-0.06, from Hubble images of September 1997), Paschen-alpha equivalent width 34.0 +- 5.7 angstrom, no type"
+  },
+  {
+   "service": "1.87 and 2.07 micron imaging with miniTAO, J/MNRAS/480/1507",
+   "query": "position, 5 arcsec",
+   "result": "Q4204 = P5 at 0.38 arcsec: Ks 12.75, comment 'Small 187 excess', type left blank. Abstract and table read, not the full paper"
+  },
+  {
+   "service": "Spectra and members of the Quintuplet cluster, J/A+A/494/1137 and J/A+A/618/A2",
+   "query": "position, 12 arcsec",
+   "result": "not listed; nearest entry 11.8 arcsec away. The field of the first lies outside the star. Controls: 160 and 180 rows within 1 arcmin"
+  },
+  {
+   "service": "Isolated massive stars and field stars with spectra: arXiv:1009.2769 (ApJ 725, 188), arXiv:1410.2768 (MNRAS 446, 842), astro-ph/9903281 (ApJ 514, 202)",
+   "query": "position in the text of the tables; SIMBAD cross-references",
+   "result": "no match in arXiv:1009.2769. The other two give no positions in readable form; SIMBAD, which indexes all three, links none of them to this star. arXiv:0912.1055 (ApJ 710, 706) was not opened; SIMBAD links it neither"
+  },
+  {
+   "service": "Spectroscopy, J/A+A/649/A83",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: 225 rows within 10 arcmin"
+  },
+  {
+   "service": "Hubble motions near the cluster, J/ApJ/939/68",
+   "query": "position, 1.2 arcsec",
+   "result": "Q0000473 at 0.04 arcsec: F127M 17.51, F139M 16.37, F153M 15.27, motion -1.21 +- 0.09 and -2.18 +- 0.09 milliarcseconds a year relative to the reference frame of the catalogue, membership probability 0.70"
+  },
+  {
+   "service": "GALACTICNUCLEUS, J/A+A/653/A133",
+   "query": "position, 0.6 arcsec",
+   "result": "J 17.62, H 14.60, Ks 12.83 at 0.09 arcsec"
+  },
+  {
+   "service": "UKIDSS Galactic Plane Survey, II/316",
+   "query": "position, 1 arcsec",
+   "result": "J174612.97-284912.8: J 17.83, H 14.69, K 12.684 +- 0.010, epoch 2006.54"
+  },
+  {
+   "service": "VIRAC2, II/387, and its light curve (ESO archive)",
+   "query": "position",
+   "result": "the source itself, 239 Ks points"
+  },
+  {
+   "service": "VSX, live and B/vsx/vsx",
+   "query": "position, 3 and 5 arcsec",
+   "result": "not listed. Controls: at least one variable within 1 arcmin, 66 within 5 arcmin"
+  },
+  {
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: 197 rows within 2 arcmin"
+  },
+  {
+   "service": "Galactic Centre variables, J/MNRAS/399/1709, J/MNRAS/429/385, J/MNRAS/321/77",
+   "query": "position, 3 to 5 arcsec",
+   "result": "not listed. Controls: 195, 29 and 72 rows. [MKN2009] 1171, 4.2 arcsec to the north-north-east, is a different source: JWST and the Very Large Telescope show two other stars there"
+  },
+  {
+   "service": "Variables around the Quintuplet cluster in VISTA data, arXiv:1607.01795 (33 stars) and J/MNRAS/482/5567 (353 stars)",
+   "query": "position, 60 arcsec",
+   "result": "not listed; nearest entry of the second list (NV307) 21 arcsec away"
+  },
+  {
+   "service": "Miras in the nuclear disc, J/MNRAS/517/257; SPICY, J/ApJS/254/33; Chandra, J/ApJS/181/110; Gaia DR3, I/355",
+   "query": "position, 1 to 5 arcsec",
+   "result": "not listed. Controls: 31, 304, 50 and 103 rows"
+  },
+  {
+   "service": "Spitzer, J/ApJS/175/147 and II/293",
+   "query": "position, 3 arcsec",
+   "result": "SSTGC 0615412 and G000.1667-00.0506 at 1.6 arcsec: a blend with brighter neighbours, 2MASS likewise. No earlier 4.5 micron brightness of the star alone"
+  },
+  {
+   "service": "arXiv",
+   "query": "Quintuplet with variables, JWST or fading; JWST and variable stars in the Galactic Centre; emission-line stars in the Galactic Centre",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "arXiv",
+   "query": "2611.24110, full text (proposal for multi-epoch JWST imaging of the Galactic Centre, 18 November 2026)",
+   "result": "by the team of programme 10678; reports 37 high-amplitude variables, confirmed by eye, without names or positions, so an overlap can't be checked"
+  },
+  {
+   "service": "Radio sources of the Quintuplet cluster, arXiv:2507.21617 (41 sources within 2 x 2 arcmin)",
+   "query": "position in the tables",
+   "result": "not listed; nearest entry WR102ca, 12.5 arcsec away"
+  },
+  {
+   "service": "Hot stars from near- and mid-infrared colours, arXiv:2106.11845",
+   "query": "position in the tables",
+   "result": "not listed"
+  },
+  {
+   "service": "Web search",
+   "query": "names of the star with JWST, variable, spectrum",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Zenodo",
+   "query": "source number; Quintuplet JWST variable; exact phrases \"13521881016575\", \"DWC2011\", \"J174612.97\", \"Quintuplet cluster\" with variable, variability, fading or JWST",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Skydex, main branch of 23 December 2026 10:19 UTC, and 11 open pull requests",
+   "query": "source number, names, position",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "MAST",
+   "query": "all images at the position",
+   "result": "JWST programmes 2045 and 10678, Roman programme 1054 and Hubble programmes 7364, 11120, 11671, 12318, 12667, 13408 and 14613 are public; no image between October 2016 and August 2024, nor between August 2024 and September 2026"
+  }
+ ],
+ "not_covered": [
+  "The star catalogue made from the Roman commissioning images (arXiv:2612.19240) and the second data release of GALACTICNUCLEUS (arXiv:2510.11966)",
+  "Variable-star tables without rows near the Quintuplet cluster in VizieR, which test nothing: J/MNRAS/465/3011, J/A+A/684/A170, J/ApJS/249/18, II/366",
+  "Images by observatories outside MAST and the VISTA survey were not searched one by one"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"13521881016575\" OR full:\"[DWC2011] 5\" OR full:\"UGPS J174612.97-284912.8\" OR full:\"DWC2011 5\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J174612\" OR full:\"J174613\" OR full:\"J174612.97\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "((full:\"J1746-2849\") OR (full:J174612* AND full:2849*) OR (full:J174613* AND full:2849*) OR (full:\"17 46 12\" AND full:\"28 49 12\")) AND database:astronomy",
+    "papers": 26
+   },
+   {
+    "query": "(abs:\"Quintuplet\") AND (abs:\"variable\" OR abs:\"variables\" OR abs:\"variability\" OR abs:\"faded\" OR abs:\"dimming\") AND year:2005-2027",
+    "papers": 112
+   },
+   {
+    "query": "(abs:\"Paschen-alpha\" OR abs:\"Paschen alpha\" OR abs:\"emission-line stars\") AND (abs:\"Galactic Center\" OR abs:\"Galactic Centre\") AND year:2012-2027",
+    "papers": 32
+   }
+  ]
+ }
+}

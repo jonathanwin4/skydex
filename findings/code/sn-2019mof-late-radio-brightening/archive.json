@@ -1,0 +1,35 @@
+{
+ "vlass_quick_look": {
+  "archive": "CADC, https://ws-uv.canfar.net/minoc/files/nrao:VLASS/<file>",
+  "files": [
+   "VLASS1.2.ql.T03t01.J000647-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "VLASS1.2.ql.T04t01.J000644-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "VLASS2.2.ql.T03t01.J000647-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "VLASS2.2.ql.T04t01.J000644-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "VLASS3.2.ql.T03t01.J000647-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "VLASS3.2.ql.T04t01.J000644-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits"],
+  "note": "The supernova lies in the strip where the two tiles overlap. The two images of an epoch come from different days and their noise is uncorrelated (correlation below 0.01 over the strip)."
+ },
+ "askap": {
+  "archive": "CSIRO ASKAP Science Data Archive (CASDA), cutouts of 30 arcmin radius at the supernova; 3 arcmin for RACS-low DR1",
+  "images": {
+   "cube-71317": "RACS-DR1_2359-25A.fits (SBID 12460)",
+   "cube-105709": "image.i.RACS_0012-28.SB20419.cont.taylor.0.restored.conv.fits",
+   "cube-361682": "image.i.RACS_0012-28.SB35247.cont.taylor.0.restored.conv.fits",
+   "cube-430655": "image.i.RACS_2359-25.SB40061.cont.taylor.0.restored.conv.fits",
+   "cube-244934": "image.i.RACS_0012-28.SB56478.cont.taylor.0.restored.conv.fits",
+   "cube-505516": "image.i.RACS_0012-28.SB67830.cont.taylor.0.restored.conv.fits",
+   "cube-586143": "image.i.FLASH_302.SB81095.cont.taylor.0.restored.conv.fits"},
+  "note": "These are all released ASKAP Stokes I continuum images of the position. The date of RACS-DR1_2359-25A is from the RACS-low DR1 catalogue, VizieR J/other/PASA/38.58."
+ },
+ "optical": {
+  "decam": ["c4d_190811_080215_ooi_i_v1.fits.fz (N18, supernova present)", "c4d_201012_030151_ooi_i_v1.fits.fz (S19)", "c4d_201012_031547_ooi_i_v1.fits.fz (S19)"],
+  "decam_archive": "NOIRLab Astro Data Archive",
+  "legacy_surveys_dr10": "brick 0015m280, object 2546; cutouts and catalogue from legacysurvey.org",
+  "eso_spectrum": "ADP.2023-08-16T08:22:18.880 (ePESSTO+, NTT/EFOSC2, 2019-08-06, programme 1103.D-0328)"
+ },
+ "xray": "Chandra ObsID 21545 (acisf21545N003_evt2)",
+ "infrared": "IRSA tables allwise_p3as_psd, catwise_2020, neowiser_p1bs_psd",
+ "older_radio": "NVSS and TGSS ADR1 images from SkyView",
+ "fit_recipe": "Flux: least-squares fit of the restoring beam plus a constant in a box of 1.3 beam major axes, at the supernova position moved by the image's frame shift. Noise: 1.4826 times the median absolute deviation of the same fit at 400 random blank positions (15 to 75 arcsec away for VLASS, 45 to 240 arcsec for ASKAP, 60 to 170 arcsec for RACS-low DR1). Position error: scatter of the fitted position of 200 artificial sources of the same flux at those positions. Frame shift: median offset between compact radio sources with signal-to-noise above 15 within 20 arcmin and their Legacy Surveys DR10 counterparts."
+}

@@ -1,0 +1,88 @@
+{
+ "files": {
+  "findings/code/sn-2020jfv-late-radio-emission/archive.json": {
+   "bytes": 7994,
+   "sha256": "b4028429361f8a539a290f1f1811d7bac764ebb61fd5212b519403f38474a3ce"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_1367_cutout.csv": {
+   "bytes": 23456,
+   "sha256": "b7ad99e540ffdf67891b8afc6d850692bcdfc24879994df648b387fba60ef418"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_1367_two_component_blanks.csv": {
+   "bytes": 12208,
+   "sha256": "617c0b5963f2db734b5570e4f242f756cc1bd8fdc974f6be8f9eebc908b0bb7f"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_blank_fits.csv": {
+   "bytes": 81678,
+   "sha256": "4c5acf3999ffd12b0769238ad2c769e375cf0eb2bca521443cc15c5d591b5b96"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_images.csv": {
+   "bytes": 3270,
+   "sha256": "6cadda5758a48453911383bf7ed8fc5e36556c6dc512eeaad2ed16c2b65a978b"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_joint_fits.csv": {
+   "bytes": 17186,
+   "sha256": "d89d8781bc3f4f01a120553f64290746c0305b3f65c83357c00efabaa838f3db"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_light_curve.csv": {
+   "bytes": 3178,
+   "sha256": "914c8ad1478b603125938449460949811d2d7da32aca44635efbf861a85319cb"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/askap_neighbours.csv": {
+   "bytes": 1865,
+   "sha256": "86e28fb6365f92ed7f72bc7236caf9dfa1487cea8d0922a6b04715117cbec579"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/field_sources.csv": {
+   "bytes": 3551,
+   "sha256": "81ebf0dc045ce80b1b012cd79877931a75d212b3f4518f838ba18d7d9053f5a6"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/inputs.json": {
+   "bytes": 2168,
+   "sha256": "ffaac01f73b86692e98ac20c69b8d0edc6c00c134fc5c638365adb8035b37745"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/measure.py": {
+   "bytes": 12194,
+   "sha256": "5bc0ec752dc109fa3916ed2e8036232b0867becc97137754e8b48094fb256963"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/measurements.json": {
+   "bytes": 5830,
+   "sha256": "dd2d2b5919ae16f2e5ecee9004572de2fb6add75681e726421af3d517964d205"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/optical_infrared.csv": {
+   "bytes": 3571,
+   "sha256": "c7027a3fa66839b6c098f5c344d181612d4ad7204ba0b6a1a3d3cf68188dc110"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/searches.json": {
+   "bytes": 4701,
+   "sha256": "597a3e81c2abb2b4b291c075fa97f50327627c9fbf6897ac625c2e0c632e1c3d"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/verify.py": {
+   "bytes": 13251,
+   "sha256": "6da7521b90452ec04968118a65ff380960f0f6d3876e33143f314dd3cac2caaf"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/vlass_blank_fits.csv": {
+   "bytes": 95104,
+   "sha256": "5d3999f1eeb1f145613ebc930d31a2cf38590291b95f5fbbdd9ff05d4fbf3f37"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/vlass_field_sources.csv": {
+   "bytes": 2691,
+   "sha256": "98a37aa652e1256ebd12e43d6c347e2ab7732146b1ded9419db1061da216a6b4"
+  },
+  "findings/code/sn-2020jfv-late-radio-emission/vlass_light_curve.csv": {
+   "bytes": 785,
+   "sha256": "953755c899696dfad5548fdb6b10da7cea1733286ef62129e20e3d68b710ca15"
+  },
+  "findings/assets/sn-2020jfv-late-radio-emission/figure.webp": {
+   "bytes": 83250,
+   "sha256": "47bcb30e270cdfd21aea32f82135cce43dbf7734a7983a54676ef4719e198df7"
+  },
+  "findings/assets/sn-2020jfv-late-radio-emission/vlass-after.webp": {
+   "bytes": 8220,
+   "sha256": "370e7b6b760ee04727a5022fbbac784c6fb8328e2e3efff38c7cc98cbf6a1b09"
+  },
+  "findings/assets/sn-2020jfv-late-radio-emission/vlass-before.webp": {
+   "bytes": 6598,
+   "sha256": "ea2caa3089c0d4e2cf8128a50db1fec279922b38a493e9a34a0252275ece3653"
+  }
+ }
+}

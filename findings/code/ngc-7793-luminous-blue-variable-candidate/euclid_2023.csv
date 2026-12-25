@@ -1,0 +1,15 @@
+comparison,blur_of_Hubble_arcsec,mag_fainter_than_field_stars_of_like_colour,field_scatter,field_stars
+VIS Dec 2023 minus Hubble 2014 (blur 0.16),0.16,0.002,0.046,10
+VIS Dec 2023 minus Hubble 2003,0.16,0.113,0.067,9
+VIS Dec 2023 minus Hubble 2014 (blur 0.2),0.2,-0.0,0.03,10
+VIS Dec 2023 minus Hubble 2003,0.2,0.116,0.059,9
+H 2023 minus F160W 2018,0.38,-1.253,0.099,6
+H 2023 minus F153M 2011 (2018 colours),0.38,0.051,0.057,6
+H 2023 minus F153M 2011 (2011 colours),0.38,0.086,0.084,10
+Y 2023 minus F110W 2018,0.38,-1.205,0.112,9
+Y 2023 minus F127M 2011,0.38,0.033,0.18,13
+H 2023 minus F160W 2018,0.48,-1.282,0.046,7
+H 2023 minus F153M 2011 (2018 colours),0.48,-0.037,0.126,7
+H 2023 minus F153M 2011 (2011 colours),0.48,0.059,0.133,10
+Y 2023 minus F110W 2018,0.48,-1.201,0.091,8
+Y 2023 minus F127M 2011,0.48,-0.002,0.209,13

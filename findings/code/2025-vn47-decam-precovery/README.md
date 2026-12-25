@@ -1,6 +1,6 @@
 # Reproducing the 2025 VN47 precovery
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 
 The [Rubin discovery](https://minorplanetcenter.net/mpec/K26/K26Y51.html) is credited to the original survey. These measurements of older images are provisional. They have not been sent to the Minor Planet Center.
 
@@ -35,3 +35,9 @@ Thanks to the NSF–DOE Vera C. Rubin Observatory and the original observers lis
 ## Advisory cross-checks
 
 The Skydex checker found one [ZTF detection](https://api.alerce.online/ztf/v1/objects/ZTF24abfcwzq) 3.6″ from the first DECam coordinate. The alert was on 2024 September 3 (MJD 60556.292153), ten years after that exposure. Propagating the combined orbit to Palomar (I41) at the alert time places VN47 at RA 354.0870°, Dec −19.1565°, about 5.99° away. SkyBoT's nearest returned asteroid lay 265.9″ from the reference position. SIMBAD and several automated Gaia checks were unavailable and the automated literature step skipped the designation. The manual object searches and the Gaia DR3 image registration described above were performed separately.
+
+## Reproducing the new view
+
+In a working copy, install Pillow with WebP support in addition to requirements.txt. Restore the inputs with `python3 replay.py --raw --fetch`. Then run `python3 presentation.py --gif`. The GIF is optional. The script verifies each exposure against the published manifest. For each DECam frame the program applies the Gaia translation from red.csv to the detector WCS. The residuals in fit.csv are predictions minus observations, so the post-2016 east and north offsets are added to the measured directions to recover the predictions. The eight clean cutouts have separate crosshairs in the page metadata.
+
+The field is fixed on the sky with north up and east left. It spans 10 arcseconds. Each panel uses exposure midpoints rounded to the nearest UTC minute. Display intervals are compressed. For visibility the script subtracts a broad Gaussian smoothing (10 detector pixels) from a narrower one (1.3 pixels), scales by the local median absolute deviation times 1.4826 and applies an asinh stretch. These operations only affect the display. The dots use the original astrometry. The two panels have different angular scales.

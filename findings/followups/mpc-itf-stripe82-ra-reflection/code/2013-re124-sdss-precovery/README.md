@@ -1,6 +1,6 @@
 # Recovering 2013 RE124 in SDSS Stripe 82
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 
 The target was already known. This tests an earlier identification suggested by David Jiménez Alba's coordinate correction. The official orbital observations and the two candidate tracklets are from the Minor Planet Center (MPC). Pixel data and astrometric transforms are from the Sloan Digital Sky Survey (SDSS) archive. The fit uses JPL's DE440s ephemeris.
 
@@ -62,3 +62,9 @@ We also measured the two proposed ITF dates with this orbit, including the g and
 [Horizons](https://ssd.jpl.nasa.gov/horizons/) solution 4 uses 36 observations and covers the same September 2013 to September 2021 interval as the current 23-row MPC return. We have no reconciliation of the different counts. We used the MPC rows for the fit and the JPL ephemeris as a comparison, without adding JPL positions as extra measurements. The seasonal mean JPL coordinates differ westward from our MPC-only fit by 0.16″, 0.13″ and 0.10″. We found no earlier report of the CFHT precovery in Skydex or through the exact designation searches of OpenAlex with CFHT, arXiv and Zenodo. Other names and unindexed sources could be missed. No astrometry has been sent to the MPC.
 
 Thanks to the SDSS, CFHT and MegaCam observers, CADC, Gaia and DPAC, CDS VizieR, IMCCE, MPC and JPL. The CFHT and SDSS images and catalog results remain attributable to their respective providers.
+
+## Reproducing the new view
+
+In a working copy, install Pillow with WebP support in addition to requirements.txt. Restore the inputs with `python3 updated.py --raw`. Then run `python3 presentation.py --gif`. The GIF is optional. The script verifies each exposure against the published manifest. The program repeats the Gaia registration with cf2010.tsv, checks the predicted detector locations against megacam.csv and applies that local affine fit across the field. Predictions use the MPC orbit fit that excluded CFHT and Sloan.
+
+The field is fixed on the sky with north up and east left. It spans 10 arcseconds. Each panel uses exposure midpoints rounded to the nearest UTC minute. Display intervals are compressed. For visibility the script subtracts a broad Gaussian smoothing (10 detector pixels) from a narrower one (1.3 pixels), scales by the local median absolute deviation times 1.4826 and applies an asinh stretch. These operations only affect the display. The dots use the original astrometry. The two panels have different angular scales.

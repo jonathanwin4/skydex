@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "queries": [
+  {
+   "where": "GitHub UoA-eResearch/citations, run astronomy-ztf-wd-debris-transit-occurrence, results/tables/candidates.csv",
+   "how": "Gaia DR3 number",
+   "result": "row 84 of 970, automated and unvetted",
+   "control": "WDJ2057+1131 found, row 228"
+  },
+  {
+   "where": "GitHub CraigVG/wd-fading-gaia-dr4, data/inputs/expand/top_ranked_vetted_v2.csv",
+   "how": "Gaia DR3 number and name",
+   "result": "rank 19 of 148, two Gaia dips 252.7 days apart, marked as quiet in ZTF",
+   "control": "WD J0347-1802 found"
+  },
+  {
+   "where": "GitHub carson-olaf/gaia-dr4-deep-dimming, guillochon/gaia-dr4-deep-dimming, Frostbyrne/gaia-dr4-fading-stars",
+   "how": "Gaia DR3 number, name",
+   "result": "not listed (text tables)"
+  },
+  {
+   "where": "White dwarfs with transiting debris: 20 published systems and candidates (table known_systems.csv of the Auckland list) and arXiv 2609.08923",
+   "how": "position",
+   "result": "nearest one 18 degrees away or more"
+  },
+  {
+   "where": "VSX (VizieR copy of 2026-10-18), Gaia DR4 tables of binaries and compact companions",
+   "how": "position, Gaia number",
+   "result": "not listed"
+  },
+  {
+   "where": "NASA ADS full text",
+   "how": "name and position",
+   "result": "no paper on this star"
+  },
+  {
+   "where": "SIMBAD",
+   "how": "-",
+   "result": "not reached (CfA mirror 503)"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+fit,background,v_sin_i,low_1sigma,high_1sigma,low_3sigma,high_3sigma,chi2_per_pixel,pixels,note
+"main: three lines, three exposures",curved,37.5,33.75,41.75,25.75,52.5,1.04,1132,quoted value
+line 8527 alone,curved,39.0,30.0,49.5,6.0,111.25,1.007,297,
+line 8571 alone,curved,39.5,34.0,45.75,22.75,61.75,1.03,462,
+line 8692 alone,curved,32.75,25.0,41.5,0.0,70.5,1.076,373,
+without line 8527,curved,37.0,32.75,42.0,23.75,54.5,1.051,835,
+without line 8571,curved,35.5,30.0,41.75,18.0,60.0,1.046,670,
+without line 8692,curved,39.5,34.75,44.5,25.5,57.5,1.021,759,
+exposure 1 alone,curved,34.0,28.75,39.5,17.0,55.0,1.022,378,
+exposure 2 alone,curved,41.5,33.5,51.0,17.0,83.0,1.031,377,
+exposure 3 alone,curved,31.75,24.25,44.25,6.75,70.5,1.055,377,
+calcium strength fixed at the published metallicity (+0.29),curved,30.75,26.75,35.25,18.5,46.75,1.054,1132,
+calcium strength capped at the richest model (+0.5),curved,31.75,27.75,36.0,20.0,47.25,1.05,1132,
+instrument blur 10% narrower,curved,38.0,34.25,42.25,26.75,53.0,1.04,1132,
+instrument blur 10% wider,curved,36.75,32.75,41.25,24.25,52.0,1.039,1132,
+stronger limb darkening (0.6),curved,39.0,35.0,43.5,26.75,54.75,1.039,1132,
+"temperature 9400 K, log g 4.0",straight line,272.75,255.5,291.75,219.25,299.75,1.245,1132,search range ends at 300 km/s
+"temperature 9630 K, log g 4.0",straight line,270.5,253.25,289.5,216.0,299.75,1.245,1132,search range ends at 300 km/s
+"temperature 9850 K, log g 4.0",straight line,267.25,250.0,286.25,210.5,299.75,1.246,1132,search range ends at 300 km/s
+"temperature 9400 K, log g 4.23",straight line,42.0,37.0,47.75,28.25,64.0,1.154,1132,
+"temperature 9630 K, log g 4.23",straight line,39.0,34.5,44.25,26.75,58.75,1.144,1132,
+"temperature 9850 K, log g 4.23",straight line,36.75,32.25,41.5,24.5,55.0,1.14,1132,
+"temperature 9400 K, log g 4.5",straight line,38.75,33.75,44.75,24.25,59.25,1.084,1132,
+"temperature 9630 K, log g 4.5",straight line,38.25,33.75,43.0,24.75,55.0,1.08,1132,
+"temperature 9850 K, log g 4.5",straight line,36.25,32.25,40.5,23.75,51.75,1.08,1132,
+"temperature 9400 K, log g 4.0",curved,39.75,35.5,44.75,28.0,57.0,1.07,1132,
+"temperature 9630 K, log g 4.0",curved,38.5,34.5,43.25,27.0,55.5,1.067,1132,
+"temperature 9850 K, log g 4.0",curved,36.75,32.75,41.25,25.5,53.25,1.063,1132,
+"temperature 9400 K, log g 4.23",curved,39.0,34.25,43.75,26.0,55.25,1.042,1132,
+"temperature 9850 K, log g 4.23",curved,35.5,31.75,39.75,24.75,50.25,1.038,1132,
+"temperature 9400 K, log g 4.5",curved,36.25,31.75,41.5,23.25,54.25,1.045,1132,
+"temperature 9630 K, log g 4.5",curved,35.5,31.0,40.25,22.5,52.0,1.047,1132,
+"temperature 9850 K, log g 4.5",curved,35.0,30.5,39.5,22.0,50.25,1.049,1132,
+"temperature 9400 K, log g 4.0",cubic,38.75,34.75,43.25,27.0,55.0,1.056,1132,
+"temperature 9630 K, log g 4.0",cubic,37.75,33.75,42.0,26.25,53.5,1.054,1132,
+"temperature 9850 K, log g 4.0",cubic,36.0,32.0,40.25,25.0,51.5,1.051,1132,
+"temperature 9400 K, log g 4.23",cubic,38.5,34.0,43.5,25.5,54.75,1.038,1132,
+"temperature 9630 K, log g 4.23",cubic,37.5,33.5,41.75,25.5,52.5,1.036,1132,
+"temperature 9850 K, log g 4.23",cubic,35.5,31.75,39.75,24.75,50.25,1.035,1132,
+"temperature 9400 K, log g 4.5",cubic,37.25,32.75,42.25,24.0,55.0,1.038,1132,
+"temperature 9630 K, log g 4.5",cubic,37.0,32.5,41.75,24.0,52.75,1.038,1132,
+"temperature 9850 K, log g 4.5",cubic,35.75,32.0,40.0,23.75,50.25,1.038,1132,
+"whole range 8480 to 8757 A, log g 4.23",one 7th-order curve,299.75,293.5,299.75,244.25,299.75,1.214,3059,at the edge of the search range (300 km/s)
+"whole range, calcium cores left out (hydrogen lines only)",one 7th-order curve,299.75,295.25,299.75,260.25,299.75,1.173,2455,at the edge of the search range (300 km/s)
+"whole range, calcium cores left out (hydrogen lines only), log g 4.5",one 7th-order curve,299.75,251.0,299.75,0.0,299.75,1.131,2455,every speed from 0 to 300 km/s allowed at 3 sigma
+"whole range 8480 to 8757 A, log g 4.5",one 7th-order curve,41.0,35.75,46.25,27.0,58.25,1.126,3059,
+no star model: three narrow lines beside three broad hydrogen lines,straight line,38,33,43,24,56,1.005,735,recomputed by verify.py
+no star model: three narrow lines,quartic,42.5,37.0,48.0,27.0,66.5,1.059,1132,
+no star model: three narrow lines,cubic,50.0,44.0,61.0,33.0,80.0,1.088,1132,
+no star model: three narrow lines,curved,130.0,122.5,144.0,109.0,184.0,1.159,1132,
+control star AC Gru (fibre 238),curved,14.75,13.5,15.75,10.25,18.25,1.712,1045,coolest model used (7000 K)
+control star in fibre 207,curved,24.5,23.0,25.75,20.0,28.75,1.104,1037,coolest model used (7000 K)

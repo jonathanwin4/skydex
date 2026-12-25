@@ -1,0 +1,93 @@
+{
+  "archive_census": {
+    "eso_obscore_total_files": 27955,
+    "eso_std_files": 5679,
+    "eso_std_single_files": 5037,
+    "eso_std_dual_files": 642,
+    "eso_sci_files": 22276,
+    "pointing_entries_15as_cluster": 1905,
+    "gaia_dr4_matched_entries": 1863,
+    "gaia_dr4_unique_sources_matched": 1805,
+    "gaia_dr4_unmatched_entries": 42,
+    "std_mjd_min": 58029.33,
+    "std_mjd_max": 61374.99,
+    "std_span_yr": 9.16,
+    "jmmc_badcal_catalog_size": 173
+  },
+  "high_confidence_deduplicated": {
+    "planetary_excluded": "HD 117176 / 70 Vir (Gaia DR4 3740176925743994752; 116.83 d DR4 orbit is known exoplanet 70 Vir b)",
+    "planetary_annotated": "HD 35850 / AF Lep (retained with note that acceleration may be planetary)",
+    "entries_high": 377,
+    "sources_high": 361,
+    "entries_unlisted_badcal": 367,
+    "sources_unlisted_badcal": 351,
+    "sources_dual_field": 28,
+    "sources_single_field_only": 333,
+    "sources_single_field_only_unlisted": 323,
+    "nowak2024_vetted_dual_sources": 9,
+    "class_entries": {
+      "resolved": 46,
+      "orbit": 155,
+      "acceleration": 129,
+      "orbit_alternative": 47
+    },
+    "class_sources": {
+      "resolved": 43,
+      "orbit": 146,
+      "acceleration": 127,
+      "orbit_alternative": 45
+    },
+    "ruwe_entries": {
+      "low": 52,
+      "null": 288,
+      "high": 37
+    },
+    "ruwe_sources": {
+      "low": 51,
+      "null": 277,
+      "high": 33
+    },
+    "std_files_flagged": 1072,
+    "calibrator_sci_links_sum": 3898,
+    "distinct_sci_files_linked": 2990,
+    "distinct_sci_files_unlisted": 2881,
+    "distinct_sci_files_only_flagged_cals": 953,
+    "identifiers_in_377_entries": {
+      "hd": 343,
+      "hip": 248,
+      "jsdc": 345,
+      "wds": 24
+    }
+  },
+  "badcal_positive_controls": {
+    "high_listed": [
+      10,
+      20
+    ],
+    "high_other": [
+      367,
+      1843
+    ],
+    "any_listed": [
+      17,
+      20
+    ],
+    "any_other": [
+      1150,
+      1843
+    ],
+    "high_fisher_p": 0.002694435324442071,
+    "any_fisher_p": 0.038117910049403604
+  },
+  "oifits2_verification": {
+    "source": "JMMC OiDB (oidb.jmmc.fr, 6 calibrated VLTI/GRAVITY collections); used directly because dataportal.eso.org timed out after TLS handshake during the audit window",
+    "n_exposures": 43,
+    "class_counts": {
+      "POINT_SOURCE_CLEAN": 9,
+      "BINARY_OR_ASYM_DETECTED": 22,
+      "MARGINAL_ASYM": 12
+    },
+    "bh3_control_note": "Gaia BH3 (LS II +14 13, a dark-companion binary used as a point-like comparison) has 3/4 clean epochs (1.15-1.41 deg) and 1/4 epoch at |CP|_95 = 171.47 deg classed BINARY_OR_ASYM_DETECTED",
+    "hr6819_marginal_min_deg": 4.28
+  }
+}

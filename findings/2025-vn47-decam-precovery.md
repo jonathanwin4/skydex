@@ -25,9 +25,33 @@ identifiers:
 - GCT0335
 - DP2-V001
 images:
-  cutout: findings/assets/2025-vn47-decam-precovery/evidence.png
-  cutout_label: DECam cutouts centered on the prediction from later years. Offsets are relative to that prediction. The lower panel shows the measured observation dates.
-  crosshair: false
+  cutouts:
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-01.webp
+      label: "DECam g · 3 Jul 2014 · 07:26 UTC · 10″"
+      crosshair: [0.385653, 0.352326]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-02.webp
+      label: "DECam r · 3 Jul 2014 · 08:15 UTC · 10″"
+      crosshair: [0.439403, 0.422102]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-03.webp
+      label: "DECam r · 3 Jul 2014 · 08:40 UTC · 10″"
+      crosshair: [0.466421, 0.45699]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-04.webp
+      label: "DECam r · 3 Jul 2014 · 09:05 UTC · 10″"
+      crosshair: [0.493442, 0.491783]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-05.webp
+      label: "DECam r · 3 Jul 2014 · 09:42 UTC · 10″"
+      crosshair: [0.534134, 0.544035]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-06.webp
+      label: "DECam r · 3 Jul 2014 · 09:54 UTC · 10″"
+      crosshair: [0.547676, 0.561396]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-07.webp
+      label: "DECam r · 3 Jul 2014 · 10:06 UTC · 10″"
+      crosshair: [0.561195, 0.578717]
+    - src: findings/assets/2025-vn47-decam-precovery/vn47-08.webp
+      label: "DECam r · 3 Jul 2014 · 10:16 UTC · 10″"
+      crosshair: [0.572075, 0.592652]
+  fov_arcsec: 10
+  scale_label: "1″"
 summary_rows:
 - label: arc
   value: 362 days to 12.36 years
@@ -87,6 +111,8 @@ viewer_data:
 reproduce:
   command: cd findings/code/2025-vn47-decam-precovery && python3 replay.py
   files:
+  - path: findings/code/2025-vn47-decam-precovery/presentation.py
+    label: "Rebuild the image sequence and the measured track"
   - path: findings/code/2025-vn47-decam-precovery/2025VN47.mpc
     label: 2025VN47.mpc
   - path: findings/code/2025-vn47-decam-precovery/README.md
@@ -145,7 +171,7 @@ reproduce:
 credit:
   observed_by: Rubin Observatory (discovery), CTIO Blanco DECam and Pan-STARRS1. Astrometry tied to Gaia DR3.
   measured_by: Rubin team for X05 and Wentao Li for archival DECam measurements
-  found_by: 'Earlier finds of the same object: Gioele Cerati (GCT0335), and Joshua Wolk, Will DePue and Luke Farritor (DP2-V001). These measurements: Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.'
+  found_by: 'Earlier finds of the same object: Gioele Cerati (GCT0335), and Joshua Wolk, Will DePue and Luke Farritor (DP2-V001). These measurements: Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).'
 data:
   survey: NSF–DOE Vera C. Rubin Observatory, DECam, Pan-STARRS1, Gaia
   release: MPEC 2026-Y51, NOIRLab public InstCal, PS1 DR2, Gaia DR3
@@ -163,6 +189,12 @@ reported_to: not yet
 
 Rubin Observatory discovered 2025 VN47 beyond Neptune. We traced it back to 2014 in older images, giving us a much longer view of its orbit. Other Skydex contributors had already found the same object under different names, in most of these images.
 
+The eight images show the same patch of sky over 170 minutes on 3 July 2014. The first exposure uses the g filter and the rest use r. The crosshair follows the position predicted from later observations. Changes in apparent brightness between frames can reflect the filters and observing conditions.
+
+![Eight DECam exposures next to a map of the measured and predicted positions of 2025 VN47.](findings/assets/2025-vn47-decam-precovery/vn47-track.webp)
+
+The brackets and open circles show the predictions. Gold points mark the measured positions. The halo identifies the current exposure. North is up and east is left in both panels.
+
 ## Introduction
 
 [The discovery announcement](https://minorplanetcenter.net/mpec/K26/K26Y51.html) lists 18 positions from November 2025 to November 2026. We asked whether a trajectory fitted to those observations could identify the same moving source in earlier DECam images.
@@ -176,6 +208,8 @@ We searched nine DECam exposures from 2019–24 along the largest direction of u
 Five point sources passed the image checks. We combined their preliminary positions with Rubin’s to predict the 2014–15 locations before measuring those pixels. We then obtained seven earlier centroids and added five more by selecting additional detectors along the same predicted path. We registered the frames to Gaia DR3 and accounted for measurements taken on the same night.
 
 ## Results
+
+![Four DECam cutouts centred on the later-data predictions and the timeline of DECam and Rubin measurements.](findings/assets/2025-vn47-decam-precovery/evidence.png)
 
 All 12 earlier positions lie within 0.30″ of the prediction, with a median offset of 0.13″. The object moved 3.2″ across the sky during the first night. The joint orbit fits 35 positions over 4,515 days with a per-coordinate RMS of 0.052″.
 
@@ -194,3 +228,4 @@ The short arc already placed the object near this orbit. The gain is precision. 
 ## Corrections
 
 - 2026-12-22: Credited the earlier finders of this object (GCT0335 and DP2-V001), which the first version missed. The measurements and orbit are unchanged. The match comes from [61 archival TNOs matched to MPC designations](https://skydex.org/archival-tnos-matched-to-rubin-designations). Correction prepared with Claude Opus 5.6 (Claude Code).
+- 2026-12-24 — Added a fixed-sky sequence, retained the original orbit and evidence plot, and updated the AI credit for the measurements. The prior discovery credits and astrometry are unchanged.

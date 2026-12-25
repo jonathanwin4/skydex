@@ -1,0 +1,78 @@
+{
+  "deeply_eclipsing_white_dwarfs": [
+    {
+      "designation": "ZTF J1834+2234",
+      "gaia_dr3_source_id": "4535178803913348352",
+      "ra_deg": 278.5755,
+      "dec_deg": 22.57564,
+      "candidate_period_d": 3.06914,
+      "baseline_mad_mag": 0.0187,
+      "n_deep_epochs": 37,
+      "n_dip_nights": 18,
+      "eclipse_nights": [
+        {"t_start_hmjd": 58646.35267, "t_end_hmjd": 58646.36713, "n_pts": 17, "max_dm_mag": 0.8502, "filters": ["r"], "ztf_field": 589, "dur_min": 20.8},
+        {"t_start_hmjd": 58678.25217, "t_end_hmjd": 58678.25217, "n_pts": 1, "max_dm_mag": 0.2535, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 58680.34629, "t_end_hmjd": 58680.34629, "n_pts": 1, "max_dm_mag": 0.2999, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 58684.32103, "t_end_hmjd": 58684.32103, "n_pts": 1, "max_dm_mag": 0.2633, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 58706.27165, "t_end_hmjd": 58706.27210, "n_pts": 2, "max_dm_mag": 0.3750, "filters": ["r"], "ztf_field": 589, "dur_min": 0.6},
+        {"t_start_hmjd": 58710.28123, "t_end_hmjd": 58710.28123, "n_pts": 1, "max_dm_mag": 0.2046, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 58735.19773, "t_end_hmjd": 58735.19773, "n_pts": 1, "max_dm_mag": 0.2762, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 58962.46307, "t_end_hmjd": 58962.48389, "n_pts": 2, "max_dm_mag": 1.0665, "filters": ["g", "r"], "ztf_field": 589, "dur_min": 30.0},
+        {"t_start_hmjd": 59177.07618, "t_end_hmjd": 59177.07618, "n_pts": 1, "max_dm_mag": 0.4808, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 59248.54841, "t_end_hmjd": 59248.54841, "n_pts": 1, "max_dm_mag": 0.4135, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 59250.54524, "t_end_hmjd": 59250.54823, "n_pts": 2, "max_dm_mag": 0.5521, "filters": ["r"], "ztf_field": 589, "dur_min": 4.3},
+        {"t_start_hmjd": 59256.52725, "t_end_hmjd": 59256.52725, "n_pts": 1, "max_dm_mag": 0.3098, "filters": ["g"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 60451.42234, "t_end_hmjd": 60451.42234, "n_pts": 1, "max_dm_mag": 0.4530, "filters": ["g"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 60483.34029, "t_end_hmjd": 60483.34029, "n_pts": 1, "max_dm_mag": 0.3704, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 60502.34187, "t_end_hmjd": 60502.34187, "n_pts": 1, "max_dm_mag": 0.3543, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 60530.33608, "t_end_hmjd": 60530.33608, "n_pts": 1, "max_dm_mag": 0.5270, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 60606.13042, "t_end_hmjd": 60606.13042, "n_pts": 1, "max_dm_mag": 0.3797, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0},
+        {"t_start_hmjd": 60822.38299, "t_end_hmjd": 60822.38299, "n_pts": 1, "max_dm_mag": 0.6520, "filters": ["r"], "ztf_field": 589, "dur_min": 0.0}
+      ]
+    },
+    {
+      "designation": "ZTF J0803+0744",
+      "gaia_dr3_source_id": "3145799081711798784",
+      "ra_deg": 120.940567,
+      "dec_deg": 7.739367,
+      "candidate_period_d": 4.931426,
+      "baseline_mad_mag": 0.0290,
+      "n_deep_epochs": 24,
+      "n_dip_nights": 6,
+      "eclipse_nights": [
+        {"t_start_hmjd": 58794.51728, "t_end_hmjd": 58794.52767, "n_pts": 18, "max_dm_mag": 0.8367, "filters": ["r"], "ztf_field": 464, "dur_min": 15.0},
+        {"t_start_hmjd": 58854.28478, "t_end_hmjd": 58854.36448, "n_pts": 2, "max_dm_mag": 0.2368, "filters": ["r"], "ztf_field": 464, "dur_min": 114.8},
+        {"t_start_hmjd": 58962.19073, "t_end_hmjd": 58962.19073, "n_pts": 1, "max_dm_mag": 0.2666, "filters": ["g"], "ztf_field": 464, "dur_min": 0.0},
+        {"t_start_hmjd": 60328.38058, "t_end_hmjd": 60328.38058, "n_pts": 1, "max_dm_mag": 0.2424, "filters": ["r"], "ztf_field": 464, "dur_min": 0.0},
+        {"t_start_hmjd": 60378.21545, "t_end_hmjd": 60378.21545, "n_pts": 1, "max_dm_mag": 0.2578, "filters": ["r"], "ztf_field": 464, "dur_min": 0.0},
+        {"t_start_hmjd": 60397.23704, "t_end_hmjd": 60397.23704, "n_pts": 1, "max_dm_mag": 0.3884, "filters": ["r"], "ztf_field": 464, "dur_min": 0.0}
+      ]
+    }
+  ],
+  "galactic_microlensing_event": {
+    "designation": "ZTF J1901+2236",
+    "ra_deg": 285.385345,
+    "dec_deg": 22.614986,
+    "med_g": 18.41,
+    "med_r": 17.32,
+    "n_ztf_clean": 4893,
+    "t0_hmjd": 60465.54,
+    "t_e_days": 17.72,
+    "u0": 0.264,
+    "peak_delta_mag": -1.75,
+    "paczynski_amp_fit_mag": 1.475,
+    "out_of_event_rms_mag": 0.0286,
+    "n_in_window_points": 340
+  },
+  "wd1856_ingress_diagnostic": {
+    "designation": "WD 1856+534 b",
+    "n_ztf_clean": 2844,
+    "baseline_mad_mag": 0.0166,
+    "top4_deepest_epochs_8yr": [
+      {"rank": 1, "dm_mag": 0.175, "sigma": 7.63, "phase_offset_min": -3.6, "in_transit_ingress": true},
+      {"rank": 2, "dm_mag": 0.103, "sigma": 4.65, "phase_offset_min": -3.7, "in_transit_ingress": true},
+      {"rank": 3, "dm_mag": 0.097, "sigma": 4.41, "phase_offset_min": -20.8, "in_transit_ingress": false},
+      {"rank": 4, "dm_mag": 0.094, "sigma": 4.25, "phase_offset_min": -6.8, "in_transit_ingress": true}
+    ]
+  }
+}

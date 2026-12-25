@@ -1,0 +1,59 @@
+{
+ "object": "AT 2023ljj = ASASSN-23eu, in ESO 025-G017 = PGC 64220",
+ "position_deg": [
+  302.81553,
+  -80.95707
+ ],
+ "position_from": "median of 62 ATLAS difference images, scatter of the mean 0.03 arcsec",
+ "discovery": {
+  "by": "ASAS-SN",
+  "utc": "2023-06-22.05",
+  "btjd": 3117.55,
+  "magnitude": 17.2
+ },
+ "host": {
+  "cz_km_s": 5575,
+  "cz_error": 45,
+  "z": 0.018596,
+  "source": "6dF Galaxy Survey, quality 4 (best)",
+  "distance_mpc": {
+   "redshift only, 70 km/s/Mpc": 79.6,
+   "GLADE+ (redshift corrected for our own motion)": 90.4
+  }
+ },
+ "tess_zero_point_mag": 20.51,
+ "tess_zero_point_note": "median of field stars fitted with the same star shape; about 0.1 mag",
+ "galactic_dimming_tess_mag": 0.43,
+ "first_light_btjd": {
+  "value": 3107.5,
+  "plus": 0.9,
+  "minus": 1.2,
+  "date_utc": "2023-06-12.0",
+  "from": "mean of a straight power law (3106.9 +1.2 -1.3) and the bent one of arXiv:2307.11815 (3107.8 +0.7 -0.7)",
+  "exponent": 2.3,
+  "exponent_range": [
+   1.9,
+   2.8
+  ],
+  "if_any_exponent_from_0.6_to_5": [
+   3103.2,
+   3107.2
+  ]
+ },
+ "brighter_than_all_empty_places_from_btjd": 3110.5,
+ "peak": {
+  "btjd": 3122.45,
+  "error": 0.4,
+  "tess_mag": 16.09,
+  "error_mag": 0.1
+ },
+ "sector_67": "zero level uncertain by about 12 e-/s (a fifth of the peak); flux_joined_e_s is shifted by 12.0 e-/s to join sector 66",
+ "not_recomputed_by_verify": [
+  "pixel photometry (extract_tess.py, extract_tess67.py, extract_atlas.py)",
+  "bump test (first_light.py)",
+  "template fits (fit_types.py)",
+  "position",
+  "distances and redshift (catalogues)"
+ ],
+ "galactic_dimming_note": "E(B-V) = 0.22 in front of the galaxy"
+}

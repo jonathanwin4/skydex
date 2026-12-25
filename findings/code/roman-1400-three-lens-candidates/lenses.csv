@@ -1,0 +1,4 @@
+object,ra_deg,dec_deg,lens_redshift,lens_redshift_error,lens_redshift_from,arc_radius_min_arcsec,arc_radius_max_arcsec,ring_radius_arcsec,ring_radius_low,ring_radius_high,assumed_source_redshift,assumed_source_redshift_high,assumed_source_redshift_low,arc_f158_ab
+J022010.8-173235,35.04515,-17.54299,0.50468,,"DESI DR1 spectrum (main survey, dark time)",2.0,4.2,1.27,1.20,1.32,1.2,2.0,0.9,19.78
+J022723.0-205813,36.84598,-20.97049,0.295,0.046,colours (VizieR VII/292),1.5,1.5,1.24,1.21,1.25,1.0,2.0,0.7,20.09
+J022151.0-223340,35.46263,-22.56111,0.263,0.013,colours (VizieR VII/292),1.8,2.0,1.77,1.74,1.83,1.5,2.5,0.8,22.24

@@ -1,0 +1,5 @@
+filter,aperture_arcsec,flux_uJy,noise_uJy
+F187N,0.4,657.6,14.1
+F190N,0.4,657.7,9.3
+F187N,0.6,813.6,21.1
+F190N,0.6,780.4,14.0

@@ -1,0 +1,24 @@
+# eclipse 1 is the published main eclipse on the plates; in 2026 it is the deeper of the two. Which old eclipse is which new one is not settled.
+source,year_from,year_to,mid_year,eclipse1_mag,eclipse1_err,eclipse1_n,eclipse2_mag,eclipse2_err,eclipse2_n,limit_mag,note
+Harvard plates,1889.0,1900.0,1896.2,0.232,0.066,4,0.527,0.377,1,,blue light; against three neighbours on the same plates
+Harvard plates,1900.0,1908.0,1904.3,0.328,0.045,7,0.214,0.065,11,,blue light; against three neighbours on the same plates
+Harvard plates,1908.0,1918.0,1912.6,0.195,0.047,15,0.127,0.063,15,,blue light; against three neighbours on the same plates
+Harvard plates,1918.0,1924.0,1920.4,0.233,0.043,5,0.203,0.054,6,,blue light; against three neighbours on the same plates
+Harvard plates,1924.0,1931.0,1926.6,0.253,0.058,10,0.278,0.039,8,,blue light; against three neighbours on the same plates
+Harvard plates,1931.0,1936.0,1933.4,0.165,0.075,10,0.263,0.052,13,,blue light; against three neighbours on the same plates
+Harvard plates,1936.0,1939.0,1938.2,0.228,0.025,17,0.123,0.036,15,,blue light; against three neighbours on the same plates
+Harvard plates,1939.0,1941.0,1939.9,0.207,0.038,16,0.185,0.047,8,,blue light; against three neighbours on the same plates
+Harvard plates,1941.0,1942.5,1941.5,0.152,0.028,9,0.078,0.069,9,,blue light; against three neighbours on the same plates
+Harvard plates,1942.5,1946.0,1944.4,0.031,0.054,12,0.031,0.03,17,,blue light; against three neighbours on the same plates
+Harvard plates,1946.0,1950.0,1947.5,0.061,0.038,18,0.036,0.031,18,,blue light; against three neighbours on the same plates
+Harvard plates,1950.0,1956.0,1951.0,0.046,0.046,5,-0.017,0.061,6,,blue light; against three neighbours on the same plates
+Harvard plates,1965.0,1993.0,1984.5,0.013,0.077,3,-0.175,0.165,5,,blue light; against three neighbours on the same plates
+Published photoelectric photometry,1973,1973,1973.0,,,,,,,0.02,IBVS 885 (1974); possibly a trace of the main eclipse
+ASAS-3,2000.9,2009.9,2005.4,,,,,,,0.02,V band; added pairs of 0.02 mag are always found again
+TESS sectors 10-11,2019.2,2019.4,2019.3,0.0002,0.0002,15,0.0001,0.0002,14,0.0005,no eclipse
+TESS sectors 37-38,2021.2,2021.4,2021.3,0.0000,0.0002,15,0.0000,0.0002,15,0.0005,no eclipse
+TESS sectors 64-65,2023.2,2023.4,2023.3,0.0001,0.0002,16,0.0000,0.0002,15,0.0005,no eclipse
+SPHEREx,2025.52,2025.52,2025.5,0.030,0.010,1,,,,,3.4 to 3.7 micrometres; 3 images of one visit; weak
+TESS sector 99,2026.02,2026.10,2026.06,0.0317,0.002,7,0.0231,0.002,6,,red light; error is the spread between apertures
+TESS sector 100,2026.10,2026.17,2026.13,0.0350,0.003,8,0.0258,0.002,8,,red light; error is the spread between apertures
+SPHEREx,2026.54,2026.54,2026.5,0.056,0.010,1,,,,,2.5 to 2.7 micrometres; 4 images of one visit

@@ -1,0 +1,109 @@
+{
+ "object": "DK Pyx = HD 72771 = HIP 41980 = TIC 393923391 = Gaia DR3 and DR4 5542734460327485184",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the two eclipses of this known binary traded depths?",
+ "answer": "No report of the swap found. The star is a known eccentric eclipsing binary, and its turning orbit was measured before, from eclipse times (A&A 619, A85). What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "GCVS (VizieR mirrors and web page)",
+   "query": "position, 60 arcsec; DK Pyx",
+   "result": "EA, 7.85 to 7.97 (main) and 7.91 (second), JD 2448112.955, 6.17848 d, remark 'MinII - MinI = 0.29P', reference IBVS 5681"
+  },
+  {
+   "service": "VSX (VizieR mirrors)",
+   "query": "position, 60 arcsec",
+   "result": "EA, 7.850 to 7.970 V, 2448112.955, 6.17848 d (VizieR copy; the AAVSO page itself was not used)"
+  },
+  {
+   "service": "IBVS",
+   "query": "IBVS 5681 (2006), full text",
+   "result": "NSV 17921 = HIP 41980: 7.85 to 7.97 (7.91) V, second eclipse at phase 0.291, 6.17848 d, from ASAS-3 and Hipparcos; no remark on a change"
+  },
+  {
+   "service": "VizieR mirrors, by position",
+   "query": "J/ApJS/235/41, J/A+A/652/A120, J/A+A/691/A242, J/ApJS/258/16, J/ApJ/912/123, J/A+A/640/A33, J/AJ/170/331, J/ApJS/259/50, J/A+A/548/A79, J/MNRAS/427/2917, J/ApJS/249/18, II/366, I/358/veb",
+   "result": "J/ApJS/235/41: listed, 6.1784770 d, second eclipse at phase 0.291, two times for each eclipse, class D (second eclipse constantly displaced; turning orbits are classes A and A+III), so no turning rate; J/A+A/652/A120: in the list of hot stars, not in its table of eclipsing binaries; J/A+A/691/A242: periods of 6.175 and 6.173 d; J/MNRAS/427/2917: EA; I/358/veb (Gaia DR3): 1.58 d, wrong period; II/366 (ASAS-SN): VAR; not in the others. None mentions a change"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in vari_eclipsing_binary, nss_two_body_orbit, nss_acceleration_astro, nss_non_linear_spectro; epoch photometry",
+   "result": "in none of the tables; 137 transits in the epoch photometry"
+  },
+  {
+   "service": "arXiv",
+   "query": "\"DK Pyx\", \"DK Pyxidis\", \"HD 72771\"",
+   "result": "0 papers (this search reads titles and abstracts, not tables)"
+  },
+  {
+   "service": "VizieR mirror and arXiv source",
+   "query": "J/A+A/619/A85 = arXiv:1811.08471 (Zasche et al. 2018), rows of DK Pyx = HIP 41980",
+   "result": "twelve eclipse times, JD 2448452.784 to 2454861.660 (one pair from Hipparcos, five from ASAS); eccentricity 0.327 +- 0.011, tilt 78.41 +- 0.66 degrees, axis at 182.1 +- 6.9 degrees, one turn in 400.7 +- 97 years. No remark on the depths of the eclipses"
+  },
+  {
+   "service": "Papers read by text search",
+   "query": "arXiv:2012.11559 (massive heartbeat stars in TESS), arXiv:2203.15365 (pulsating massive stars in eclipsing binaries), arXiv:2107.10954",
+   "result": "star not named"
+  },
+  {
+   "service": "arXiv papers, text search in the source files",
+   "query": "34 papers on turning orbits, heartbeat stars, beta Cephei stars in eclipsing binaries and massive detached binaries, among them 2409.03205, 2104.13925, 2407.18621, 2508.01156, 2403.12281, 2509.18277",
+   "result": "star not named"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: DK Pyx; DK Pyxidis; HD 72771; HIP 41980; TIC 393923391; Gaia number",
+   "result": "0 records. Lists of binaries with changing eclipses: 25292580 (tables A, B, C, by position: nearest star 22 degrees away), 25451082 (271 stars, by TIC and Gaia number) and 25013090 (four stars): not in them"
+  },
+  {
+   "service": "Crossref",
+   "query": "DK Pyx; HD 72771; DK Pyxidis",
+   "result": "nothing on the star"
+  },
+  {
+   "service": "Skydex main branch",
+   "query": "every position in 14,390 text files, and names. Control: TIC 333716609 found",
+   "result": "nothing within the search radius"
+  },
+  {
+   "service": "Web search",
+   "query": "HD 72771, DK Pyx, eclipsing binary, TESS",
+   "result": "nothing on the star"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD: three mirrors gave no answer; the name resolver works and counts 24 papers on the star, whose titles we did not see",
+  "KWS (maintenance) and INTEGRAL OMC (search form gave no result) photometry",
+  "VizieR: J/A+A/647/A12, J/A+A/659/A47 and J/ApJS/272/25 gave no answer",
+  "ASAS-SN photometry: not requested"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"DK Pyx\" OR full:\"DK Pyxidis\" OR full:\"HD 72771\" OR full:\"HIP 41980\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J083324\" OR full:\"J083323\" OR full:\"J08332405\" OR full:\"J083324.05\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J0833-3438\" OR full:\"J0833-3439\") OR (full:J083324* AND full:3438*) OR (full:J083323* AND full:3438*) OR (full:\"08 33 24\" AND full:\"34 38 55\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"DK Pyx\" OR full:\"DK Pyxidis\" OR full:\"HD 72771\" OR full:\"HIP 41980\") AND (full:\"apsidal\" OR full:\"eccentric\" OR full:\"eclipse depth\" OR full:\"eclipse depths\" OR full:\"secondary minimum\")",
+    "papers": 0
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1811.08471\") OR identifier:\"arXiv:1811.08471\") AND (full:\"DK Pyx\" OR full:\"HD 72771\" OR full:\"DK Pyxidis\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 393923391\" OR full:\"TIC393923391\" OR full:\"393923391\" OR full:\"5542734460327485184\" OR full:\"TYC 7144-3553-1\" OR full:\"NSV 17921\" OR full:\"CD-34 4969\" OR full:\"CPD-34 2651\" OR full:\"2MASS J08332405-3438553\" OR full:\"J08332405-3438553\" OR full:\"0553-0165573\" OR full:\"GSC 07144-03553\" OR full:\"GSC 7144-3553\" OR full:\"UCAC4 277-038332\" OR full:\"J083324.05-343855.2\")",
+    "papers": 0
+   }
+  ]
+ }
+}

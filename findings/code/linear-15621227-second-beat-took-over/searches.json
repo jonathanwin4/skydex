@@ -1,0 +1,163 @@
+{
+ "object": "LINEAR 15621227 = Gaia DR3/DR4 4411275770588961152 = TIC 272873951 = 2MASS J15561258+0221530 = ASASSN-V J155612.50+022152.2; 239.052434 +2.364704 deg (J2000)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported several beats of this star, or that its leading beat changed?",
+ "answer": "No report found. Every catalogue lists one beat: 0.28805 days (LINEAR, VSX) or 0.2828 days (all later ones).",
+ "searches": [
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx (VizieR copy), within 5 arcsec",
+   "result": "LINEAR 15621227: RRC, 0.288051 d, swing 0.37 mag, magnitude 15.33"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/146/101 (LINEAR periodic variables)",
+   "result": "type 2 (RR Lyrae, c), 0.288051 d, 0.37 mag, 100 points"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/153/204 (Pan-STARRS RR Lyrae stars)",
+   "result": "0.2827704 d, swings 0.39, 0.28, 0.23, 0.19 mag in g, r, i, z"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "II/366 (ASAS-SN variable stars)",
+   "result": "ASASSN-V J155612.50+022152.2: RRC, 0.28277 d, 0.28 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/249/18 (ZTF periodic variables)",
+   "result": "ZTFJ155612.58+022153.0: RRc; 0.2827763 d in g, 0.3947154 d in r and adopted (daily echo of 0.28278 d)"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/156/241 (ATLAS variable stars)",
+   "result": "J239.0524+02.3647: class dubious, no period adopted; one of its period searches gives 0.282874 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "I/358/vrrlyr (Gaia DR3 RR Lyrae table)",
+   "result": "first overtone 0.28277194 d, one period"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "vari_rrlyrae and gaia_source, by source number",
+   "result": "RRc, 0.28277614 d, no second period; G 15.23, RUWE 1.01, marked VARIABLE"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/281/38 (RR Lyrae stars of Gaia DR3 searched for second beats in ZTF; 39,322 stars, 969 two-beat stars)",
+   "result": "star in table 1 (no. 123727) with 0.2827731 d from 704 points; no two-beat flag, not in tables 2 and 3"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/169/310 (228 Blazhko stars from LINEAR and ZTF), by position and by LINEAR number",
+   "result": "not listed; the paper (arXiv:2504.05434) asks for at least 150 LINEAR points, this star has 100"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/MNRAS/480/1229, J/A+A/635/A66",
+   "result": "not listed"
+  },
+  {
+   "service": "Gaia DR3 (GAVO)",
+   "query": "all sources to G 20.5 within 60 arcsec",
+   "result": "nearest neighbour 11.2 arcsec, G 20.3; the next ones 34 arcsec, G 19.6, and 35 arcsec, G 16.1"
+  },
+  {
+   "service": "Peremennye Zvezdy, lists of two-beat and beat-changing RR Lyrae stars, 2012 to 2026",
+   "query": "468 positions",
+   "result": "nearest entry 1.7 degrees away"
+  },
+  {
+   "service": "arXiv, exact phrases",
+   "query": "LINEAR 15621227; 4411275770588961152",
+   "result": "0 each"
+  },
+  {
+   "service": "arXiv",
+   "query": "RR Lyrae with first overtone and Blazhko; RRc with close non-radial frequencies; closely spaced frequencies; dominant mode replaced; amplitude change of the overtone; long-term change of the Blazhko effect in RRc stars",
+   "result": "no paper on this star"
+  },
+  {
+   "service": "arXiv, read in full text",
+   "query": "1812.05409, 1504.06215, 2504.05434, 2311.07950, 0806.4894",
+   "result": "607 RRc stars with side beats, in 85 per cent below half the main beat; in V13, V44 and V79 of the cluster M3 a side beat of the fundamental mode was the strongest while the overtone was active; star not named"
+  },
+  {
+   "service": "arXiv, abstract",
+   "query": "astro-ph/0005361",
+   "result": "first-overtone stars in the Large Magellanic Cloud with close second frequencies, read as non-radial modes"
+  },
+  {
+   "service": "Zenodo, exact phrases",
+   "query": "LINEAR 15621227; 4411275770588961152; J155612.58+022152.9; J155612.50+022152.2; J155612.58+022153.0; 272873951; 15561258+0221530; 462-055219",
+   "result": "0 each"
+  },
+  {
+   "service": "Web search",
+   "query": "\"LINEAR 15621227\"; first-overtone RR Lyrae star whose second frequency became dominant",
+   "result": "nothing on this star; no such case among the hits"
+  },
+  {
+   "service": "Skydex, main branch",
+   "query": "all positions in 14,932 text files (state of 2026-12-24, 00:40 UT) and the star's numbers; control TIC 272824008",
+   "result": "star not found; control found"
+  }
+ ],
+ "not_searched": [
+  "SIMBAD (no answer from the Harvard mirror, page unavailable at CDS)",
+  "ASAS-SN light curve (its catalogue period was used)",
+  "Harvard plates (DASCH)",
+  "TESS images of sector 51 (April and May 2022): the star was observed, images not used"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"LINEAR 15621227\" OR full:\"15621227\" OR full:\"4411275770588961152\" OR full:\"J155612.58+022152.9\" OR full:\"J155612.6+022152\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J155612\" OR full:\"J155613\") AND database:astronomy",
+    "papers": 1,
+    "note": "radio sources, arXiv:1701.02771"
+   },
+   {
+    "query": "((full:\"J1556+0221\" OR full:\"J1556+0222\") OR (full:J155612* AND full:0221*) OR (full:J155613* AND full:0221*) OR (full:\"15 56 12\" AND full:\"02 21 52\")) AND database:astronomy",
+    "papers": 2,
+    "note": "young stars, arXiv:2612.17070 and arXiv:2504.05446"
+   },
+   {
+    "query": "(abs:\"RR Lyrae\") AND (abs:\"mode switching\" OR abs:\"mode switch\" OR abs:\"mode change\" OR abs:\"mode changing\" OR abs:\"changed its pulsation mode\" OR abs:\"switched pulsation mode\" OR abs:\"mode-switching\") AND year:2010-2027",
+    "papers": 13,
+    "note": "titles of the newest 13 read: none on this star"
+   },
+   {
+    "query": "(abs:\"double-mode RR Lyrae\" OR abs:\"RRd stars\" OR abs:\"RRd star\" OR abs:\"anomalous RRd\") AND year:2020-2027",
+    "papers": 30,
+    "note": "titles of the newest 25 read: none on this star"
+   },
+   {
+    "query": "(abs:\"RR Lyrae\") AND (abs:\"anomalous RRd\" OR abs:\"triple-mode\" OR abs:\"three modes\" OR abs:\"mode change\" OR abs:\"mode switching\" OR abs:\"changed its pulsation mode\" OR abs:\"two overtones\" OR abs:\"additional mode\") AND year:2014-2027",
+    "papers": 55,
+    "note": "titles of the newest 25 read: none on this star"
+   },
+   {
+    "query": "(abs:\"Blazhko\") AND (abs:\"side peak\" OR abs:\"side peaks\" OR abs:\"sidepeak\" OR abs:\"sidepeaks\" OR abs:\"dominant\" OR abs:\"strong modulation\" OR abs:\"extreme modulation\") AND (abs:\"RR Lyrae\") AND year:2005-2027",
+    "papers": 35,
+    "note": "titles of the newest 25 read: none on this star"
+   },
+   {
+    "query": "(abs:\"Blazhko\") AND (abs:\"two states\" OR abs:\"two different states\" OR abs:\"period change\" OR abs:\"changing Blazhko\" OR abs:\"long-term change\" OR abs:\"amplitude change\" OR abs:\"state change\") AND (abs:\"RR Lyrae\") AND year:2005-2027",
+    "papers": 62,
+    "note": "titles of the newest 25 read: none on this star"
+   },
+   {
+    "query": "full text: LINEAR 15621227, Gaia DR3/DR4 4411275770588961152, TIC 272873951, 2MASS J15561258+0221530, AllWISE J155612.58+022152.9, ASASSN-V J155612.50+022152.2, ZTFJ155612.58+022153.0, ATO J239.0524+02.3647",
+    "papers": 0
+   }
+  ]
+ }
+}

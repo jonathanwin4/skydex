@@ -1,0 +1,7 @@
+star,counted,wdj_name,gaia_dr4_source_id,ra_deg,dec_deg,type,temperature_low_K,temperature_high_K,temperature_sources,G_mag,parallax_mas,parallax_error_mas,parallax_bias_mas,distance_pc
+PG 0046+078,yes,WDJ004837.88+080244.86,2557632997336214016,12.15789,+8.04571,"white dwarf, type DO, helium-rich, reported red dwarf companion",73000,73000,"Napiwotzki 1999, A&A 350, 101; Rauch 1999, A&AS 135, 487",15.54,3.781,0.027,-0.075,259
+WDJ0809+1924,yes,WDJ080921.89+192400.14,669487686647270784,122.34123,+19.40000,"white dwarf, type DAO",83860,85973,"Kepler et al. 2019, MNRAS 486, 2169; Bedard et al. 2020, ApJ 901, 93",16.62,1.449,0.052,-0.050,667
+PG 1629+081,yes,,4440145853560129408,248.00568,+7.99445,hot subdwarf with a cool companion,38110,39269,"Nemeth et al. 2012, MNRAS 427, 2180; Luo et al. 2021, ApJS 256, 28",12.86,1.136,0.013,-0.056,840
+TON 353,yes,WDJ084905.88+244507.93,690742208485115520,132.27447,+24.75217,"white dwarf, type DAO, probable binary",70180,85244,"Gianninas et al. 2011, ApJ 743, 138; Kepler et al. 2019, MNRAS 486, 2169",16.67,1.392,0.048,-0.048,694
+HS 0615+6535,yes,WDJ062030.12+653421.19,1104547326608944384,95.12553,+65.57245,"white dwarf, type DA",77780,83000,"Gianninas et al. 2011, ApJ 743, 138; Filiz et al. 2024, A&A 691, A290",15.97,2.856,0.024,-0.053,344
+PG 0834+501,no,WDJ083737.34+495227.88,1027028630113289600,129.40561,+49.87432,"white dwarf, type DAO, close binary (1.28 days)",64070,90000,"Gianninas et al. 2011, ApJ 743, 138; Filiz et al. 2024, A&A 691, A290",15.28,1.851,0.021,-0.051,526

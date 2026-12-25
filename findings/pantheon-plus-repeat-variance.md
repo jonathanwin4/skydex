@@ -16,9 +16,18 @@ github:
 discovered_date: '2026-12-21'
 viewer: figure
 images:
-  cutout: null
-  figure: findings/assets/pantheon-plus-repeat-variance/figure.png
-  figure_caption: The reduced chi-square of repeats and the complementary fit, with a matched control using distinct events.
+  cutouts:
+    - src: findings/assets/pantheon-plus-repeat-variance/sn2006ax.webp
+      label: "SN 2006ax · Legacy Surveys DR10 grz · 2.90′"
+      crosshair: [0.275712, 0.422454]
+    - src: findings/assets/pantheon-plus-repeat-variance/sn2007bc.webp
+      label: "SN 2007bc · Legacy Surveys DR10 grz · 2.90′"
+      crosshair: [0.623816, 0.570258]
+    - src: findings/assets/pantheon-plus-repeat-variance/sn2005ki.webp
+      label: "SN 2005ki · Legacy Surveys DR10 grz · 2.90′"
+      crosshair: [0.509646, 0.193365]
+  figure: findings/assets/pantheon-plus-repeat-variance/light-curves.webp
+  figure_caption: "Crosshairs mark past explosions. The points show how two surveys recorded the rise or decline in brightness of each event."
 coords:
   ra_deg: null
   dec_deg: null
@@ -28,6 +37,8 @@ viewer_data: {}
 reproduce:
   command: cd findings/code/pantheon-plus-repeat-variance && python3 fetch.py && python3 audit.py && python3 followup.py && python3 photometry.py && python3 verify.py
   files:
+  - path: findings/code/pantheon-plus-repeat-variance/presentation.py
+    label: "Draw three host fields and replay CSP and CfA3 light curves"
   - path: findings/code/pantheon-plus-repeat-variance/audit.py
     label: audit.py
   - path: findings/code/pantheon-plus-repeat-variance/core.py
@@ -65,12 +76,12 @@ reproduce:
   repo: null
   data_inputs: Pantheon+SH0ES 82af144, public distance tables, full matrices and SNANA light curves. Input and map sources in sources.csv.
 credit:
-  observed_by: The supernova surveys compiled by Pantheon+ and the HST SH0ES team
+  observed_by: "The supernova surveys compiled by Pantheon+, the HST SH0ES team and DESI Legacy Imaging Surveys"
   measured_by: Pantheon+ and SH0ES teams. Repeat comparison and covariance audit by Wentao Li with AI assistance.
-  found_by: Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+  found_by: Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 data:
-  survey: Pantheon+ and SH0ES
-  release: Pantheon+SH0ES 82af144, public distance tables, full matrices and SNANA light curves. Input and map sources in sources.csv.
+  survey: Pantheon+, SH0ES and DESI Legacy Imaging Surveys
+  release: Pantheon+SH0ES 82af144, public distance tables, full matrices and SNANA light curves. Input and map sources in sources.csv. Legacy Surveys DR10 for context.
   usage_rules: Public archival releases. The attached tables are derived measurements.
 known_check:
   date: '2026-12-22'
@@ -92,6 +103,8 @@ reported_to: not yet
 
 Measurements of the same stellar explosion agree more closely than the Pantheon+ uncertainty model predicts. These repeats account for nearly half the shortfall in a widely discussed measure of scatter.
 
+The crosshairs mark where the supernovae appeared in their host galaxies. The fields show the surroundings long after the explosions. On the right, circles and diamonds show measurements of each event by the Carnegie Supernova Project (CSP) and the CfA3 survey.
+
 ## Introduction
 
 [Keeley et al.](https://arxiv.org/abs/2212.07917) reported low χ² in Pantheon+, and [Scolnic et al.](https://arxiv.org/abs/2112.03863) compared individual surveys. [Meyers and lantesion](https://github.com/PantheonPlusSH0ES/DataRelease/issues/17) examined row ordering, missing covariances and velocity errors. [Unite](https://arxiv.org/abs/2609.05053) revised the treatment of duplicate observations. [An earlier residual study](https://doi.org/10.5281/zenodo.18167687) tested robustness to collapsing duplicates. Here we ask how much of the χ² shortfall lies in differences that cancel cosmological distance exactly in the original release.
@@ -100,7 +113,13 @@ Measurements of the same stellar explosion agree more closely than the Pantheon+
 
 A search within five arcseconds and five days of peak recovered SN 2011fe and SN 2012fr without using names, and found 201 pairs versus at most five in 10,000 date shuffles. For non-calibrators above zHD = 0.01, we fitted flat ΛCDM and an intercept, then projected the whitened residual onto within-event differences and their orthogonal complement. The primary test of repeat scatter was specified before data retrieval and the decomposition was exploratory.
 
+For the animation, each survey’s B-band flux and uncertainty are divided by its own highest observed flux. Day zero is the CSP peak date in Pantheon+. The bright points reveal the measurements in time order. This normalization illustrates the light curves only. The covariance test uses the published distance estimates. The [DESI Legacy Imaging Surveys DR10](https://www.legacysurvey.org/dr10/) images combine g, r and z exposures with north up and east left. See the [survey credits](https://www.legacysurvey.org/acknowledgment/).
+
+To regenerate the images, run `python3 presentation.py --gif` in the code directory after `fetch.py`. The script checks the six light-curve files against sources.csv and verifies each optical image by its SHA-256 digest.
+
 ## Results
+
+![Reduced chi-square for the repeats, the remaining fit and the control using distinct events.](findings/assets/pantheon-plus-repeat-variance/figure.png)
 
 The total χ² was 1,387.099 for 1,578 degrees of freedom. The repeated observations account for 47.55% of the deficit, or 45.83–45.84% using the two proposed row alignments in [Pantheon+ issue 17](https://github.com/PantheonPlusSH0ES/DataRelease/issues/17).
 
@@ -120,3 +139,5 @@ A common rescaling preserves that ratio. Among 111 repeated non-calibrator event
 ## Corrections
 
 2026-12-22 — Updated the AI assistance credit. The analysis and results are unchanged.
+
+2026-12-24 — Added host fields and light curves, moved the fit comparison to Results and updated the AI acknowledgment. The measurements and conclusions are unchanged.

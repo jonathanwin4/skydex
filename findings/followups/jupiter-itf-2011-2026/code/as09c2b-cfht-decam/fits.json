@@ -1,0 +1,297 @@
+{
+  "candidate": "MLJ01",
+  "status": "Candidate satellite of Jupiter. MLJ01 is a MoonSearch working label for case K (as09c2b). No official designation is implied.",
+  "engine": "PyRoOrb 0.9.4, ASSIST DE440, system barycentres, light time. No asteroid perturbers.",
+  "state": "Heliocentric equatorial J2000, au and au/day, epoch JD TDB. Covariance order x y z vx vy vz.",
+  "elements": "Jupiter system barycentre, ecliptic J2000. Distances in au, angles in degrees, period P in Julian years, Tp in JD TDB.",
+  "inputs": "ITF EFCC18. Raw and model coordinates in the observations table. Weights are assumptions. The six by six covariance is conditional on the model.",
+  "observations": "https://sso.fullnode.pro/n-sats/mlj01/MLJ01.csv",
+  "residuals": "Observed minus calculated, east and north, arcseconds. Radial RMS over positions.",
+  "itf_only": {
+    "epoch": 2459824.671645939,
+    "state": [
+      4.944967703184866,
+      0.1840377969456391,
+      -0.0026540056175659594,
+      -0.002038624930336017,
+      0.00688438967590954,
+      0.0034806068824741925
+    ],
+    "covariance": [
+      [
+        3.076330821698909e-11,
+        3.5774168754995817e-12,
+        -6.2816012990634096e-12,
+        -1.2566254854597206e-13,
+        2.1413849551829303e-13,
+        3.83198418068377e-13
+      ],
+      [
+        3.5774168754995817e-12,
+        3.744067883572488e-12,
+        -1.311568078781325e-12,
+        2.941059883915117e-14,
+        1.7672618281519397e-14,
+        5.017873843609526e-14
+      ],
+      [
+        -6.2816012990634096e-12,
+        -1.311568078781325e-12,
+        5.146968096155198e-12,
+        7.630763492850879e-14,
+        -2.0667110832575066e-14,
+        -1.2170386753455494e-13
+      ],
+      [
+        -1.2566254854597206e-13,
+        2.941059883915117e-14,
+        7.630763492850879e-14,
+        2.5175815516222837e-15,
+        -1.989139609818899e-15,
+        -9.779992288814014e-16
+      ],
+      [
+        2.1413849551829303e-13,
+        1.7672618281519397e-14,
+        -2.0667110832575066e-14,
+        -1.989139609818899e-15,
+        5.713445355452638e-15,
+        -1.3536642382640044e-16
+      ],
+      [
+        3.83198418068377e-13,
+        5.017873843609526e-14,
+        -1.2170386753455494e-13,
+        -9.779992288814014e-16,
+        -1.3536642382640044e-16,
+        8.44633826522354e-15
+      ]
+    ],
+    "elements": {
+      "a": 0.07905587624678007,
+      "e": 0.1329150287173476,
+      "q": 0.06854816218516421,
+      "Q": 0.0895635903083959,
+      "i": 29.31752966251414,
+      "asc_node": 34.81661033220297,
+      "arg_per": 325.1575097709762,
+      "M": 85.59194175218686,
+      "Tp": 2459762.201016501,
+      "P": 0.7193748973571036
+    },
+    "positions": 17,
+    "rms": 0.22196257504454436,
+    "maximum": 0.4174004871023691
+  },
+  "joint": {
+    "epoch": 2459824.671645939,
+    "state": [
+      4.944969874811575,
+      0.18404011002764684,
+      -0.0026569045041947583,
+      -0.002038595509581492,
+      0.006884280562175558,
+      0.003480768617551495
+    ],
+    "covariance": [
+      [
+        1.275535784951118e-11,
+        1.1690261077640672e-12,
+        -2.1404316947931563e-12,
+        -4.474737876150154e-14,
+        1.2658109550459157e-13,
+        2.113764941073142e-13
+      ],
+      [
+        1.1690261077640672e-12,
+        1.5869639872821011e-12,
+        -4.5510343907342286e-14,
+        2.3503577320169877e-14,
+        8.49213439059944e-15,
+        2.3469401142729595e-14
+      ],
+      [
+        -2.1404316947931563e-12,
+        -4.5510343907342286e-14,
+        1.856817408652606e-12,
+        3.858443295721858e-14,
+        -2.8419518811783823e-14,
+        -4.0975380758980045e-14
+      ],
+      [
+        -4.474737876150154e-14,
+        2.3503577320169877e-14,
+        3.858443295721858e-14,
+        1.3185573591333542e-15,
+        -9.551964807130165e-16,
+        -5.761502313557384e-16
+      ],
+      [
+        1.2658109550459157e-13,
+        8.49213439059944e-15,
+        -2.8419518811783823e-14,
+        -9.551964807130165e-16,
+        2.3924370818614838e-15,
+        1.6544920152024393e-15
+      ],
+      [
+        2.113764941073142e-13,
+        2.3469401142729595e-14,
+        -4.0975380758980045e-14,
+        -5.761502313557384e-16,
+        1.6544920152024393e-15,
+        4.068794204192413e-15
+      ]
+    ],
+    "elements": {
+      "a": 0.07905597751803052,
+      "e": 0.1329020263171278,
+      "q": 0.06854927791340297,
+      "Q": 0.08956267712265809,
+      "i": 29.318119930578586,
+      "asc_node": 34.829776574634266,
+      "arg_per": 325.15023859726557,
+      "M": 85.58692474203617,
+      "Tp": 2459762.2045582137,
+      "P": 0.7193762796455974
+    },
+    "positions": 50,
+    "rms": 0.3041111754631326,
+    "maximum": 0.7263568291346362
+  },
+  "attribution": {
+    "original_ITF_linkage": "James Mifflin",
+    "case": "K",
+    "primary_tracklet": "as09c2b",
+    "source": "https://skydex.org/jupiter-itf-2011-2026",
+    "MPC_receipt_utc": "2026-11-27",
+    "receipt_url": "https://github.com/JM12344321/ObjectStorage/blob/main/Jovian%20Moons/K%20-%20as09c2b/Filing/MPC-receipt.json",
+    "ITF_positions": 17,
+    "archive_measurements": "Anton Sibilev, MoonSearch",
+    "additional_positions": {
+      "CFHT MegaCam": 19,
+      "Blanco DECam": 14
+    },
+    "additional_positions_file": "additions.csv",
+    "outside_fit": "The May 2009 ESO WFI sequence also appears in Mifflin’s analysis. The isolated August 2021 DECam detection is tentative. Neither enters the 50-position solution."
+  },
+  "resolved_dynamics": {
+    "description": "Jupiter J2 and J4 plus four resolved Galilean moons. A sensitivity test on the selected orbit.",
+    "fit_rms_as": 0.31476571604596826,
+    "step_halving_max_residual_change_as": 3.54236231831399e-06,
+    "omissions": [
+      {
+        "tag": "original",
+        "model": "original",
+        "test": "2011-09-27",
+        "n": 5,
+        "rms": 0.4898976458237579
+      },
+      {
+        "tag": "original",
+        "model": "joint",
+        "test": "2011-09-27",
+        "n": 5,
+        "rms": 0.6964538818795378
+      },
+      {
+        "tag": "original",
+        "model": "original",
+        "test": "2022-08-30",
+        "n": 8,
+        "rms": 1.237302556312858
+      },
+      {
+        "tag": "original",
+        "model": "joint",
+        "test": "2022-08-30",
+        "n": 8,
+        "rms": 0.21993912529984858
+      },
+      {
+        "tag": "original",
+        "model": "original",
+        "test": "2024-12-02",
+        "n": 2,
+        "rms": 0.309070319023322
+      },
+      {
+        "tag": "original",
+        "model": "joint",
+        "test": "2024-12-02",
+        "n": 2,
+        "rms": 0.4273714631110257
+      },
+      {
+        "tag": "original",
+        "model": "original",
+        "test": "2025-12-23",
+        "n": 2,
+        "rms": 0.409985094653995
+      },
+      {
+        "tag": "original",
+        "model": "joint",
+        "test": "2025-12-23",
+        "n": 2,
+        "rms": 0.46996711057587864
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2003-02-24",
+        "n": 13,
+        "rms": 0.3338395101920628
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2003-12-25",
+        "n": 3,
+        "rms": 0.598161085539597
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2011-01-04",
+        "n": 3,
+        "rms": 0.2038703214713351
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2011-09-27",
+        "n": 5,
+        "rms": 0.6964538818795378
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2017-03-23",
+        "n": 14,
+        "rms": 0.39844836875376477
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2022-08-30",
+        "n": 8,
+        "rms": 0.21993912529984858
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2024-12-02",
+        "n": 2,
+        "rms": 0.4273714631110257
+      },
+      {
+        "tag": "joint",
+        "model": "joint",
+        "test": "2025-12-23",
+        "n": 2,
+        "rms": 0.46996711057587864
+      }
+    ]
+  }
+}

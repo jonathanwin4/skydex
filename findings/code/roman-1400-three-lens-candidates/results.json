@@ -1,0 +1,230 @@
+{
+ "j0220_g_weaker_sigma": {
+  "value": 1.6,
+  "tolerance": 0.05
+ },
+ "j0220_g_stronger_sigma": {
+  "value": 2.9,
+  "tolerance": 0.05
+ },
+ "j0220_r_weaker_sigma": {
+  "value": 2.2,
+  "tolerance": 0.05
+ },
+ "j0220_r_stronger_sigma": {
+  "value": 8.1,
+  "tolerance": 0.05
+ },
+ "j0220_i_weaker_sigma": {
+  "value": 3.0,
+  "tolerance": 0.05
+ },
+ "j0220_i_stronger_sigma": {
+  "value": 6.2,
+  "tolerance": 0.05
+ },
+ "j0220_z_weaker_sigma": {
+  "value": 5.8,
+  "tolerance": 0.05
+ },
+ "j0220_z_stronger_sigma": {
+  "value": 8.6,
+  "tolerance": 0.05
+ },
+ "j0220_best_band_weaker_fit_sigma": {
+  "value": 5.8,
+  "tolerance": 0.05
+ },
+ "j0227_g_weaker_sigma": {
+  "value": 0.9,
+  "tolerance": 0.05
+ },
+ "j0227_g_stronger_sigma": {
+  "value": 3.3,
+  "tolerance": 0.05
+ },
+ "j0227_r_weaker_sigma": {
+  "value": 1.6,
+  "tolerance": 0.05
+ },
+ "j0227_r_stronger_sigma": {
+  "value": 2.3,
+  "tolerance": 0.05
+ },
+ "j0227_i_weaker_sigma": {
+  "value": 3.7,
+  "tolerance": 0.05
+ },
+ "j0227_i_stronger_sigma": {
+  "value": 4.5,
+  "tolerance": 0.05
+ },
+ "j0227_z_weaker_sigma": {
+  "value": 4.7,
+  "tolerance": 0.05
+ },
+ "j0227_z_stronger_sigma": {
+  "value": 9.6,
+  "tolerance": 0.05
+ },
+ "j0227_best_band_weaker_fit_sigma": {
+  "value": 4.7,
+  "tolerance": 0.05
+ },
+ "j0221_g_weaker_sigma": {
+  "value": 4.2,
+  "tolerance": 0.05
+ },
+ "j0221_g_stronger_sigma": {
+  "value": 17.5,
+  "tolerance": 0.05
+ },
+ "j0221_r_weaker_sigma": {
+  "value": 3.1,
+  "tolerance": 0.05
+ },
+ "j0221_r_stronger_sigma": {
+  "value": 7.0,
+  "tolerance": 0.05
+ },
+ "j0221_i_weaker_sigma": {
+  "value": 3.6,
+  "tolerance": 0.05
+ },
+ "j0221_i_stronger_sigma": {
+  "value": 4.7,
+  "tolerance": 0.05
+ },
+ "j0221_z_weaker_sigma": {
+  "value": 4.5,
+  "tolerance": 0.05
+ },
+ "j0221_z_stronger_sigma": {
+  "value": 5.5,
+  "tolerance": 0.05
+ },
+ "j0221_best_band_weaker_fit_sigma": {
+  "value": 4.5,
+  "tolerance": 0.05
+ },
+ "j0221_arc_alone_g_weaker_sigma": {
+  "value": 3.1,
+  "tolerance": 0.05
+ },
+ "j0221_west_alone_g_weaker_sigma": {
+  "value": 4.6,
+  "tolerance": 0.05
+ },
+ "j0227_second_image_best_decam_sigma": {
+  "value": 1.7,
+  "tolerance": 0.05
+ },
+ "j0221_arc_g_minus_f158": {
+  "value": 1.09,
+  "tolerance": 0.005
+ },
+ "j0221_west_g_minus_f158": {
+  "value": 1.06,
+  "tolerance": 0.005
+ },
+ "j0221_arc_g_minus_f158_fit1": {
+  "value": 0.79,
+  "tolerance": 0.005
+ },
+ "j0221_west_g_minus_f158_fit1": {
+  "value": 1.61,
+  "tolerance": 0.005
+ },
+ "j0221_colour_difference_fit1_sigma": {
+  "value": 1.9,
+  "tolerance": 0.05
+ },
+ "j0220_main_arc_r_minus_z": {
+  "value": 2.3,
+  "tolerance": 0.05
+ },
+ "j0220_galaxy_r_minus_z": {
+  "value": 1.2,
+  "tolerance": 0.05
+ },
+ "j0220_upper_arc_g_sigma": {
+  "value": 3.7,
+  "tolerance": 0.05
+ },
+ "j0220_upper_to_main_g_over_f158": {
+  "value": 32,
+  "tolerance": 0.5
+ },
+ "j0220_dr10_source_west_arcsec": {
+  "value": 2.51,
+  "tolerance": 0.005
+ },
+ "j0220_dr10_source_north_arcsec": {
+  "value": -0.43,
+  "tolerance": 0.005
+ },
+ "j0227_miss_min_arcsec": {
+  "value": 0.11,
+  "tolerance": 0.005
+ },
+ "j0227_miss_max_arcsec": {
+  "value": 0.22,
+  "tolerance": 0.005
+ },
+ "j0227_fainter_min_mag": {
+  "value": 0.25,
+  "tolerance": 0.005
+ },
+ "j0227_fainter_max_mag": {
+  "value": 0.54,
+  "tolerance": 0.005
+ },
+ "j0221_miss_min_arcsec": {
+  "value": 0.13,
+  "tolerance": 0.005
+ },
+ "j0221_miss_max_arcsec": {
+  "value": 0.2,
+  "tolerance": 0.005
+ },
+ "j0221_fainter_min_mag": {
+  "value": 0.6,
+  "tolerance": 0.005
+ },
+ "j0221_fainter_max_mag": {
+  "value": 0.64,
+  "tolerance": 0.005
+ },
+ "model_controls": {
+  "value": 5,
+  "tolerance": 0.5
+ },
+ "model_controls_false_prediction": {
+  "value": 2,
+  "tolerance": 0.5
+ },
+ "j0220_mass_far_source": {
+  "value": 4.0,
+  "tolerance": 0.05
+ },
+ "j0220_mass_near_source": {
+  "value": 6.7,
+  "tolerance": 0.05
+ },
+ "j0227_mass_far_source": {
+  "value": 2.2,
+  "tolerance": 0.05
+ },
+ "j0227_mass_near_source": {
+  "value": 3.2,
+  "tolerance": 0.05
+ },
+ "j0221_mass_far_source": {
+  "value": 3.9,
+  "tolerance": 0.05
+ },
+ "j0221_mass_near_source": {
+  "value": 5.2,
+  "tolerance": 0.05
+ }
+}

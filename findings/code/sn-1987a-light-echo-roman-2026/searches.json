@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-23",
+ "position_of_patch": [
+  84.0754,
+  -69.2747
+ ],
+ "searches": [
+  {
+   "where": "arXiv",
+   "what": "\"1987A\" with \"light echo\" or \"light echoes\"; \"AT 2019xis\"; \"AT2019xis\"; \"1987A\" with \"Roman\" and \"telescope\"; \"light echo\" with \"Roman Space Telescope\"",
+   "result": "newest papers on these echoes: arXiv:2305.03456 (2023) and arXiv:2107.01026 (2021); none uses Roman images. Both are found, which shows that the search works"
+  },
+  {
+   "where": "arXiv:2305.03456, arXiv:2107.01026, arXiv:1211.3781",
+   "what": "full texts",
+   "result": "AT 2019xis at 05:36:13.70 -69:16:24.7, 4.05 arcmin from the supernova, reported 15 October 2019; faded by 12 April 2021, when the echo lit another clump about 5 arcsec farther east. Two large dust sheets and a small southern one mapped since the 1990s"
+  },
+  {
+   "where": "Crossref",
+   "what": "early papers on the echoes",
+   "result": "doi:10.1086/185286 (1988), doi:10.1086/185720 (1990), doi:10.1086/176267 (1995), doi:10.1088/0004-637X/767/1/45 (2013)"
+  },
+  {
+   "where": "Zenodo",
+   "what": "exact phrases: \"SN 1987A\" AND Roman; \"1987A\" AND \"light echo\"; \"AT 2019xis\"; \"light echoes\" AND \"Magellanic\"; \"Roman Space Telescope\" with \"light echo\", \"Magellanic\" or commissioning",
+   "result": "one record on these echoes: doi:10.5281/zenodo.24402285 (20 November 2026), spectra of AT 2019xis taken in 2020, no Roman images and no later position; 16 records on Roman and the Magellanic Clouds, all about stars, clusters or other subjects by title"
+  },
+  {
+   "where": "Skydex, main branch of 23 December 2026",
+   "what": "positions of the supernova, the patch and AT 2019xis against all text files; the words 1987A and light echo; pull requests with 1987A or light echo",
+   "result": "nothing on these echoes. The supernova's position stands in one list of targets for gravitational-wave limits"
+  },
+  {
+   "where": "MAST, Roman",
+   "what": "all products within 14 arcmin of SN 1987A",
+   "result": "programme 1089 only (15 and 16 December 2026), access PUBLIC"
+  },
+  {
+   "where": "MAST, Hubble",
+   "what": "all images within 9 arcmin of SN 1987A since 2020",
+   "result": "after April 2021 only images centred on the supernova (81 arcsec to each side at most), short exposures and calibration data; none shows the patch"
+  },
+  {
+   "where": "MAST, Webb",
+   "what": "all products within 9 arcmin of SN 1987A",
+   "result": "NIRCam images of programmes 1232 (16 July 2022) and 7575 (1 October 2025) lie 305 to 468 arcsec from the supernova and cross the outer ring; not examined"
+  },
+  {
+   "where": "NOIRLab archive, DECam",
+   "what": "images of this area since 2021",
+   "result": "1,253 images up to 1 December 2026; not examined"
+  },
+  {
+   "where": "Web search",
+   "what": "Roman, light echo, SN 1987A, Large Magellanic Cloud, December 2026; amateur pictures",
+   "result": "no Roman picture or announcement of the echoes. NASA's Roman picture of 7 December 2026 shows the bar of the Large Magellanic Cloud. An amateur showed the echoes by comparing pictures of 2012 and 2020"
+  },
+  {
+   "where": "Not searched",
+   "what": "Transient Name Server, amateur galleries by position, social media",
+   "result": ""
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"AT 2019xis\" OR full:\"AT2019xis\" OR full:\"2019xis\")",
+    "papers": 7
+   },
+   {
+    "query": "(abs:\"1987A\") AND (abs:\"light echo\" OR abs:\"light echoes\") AND year:2021-2027",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"1987A\") AND (full:\"light echo\" OR full:\"light echoes\") AND year:2025-2027",
+    "papers": 96
+   },
+   {
+    "query": "(full:\"light echo\" OR full:\"light echoes\") AND (full:\"Roman Space Telescope\" OR full:\"Roman WFI\" OR full:\"Roman Wide Field Instrument\") AND year:2026-2027",
+    "papers": 14
+   },
+   {
+    "query": "full:\"Roman\" AND (full:\"program 1089\" OR full:\"programme 1089\" OR full:\"PID 1089\" OR full:\"proposal 1089\" OR full:\"program ID 1089\")",
+    "papers": 3
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2107.01026\") OR identifier:\"arXiv:2107.01026\")",
+    "papers": 9
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2305.03456\") OR identifier:\"arXiv:2305.03456\")",
+    "papers": 8
+   },
+   {
+    "query": "(full:\"J053618\" OR full:\"J053617\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J0536-6916\") OR (full:J053618* AND full:6916*) OR (full:J053617* AND full:6916*) OR (full:\"05 36 18\" AND full:\"69 16 28\")) AND database:astronomy",
+    "papers": 0
+   }
+  ]
+ }
+}

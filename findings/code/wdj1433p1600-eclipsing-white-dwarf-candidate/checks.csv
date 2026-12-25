@@ -1,0 +1,12 @@
+check,what_was_measured,result
+ATLAS at the ZTF period and phase,161 exposures within half an eclipse width of predicted mid-eclipse,"mean loss 105 +- 4%; 135 of 161 below half the normal light, 163 of 984 elsewhere"
+ATLAS at wrong phases,the same test at 32 other orbital phases,no detection at any of them; the most dip-like has a chance probability of 0.86
+ATLAS comparison stars,3 nearby stars on the same exposures,"none fades; they were measured on 64, 64 and 64 of the 64 exposures, one per visit, in which our star is at least twice the noise below normal, compared with exposures from the same stretch of time"
+Repeated eclipses,local nights with the star faint or missing within half an eclipse width of mid-eclipse,"28 in the ZTF light curve, 126 in ATLAS (below half the normal light)"
+"ZTF images, predicted eclipses",our photometry on 33 usable ZTF images near predicted mid-eclipse,faint or gone in 32 of 33; mean light -0.5 +- 4.0% of normal
+"ZTF images, control time",27 usable ZTF images a quarter of an orbit away,faint in 0 of 27; mean light 99.4 +- 2.4%
+"ZTF images, field star","another star on the same images at the eclipse times, Gaia DR3 1234395595398520192",faint in 1 of 33; mean light 100.0 +- 0.3%
+Other Gaia sources,every Gaia source within 10 arcminutes,"nearest 41.9 arcsec away; none can have come within 3.7 arcsec of the star. Of the 57 without a motion, 54 would have to move faster than any known star, and Pan-STARRS shows 3 where Gaia does"
+Faint neighbours,"sources within 8 arcsec in Gaia, Pan-STARRS stacked images or Legacy Surveys DR10",none within 8 arcsec
+Survey pictures,"Pan-STARRS and Legacy Surveys, each looked at twice","one point-like star, nothing else within 4 arcsec"
+Period,"half, double and daily aliases of 2.868468 h",none fits

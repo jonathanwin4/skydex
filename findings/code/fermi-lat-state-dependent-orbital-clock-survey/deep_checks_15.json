@@ -1,0 +1,2052 @@
+{
+  "sample_selection_funnel": {
+    "total_4fgl_dr4_glat_lt_5deg": 1380,
+    "unassociated_pointlike": 739,
+    "excluded_associated_or_extended": 641,
+    "excluded_flag_bits_0_or_5": 273,
+    "excluded_bright_neighbor_or_gc_core": 7,
+    "eligible_clean_unassociated": 459,
+    "selected_top_by_signif": 128,
+    "completed_scans": 128,
+    "both_states_holdout_eligible": 122,
+    "spacecraft_precession_alias_vetoes": 3
+  },
+  "archive_coverage": {
+    "weeks_included": "010-841 excluding missing week 512 (831 complete weeks)",
+    "train_weeks": "010-633 (4,367.88 d; 24 bins of 180 d)",
+    "holdout_weeks": "634-841 (1,455.96 d; 8 bins of 180 d)",
+    "period_range_days": [
+      2.0,
+      40.0
+    ],
+    "n_frequencies": 10376
+  },
+  "thresholds_fwer008": {
+    "ts_two": 100.72,
+    "dts_diff": 85.78,
+    "ts_stat": 60.68
+  },
+  "counts": {
+    "exceed_fwer008_ts_two": 0,
+    "exceed_fwer008_dts_diff": 0,
+    "exceed_fwer008_ts_stat": 0,
+    "deep_checked": 15,
+    "validated_state_dependent_clocks": 0,
+    "validated_stationary_clocks": 0
+  },
+  "deep_checks": [
+    {
+      "src_idx": 5,
+      "Source_Name": "4FGL J1753.8-2538",
+      "GLON": 3.766,
+      "GLAT": 0.127,
+      "Signif_Avg": 37.89,
+      "Variability_Index": 6.5,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        2,
+        6
+      ],
+      "state_exp_corr_train": 0.496,
+      "n_var_nbrs_2p5deg": 0,
+      "var_nbrs": [],
+      "scan_ts_two_max": 43.61,
+      "scan_dts_max": 36.73,
+      "scan_ts_stat_max": 20.94,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.27447509765625,
+            "p_best_day": 3.643317767400489,
+            "ts_exact_two_state": 42.028,
+            "ts_exact_stat": 6.844,
+            "ts_exact_stat_scaled": 26.254,
+            "ts_exact_stat_drift": 14.719,
+            "dts_exact_vs_stat": 35.185,
+            "dts_exact_vs_scaled": 15.774,
+            "dts_exact_vs_drift": 27.309,
+            "amp1_L": 0.2489,
+            "amp1_H": 0.2485,
+            "dphi_H_minus_L_cycles": 0.3718,
+            "theta_L_train": [
+              -0.00336,
+              -0.09802,
+              0.22882,
+              -0.14625,
+              0.05418
+            ],
+            "theta_H_train": [
+              -0.00125,
+              -0.097,
+              -0.22881,
+              0.12452,
+              -0.22962
+            ],
+            "theta_stat_train": [
+              0.00195,
+              -0.00267,
+              -0.09417,
+              -0.00653,
+              -0.00608,
+              -0.0939
+            ],
+            "ts_holdout_two_state": -12.186,
+            "ts_holdout_stat": -3.515,
+            "dts_holdout_two_vs_stat": -8.671,
+            "holdout_n_phot_L_H": [
+              53402,
+              18412
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 41.082,
+              "ts_stat": 6.507,
+              "dts_vs_stat": 34.575,
+              "ts_holdout_two": -11.998,
+              "dts_holdout": -8.634
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 35.137,
+              "ts_stat": 4.602,
+              "dts_vs_stat": 30.536,
+              "ts_holdout_two": -6.143,
+              "dts_holdout": -3.022
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 5.828,
+              "ts_stat_ho_free": 3.95,
+              "dts_ho_free": 1.878,
+              "dphi_ho_free_cycles": -0.1525
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 108,
+      "Source_Name": "4FGL J1722.1-3205",
+      "GLON": 354.603,
+      "GLAT": 2.538,
+      "Signif_Avg": 9.26,
+      "Variability_Index": 8.3,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        6,
+        2
+      ],
+      "state_exp_corr_train": -0.135,
+      "n_var_nbrs_2p5deg": 2,
+      "var_nbrs": [
+        {
+          "name": "4FGL J1717.5-3342",
+          "sep_deg": 1.871,
+          "var_idx": 257.5,
+          "flux1000": 2.4468351789153076e-09
+        },
+        {
+          "name": "4FGL J1726.2-3207",
+          "sep_deg": 0.874,
+          "var_idx": 26.8,
+          "flux1000": 8.520942285095146e-10
+        }
+      ],
+      "scan_ts_two_max": 34.85,
+      "scan_dts_max": 33.0,
+      "scan_ts_stat_max": 26.24,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.1982574462890625,
+            "p_best_day": 5.043946740552605,
+            "ts_exact_two_state": 31.741,
+            "ts_exact_stat": 0.835,
+            "ts_exact_stat_scaled": 14.478,
+            "ts_exact_stat_drift": 9.958,
+            "dts_exact_vs_stat": 30.905,
+            "dts_exact_vs_scaled": 17.263,
+            "dts_exact_vs_drift": 21.783,
+            "amp1_L": 0.5525,
+            "amp1_H": 0.199,
+            "dphi_H_minus_L_cycles": 0.497,
+            "theta_L_train": [
+              -0.01523,
+              -0.39094,
+              -0.39038,
+              -0.49293,
+              0.5272
+            ],
+            "theta_H_train": [
+              0.02816,
+              0.1434,
+              0.13794,
+              0.62795,
+              -0.53928
+            ],
+            "theta_stat_train": [
+              0.00859,
+              -0.01128,
+              -0.07223,
+              -0.11004,
+              0.09449,
+              -0.05912
+            ],
+            "ts_holdout_two_state": -5.645,
+            "ts_holdout_stat": -0.109,
+            "dts_holdout_two_vs_stat": -5.536,
+            "holdout_n_phot_L_H": [
+              6967,
+              20833
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 31.743,
+              "ts_stat": 0.912,
+              "dts_vs_stat": 30.831,
+              "ts_holdout_two": -5.531,
+              "dts_holdout": -5.389
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 20.643,
+              "ts_stat": 1.985,
+              "dts_vs_stat": 18.659,
+              "ts_holdout_two": -1.95,
+              "dts_holdout": 0.129
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 7.344,
+              "ts_stat_ho_free": 6.717,
+              "dts_ho_free": 0.627,
+              "dphi_ho_free_cycles": -0.1214
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.37957763671875,
+            "p_best_day": 2.6345071554912365,
+            "ts_exact_two_state": 29.067,
+            "ts_exact_stat": 0.0,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 0.0,
+            "dts_exact_vs_stat": 29.067,
+            "dts_exact_vs_scaled": 29.067,
+            "dts_exact_vs_drift": 29.067,
+            "amp1_L": 0.5708,
+            "amp1_H": 0.4908,
+            "dphi_H_minus_L_cycles": -0.3126,
+            "theta_L_train": [
+              -0.06319,
+              -0.41035,
+              0.39681,
+              -0.43757,
+              -0.48997
+            ],
+            "theta_H_train": [
+              0.0206,
+              0.45033,
+              0.19517,
+              -0.23393,
+              -0.31011
+            ],
+            "theta_stat_train": [
+              -0.05792,
+              0.05115,
+              0.02501,
+              0.40155,
+              -0.39557,
+              -0.56763
+            ],
+            "ts_holdout_two_state": -2.889,
+            "ts_holdout_stat": -7.166,
+            "dts_holdout_two_vs_stat": 4.276,
+            "holdout_n_phot_L_H": [
+              6967,
+              20833
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 28.734,
+              "ts_stat": 19.508,
+              "dts_vs_stat": 9.226,
+              "ts_holdout_two": -2.91,
+              "dts_holdout": 4.233
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 23.529,
+              "ts_stat": 16.764,
+              "dts_vs_stat": 6.765,
+              "ts_holdout_two": -2.301,
+              "dts_holdout": 4.198
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 10.717,
+              "ts_stat_ho_free": 0.0,
+              "dts_ho_free": 10.717,
+              "dphi_ho_free_cycles": 0.4671
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 31,
+      "Source_Name": "4FGL J1026.2-5731",
+      "GLON": 284.405,
+      "GLAT": 0.022,
+      "Signif_Avg": 16.77,
+      "Variability_Index": 6.0,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        4,
+        4
+      ],
+      "state_exp_corr_train": 0.251,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J1036.2-5936",
+          "sep_deg": 2.445,
+          "var_idx": 992.1,
+          "flux1000": 1.9705110876344634e-09
+        }
+      ],
+      "scan_ts_two_max": 40.55,
+      "scan_dts_max": 32.19,
+      "scan_ts_stat_max": 28.18,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.073883056640625,
+            "p_best_day": 13.53490293267245,
+            "ts_exact_two_state": 33.527,
+            "ts_exact_stat": 3.002,
+            "ts_exact_stat_scaled": 13.306,
+            "ts_exact_stat_drift": 5.717,
+            "dts_exact_vs_stat": 30.525,
+            "dts_exact_vs_scaled": 20.221,
+            "dts_exact_vs_drift": 27.811,
+            "amp1_L": 0.6375,
+            "amp1_H": 0.3798,
+            "dphi_H_minus_L_cycles": -0.4825,
+            "theta_L_train": [
+              -0.00571,
+              -0.45702,
+              -0.44441,
+              -0.14776,
+              -0.14271
+            ],
+            "theta_H_train": [
+              0.01247,
+              0.24166,
+              0.29302,
+              0.35865,
+              -0.02056
+            ],
+            "theta_stat_train": [
+              0.00088,
+              0.00284,
+              -0.07058,
+              -0.03954,
+              0.1392,
+              -0.08177
+            ],
+            "ts_holdout_two_state": -7.226,
+            "ts_holdout_stat": -1.474,
+            "dts_holdout_two_vs_stat": -5.752,
+            "holdout_n_phot_L_H": [
+              31058,
+              29631
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 33.163,
+              "ts_stat": 2.766,
+              "dts_vs_stat": 30.397,
+              "ts_holdout_two": -7.113,
+              "dts_holdout": -5.75
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 19.963,
+              "ts_stat": 0.96,
+              "dts_vs_stat": 19.003,
+              "ts_holdout_two": -3.518,
+              "dts_holdout": -3.387
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 7.089,
+              "ts_stat_ho_free": 2.978,
+              "dts_ho_free": 4.111,
+              "dphi_ho_free_cycles": 0.2557
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.4764404296875,
+            "p_best_day": 2.0988982833717653,
+            "ts_exact_two_state": 37.835,
+            "ts_exact_stat": 17.81,
+            "ts_exact_stat_scaled": 26.229,
+            "ts_exact_stat_drift": 17.81,
+            "dts_exact_vs_stat": 20.025,
+            "dts_exact_vs_scaled": 11.606,
+            "dts_exact_vs_drift": 20.025,
+            "amp1_L": 0.3071,
+            "amp1_H": 0.6552,
+            "dphi_H_minus_L_cycles": -0.1939,
+            "theta_L_train": [
+              0.00125,
+              0.199,
+              0.23388,
+              0.40537,
+              -0.18772
+            ],
+            "theta_H_train": [
+              0.00585,
+              0.61484,
+              -0.22631,
+              -0.12411,
+              0.2221
+            ],
+            "theta_stat_train": [
+              0.01966,
+              -0.00893,
+              0.42623,
+              -0.03175,
+              0.10766,
+              0.04092
+            ],
+            "ts_holdout_two_state": -25.189,
+            "ts_holdout_stat": -10.988,
+            "dts_holdout_two_vs_stat": -14.201,
+            "holdout_n_phot_L_H": [
+              31058,
+              29631
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 37.815,
+              "ts_stat": 17.796,
+              "dts_vs_stat": 20.019,
+              "ts_holdout_two": -24.987,
+              "dts_holdout": -14.149
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 22.662,
+              "ts_stat": 10.527,
+              "dts_vs_stat": 12.135,
+              "ts_holdout_two": -17.637,
+              "dts_holdout": -12.451
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 8.193,
+              "ts_stat_ho_free": 4.615,
+              "dts_ho_free": 3.578,
+              "dphi_ho_free_cycles": -0.368
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 82,
+      "Source_Name": "4FGL J1912.7+0957",
+      "GLON": 44.208,
+      "GLAT": -0.146,
+      "Signif_Avg": 10.15,
+      "Variability_Index": 9.7,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        4,
+        4
+      ],
+      "state_exp_corr_train": 0.428,
+      "n_var_nbrs_2p5deg": 0,
+      "var_nbrs": [],
+      "scan_ts_two_max": 35.77,
+      "scan_dts_max": 33.39,
+      "scan_ts_stat_max": 20.65,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.3248291015625,
+            "p_best_day": 3.078541901540774,
+            "ts_exact_two_state": 31.263,
+            "ts_exact_stat": 2.396,
+            "ts_exact_stat_scaled": 16.542,
+            "ts_exact_stat_drift": 13.584,
+            "dts_exact_vs_stat": 28.867,
+            "dts_exact_vs_scaled": 14.721,
+            "dts_exact_vs_drift": 17.679,
+            "amp1_L": 0.5107,
+            "amp1_H": 0.5751,
+            "dphi_H_minus_L_cycles": -0.4415,
+            "theta_L_train": [
+              -0.01979,
+              0.39064,
+              -0.32901,
+              -0.31887,
+              0.34055
+            ],
+            "theta_H_train": [
+              -0.00448,
+              -0.54364,
+              0.18764,
+              0.47897,
+              -0.09531
+            ],
+            "theta_stat_train": [
+              0.01241,
+              -0.00847,
+              -0.10262,
+              -0.00086,
+              0.19256,
+              0.07984
+            ],
+            "ts_holdout_two_state": -12.549,
+            "ts_holdout_stat": 2.359,
+            "dts_holdout_two_vs_stat": -14.908,
+            "holdout_n_phot_L_H": [
+              28855,
+              29925
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 31.22,
+              "ts_stat": 2.395,
+              "dts_vs_stat": 28.825,
+              "ts_holdout_two": -12.102,
+              "dts_holdout": -14.497
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 22.732,
+              "ts_stat": 4.115,
+              "dts_vs_stat": 18.618,
+              "ts_holdout_two": -4.104,
+              "dts_holdout": -6.473
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 10.9,
+              "ts_stat_ho_free": 2.942,
+              "dts_ho_free": 7.958,
+              "dphi_ho_free_cycles": 0.2677
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 119,
+      "Source_Name": "4FGL J0859.3-4342",
+      "GLON": 265.096,
+      "GLAT": 1.46,
+      "Signif_Avg": 8.8,
+      "Variability_Index": 14.5,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        5,
+        3
+      ],
+      "state_exp_corr_train": -0.131,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J0857.0-4353c",
+          "sep_deg": 0.448,
+          "var_idx": 25.5,
+          "flux1000": 6.228782489792195e-10
+        }
+      ],
+      "scan_ts_two_max": 44.02,
+      "scan_dts_max": 29.27,
+      "scan_ts_stat_max": 22.8,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.423431396484375,
+            "p_best_day": 2.361657657657658,
+            "ts_exact_two_state": 42.447,
+            "ts_exact_stat": 14.659,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 16.428,
+            "dts_exact_vs_stat": 27.788,
+            "dts_exact_vs_scaled": 42.447,
+            "dts_exact_vs_drift": 26.018,
+            "amp1_L": 1.0562,
+            "amp1_H": 0.4971,
+            "dphi_H_minus_L_cycles": -0.314,
+            "theta_L_train": [
+              -0.06594,
+              -0.8017,
+              0.68769,
+              0.21943,
+              -0.47639
+            ],
+            "theta_H_train": [
+              -0.00759,
+              0.44552,
+              0.22054,
+              -0.16869,
+              0.55905
+            ],
+            "theta_stat_train": [
+              -0.08823,
+              0.08112,
+              -0.47179,
+              0.53737,
+              0.02243,
+              -0.06085
+            ],
+            "ts_holdout_two_state": -12.025,
+            "ts_holdout_stat": 3.814,
+            "dts_holdout_two_vs_stat": -15.838,
+            "holdout_n_phot_L_H": [
+              11559,
+              19627
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 42.979,
+              "ts_stat": 15.221,
+              "dts_vs_stat": 27.758,
+              "ts_holdout_two": -12.197,
+              "dts_holdout": -15.75
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 34.071,
+              "ts_stat": 13.217,
+              "dts_vs_stat": 20.855,
+              "ts_holdout_two": -15.353,
+              "dts_holdout": -15.846
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 9.635,
+              "ts_stat_ho_free": 7.039,
+              "dts_ho_free": 2.596,
+              "dphi_ho_free_cycles": 0.2916
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 53,
+      "Source_Name": "4FGL J0928.4-5256",
+      "GLON": 275.101,
+      "GLAT": -1.403,
+      "Signif_Avg": 12.52,
+      "Variability_Index": 27.8,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        7,
+        1
+      ],
+      "state_exp_corr_train": 0.183,
+      "n_var_nbrs_2p5deg": 0,
+      "var_nbrs": [],
+      "scan_ts_two_max": 43.16,
+      "scan_dts_max": 31.86,
+      "scan_ts_stat_max": 36.31,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.41250230436719665,
+            "p_best_day": 2.424228881664213,
+            "ts_exact_two_state": 27.577,
+            "ts_exact_stat": 7.446,
+            "ts_exact_stat_scaled": 14.761,
+            "ts_exact_stat_drift": 11.432,
+            "dts_exact_vs_stat": 20.131,
+            "dts_exact_vs_scaled": 12.816,
+            "dts_exact_vs_drift": 16.145,
+            "amp1_L": 1.0529,
+            "amp1_H": 0.3408,
+            "dphi_H_minus_L_cycles": 0.4418,
+            "theta_L_train": [
+              -0.18687,
+              0.5835,
+              0.87648,
+              -0.09585,
+              0.30163
+            ],
+            "theta_H_train": [
+              0.04806,
+              -0.27778,
+              -0.19742,
+              0.04589,
+              -0.69204
+            ],
+            "theta_stat_train": [
+              -0.00612,
+              -0.01465,
+              -0.03644,
+              0.28089,
+              -0.07985,
+              -0.4577
+            ],
+            "ts_holdout_two_state": -27.043,
+            "ts_holdout_stat": -8.689,
+            "dts_holdout_two_vs_stat": -18.355,
+            "holdout_n_phot_L_H": [
+              2846,
+              19696
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 13.942,
+              "ts_stat": 3.676,
+              "dts_vs_stat": 10.265,
+              "ts_holdout_two": 0.625,
+              "dts_holdout": 3.414
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 29.205,
+              "ts_stat": 9.922,
+              "dts_vs_stat": 19.283,
+              "ts_holdout_two": -29.669,
+              "dts_holdout": -18.738
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 10.706,
+              "ts_stat_ho_free": 5.757,
+              "dts_ho_free": 4.95,
+              "dphi_ho_free_cycles": 0.3989
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.0683441162109375,
+            "p_best_day": 14.631837463719581,
+            "ts_exact_two_state": 21.952,
+            "ts_exact_stat": 11.471,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 11.471,
+            "dts_exact_vs_stat": 10.481,
+            "dts_exact_vs_scaled": 21.952,
+            "dts_exact_vs_drift": 10.481,
+            "amp1_L": 0.5215,
+            "amp1_H": 0.4197,
+            "dphi_H_minus_L_cycles": -0.4651,
+            "theta_L_train": [
+              -0.04286,
+              -0.36874,
+              0.36874,
+              -0.22144,
+              0.36874
+            ],
+            "theta_H_train": [
+              -0.00536,
+              0.35425,
+              -0.22507,
+              -0.4682,
+              0.32548
+            ],
+            "theta_stat_train": [
+              -0.08561,
+              0.06045,
+              0.04858,
+              0.33405,
+              -0.42516,
+              0.44174
+            ],
+            "ts_holdout_two_state": -8.008,
+            "ts_holdout_stat": -19.476,
+            "dts_holdout_two_vs_stat": 11.468,
+            "holdout_n_phot_L_H": [
+              2846,
+              19696
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 22.005,
+              "ts_stat": 11.55,
+              "dts_vs_stat": 10.456,
+              "ts_holdout_two": -8.035,
+              "dts_holdout": 11.545
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 22.703,
+              "ts_stat": 12.427,
+              "dts_vs_stat": 10.276,
+              "ts_holdout_two": -8.504,
+              "dts_holdout": 13.425
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 13.057,
+              "ts_stat_ho_free": 8.751,
+              "dts_ho_free": 4.306,
+              "dphi_ho_free_cycles": -0.44
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 89,
+      "Source_Name": "4FGL J1534.7-5842",
+      "GLON": 322.794,
+      "GLAT": -2.29,
+      "Signif_Avg": 9.88,
+      "Variability_Index": 8.4,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        6,
+        2
+      ],
+      "state_exp_corr_train": -0.028,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J1524.8-5904",
+          "sep_deg": 1.327,
+          "var_idx": 26.3,
+          "flux1000": 7.572847904313562e-10
+        }
+      ],
+      "scan_ts_two_max": 46.95,
+      "scan_dts_max": 24.66,
+      "scan_ts_stat_max": 26.01,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.16682054167188415,
+            "p_best_day": 5.99446560943843,
+            "ts_exact_two_state": 25.561,
+            "ts_exact_stat": 7.473,
+            "ts_exact_stat_scaled": 7.659,
+            "ts_exact_stat_drift": 9.244,
+            "dts_exact_vs_stat": 18.089,
+            "dts_exact_vs_scaled": 17.902,
+            "dts_exact_vs_drift": 16.317,
+            "amp1_L": 0.212,
+            "amp1_H": 0.8411,
+            "dphi_H_minus_L_cycles": 0.305,
+            "theta_L_train": [
+              -0.06721,
+              0.21169,
+              0.01125,
+              0.55389,
+              0.61947
+            ],
+            "theta_H_train": [
+              -0.03282,
+              -0.32673,
+              0.77501,
+              -0.23514,
+              -0.4083
+            ],
+            "theta_stat_train": [
+              -0.01495,
+              -0.00922,
+              -0.20061,
+              0.48963,
+              0.13558,
+              0.21711
+            ],
+            "ts_holdout_two_state": 1.812,
+            "ts_holdout_stat": 1.656,
+            "dts_holdout_two_vs_stat": 0.156,
+            "holdout_n_phot_L_H": [
+              4669,
+              14160
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 26.192,
+              "ts_stat": 7.466,
+              "dts_vs_stat": 18.726,
+              "ts_holdout_two": 1.834,
+              "dts_holdout": 0.115
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 28.949,
+              "ts_stat": 8.754,
+              "dts_vs_stat": 20.195,
+              "ts_holdout_two": 2.33,
+              "dts_holdout": 0.621
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 5.24,
+              "ts_stat_ho_free": 3.068,
+              "dts_ho_free": 2.172,
+              "dphi_ho_free_cycles": -0.0622
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.1870880126953125,
+            "p_best_day": 5.345077889242313,
+            "ts_exact_two_state": 24.547,
+            "ts_exact_stat": 0.0,
+            "ts_exact_stat_scaled": 19.528,
+            "ts_exact_stat_drift": 0.0,
+            "dts_exact_vs_stat": 24.547,
+            "dts_exact_vs_scaled": 5.019,
+            "dts_exact_vs_drift": 24.547,
+            "amp1_L": 0.65,
+            "amp1_H": 0.4434,
+            "dphi_H_minus_L_cycles": -0.12,
+            "theta_L_train": [
+              -0.03481,
+              -0.64966,
+              0.02023,
+              -0.16459,
+              -0.30422
+            ],
+            "theta_H_train": [
+              -0.0,
+              -0.31351,
+              0.31351,
+              0.31351,
+              0.31351
+            ],
+            "theta_stat_train": [
+              -0.04911,
+              -0.08913,
+              -0.56947,
+              0.33922,
+              0.24658,
+              0.17461
+            ],
+            "ts_holdout_two_state": 1.914,
+            "ts_holdout_stat": 3.033,
+            "dts_holdout_two_vs_stat": -1.12,
+            "holdout_n_phot_L_H": [
+              4669,
+              14160
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 24.592,
+              "ts_stat": 19.896,
+              "dts_vs_stat": 4.695,
+              "ts_holdout_two": 1.939,
+              "dts_holdout": -1.085
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 24.923,
+              "ts_stat": 21.101,
+              "dts_vs_stat": 3.822,
+              "ts_holdout_two": 2.589,
+              "dts_holdout": -0.848
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 4.896,
+              "ts_stat_ho_free": 3.522,
+              "dts_ho_free": 1.374,
+              "dphi_ho_free_cycles": -0.1464
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 77,
+      "Source_Name": "4FGL J1906.1+1651",
+      "GLON": 49.615,
+      "GLAT": 4.451,
+      "Signif_Avg": 10.52,
+      "Variability_Index": 11.4,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        5,
+        3
+      ],
+      "state_exp_corr_train": -0.111,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J1912.0+1612",
+          "sep_deg": 1.566,
+          "var_idx": 40.6,
+          "flux1000": 4.117239327250388e-10
+        }
+      ],
+      "scan_ts_two_max": 46.49,
+      "scan_dts_max": 38.03,
+      "scan_ts_stat_max": 28.02,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.234375,
+            "p_best_day": 4.266666666666667,
+            "ts_exact_two_state": 25.079,
+            "ts_exact_stat": 7.54,
+            "ts_exact_stat_scaled": 17.302,
+            "ts_exact_stat_drift": 13.034,
+            "dts_exact_vs_stat": 17.539,
+            "dts_exact_vs_scaled": 7.777,
+            "dts_exact_vs_drift": 12.046,
+            "amp1_L": 0.5344,
+            "amp1_H": 0.2579,
+            "dphi_H_minus_L_cycles": 0.3165,
+            "theta_L_train": [
+              0.00244,
+              -0.21919,
+              0.48736,
+              0.36029,
+              0.2737
+            ],
+            "theta_H_train": [
+              -0.03496,
+              -0.17207,
+              -0.19209,
+              -0.65098,
+              0.13373
+            ],
+            "theta_stat_train": [
+              -0.06526,
+              0.07743,
+              -0.19171,
+              0.38102,
+              -0.00701,
+              0.25139
+            ],
+            "ts_holdout_two_state": -7.909,
+            "ts_holdout_stat": -6.466,
+            "dts_holdout_two_vs_stat": -1.443,
+            "holdout_n_phot_L_H": [
+              5090,
+              8562
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 26.216,
+              "ts_stat": 7.73,
+              "dts_vs_stat": 18.486,
+              "ts_holdout_two": -6.378,
+              "dts_holdout": 0.113
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 22.787,
+              "ts_stat": 8.433,
+              "dts_vs_stat": 14.354,
+              "ts_holdout_two": -8.569,
+              "dts_holdout": -1.416
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 9.226,
+              "ts_stat_ho_free": 5.398,
+              "dts_ho_free": 3.828,
+              "dphi_ho_free_cycles": -0.177
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 76,
+      "Source_Name": "4FGL J0057.9+6326",
+      "GLON": 123.663,
+      "GLAT": 0.576,
+      "Signif_Avg": 10.59,
+      "Variability_Index": 16.0,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        5,
+        3
+      ],
+      "state_exp_corr_train": 0.109,
+      "n_var_nbrs_2p5deg": 2,
+      "var_nbrs": [
+        {
+          "name": "4FGL J0109.7+6133",
+          "sep_deg": 2.319,
+          "var_idx": 1086.4,
+          "flux1000": 1.888836198560284e-09
+        },
+        {
+          "name": "4FGL J0114.0+6418",
+          "sep_deg": 1.97,
+          "var_idx": 46.6,
+          "flux1000": 3.1676156142523837e-10
+        }
+      ],
+      "scan_ts_two_max": 73.31,
+      "scan_dts_max": 63.71,
+      "scan_ts_stat_max": 32.33,
+      "p_fwer_two_blk": 0.278,
+      "p_fwer_dts_blk": 0.156,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.1809539794921875,
+            "p_best_day": 5.526266970233578,
+            "ts_exact_two_state": 25.964,
+            "ts_exact_stat": 9.881,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 11.597,
+            "dts_exact_vs_stat": 16.082,
+            "dts_exact_vs_scaled": 25.964,
+            "dts_exact_vs_drift": 14.367,
+            "amp1_L": 0.4434,
+            "amp1_H": 0.8333,
+            "dphi_H_minus_L_cycles": -0.4753,
+            "theta_L_train": [
+              0.0,
+              -0.3135,
+              0.3135,
+              -0.3135,
+              0.3135
+            ],
+            "theta_H_train": [
+              -0.10646,
+              0.67319,
+              -0.49118,
+              -0.01526,
+              -0.60476
+            ],
+            "theta_stat_train": [
+              -0.20124,
+              0.36913,
+              -0.11565,
+              0.88031,
+              -0.27928,
+              0.07434
+            ],
+            "ts_holdout_two_state": -4.829,
+            "ts_holdout_stat": -1.83,
+            "dts_holdout_two_vs_stat": -2.998,
+            "holdout_n_phot_L_H": [
+              5884,
+              10006
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 19.39,
+              "ts_stat": 8.985,
+              "dts_vs_stat": 10.406,
+              "ts_holdout_two": -0.708,
+              "dts_holdout": 6.273
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 14.55,
+              "ts_stat": 0.0,
+              "dts_vs_stat": 14.55,
+              "ts_holdout_two": -4.779,
+              "dts_holdout": -3.602
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 3.519,
+              "ts_stat_ho_free": 2.914,
+              "dts_ho_free": 0.605,
+              "dphi_ho_free_cycles": 0.4318
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 100,
+      "Source_Name": "4FGL J1813.7-1152",
+      "GLON": 18.076,
+      "GLAT": 2.786,
+      "Signif_Avg": 9.48,
+      "Variability_Index": 9.0,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        4,
+        4
+      ],
+      "state_exp_corr_train": 0.321,
+      "n_var_nbrs_2p5deg": 0,
+      "var_nbrs": [],
+      "scan_ts_two_max": 44.66,
+      "scan_dts_max": 21.7,
+      "scan_ts_stat_max": 25.29,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.225128173828125,
+            "p_best_day": 4.4419140572048255,
+            "ts_exact_two_state": 17.774,
+            "ts_exact_stat": 1.864,
+            "ts_exact_stat_scaled": 9.378,
+            "ts_exact_stat_drift": 5.494,
+            "dts_exact_vs_stat": 15.91,
+            "dts_exact_vs_scaled": 8.396,
+            "dts_exact_vs_drift": 12.28,
+            "amp1_L": 0.5196,
+            "amp1_H": 0.2868,
+            "dphi_H_minus_L_cycles": 0.393,
+            "theta_L_train": [
+              -0.018,
+              -0.38355,
+              -0.35048,
+              -0.32258,
+              -0.33538
+            ],
+            "theta_H_train": [
+              -0.00494,
+              0.28617,
+              0.01952,
+              0.26574,
+              0.11941
+            ],
+            "theta_stat_train": [
+              -0.02026,
+              0.01297,
+              -0.13245,
+              -0.18037,
+              0.03273,
+              -0.06447
+            ],
+            "ts_holdout_two_state": 3.803,
+            "ts_holdout_stat": 0.537,
+            "dts_holdout_two_vs_stat": 3.267,
+            "holdout_n_phot_L_H": [
+              16702,
+              17483
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 17.716,
+              "ts_stat": 1.873,
+              "dts_vs_stat": 15.843,
+              "ts_holdout_two": 3.836,
+              "dts_holdout": 3.279
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 15.992,
+              "ts_stat": 2.637,
+              "dts_vs_stat": 13.355,
+              "ts_holdout_two": -5.034,
+              "dts_holdout": -6.884
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 8.434,
+              "ts_stat_ho_free": 5.845,
+              "dts_ho_free": 2.589,
+              "dphi_ho_free_cycles": -0.364
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.130096435546875,
+            "p_best_day": 7.68660567675346,
+            "ts_exact_two_state": 30.112,
+            "ts_exact_stat": 22.512,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 22.512,
+            "dts_exact_vs_stat": 7.601,
+            "dts_exact_vs_scaled": 30.112,
+            "dts_exact_vs_drift": 7.601,
+            "amp1_L": 0.5292,
+            "amp1_H": 0.6821,
+            "dphi_H_minus_L_cycles": -0.1907,
+            "theta_L_train": [
+              -0.01757,
+              0.37951,
+              0.36882,
+              -0.37263,
+              -0.293
+            ],
+            "theta_H_train": [
+              -0.00823,
+              0.6208,
+              -0.28272,
+              0.16807,
+              -0.0774
+            ],
+            "theta_stat_train": [
+              -0.04248,
+              0.03616,
+              0.73342,
+              0.11975,
+              -0.16577,
+              -0.10864
+            ],
+            "ts_holdout_two_state": 3.973,
+            "ts_holdout_stat": 5.909,
+            "dts_holdout_two_vs_stat": -1.936,
+            "holdout_n_phot_L_H": [
+              16702,
+              17483
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 26.887,
+              "ts_stat": 15.763,
+              "dts_vs_stat": 11.124,
+              "ts_holdout_two": -2.176,
+              "dts_holdout": -5.13
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 24.234,
+              "ts_stat": 9.618,
+              "dts_vs_stat": 14.617,
+              "ts_holdout_two": -5.435,
+              "dts_holdout": -5.798
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 10.138,
+              "ts_stat_ho_free": 7.799,
+              "dts_ho_free": 2.339,
+              "dphi_ho_free_cycles": 0.1045
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 115,
+      "Source_Name": "4FGL J1740.4-2850",
+      "GLON": 359.485,
+      "GLAT": 1.003,
+      "Signif_Avg": 8.93,
+      "Variability_Index": 22.9,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        2,
+        6
+      ],
+      "state_exp_corr_train": -0.146,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J1747.2-2957",
+          "sep_deg": 1.856,
+          "var_idx": 28.7,
+          "flux1000": 1.8014429059576287e-08
+        }
+      ],
+      "scan_ts_two_max": 43.66,
+      "scan_dts_max": 40.09,
+      "scan_ts_stat_max": 24.89,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 0.999,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.35818861360155335,
+            "p_best_day": 2.7918252061256013,
+            "ts_exact_two_state": 15.624,
+            "ts_exact_stat": 3.752,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 4.757,
+            "dts_exact_vs_stat": 11.872,
+            "dts_exact_vs_scaled": 15.624,
+            "dts_exact_vs_drift": 10.868,
+            "amp1_L": 0.4223,
+            "amp1_H": 0.306,
+            "dphi_H_minus_L_cycles": -0.4921,
+            "theta_L_train": [
+              -0.03754,
+              -0.3613,
+              -0.21863,
+              -0.3613,
+              -0.3613
+            ],
+            "theta_H_train": [
+              -0.0044,
+              0.25361,
+              0.17125,
+              -0.05714,
+              0.10902
+            ],
+            "theta_stat_train": [
+              -0.03014,
+              0.0237,
+              -0.22608,
+              0.08785,
+              -0.21627,
+              -0.14237
+            ],
+            "ts_holdout_two_state": -7.793,
+            "ts_holdout_stat": -3.108,
+            "dts_holdout_two_vs_stat": -4.685,
+            "holdout_n_phot_L_H": [
+              46760,
+              15959
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 20.125,
+              "ts_stat": 1.992,
+              "dts_vs_stat": 18.133,
+              "ts_holdout_two": -10.447,
+              "dts_holdout": -11.032
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 21.755,
+              "ts_stat": 5.06,
+              "dts_vs_stat": 16.695,
+              "ts_holdout_two": -3.238,
+              "dts_holdout": -1.564
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 5.688,
+              "ts_stat_ho_free": 4.848,
+              "dts_ho_free": 0.84,
+              "dphi_ho_free_cycles": -0.0584
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 116,
+      "Source_Name": "4FGL J0414.6+5711",
+      "GLON": 147.848,
+      "GLAT": 4.502,
+      "Signif_Avg": 8.89,
+      "Variability_Index": 15.1,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        5,
+        3
+      ],
+      "state_exp_corr_train": 0.136,
+      "n_var_nbrs_2p5deg": 0,
+      "var_nbrs": [],
+      "scan_ts_two_max": 46.0,
+      "scan_dts_max": 35.37,
+      "scan_ts_stat_max": 43.57,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.4197464300234558,
+            "p_best_day": 2.3823907208552533,
+            "ts_exact_two_state": 12.319,
+            "ts_exact_stat": 4.052,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 11.165,
+            "dts_exact_vs_stat": 8.267,
+            "dts_exact_vs_scaled": 12.319,
+            "dts_exact_vs_drift": 1.154,
+            "amp1_L": 0.6602,
+            "amp1_H": 0.4773,
+            "dphi_H_minus_L_cycles": -0.4541,
+            "theta_L_train": [
+              -0.10174,
+              0.6015,
+              0.27203,
+              0.45766,
+              -0.09971
+            ],
+            "theta_H_train": [
+              -0.03502,
+              -0.3611,
+              -0.31219,
+              -0.33233,
+              -0.3542
+            ],
+            "theta_stat_train": [
+              0.25021,
+              -0.12135,
+              -0.2993,
+              -0.03717,
+              -0.1273,
+              -0.40329
+            ],
+            "ts_holdout_two_state": 1.265,
+            "ts_holdout_stat": -0.943,
+            "dts_holdout_two_vs_stat": 2.209,
+            "holdout_n_phot_L_H": [
+              3789,
+              6107
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 20.105,
+              "ts_stat": 6.012,
+              "dts_vs_stat": 14.093,
+              "ts_holdout_two": -2.84,
+              "dts_holdout": -3.399
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 13.306,
+              "ts_stat": 4.467,
+              "dts_vs_stat": 8.838,
+              "ts_holdout_two": 1.398,
+              "dts_holdout": 1.658
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 3.562,
+              "ts_stat_ho_free": 2.165,
+              "dts_ho_free": 1.397,
+              "dphi_ho_free_cycles": 0.3559
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.26011277800000915,
+            "p_best_day": 3.8444862558807658,
+            "ts_exact_two_state": 16.237,
+            "ts_exact_stat": 0.0,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 0.0,
+            "dts_exact_vs_stat": 16.237,
+            "dts_exact_vs_scaled": 16.237,
+            "dts_exact_vs_drift": 16.237,
+            "amp1_L": 0.6502,
+            "amp1_H": 0.4808,
+            "dphi_H_minus_L_cycles": -0.1515,
+            "theta_L_train": [
+              -0.07436,
+              0.6499,
+              0.01891,
+              0.83655,
+              0.06305
+            ],
+            "theta_H_train": [
+              -0.00288,
+              0.29006,
+              -0.3834,
+              0.57379,
+              -0.31321
+            ],
+            "theta_stat_train": [
+              -0.04452,
+              0.03756,
+              0.36275,
+              -0.16304,
+              0.77244,
+              -0.14529
+            ],
+            "ts_holdout_two_state": -9.098,
+            "ts_holdout_stat": -8.267,
+            "dts_holdout_two_vs_stat": -0.831,
+            "holdout_n_phot_L_H": [
+              3789,
+              6107
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 16.58,
+              "ts_stat": 15.339,
+              "dts_vs_stat": 1.241,
+              "ts_holdout_two": -9.47,
+              "dts_holdout": -1.139
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 20.981,
+              "ts_stat": 24.07,
+              "dts_vs_stat": -3.089,
+              "ts_holdout_two": -1.517,
+              "dts_holdout": 1.092
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 4.167,
+              "ts_stat_ho_free": 0.0,
+              "dts_ho_free": 4.167,
+              "dphi_ho_free_cycles": 0.0552
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 49,
+      "Source_Name": "4FGL J0725.7-0549",
+      "GLON": 222.056,
+      "GLAT": 4.934,
+      "Signif_Avg": 13.53,
+      "Variability_Index": 16.8,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        5,
+        3
+      ],
+      "state_exp_corr_train": -0.35,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J0730.5-0535",
+          "sep_deg": 1.203,
+          "var_idx": 64.7,
+          "flux1000": 1.0583587339851874e-09
+        }
+      ],
+      "scan_ts_two_max": 46.92,
+      "scan_dts_max": 40.06,
+      "scan_ts_stat_max": 35.57,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 0.999,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.09577561979688416,
+            "p_best_day": 10.44107051586559,
+            "ts_exact_two_state": 11.944,
+            "ts_exact_stat": 5.341,
+            "ts_exact_stat_scaled": 6.784,
+            "ts_exact_stat_drift": 8.104,
+            "dts_exact_vs_stat": 6.603,
+            "dts_exact_vs_scaled": 5.159,
+            "dts_exact_vs_drift": 3.839,
+            "amp1_L": 0.4725,
+            "amp1_H": 0.1795,
+            "dphi_H_minus_L_cycles": 0.4194,
+            "theta_L_train": [
+              -0.04021,
+              0.0055,
+              0.47244,
+              0.38661,
+              -0.26814
+            ],
+            "theta_H_train": [
+              -0.02945,
+              -0.08887,
+              -0.15592,
+              -0.00054,
+              -0.51502
+            ],
+            "theta_stat_train": [
+              -0.03917,
+              0.02303,
+              -0.03891,
+              0.2143,
+              0.20555,
+              -0.31485
+            ],
+            "ts_holdout_two_state": -0.616,
+            "ts_holdout_stat": -1.517,
+            "dts_holdout_two_vs_stat": 0.901,
+            "holdout_n_phot_L_H": [
+              1831,
+              3065
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 11.893,
+              "ts_stat": 5.287,
+              "dts_vs_stat": 6.606,
+              "ts_holdout_two": -0.611,
+              "dts_holdout": 0.954
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 22.505,
+              "ts_stat": 4.453,
+              "dts_vs_stat": 18.052,
+              "ts_holdout_two": 0.79,
+              "dts_holdout": 1.818
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 6.941,
+              "ts_stat_ho_free": 3.905,
+              "dts_ho_free": 3.036,
+              "dphi_ho_free_cycles": -0.3196
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.28064344758592835,
+            "p_best_day": 3.563240149028659,
+            "ts_exact_two_state": 22.969,
+            "ts_exact_stat": 20.569,
+            "ts_exact_stat_scaled": 0.0,
+            "ts_exact_stat_drift": 20.569,
+            "dts_exact_vs_stat": 2.4,
+            "dts_exact_vs_scaled": 22.969,
+            "dts_exact_vs_drift": 2.4,
+            "amp1_L": 0.5321,
+            "amp1_H": 0.4403,
+            "dphi_H_minus_L_cycles": -0.141,
+            "theta_L_train": [
+              -0.02834,
+              -0.48236,
+              -0.22463,
+              -0.30757,
+              -0.28608
+            ],
+            "theta_H_train": [
+              -0.0263,
+              -0.39652,
+              0.19149,
+              -0.40185,
+              0.31614
+            ],
+            "theta_stat_train": [
+              -0.03405,
+              -0.03443,
+              -0.51805,
+              0.02099,
+              -0.41223,
+              0.06658
+            ],
+            "ts_holdout_two_state": -7.192,
+            "ts_holdout_stat": -9.065,
+            "dts_holdout_two_vs_stat": 1.873,
+            "holdout_n_phot_L_H": [
+              1831,
+              3065
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 25.311,
+              "ts_stat": 24.052,
+              "dts_vs_stat": 1.259,
+              "ts_holdout_two": -8.883,
+              "dts_holdout": -1.6
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 23.519,
+              "ts_stat": 22.17,
+              "dts_vs_stat": 1.349,
+              "ts_holdout_two": -5.58,
+              "dts_holdout": -0.355
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 3.882,
+              "ts_stat_ho_free": 3.33,
+              "dts_ho_free": 0.552,
+              "dphi_ho_free_cycles": 0.07
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 67,
+      "Source_Name": "4FGL J2303.9+5554",
+      "GLON": 108.229,
+      "GLAT": -3.86,
+      "Signif_Avg": 11.09,
+      "Variability_Index": 13.1,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        1,
+        7
+      ],
+      "state_exp_corr_train": -0.029,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J2251.2+5550",
+          "sep_deg": 1.792,
+          "var_idx": 40.5,
+          "flux1000": 1.510334912691036e-10
+        }
+      ],
+      "scan_ts_two_max": 62.21,
+      "scan_dts_max": 41.84,
+      "scan_ts_stat_max": 33.37,
+      "p_fwer_two_blk": 0.769,
+      "p_fwer_dts_blk": 0.993,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.0708160400390625,
+            "p_best_day": 14.121094591682827,
+            "ts_exact_two_state": 19.033,
+            "ts_exact_stat": 12.887,
+            "ts_exact_stat_scaled": 12.886,
+            "ts_exact_stat_drift": 13.691,
+            "dts_exact_vs_stat": 6.146,
+            "dts_exact_vs_scaled": 6.147,
+            "dts_exact_vs_drift": 5.342,
+            "amp1_L": 0.4434,
+            "amp1_H": 0.5077,
+            "dphi_H_minus_L_cycles": 0.1234,
+            "theta_L_train": [
+              0.0,
+              0.3135,
+              -0.3135,
+              0.3135,
+              0.3135
+            ],
+            "theta_H_train": [
+              -0.01445,
+              0.50771,
+              -0.00505,
+              -0.16498,
+              0.48292
+            ],
+            "theta_stat_train": [
+              -0.04713,
+              -0.02117,
+              0.4562,
+              -0.24322,
+              0.14349,
+              0.43564
+            ],
+            "ts_holdout_two_state": -3.771,
+            "ts_holdout_stat": -3.351,
+            "dts_holdout_two_vs_stat": -0.42,
+            "holdout_n_phot_L_H": [
+              8453,
+              1186
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 19.062,
+              "ts_stat": 12.77,
+              "dts_vs_stat": 6.291,
+              "ts_holdout_two": -5.136,
+              "dts_holdout": -1.715
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 16.884,
+              "ts_stat": 13.792,
+              "dts_vs_stat": 3.092,
+              "ts_holdout_two": 1.661,
+              "dts_holdout": -0.567
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 4.488,
+              "ts_stat_ho_free": 4.241,
+              "dts_ho_free": 0.247,
+              "dphi_ho_free_cycles": -0.123
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    },
+    {
+      "src_idx": 101,
+      "Source_Name": "4FGL J0052.1+6444",
+      "GLON": 123.01,
+      "GLAT": 1.87,
+      "Signif_Avg": 9.47,
+      "Variability_Index": 14.9,
+      "both_states_holdout": true,
+      "ho_bins_H_L": [
+        1,
+        7
+      ],
+      "state_exp_corr_train": -0.346,
+      "n_var_nbrs_2p5deg": 1,
+      "var_nbrs": [
+        {
+          "name": "4FGL J0114.0+6418",
+          "sep_deg": 2.393,
+          "var_idx": 46.6,
+          "flux1000": 3.1676156142523837e-10
+        }
+      ],
+      "scan_ts_two_max": 36.25,
+      "scan_dts_max": 21.7,
+      "scan_ts_stat_max": 34.17,
+      "p_fwer_two_blk": 1.0,
+      "p_fwer_dts_blk": 1.0,
+      "primary_tag": "dts_peak",
+      "peaks": {
+        "dts_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.438079833984375,
+            "p_best_day": 2.2826889585510277,
+            "ts_exact_two_state": 10.134,
+            "ts_exact_stat": 4.265,
+            "ts_exact_stat_scaled": 12.421,
+            "ts_exact_stat_drift": 7.118,
+            "dts_exact_vs_stat": 5.869,
+            "dts_exact_vs_scaled": -2.287,
+            "dts_exact_vs_drift": 3.016,
+            "amp1_L": 0.1286,
+            "amp1_H": 0.435,
+            "dphi_H_minus_L_cycles": 0.257,
+            "theta_L_train": [
+              -0.00846,
+              0.09583,
+              0.08571,
+              0.11252,
+              -0.83636
+            ],
+            "theta_H_train": [
+              -0.02462,
+              -0.30398,
+              0.31122,
+              -0.3933,
+              0.38513
+            ],
+            "theta_stat_train": [
+              0.00608,
+              -0.01005,
+              -0.00275,
+              0.18749,
+              -0.37078,
+              -0.18371
+            ],
+            "ts_holdout_two_state": -3.561,
+            "ts_holdout_stat": -1.793,
+            "dts_holdout_two_vs_stat": -1.768,
+            "holdout_n_phot_L_H": [
+              22578,
+              3196
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 20.743,
+              "ts_stat": 4.349,
+              "dts_vs_stat": 16.394,
+              "ts_holdout_two": -3.511,
+              "dts_holdout": -1.702
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 22.227,
+              "ts_stat": 6.014,
+              "dts_vs_stat": 16.213,
+              "ts_holdout_two": -4.897,
+              "dts_holdout": -0.643
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 5.633,
+              "ts_stat_ho_free": 3.204,
+              "dts_ho_free": 2.428,
+              "dphi_ho_free_cycles": -0.0323
+            }
+          }
+        },
+        "ts_two_peak": {
+          "refit_and_holdout": {
+            "f_best_day": 0.3616790771484375,
+            "p_best_day": 2.7648820824368223,
+            "ts_exact_two_state": 32.347,
+            "ts_exact_stat": 31.603,
+            "ts_exact_stat_scaled": 31.603,
+            "ts_exact_stat_drift": 31.603,
+            "dts_exact_vs_stat": 0.744,
+            "dts_exact_vs_scaled": 0.744,
+            "dts_exact_vs_drift": 0.744,
+            "amp1_L": 0.5874,
+            "amp1_H": 0.5028,
+            "dphi_H_minus_L_cycles": 0.0824,
+            "theta_L_train": [
+              -0.09523,
+              0.32584,
+              -0.48874,
+              -0.32281,
+              -0.76715
+            ],
+            "theta_H_train": [
+              0.00431,
+              0.4494,
+              -0.22538,
+              -0.20559,
+              -0.69468
+            ],
+            "theta_stat_train": [
+              -0.02112,
+              0.01307,
+              0.40368,
+              -0.35281,
+              -0.25154,
+              -0.75697
+            ],
+            "ts_holdout_two_state": -8.281,
+            "ts_holdout_stat": -8.344,
+            "dts_holdout_two_vs_stat": 0.064,
+            "holdout_n_phot_L_H": [
+              22578,
+              3196
+            ]
+          },
+          "robustness": {
+            "aperture_1p5deg": {
+              "ts_two": 31.778,
+              "ts_stat": 31.254,
+              "dts_vs_stat": 0.524,
+              "ts_holdout_two": -8.007,
+              "dts_holdout": 0.579
+            },
+            "energy_ge_1p5GeV": {
+              "ts_two": 23.97,
+              "ts_stat": 23.025,
+              "dts_vs_stat": 0.945,
+              "ts_holdout_two": -3.15,
+              "dts_holdout": -0.138
+            },
+            "holdout_independent_fit_at_f_frozen": {
+              "ts_two_ho_free": 8.708,
+              "ts_stat_ho_free": 6.356,
+              "dts_ho_free": 2.352,
+              "dphi_ho_free_cycles": 0.0363
+            }
+          }
+        }
+      },
+      "validated_state_clock": false,
+      "validated_stationary_clock": false
+    }
+  ]
+}

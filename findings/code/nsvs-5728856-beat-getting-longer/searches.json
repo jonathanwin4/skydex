@@ -1,0 +1,118 @@
+{
+ "object": "NSVS 5728856 = TYC 3152-1813-1 = TIC 13123877 = 2MASS J20204709+3817066 = Gaia DR3 and DR4 2061079733630086656",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that this star's beat gets longer, or that its swing changes?",
+ "answer": "No earlier report found. The star is a known Cepheid with one period in each catalogue.",
+ "searches": [
+  {
+   "service": "VSX (VizieR copy)",
+   "query": "6 arcsec",
+   "result": "NSVS 5728856, type CEP, 2.51370051 d, range 0.17 mag (unfiltered); no epoch, error or source in this copy"
+  },
+  {
+   "service": "Gaia DR3, vari_cepheid (I/358)",
+   "query": "source number",
+   "result": "DCEP, first overtone, 2.516566 +- 0.000074 d"
+  },
+  {
+   "service": "Gaia DR4 archive: vari_cepheid, vari_summary, vari_classifier_result, spurious_signal, nss_two_body_orbit, gaia_source",
+   "query": "source number",
+   "result": "DCEP, first overtone, 2.516470 +- 0.000025 d; orbit of 357.4 d (velocities) and 357.0 d (positions); the 2.5-day signal is not marked as spurious"
+  },
+  {
+   "service": "ASAS-SN variable stars (VizieR II/366)",
+   "query": "6 arcsec",
+   "result": "ASASSN-V J202047.07+381710.5, type L (irregular), amplitude 0.28 mag, no period"
+  },
+  {
+   "service": "GCVS and NSV, SAO, ROSAT, ZTF periodic variables (J/ApJS/249/18, tables 2 and 3), J/AJ/138/466, J/AJ/128/2965, J/A+A/618/A30, J/A+A/625/A14, J/A+A/674/A17 (VizieR, Harvard mirror)",
+   "query": "6 arcsec (60 for SAO and ROSAT)",
+   "result": "not listed"
+  },
+  {
+   "service": "Period changes of 148 Galactic Cepheids (J/MNRAS/511/2125)",
+   "query": "whole table by position",
+   "result": "not listed; nearest star 2.6 degrees away"
+  },
+  {
+   "service": "VELOCE velocities and binary Cepheids (J/A+A/686/A177, J/A+A/690/A284); Cepheid list J/A+A/659/A167",
+   "query": "whole tables by position",
+   "result": "not listed"
+  },
+  {
+   "service": "Computed period changes of Cepheids in the Large Magellanic Cloud (J/MNRAS/509/2885)",
+   "query": "looked at",
+   "result": "models for another galaxy; not relevant"
+  },
+  {
+   "service": "arXiv",
+   "query": "exact phrases: NSVS 5728856; TYC 3152-1813-1; BD+37 3896 (probably this star); TIC 13123877; 2061079733630086656; J20204709+3817066; J202047.07+381710.5 (control queries on Polaris and CK Cam gave results)",
+   "result": "0 hits each"
+  },
+  {
+   "service": "arXiv",
+   "query": "Cepheid with overtone and period change (19 papers), first crossing and overtone (7), binary and Gaia DR4 (3), shortest orbital period (6): titles read",
+   "result": "star not named"
+  },
+  {
+   "service": "arXiv, texts read",
+   "query": "1401.6547, 1502.06463, 2005.07921, astro-ph/0601687, 1102.4848, 2101.08553, 2212.04518, 2501.09793",
+   "result": "star not named; source of the model rates and of the comparison stars"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: NSVS 5728856; TYC 3152-1813-1; TYC 3152-01813-1; GSC 03152-01813; BD+37 3896; TIC 13123877; 2061079733630086656; J20204709+3817066; J202047.07+381710.5; UCAC4 642-092159; USNO-B1.0 1282-0465720 (control: RR Lyrae, 205 hits)",
+   "result": "0 hits each"
+  },
+  {
+   "service": "Skydex main, copy of 2026-12-23",
+   "query": "position in 14,390 text files (control: TIC 272824008, found); 12 names",
+   "result": "no entry"
+  },
+  {
+   "service": "Web search",
+   "query": "NSVS 5728856 or TYC 3152-1813-1, Cepheid, period change",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Not searched yet",
+   "query": "ASAS-SN light curve",
+   "result": ""
+  },
+  {
+   "service": "Not reached",
+   "query": "SIMBAD (three mirrors, with control star), Gaia DR4 light curve and velocities, KELT and SuperWASP light curves (NASA Exoplanet Archive), NSVS light curve",
+   "result": "no answer from the servers"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"NSVS 5728856\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TYC 3152-1813-1\" OR full:\"TIC 13123877\" OR full:\"TIC13123877\" OR full:\"13123877\" OR full:\"2061079733630086656\" OR full:\"2MASS J20204709+3817066\" OR full:\"AllWISE J202047.07+381706.4\" OR full:\"ASASSN-V J202047.07+381710.5\" OR full:\"UCAC4 642-092159\" OR full:\"1282-0465720\" OR full:\"GSC 03152-01813\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J202047\" OR full:\"J202046\" OR full:\"J20204709\" OR full:\"J202047.07\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J2020+3817\" OR full:\"J2021+3817\") OR (full:J202047* AND full:3817*) OR (full:J202046* AND full:3817*) OR (full:\"20 20 47\" AND full:\"38 17 06\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(abs:\"Cepheid\" OR abs:\"Cepheids\") AND (abs:\"first crossing\" OR abs:\"period change\" OR abs:\"period changes\" OR abs:\"rate of period change\") AND (abs:\"overtone\" OR abs:\"photographic plates\" OR abs:\"DASCH\" OR abs:\"Harvard\" OR abs:\"first crossing\") AND year:2010-2027",
+    "papers": 52
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2101.08553\") OR identifier:\"arXiv:2101.08553\")",
+    "papers": 12
+   }
+  ]
+ }
+}

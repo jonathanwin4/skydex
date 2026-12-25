@@ -1,6 +1,6 @@
 # Testing recovery of the Kwon dark galaxy sample
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 
 ## Reproduction
 
@@ -51,3 +51,7 @@ Prior-work checks included the Skydex index, arXiv, OpenAlex, Kwon et al., Monac
 ## Derived table guide
 
 Each of the 486 rows contains the ALFALFA quantities and AGC identifier. Coordinates are in degrees, velocity and widths in km/s, integrated flux in Jy km/s. Q=−1 denotes a control and `pair` is the candidate AGC identifier. `maxdiff` is the largest absolute matching term. `fid`, `sep` (arcsec), `dv` (FAST minus ALFALFA), `DR2_ra`, `DR2_dec` and `f_*` describe the reciprocal FAST match. `f_S_bf` uses mJy km/s. `t3` holds the published DR2 Table 3 ID. DR1 and DR2 relaxed columns give nearest matches in the wide velocity gate. `local` counts FASHI sources from 6 to 30 arcmin, `near_rms` is their median noise per beam in mJy, and `local_v` counts sources from 6 to 60 arcmin and within 500 km/s. `box6` is the wide coordinate test, `any3` and `any6` use circular windows of 3 and 6 arcmin within 100 km/s. Shift flags give control directions. Optical columns provide the closest spectrum within the wide gate and a separate identifier for the strict gate. `other_*` fields give the rematched control without a qualifying spectrum. Empty entries mean no match in the specified catalog selection or a non-applicable column.
+
+## Reproducing the new view
+
+Run `python3 presentation.py --gif` in this directory with Python 3.12, NumPy, pandas, Matplotlib, SciPy, Astropy, requests and Pillow with WebP support. Omit the flag for WebP alone. The script joins the Q = 0 and Q = −1 rows by pair in audit_sample.csv and counts matches using fid. It checks the four outcomes sum to 142. Within each outcome, choose the candidate with the highest catalog signal-to-noise ratio, breaking any tie by smaller AGC number. The script checks the optical inputs by digest and verifies that their centres agree with the ALFALFA coordinates. Each field spans 266 arcseconds. The optical display does not enter the matching algorithm.

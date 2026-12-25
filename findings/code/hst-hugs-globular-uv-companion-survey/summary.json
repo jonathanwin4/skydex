@@ -1,0 +1,38 @@
+{
+  "survey": "HST HUGS 30-Cluster Search for Blend-Resistant UV-Excess Detached Companions",
+  "frozen_detector_version": "hugs_uv_detached_v3.2_frozen",
+  "aggregate_30_clusters": {
+    "n_clusters": 30,
+    "n_total_stars": 3073765,
+    "n_valid_5band_both": 1094649,
+    "n_pmem_ge_90": 896826,
+    "n_on_opt_ms_both": 587784,
+    "n_raw_naive_single_pop_m1": 1266,
+    "n_after_mpop_veto_m1": 601,
+    "n_after_dual_method_mpop": 109,
+    "n_after_quality_and_meth_agree": 5,
+    "n_final_after_blend_veto": 5,
+    "sum_expected_blends_null": 3.84,
+    "xray_quiet_new_candidates": 4,
+    "chandra_adjacent_separated": 1
+  },
+  "tuc47_calibration": {
+    "astrometric_reg_stars": 43,
+    "dra_cosd_arcsec": 0.0984,
+    "ddec_arcsec": -0.0432,
+    "rms_arcsec": 0.1897,
+    "controls_recovered_under_0p1_arcsec": 3,
+    "controls_total": 3,
+    "shifted_uv_trials": 100,
+    "chance_pairs_tested": 171291,
+    "chance_pairs_post_blend": 78,
+    "expected_blends_per_47tuc": 0.78,
+    "wd_donor_pool_size": 224
+  },
+  "caveats": {
+    "aggregate_excess_over_null_blends_not_significant": true,
+    "observed_vs_expected_null_blends": "5 vs 3.84",
+    "requires_rv_or_multiepoch_uv_followup": true,
+    "simbad_direct_tap_unavailable_during_run": true
+  }
+}

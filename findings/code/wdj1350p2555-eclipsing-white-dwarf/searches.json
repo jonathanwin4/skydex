@@ -1,0 +1,87 @@
+{
+ "star": "WDJ135057.39+255554.50",
+ "date": "2026-12-22 (EST)",
+ "searches": [
+  {
+   "service": "ZTF catalogue of eclipsing white dwarfs, public site",
+   "query": "janvanroestel.github.io/eclipsingWD-explorer, data file of 2026-04-02, position within 5 arcsec, 2026-12-22",
+   "result": "Listed as ZTFJ1350+2555, 0.2 arcsec away: period 0.0732654964387645 d, eclipse time 2459345.37635011, tag \"eclipsing\", not \"accreting\". The site shows no companion type or mass for single stars"
+  },
+  {
+   "service": "Zenodo record 15007293",
+   "query": "public page of the record, 2026-12-22",
+   "result": "\"A catalogue of eclipsing white dwarfs from the Zwicky Transient Facility\", version 0.9 of 2026-04-29: 1,348 systems whose companions are brown or red dwarfs; double white dwarfs are left out. The files, with companion masses and radii for 921 detached systems, are restricted and were not opened"
+  },
+  {
+   "service": "Skydex",
+   "query": "main branch as of 2026-12-22 19:07 UTC (3,371 entries and follow-ups with their data files) and the 2 pull requests open at 19:13 UTC, by Gaia id, J-name, other names and position; before that, main at 16:48 and 17:13 UTC and the 50 pull requests open at about 16:55 UTC",
+   "result": "0 matches. Includes PR 2972 (ztf-dr24-hats-30m-compact-stars-survey) and PR 2976 (gaia-dr4-allsky-epoch-astrometry-photometry-survey), both merged on 2026-12-22. Control NN Ser found"
+  },
+  {
+   "service": "VSX, VizieR copy of 2026-10-18",
+   "query": "cone, 10 arcsec",
+   "result": "0 objects. Control NN Ser found. The live site asked for a browser check on 2026-12-22 and was not used that day; the star had a live look on 2026-12-21, also empty"
+  },
+  {
+   "service": "VizieR, named catalogues",
+   "query": "37 catalogues on the CfA mirror of VizieR, 2026-12-22, 17:10 to 17:18 EST, within 4 arcsec of the Gaia position (Ritter & Kolb and Downes: 15 arcsec). Variable stars: VSX, Gaia DR3 (classes, eclipsing binaries, short timescale, summary), Mowlavi 2021, Chen 2020 (ZTF), Arevalo 2026 (ZTF), Drake 2014 (Catalina periodic variables). Binaries with a white dwarf: Silvestri 2007, Heller 2009, Rebassa-Mansergas 2010, 2016 and 2025, Nebot Gomez-Moran 2011, Ren 2018 and 2020, Inight 2021, Kosakowski 2023. Cataclysmic variables: Ritter & Kolb, Downes, Drake 2014, Szkody 2020 and 2021, Inight 2023, Wang 2025, Schwope 2026. White dwarfs: Eisenstein 2006, Kleinman 2013, Kepler 2015, 2016 and 2019, Gentile Fusillo 2021. Hot subdwarfs: Culpan 2022, Barlow 2022, Wang 2023. Others: El-Badry 2021 (wide binaries, also by Gaia id as the second star), Rebassa-Mansergas 2017, Hughes 2022 (quasars and galaxies), K2 EPIC.",
+   "result": "No eclipse, period or variability class. The star is listed as a white dwarf candidate in J/MNRAS/508/3877 (probability 0.999). No other of the 37 lists it. Controls: a position from each catalogue's own table was found again in all 37. J/MNRAS/506/5201 (Rebassa-Mansergas 2021) is not on the mirror and was not searched."
+  },
+  {
+   "service": "VizieR mirror (CfA), lists of cataclysmic variables",
+   "query": "cone, 15 arcsec",
+   "result": "0 matches. Controls NN Ser and OV Boo found"
+  },
+  {
+   "service": "VizieR mirror (CfA), all catalogues",
+   "query": "cone, 3 arcsec, 2026-12-21",
+   "result": "reply cut short. The tables received list a star or white dwarf only (among them Gaia DR3, TIC 8.2, AllWISE, SDSS, LAMOST DR11 with three DA spectra)"
+  },
+  {
+   "service": "Gaia DR4",
+   "query": "variability classifier, eclipsing-binary table, compact-companion table, short-timescale table, DR3 cross-match",
+   "result": "class WD (variable white dwarf), no period. In none of the other variability tables. DR4 id equals DR3 id. The eclipsing-binary table also misses the control NN Ser, so an empty answer there says little. The variability summary table timed out"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": [
+    "1450496114687715968",
+    "WDJ135057.39+255554.50, WD J135057.39+255554.50, J135057.39+255554.50",
+    "J1350+2555, WD1350+2555, 1350+2555, J1350+25",
+    "J135057",
+    "J135057* with 2555*"
+   ],
+   "result": "0 papers, except one for J135057: a BlackGEM transient discovery report of 2025-08-29 (2025TNSTR3432....1P) without an abstract. It is AT 2025wfq at declination -29.96, another object"
+  },
+  {
+   "service": "SIMBAD, through the Sesame name resolver (CfA copy)",
+   "query": "Gaia DR3 1450496114687715968, by name only, 2026-12-21",
+   "result": "white dwarf (WD*), spectral type DA, 6 references. No variable or eclipsing type"
+  },
+  {
+   "service": "Montreal White Dwarf Database",
+   "query": "Gaia DR3 1450496114687715968",
+   "result": "DA, 13,800 K, log g 7.54, 0.387 solar masses. Variability and binarity fields empty"
+  },
+  {
+   "service": "Zenodo records",
+   "query": "Gaia id; WDJ name",
+   "result": "0 records name this star"
+  },
+  {
+   "service": "Papers on eclipsing, variable and binary white dwarfs, 48 arXiv sources read as text, plus the tables of arXiv:2608.19493",
+   "query": "Gaia id, name and position",
+   "result": "0 matches"
+  },
+  {
+   "service": "ALeRCE ZTF broker",
+   "query": "object ZTF18acycqph",
+   "result": "9 ZTF alerts, all fadings; 8 fall in a predicted eclipse. Only one came after the searched data end, so this is not used as evidence"
+  },
+  {
+   "service": "Not checked",
+   "query": "ZTF Variability Archive (arXiv:2611.16166)",
+   "result": "needs a login; lists automatic periods for 1.3 billion sources"
+  }
+ ]
+}

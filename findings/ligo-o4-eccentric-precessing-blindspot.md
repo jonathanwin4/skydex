@@ -65,7 +65,7 @@ reproduce:
     - path: findings/code/ligo-o4-eccentric-precessing-blindspot/summary.json
       label: "Search exposure, bank composition, 2,500-slide background quantiles, and UNMATCHED_03 forensics"
     - path: findings/code/ligo-o4-eccentric-precessing-blindspot/benchmark_progression.csv
-      label: "8-iteration GPU kernel autoresearch progression (v0–v7 and production scale, including failed gates)"
+      label: "8-iteration GPU kernel development progression (v0–v7 and production scale, including failed gates)"
     - path: findings/code/ligo-o4-eccentric-precessing-blindspot/benchmark_controls.csv
       label: "10.24-hr benchmark: 5 real LVK events + 7 eccentric/precessing LALSimulation injections vs. QC baseline"
     - path: findings/code/ligo-o4-eccentric-precessing-blindspot/lvk_recoveries.csv

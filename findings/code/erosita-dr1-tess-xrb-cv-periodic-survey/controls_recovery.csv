@@ -1,0 +1,29 @@
+name,cls,expect_recovery,selection_tier,n_sectors,log10_fap,period_min,p_orb_min,p_spin_min,matched,offset_arcsec,survives_vetting
+BL Hyi,Polar,True,A,4,-441.96,113.6265,113.6376,,orbital,0.78,True
+EF Eri,Polar,True,A,4,-16149.9,81.0252,81.0229,,orbital,4.16,True
+UZ For,Polar,True,A,3,-7451.02,126.5301,126.5261,,orbital,1.3,True
+V1309 Ori,Polar,True,A,1,-1223.62,479.0643,478.9617,,orbital,1.83,True
+TV Col,IP,True,A,4,-914.45,329.186,329.184,31.8278,orbital,0.41,True
+UW Pic,Polar,True,A,1,-846.08,133.4179,133.4059,,orbital,1.48,True
+V1055 Ori,UCXB (4U 0614+091),False,A,1,-0.36,34.7938,48.5467,,,,False
+V0436 Car,NL,False,A,4,0.0,30.1078,252.432,,,,False
+PQ Gem,IP,True,A,2,-4152.01,13.8915,311.557,13.8903,spin,2.06,True
+DW Cnc,IP,True,A,2,-375.48,38.5848,86.1015,38.5838,spin,2.34,True
+Z Cha,DN_eclipsing,True,A,4,-13113.32,107.2794,107.2789,,orbital,3.61,True
+VV Pup,Polar,True,A,3,-706.61,100.4474,100.4354,,orbital,1.73,True
+OY Car,DN_eclipsing,True,A,4,-15293.32,90.894,90.8941,,orbital,1.44,True
+PSR J1023+0038,tMSP,True,A,2,-70.35,285.2593,285.2554,,orbital,1.46,True
+V1033 Cen,Polar,True,B,4,-1340.62,189.3897,189.3859,,orbital,1.48,True
+XSS J12270-4859,tMSP (PSR J1227-4853),True,A,4,-933.5,414.5609,414.5587,,orbital,1.6,True
+V1025 Cen,IP,True,A,2,-1345.67,35.7787,84.6144,35.7767,spin,3.17,True
+EX Hya,IP,True,A,2,-2162.48,67.0291,98.257,67.027,spin,2.21,True
+V0396 Hya,AM_CVn,False,A,1,-1.2,37.578,65.1024,,,,False
+V0803 Cen,AM_CVn,False,A,2,-25.39,26.8677,26.6112,,orbital,5.51,False
+V0834 Cen,Polar,True,A,2,-2401.48,101.5233,101.5163,,orbital,2.96,True
+V0822 Cen,qLMXB (Cen X-4),True,A,1,-14.54,452.8747,905.8314,,orbital/2,4.33,True
+HP Lib,AM_CVn,True,A,1,-1570.74,18.6464,18.3787,,,2.29,False
+NY Lup,IP,False,A,2,-1532.48,11.5497,591.84,11.5502,spin,0.58,True
+KZ TrA,UCXB (4U 1626-67),False,A,4,-0.38,64.3688,41.4144,,,,False
+V0347 Pav,Polar,True,A,4,-9918.75,90.0823,90.0763,,orbital,2.59,True
+CD Ind,Polar,True,A,4,-2135.88,109.6553,110.8886,,,0.91,False
+3FGL J0427.9-6704,eclipsing tMSP cand.,True,C,4,-1658.06,528.0784,528.0768,,orbital,1.56,True

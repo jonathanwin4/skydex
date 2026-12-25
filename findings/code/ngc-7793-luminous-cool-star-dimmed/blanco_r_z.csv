@@ -1,0 +1,6 @@
+date,mjd,camera,filter,exposure_s,star_width_arcsec,mag_against_Hubble_F814W_2014,field_stars,field_median_mag,field_scatter_mag
+2017-06-04,57908.389,DECam (Blanco),r,90.0,1.28,0.619,40,0.171,0.508
+2017-08-06,57971.311,DECam (Blanco),z,90.0,1.04,-0.254,40,-0.053,0.237
+2022-10-10,59862.142,DECam (Blanco),r,40.0,1.11,1.046,40,0.318,0.511
+2022-10-10,59862.144,DECam (Blanco),z,90.0,0.98,0.275,40,-0.076,0.255
+2022-10-17,59869.214,DECam (Blanco),r,50.0,0.8,0.871,40,0.297,0.529

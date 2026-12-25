@@ -1,0 +1,4 @@
+source,arcsec_from_star,east_arcsec,north_arcsec,fit_type,g,r,z,w1_ab,note
+Legacy Surveys DR10,0.00,0.0,0.0,single point source,17.47,17.73,18.21,20.25,the white dwarf
+Legacy Surveys DR10,4.12,-3.9,-1.4,slightly extended,23.72,23.30,22.53,21.33,1.8% of the star's light in z; at most 2.9% with both magnitudes off by 3 errors
+Gaia DR3,27.17,,,,,,,,"nearest other Gaia source, G = 20.95 (Gaia DR3 1450496114689167488)"

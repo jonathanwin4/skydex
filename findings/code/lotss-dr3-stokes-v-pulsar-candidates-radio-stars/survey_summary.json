@@ -1,0 +1,668 @@
+{
+  "survey": "LOFAR LoTSS DR3 Circular-Polarization (Stokes V) All-New-Sky Census",
+  "frequency_mhz": "120-168 (central 144 MHz)",
+  "archive_inventory": {
+    "total_public_dr3_pointings": 2551,
+    "dr2_overlap_pointings": 841,
+    "dr2_border_pointings": 187,
+    "dr3_only_pointings": 1523,
+    "surf_stokes_tar_completeness_pct": 100.0,
+    "online_standard_storage_pointings": 415,
+    "glacier_archived_pointings": 1295,
+    "valid_dr3_new_pointings_swept": 379,
+    "valid_dr3_new_epochs_swept": 482,
+    "high_res_6arcsec_pointings": 340,
+    "low_res_20arcsec_pointings": 39,
+    "unique_sky_area_r_le_2p50_deg2": 5780.9,
+    "northern_sky_fraction_r_le_2p50_pct": 28.0,
+    "unique_sky_area_r_le_2p75_deg2": 6601.9,
+    "northern_sky_fraction_r_le_2p75_pct": 32.0,
+    "vlotss_dr2_comparison_area_deg2": 5634.0
+  },
+  "frozen_selection_cuts": {
+    "max_off_axis_r_deg": 2.75,
+    "radial_leakage_formula": "|V|/I >= max(1.5%, 0.8% + 0.8% * r_deg)",
+    "psf_compactness": {
+      "core_frac_min": 0.25,
+      "nb3_ratio_min": 0.25,
+      "peak_to_ann_max_min": 1.35
+    },
+    "snr_thresholds": {
+      "with_coincident_stokes_I_match": 5.5,
+      "without_stokes_I_match": 6.5,
+      "multi_epoch_same_sign_combined": 6.8
+    },
+    "physical_bound": "|V| <= I_same_epoch and V-to-I offset < 3 arcsec"
+  },
+  "blind_dr2_controls": {
+    "reference": "Callingham et al. (2023) V-LoTSS DR2",
+    "n_checked": 16,
+    "n_recovered_raw": 15,
+    "n_recovered_frozen": 14,
+    "sign_fidelity_pct": 100.0,
+    "controls": [
+      {
+        "pointing_id": "P013+34",
+        "mode": "low",
+        "name": "PSR J0048+3412",
+        "V_pub": -1.27545023,
+        "I_pub": 21.99164009,
+        "vI_pub": 5.799705,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 1.68,
+        "V_det": -1.47,
+        "snr_V": -13.51,
+        "vi_det": 8.205,
+        "r_deg": 1.3716
+      },
+      {
+        "pointing_id": "P126+27",
+        "mode": "high",
+        "name": "PSR J0826+2637",
+        "V_pub": 1.82990181,
+        "I_pub": 76.71557617,
+        "vI_pub": 2.3853068,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 2.46,
+        "V_det": 1.5341,
+        "snr_V": 10.2,
+        "vi_det": 4.405,
+        "r_deg": 0.606
+      },
+      {
+        "pointing_id": "P146+62",
+        "mode": "low",
+        "name": "FF UMa",
+        "V_pub": -1.52209735,
+        "I_pub": 1.89821565,
+        "vI_pub": 80.1856918,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 2.03,
+        "V_det": -1.683,
+        "snr_V": -12.94,
+        "vi_det": 112.872,
+        "r_deg": 1.7
+      },
+      {
+        "pointing_id": "P160+55",
+        "mode": "high",
+        "name": "2MASS J10534129+5253040",
+        "V_pub": -0.93234372,
+        "I_pub": 1.12898052,
+        "vI_pub": 82.5828094,
+        "hit_raw": false,
+        "hit_frozen": false,
+        "reason": "not_detected",
+        "sep_arcsec": null,
+        "V_det": null,
+        "snr_V": null,
+        "vi_det": null,
+        "r_deg": null
+      },
+      {
+        "pointing_id": "P161+60",
+        "mode": "low",
+        "name": "DM UMa",
+        "V_pub": -1.73284137,
+        "I_pub": 4.13803577,
+        "vI_pub": 41.8759384,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 0.52,
+        "V_det": -1.9381,
+        "snr_V": -26.21,
+        "vi_det": 15.285,
+        "r_deg": 1.6221
+      },
+      {
+        "pointing_id": "P204+25",
+        "mode": "low",
+        "name": "FK Com",
+        "V_pub": 2.38688445,
+        "I_pub": 3.29423022,
+        "vI_pub": 72.4565125,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_B",
+        "sep_arcsec": 1.73,
+        "V_det": 2.5102,
+        "snr_V": 13.17,
+        "vi_det": 70.674,
+        "r_deg": 1.5683
+      },
+      {
+        "pointing_id": "P217+35",
+        "mode": "low",
+        "name": "2MASS J14333139+3417472",
+        "V_pub": 0.89781696,
+        "I_pub": 1.38845527,
+        "vI_pub": 64.6630096,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_B",
+        "sep_arcsec": 2.23,
+        "V_det": 0.9268,
+        "snr_V": 8.14,
+        "vi_det": 61.338,
+        "r_deg": 1.0899
+      },
+      {
+        "pointing_id": "P243+50",
+        "mode": "low",
+        "name": "EV Dra",
+        "V_pub": -3.12020254,
+        "I_pub": 3.65241647,
+        "vI_pub": 85.4284439,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 0.65,
+        "V_det": -2.7041,
+        "snr_V": -16.46,
+        "vi_det": 104.91,
+        "r_deg": 2.1639
+      },
+      {
+        "pointing_id": "P258+35",
+        "mode": "low",
+        "name": "PSR J1722+3519",
+        "V_pub": 2.68517327,
+        "I_pub": 15.71538639,
+        "vI_pub": 17.0862713,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 1.46,
+        "V_det": 2.8234,
+        "snr_V": 14.42,
+        "vi_det": 18.836,
+        "r_deg": 1.7916
+      },
+      {
+        "pointing_id": "P265+38",
+        "mode": "low",
+        "name": "BDR J1750+3809",
+        "V_pub": -1.03835857,
+        "I_pub": 0.94190013,
+        "vI_pub": 110.2408295,
+        "hit_raw": true,
+        "hit_frozen": false,
+        "reason": "low_snr",
+        "sep_arcsec": 1.52,
+        "V_det": -0.8922,
+        "snr_V": -5.25,
+        "vi_det": 27.42,
+        "r_deg": 1.5782
+      },
+      {
+        "pointing_id": "P270+30",
+        "mode": "high",
+        "name": "PSR J1758+3030",
+        "V_pub": 1.76036656,
+        "I_pub": 29.66740227,
+        "vI_pub": 5.9336724,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 3.75,
+        "V_det": 1.9841,
+        "snr_V": 12.02,
+        "vi_det": 6.789,
+        "r_deg": 0.4863
+      },
+      {
+        "pointing_id": "P272+38",
+        "mode": "high",
+        "name": "PSR J1813+4013",
+        "V_pub": -6.29750776,
+        "I_pub": 41.02870178,
+        "vI_pub": 15.3490286,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 0.57,
+        "V_det": -2.5483,
+        "snr_V": -10.67,
+        "vi_det": 11.61,
+        "r_deg": 2.6454
+      },
+      {
+        "pointing_id": "P333+28",
+        "mode": "low",
+        "name": "PSR J2212+2933",
+        "V_pub": -1.02697206,
+        "I_pub": 15.13978577,
+        "vI_pub": 6.7832665,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 0.08,
+        "V_det": -0.9314,
+        "snr_V": -6.83,
+        "vi_det": 7.507,
+        "r_deg": 1.3731
+      },
+      {
+        "pointing_id": "P336+31",
+        "mode": "low",
+        "name": "PSR J2227+3038",
+        "V_pub": -1.1168673,
+        "I_pub": 16.98026657,
+        "vI_pub": 6.5774426,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 1.79,
+        "V_det": -1.1866,
+        "snr_V": -8.5,
+        "vi_det": 8.254,
+        "r_deg": 0.7068
+      },
+      {
+        "pointing_id": "P337+21",
+        "mode": "low",
+        "name": "PSR J2234+2114",
+        "V_pub": 1.16807449,
+        "I_pub": 25.61387634,
+        "vI_pub": 4.5603199,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_A",
+        "sep_arcsec": 1.0,
+        "V_det": 1.0038,
+        "snr_V": 7.25,
+        "vi_det": 5.684,
+        "r_deg": 1.4094
+      },
+      {
+        "pointing_id": "P359+28",
+        "mode": "low",
+        "name": "II Peg",
+        "V_pub": 2.26714993,
+        "I_pub": 3.18807077,
+        "vI_pub": 71.1135406,
+        "hit_raw": true,
+        "hit_frozen": true,
+        "reason": "PASS_TIER_B",
+        "sep_arcsec": 2.17,
+        "V_det": 2.6171,
+        "snr_V": 17.65,
+        "vi_det": 103.679,
+        "r_deg": 0.8467
+      }
+    ]
+  },
+  "empirical_leakage_calibration": {
+    "total_bright_agn_gt50mJy": 189669,
+    "low_20arcsec": {
+      "n_epochs": 51,
+      "n_bright_gt50mJy": 19584,
+      "bins": [
+        {
+          "r_min": 0.0,
+          "r_max": 0.25,
+          "n_bright": 189,
+          "med_pct": 0.0729,
+          "p95_pct": 0.1736,
+          "p99_p90_pct": 0.3699,
+          "max_pct": 0.5153
+        },
+        {
+          "r_min": 0.25,
+          "r_max": 0.5,
+          "n_bright": 481,
+          "med_pct": 0.0884,
+          "p95_pct": 0.2472,
+          "p99_p90_pct": 0.5031,
+          "max_pct": 1.6288
+        },
+        {
+          "r_min": 0.5,
+          "r_max": 0.75,
+          "n_bright": 706,
+          "med_pct": 0.0935,
+          "p95_pct": 0.2725,
+          "p99_p90_pct": 0.5789,
+          "max_pct": 0.9346
+        },
+        {
+          "r_min": 0.75,
+          "r_max": 1.0,
+          "n_bright": 1060,
+          "med_pct": 0.1085,
+          "p95_pct": 0.3515,
+          "p99_p90_pct": 0.7673,
+          "max_pct": 1.3194
+        },
+        {
+          "r_min": 1.0,
+          "r_max": 1.25,
+          "n_bright": 1436,
+          "med_pct": 0.1173,
+          "p95_pct": 0.3861,
+          "p99_p90_pct": 0.9702,
+          "max_pct": 1.4802
+        },
+        {
+          "r_min": 1.25,
+          "r_max": 1.5,
+          "n_bright": 1823,
+          "med_pct": 0.1264,
+          "p95_pct": 0.4285,
+          "p99_p90_pct": 0.9798,
+          "max_pct": 2.1257
+        },
+        {
+          "r_min": 1.5,
+          "r_max": 1.75,
+          "n_bright": 2126,
+          "med_pct": 0.1449,
+          "p95_pct": 0.4588,
+          "p99_p90_pct": 1.0474,
+          "max_pct": 1.758
+        },
+        {
+          "r_min": 1.75,
+          "r_max": 2.0,
+          "n_bright": 2361,
+          "med_pct": 0.1667,
+          "p95_pct": 0.575,
+          "p99_p90_pct": 1.3364,
+          "max_pct": 2.3304
+        },
+        {
+          "r_min": 2.0,
+          "r_max": 2.25,
+          "n_bright": 2638,
+          "med_pct": 0.2073,
+          "p95_pct": 0.6695,
+          "p99_p90_pct": 1.3774,
+          "max_pct": 2.9062
+        },
+        {
+          "r_min": 2.25,
+          "r_max": 2.5,
+          "n_bright": 3251,
+          "med_pct": 0.2297,
+          "p95_pct": 0.7373,
+          "p99_p90_pct": 1.7839,
+          "max_pct": 2.999
+        },
+        {
+          "r_min": 2.5,
+          "r_max": 2.75,
+          "n_bright": 3513,
+          "med_pct": 0.2782,
+          "p95_pct": 0.965,
+          "p99_p90_pct": 1.9396,
+          "max_pct": 3.998
+        }
+      ]
+    },
+    "high_6arcsec": {
+      "n_epochs": 449,
+      "n_bright_gt50mJy": 170085,
+      "bins": [
+        {
+          "r_min": 0.0,
+          "r_max": 0.25,
+          "n_bright": 1324,
+          "med_pct": 0.1535,
+          "p95_pct": 0.2447,
+          "p99_p90_pct": 0.9117,
+          "max_pct": 16.0452
+        },
+        {
+          "r_min": 0.25,
+          "r_max": 0.5,
+          "n_bright": 5848,
+          "med_pct": 0.1581,
+          "p95_pct": 0.3597,
+          "p99_p90_pct": 1.3557,
+          "max_pct": 5.5312
+        },
+        {
+          "r_min": 0.5,
+          "r_max": 0.75,
+          "n_bright": 8759,
+          "med_pct": 0.1657,
+          "p95_pct": 0.4406,
+          "p99_p90_pct": 1.6714,
+          "max_pct": 10.5448
+        },
+        {
+          "r_min": 0.75,
+          "r_max": 1.0,
+          "n_bright": 11626,
+          "med_pct": 0.1955,
+          "p95_pct": 0.5011,
+          "p99_p90_pct": 1.8137,
+          "max_pct": 9.2512
+        },
+        {
+          "r_min": 1.0,
+          "r_max": 1.25,
+          "n_bright": 12372,
+          "med_pct": 0.2116,
+          "p95_pct": 0.5753,
+          "p99_p90_pct": 2.0636,
+          "max_pct": 7.7422
+        },
+        {
+          "r_min": 1.25,
+          "r_max": 1.5,
+          "n_bright": 16310,
+          "med_pct": 0.2461,
+          "p95_pct": 0.6818,
+          "p99_p90_pct": 2.5458,
+          "max_pct": 14.3829
+        },
+        {
+          "r_min": 1.5,
+          "r_max": 1.75,
+          "n_bright": 19331,
+          "med_pct": 0.2786,
+          "p95_pct": 0.7913,
+          "p99_p90_pct": 2.5327,
+          "max_pct": 18.8965
+        },
+        {
+          "r_min": 1.75,
+          "r_max": 2.0,
+          "n_bright": 20477,
+          "med_pct": 0.3136,
+          "p95_pct": 0.9285,
+          "p99_p90_pct": 2.7819,
+          "max_pct": 22.1535
+        },
+        {
+          "r_min": 2.0,
+          "r_max": 2.25,
+          "n_bright": 22961,
+          "med_pct": 0.3554,
+          "p95_pct": 1.0,
+          "p99_p90_pct": 3.153,
+          "max_pct": 10.7007
+        },
+        {
+          "r_min": 2.25,
+          "r_max": 2.5,
+          "n_bright": 24088,
+          "med_pct": 0.4017,
+          "p95_pct": 1.0932,
+          "p99_p90_pct": 3.5334,
+          "max_pct": 61.8378
+        },
+        {
+          "r_min": 2.5,
+          "r_max": 2.75,
+          "n_bright": 26989,
+          "med_pct": 0.4441,
+          "p95_pct": 1.3199,
+          "p99_p90_pct": 4.1806,
+          "max_pct": 46.5728
+        }
+      ]
+    }
+  },
+  "vetting_funnel": {
+    "initial_multi_pointing_candidates": 213,
+    "rejected_cleaned_catalog_agn_leakage": 94,
+    "rejected_no_stokes_i_below_6p5sigma": 35,
+    "post_automated_cuts_visual_review": 84,
+    "visually_verified_detections": 45,
+    "withheld_single_epoch_v_gt_i_noise_tails": 9,
+    "visual_cutout_vetoes_offset_ripples_sidelobes": 8,
+    "additional_bright_field_sidelobes_and_unmatched": 21,
+    "additional_single_dish_pulsar_association_outside_5arcsec": {
+      "lotss_dr3_name": "ILTJ204139.56+455145.5",
+      "pointing_id": "P310+48",
+      "ra_deg": 310.414694,
+      "dec_deg": 45.862532,
+      "V_mJy": 2.2401,
+      "snr_V": 7.78,
+      "I_dr3_tot_mJy": 40.22,
+      "vi_pct_dr3cat": 5.57,
+      "pss_association": "PSR J2041+46_P",
+      "pss_sep_arcsec": 90.8,
+      "note": "Compact (s_code=S, 0.51 arcsec V-to-I offset) optically empty 40.22 mJy source matching single-dish PSR J2041+46_P within its arcminute beam uncertainty; tracked separately outside the 45 tight-match verified rows."
+    }
+  },
+  "verified_yield_counts": {
+    "total_verified": 45,
+    "uncatalogued_pulsar_candidates": 2,
+    "unpublished_fermi_psr_radio_id": 1,
+    "dr3_coherent_radio_stars": 10,
+    "known_pulsar_blind_recoveries": 32,
+    "known_pulsars_classic_atnf": 30,
+    "known_pulsars_fast_gpps_or_pss": 2
+  },
+  "featured_multi_epoch_logs": {
+    "ILTJ020445.16+665407.7": {
+      "ra_deg": 31.188229,
+      "dec_deg": 66.902457,
+      "galactic_l_deg": 130.1,
+      "galactic_b_deg": 5.0,
+      "I_dr3_tot_mJy": 16.412,
+      "I_dr3_peak_mJy": 13.239,
+      "I_dr3_sep_arcsec": 1.12,
+      "vlass_3ghz_upper_limit_mJy": 0.5,
+      "alpha_144_3000_upper": -1.15,
+      "epochs": [
+        {
+          "pointing_id": "P033+66",
+          "date_obs": "2020-09-28",
+          "res_mode": "high",
+          "V_mJy": -1.0937,
+          "snr_V": -9.81,
+          "I_loc_mJy": 14.697,
+          "vi_pct_loc": 7.441,
+          "r_deg": 0.9405
+        },
+        {
+          "pointing_id": "P026+66",
+          "date_obs": "2022-04-10",
+          "res_mode": "high",
+          "V_mJy": -1.2057,
+          "snr_V": -6.27,
+          "I_loc_mJy": 12.169,
+          "vi_pct_loc": 9.908,
+          "r_deg": 1.9054
+        }
+      ]
+    },
+    "ILTJ194051.98+181612.3": {
+      "ra_deg": 295.216192,
+      "dec_deg": 18.270215,
+      "galactic_l_deg": 54.8,
+      "galactic_b_deg": -2.2,
+      "I_dr3_tot_mJy": 17.434,
+      "I_dr3_peak_mJy": 8.688,
+      "I_dr3_sep_arcsec": 1.39,
+      "vlass_3ghz_upper_limit_mJy": 0.5,
+      "alpha_144_3000_upper": -1.17,
+      "epochs": [
+        {
+          "pointing_id": "P294+18",
+          "date_obs": "2022-09-25",
+          "res_mode": "high",
+          "V_mJy": 1.8369,
+          "snr_V": 6.39,
+          "I_loc_mJy": 8.408,
+          "vi_pct_loc": 21.847,
+          "r_deg": 1.1568
+        },
+        {
+          "pointing_id": "P294+18",
+          "date_obs": "2022-09-18",
+          "res_mode": "high",
+          "V_mJy": 1.3028,
+          "snr_V": 5.23,
+          "I_loc_mJy": 7.893,
+          "vi_pct_loc": 16.507,
+          "r_deg": 1.157
+        }
+      ]
+    },
+    "ILTJ221845.50+473714.7": {
+      "associated_pulsar": "PSR J2218+4737 (Clark et al., in prep)",
+      "ra_deg": 334.689753,
+      "dec_deg": 47.620963,
+      "galactic_l_deg": 98.1,
+      "galactic_b_deg": -7.8,
+      "I_dr3_tot_mJy": 6.892,
+      "I_dr3_peak_mJy": 5.955,
+      "I_dr3_sep_arcsec": 0.79,
+      "I_dr3_scode": "S",
+      "I_dr3_size_arcsec": "6.8 x 6.6",
+      "vlass_3ghz_upper_limit_mJy": 0.5,
+      "alpha_144_3000_upper": -0.86,
+      "epochs": [
+        {
+          "pointing_id": "P333+48",
+          "date_obs": "2019-02-17",
+          "res_mode": "high",
+          "V_mJy": -0.6795,
+          "snr_V": -6.41,
+          "I_loc_mJy": 5.793,
+          "vi_pct_loc": 11.731,
+          "r_deg": 1.0971
+        }
+      ]
+    },
+    "AR Psc (ILTJ012256.89+072514.6)": {
+      "ra_deg": 20.737189,
+      "dec_deg": 7.420686,
+      "I_dr3_tot_mJy": 5.769,
+      "epochs": [
+        {
+          "pointing_id": "P021+09",
+          "date_obs": "2021-08-09",
+          "res_mode": "high",
+          "V_mJy": 9.8796,
+          "snr_V": 17.12,
+          "I_loc_mJy": 11.27,
+          "vi_pct_loc": 87.664,
+          "r_deg": 1.5934
+        },
+        {
+          "pointing_id": "P021+06",
+          "date_obs": "2019-01-07",
+          "res_mode": "high",
+          "V_mJy": 0.9077,
+          "snr_V": 7.3,
+          "I_loc_mJy": 0.654,
+          "vi_pct_loc": 138.857,
+          "r_deg": 1.7573
+        }
+      ]
+    }
+  }
+}

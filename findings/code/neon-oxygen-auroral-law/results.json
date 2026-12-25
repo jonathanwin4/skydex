@@ -1,0 +1,2646 @@
+{
+ "constants": {
+  "law: ln[R3 (a + 1/R2^2)]": {
+   "value": [
+    0.5792
+   ],
+   "error": [
+    0.0109
+   ]
+  },
+  "a sqrt(R3/R2)": {
+   "value": [
+    0.8755
+   ],
+   "error": [
+    0.0099
+   ]
+  },
+  "constant": {
+   "value": [
+    1.1982
+   ],
+   "error": [
+    0.0164
+   ]
+  },
+  "a R3": {
+   "value": [
+    0.2816
+   ],
+   "error": [
+    0.0034
+   ]
+  },
+  "a / (R2 + b)": {
+   "value": [
+    3.1893,
+    0.3845
+   ],
+   "error": [
+    0.0947,
+    0.0581
+   ]
+  },
+  "power law in R3/R2": {
+   "value": [
+    0.8394,
+    0.5478
+   ],
+   "error": [
+    0.0171,
+    0.0188
+   ]
+  },
+  "power law in R2, R3": {
+   "value": [
+    -0.2051,
+    -0.5398,
+    0.5638
+   ],
+   "error": [
+    0.1653,
+    0.0467,
+    0.0897
+   ]
+  },
+  "power law in R2, R3, Ne": {
+   "value": [
+    0.4012,
+    -0.5801,
+    0.3264,
+    0.217
+   ],
+   "error": [
+    0.3933,
+    0.0506,
+    0.1651,
+    0.1309
+   ]
+  },
+  "Pilyugin+06 eq. 11, refitted": {
+   "value": [
+    -4.9227,
+    3.8834
+   ],
+   "error": [
+    0.1181,
+    0.1278
+   ]
+  },
+  "Pilyugin+06 eq. 14, refitted": {
+   "value": [
+    -2.0807,
+    3.5838,
+    1.3666,
+    8.1366
+   ],
+   "error": [
+    0.1899,
+    0.5532,
+    0.1816,
+    1.5453
+   ]
+  },
+  "Perez-Diaz+26, refitted": {
+   "value": [
+    2.0325,
+    -0.4791,
+    0.3309,
+    -0.3571
+   ],
+   "error": [
+    1.6187,
+    0.0458,
+    0.5514,
+    0.604
+   ]
+  },
+  "quadratic in R2, R3": {
+   "value": [
+    -3.3646,
+    -0.2307,
+    4.5834,
+    0.053,
+    -0.2448,
+    -1.2554
+   ],
+   "error": [
+    1.2287,
+    0.4631,
+    1.4441,
+    0.0661,
+    0.2693,
+    0.4253
+   ]
+  },
+  "quadratic in R2, R3, Ne": {
+   "value": [
+    14.0274,
+    -4.0311,
+    -11.0759,
+    8.2938,
+    0.1793,
+    1.3255,
+    -1.2411,
+    2.1998,
+    -4.0484,
+    0.6246
+   ],
+   "error": [
+    7.4496,
+    1.7341,
+    6.4887,
+    4.338,
+    0.0955,
+    0.715,
+    0.6027,
+    1.4223,
+    1.8792,
+    0.6377
+   ]
+  }
+ },
+ "train": {
+  "galaxies": 632,
+  "with 4363 above 5 sigma": 287,
+  "scores": {
+   "law: ln[R3 (a + 1/R2^2)]": {
+    "loss": 534.6124,
+    "minus_law": 0.0,
+    "low95": 0.0,
+    "high95": 0.0,
+    "share_law_wins": 0.0,
+    "amplitude": 0.9969,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0853
+   },
+   "a sqrt(R3/R2)": {
+    "loss": 552.7158,
+    "minus_law": 18.1034,
+    "low95": 4.0708,
+    "high95": 32.084,
+    "share_law_wins": 0.9948,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0834
+   },
+   "constant": {
+    "loss": 1024.4219,
+    "minus_law": 489.8095,
+    "low95": 393.8314,
+    "high95": 583.7546,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0086,
+    "scatter_dex": 0.1452
+   },
+   "a R3": {
+    "loss": 664.6155,
+    "minus_law": 130.0031,
+    "low95": 80.7469,
+    "high95": 182.0319,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0082,
+    "scatter_dex": 0.1069
+   },
+   "a / (R2 + b)": {
+    "loss": 581.5411,
+    "minus_law": 46.9287,
+    "low95": 17.8795,
+    "high95": 76.4564,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0724
+   },
+   "power law in R3/R2": {
+    "loss": 546.394,
+    "minus_law": 11.7816,
+    "low95": 1.2074,
+    "high95": 22.4617,
+    "share_law_wins": 0.9848,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0826
+   },
+   "power law in R2, R3": {
+    "loss": 546.3603,
+    "minus_law": 11.748,
+    "low95": 1.5866,
+    "high95": 22.0237,
+    "share_law_wins": 0.9885,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0838
+   },
+   "power law in R2, R3, Ne": {
+    "loss": 543.7799,
+    "minus_law": 9.1675,
+    "low95": -2.3965,
+    "high95": 20.7427,
+    "share_law_wins": 0.9448,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0802
+   },
+   "Pilyugin+06 eq. 11, refitted": {
+    "loss": 877.5358,
+    "minus_law": 342.9234,
+    "low95": 258.4425,
+    "high95": 430.5881,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0084,
+    "scatter_dex": 0.1426
+   },
+   "Pilyugin+06 eq. 14, refitted": {
+    "loss": 613.659,
+    "minus_law": 79.0466,
+    "low95": 45.8352,
+    "high95": 113.8663,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0,
+    "amplitude_error": 0.008,
+    "scatter_dex": 0.0982
+   },
+   "Perez-Diaz+26, refitted": {
+    "loss": 543.1328,
+    "minus_law": 8.5205,
+    "low95": -1.2389,
+    "high95": 17.9845,
+    "share_law_wins": 0.958,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0797
+   },
+   "quadratic in R2, R3": {
+    "loss": 530.0486,
+    "minus_law": -4.5638,
+    "low95": -17.8956,
+    "high95": 11.2094,
+    "share_law_wins": 0.253,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0769
+   },
+   "quadratic in R2, R3, Ne": {
+    "loss": 520.687,
+    "minus_law": -13.9253,
+    "low95": -31.8759,
+    "high95": 5.0981,
+    "share_law_wins": 0.0703,
+    "amplitude": 1.0,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0748
+   },
+   "Pilyugin+06 eq. 11, published": {
+    "loss": 1065.5443,
+    "minus_law": 530.932,
+    "low95": 423.3345,
+    "high95": 638.0175,
+    "share_law_wins": 1.0,
+    "amplitude": 1.1821,
+    "amplitude_error": 0.01,
+    "scatter_dex": 0.1566
+   },
+   "Pilyugin+06 eq. 14, published": {
+    "loss": 1062.3636,
+    "minus_law": 527.7512,
+    "low95": 419.9324,
+    "high95": 634.8471,
+    "share_law_wins": 1.0,
+    "amplitude": 1.1762,
+    "amplitude_error": 0.01,
+    "scatter_dex": 0.1624
+   },
+   "Perez-Diaz+26, published": {
+    "loss": 1341.8536,
+    "minus_law": 807.2412,
+    "low95": 707.6887,
+    "high95": 914.4032,
+    "share_law_wins": 1.0,
+    "amplitude": 1.3381,
+    "amplitude_error": 0.0101,
+    "scatter_dex": 0.1249
+   },
+   "Perez-Diaz+26, published, density rule": {
+    "loss": 1377.4615,
+    "minus_law": 842.8492,
+    "low95": 739.0139,
+    "high95": 953.8002,
+    "share_law_wins": 1.0,
+    "amplitude": 1.3512,
+    "amplitude_error": 0.0103,
+    "scatter_dex": 0.128
+   },
+   "Gaussian process": {
+    "loss": 494.339,
+    "minus_law": -40.2734,
+    "low95": -62.4674,
+    "high95": -19.5326,
+    "share_law_wins": 0.0,
+    "amplitude": 0.9951,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0651
+   }
+  }
+ },
+ "SDSS": {
+  "galaxies": 623,
+  "with 4363 above 5 sigma": 282,
+  "scores": {
+   "law: ln[R3 (a + 1/R2^2)]": {
+    "loss": 488.2091,
+    "minus_law": 0.0,
+    "low95": 0.0,
+    "high95": 0.0,
+    "share_law_wins": 0.0,
+    "amplitude": 0.9986,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0698
+   },
+   "a sqrt(R3/R2)": {
+    "loss": 523.3548,
+    "minus_law": 35.1457,
+    "low95": 20.2282,
+    "high95": 50.47,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0041,
+    "amplitude_error": 0.0079,
+    "scatter_dex": 0.0733
+   },
+   "constant": {
+    "loss": 1081.4205,
+    "minus_law": 593.2114,
+    "low95": 493.5635,
+    "high95": 697.9474,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0025,
+    "amplitude_error": 0.0086,
+    "scatter_dex": 0.1615
+   },
+   "a R3": {
+    "loss": 653.15,
+    "minus_law": 164.9409,
+    "low95": 114.3411,
+    "high95": 219.4984,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9997,
+    "amplitude_error": 0.0081,
+    "scatter_dex": 0.1064
+   },
+   "a / (R2 + b)": {
+    "loss": 572.9552,
+    "minus_law": 84.7461,
+    "low95": 54.6215,
+    "high95": 115.519,
+    "share_law_wins": 1.0,
+    "amplitude": 1.003,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0844
+   },
+   "power law in R3/R2": {
+    "loss": 506.646,
+    "minus_law": 18.4369,
+    "low95": 6.9917,
+    "high95": 29.654,
+    "share_law_wins": 0.999,
+    "amplitude": 1.0035,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.071
+   },
+   "power law in R2, R3": {
+    "loss": 505.7764,
+    "minus_law": 17.5673,
+    "low95": 6.466,
+    "high95": 28.4349,
+    "share_law_wins": 0.999,
+    "amplitude": 1.0035,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0709
+   },
+   "power law in R2, R3, Ne": {
+    "loss": 511.9966,
+    "minus_law": 23.7875,
+    "low95": 11.0423,
+    "high95": 36.6829,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9992,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0747
+   },
+   "Pilyugin+06 eq. 11, refitted": {
+    "loss": 893.037,
+    "minus_law": 404.8279,
+    "low95": 317.3837,
+    "high95": 497.5427,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0066,
+    "amplitude_error": 0.0083,
+    "scatter_dex": 0.1564
+   },
+   "Pilyugin+06 eq. 14, refitted": {
+    "loss": 540.2156,
+    "minus_law": 52.0065,
+    "low95": 19.661,
+    "high95": 85.9486,
+    "share_law_wins": 0.9998,
+    "amplitude": 1.0164,
+    "amplitude_error": 0.008,
+    "scatter_dex": 0.0697
+   },
+   "Perez-Diaz+26, refitted": {
+    "loss": 508.2278,
+    "minus_law": 20.0187,
+    "low95": 9.5033,
+    "high95": 30.8105,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9999,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0729
+   },
+   "quadratic in R2, R3": {
+    "loss": 505.7116,
+    "minus_law": 17.5025,
+    "low95": 3.5642,
+    "high95": 33.5822,
+    "share_law_wins": 0.9948,
+    "amplitude": 1.0002,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0756
+   },
+   "quadratic in R2, R3, Ne": {
+    "loss": 529.4479,
+    "minus_law": 41.2388,
+    "low95": 13.1826,
+    "high95": 79.6593,
+    "share_law_wins": 0.9995,
+    "amplitude": 1.0012,
+    "amplitude_error": 0.0078,
+    "scatter_dex": 0.0754
+   },
+   "Pilyugin+06 eq. 11, published": {
+    "loss": 1109.9341,
+    "minus_law": 621.725,
+    "low95": 507.1518,
+    "high95": 738.0094,
+    "share_law_wins": 1.0,
+    "amplitude": 1.1975,
+    "amplitude_error": 0.01,
+    "scatter_dex": 0.1462
+   },
+   "Pilyugin+06 eq. 14, published": {
+    "loss": 1108.7687,
+    "minus_law": 620.5596,
+    "low95": 506.6388,
+    "high95": 737.1445,
+    "share_law_wins": 1.0,
+    "amplitude": 1.1915,
+    "amplitude_error": 0.01,
+    "scatter_dex": 0.1504
+   },
+   "Perez-Diaz+26, published": {
+    "loss": 1494.0817,
+    "minus_law": 1005.8726,
+    "low95": 797.3238,
+    "high95": 1278.4118,
+    "share_law_wins": 1.0,
+    "amplitude": 1.2406,
+    "amplitude_error": 0.008,
+    "scatter_dex": 0.1383
+   },
+   "Perez-Diaz+26, published, density rule": {
+    "loss": 1518.0213,
+    "minus_law": 1029.8122,
+    "low95": 820.8455,
+    "high95": 1304.0689,
+    "share_law_wins": 1.0,
+    "amplitude": 1.2575,
+    "amplitude_error": 0.0082,
+    "scatter_dex": 0.1296
+   },
+   "Gaussian process": {
+    "loss": 482.9159,
+    "minus_law": -5.2932,
+    "low95": -30.4833,
+    "high95": 19.0075,
+    "share_law_wins": 0.3535,
+    "amplitude": 0.9936,
+    "amplitude_error": 0.0077,
+    "scatter_dex": 0.0716
+   }
+  }
+ },
+ "DESI": {
+  "galaxies": 7932,
+  "with 4363 above 5 sigma": 1665,
+  "scores": {
+   "law: ln[R3 (a + 1/R2^2)]": {
+    "loss": 6883.1469,
+    "minus_law": 0.0,
+    "low95": 0.0,
+    "high95": 0.0,
+    "share_law_wins": 0.0,
+    "amplitude": 0.9363,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0858
+   },
+   "a sqrt(R3/R2)": {
+    "loss": 6936.2617,
+    "minus_law": 53.1148,
+    "low95": 13.1159,
+    "high95": 94.2515,
+    "share_law_wins": 0.9952,
+    "amplitude": 0.9533,
+    "amplitude_error": 0.0031,
+    "scatter_dex": 0.0885
+   },
+   "constant": {
+    "loss": 10622.6579,
+    "minus_law": 3739.5109,
+    "low95": 3463.1489,
+    "high95": 4017.6479,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0631,
+    "amplitude_error": 0.0037,
+    "scatter_dex": 0.1553
+   },
+   "a R3": {
+    "loss": 8161.3254,
+    "minus_law": 1278.1785,
+    "low95": 1117.8347,
+    "high95": 1442.1808,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9776,
+    "amplitude_error": 0.0033,
+    "scatter_dex": 0.1368
+   },
+   "a / (R2 + b)": {
+    "loss": 6782.7718,
+    "minus_law": -100.3751,
+    "low95": -178.2822,
+    "high95": -20.8777,
+    "share_law_wins": 0.0068,
+    "amplitude": 0.944,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0852
+   },
+   "power law in R3/R2": {
+    "loss": 6956.4427,
+    "minus_law": 73.2958,
+    "low95": 45.1451,
+    "high95": 101.3594,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9425,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0929
+   },
+   "power law in R2, R3": {
+    "loss": 6966.8671,
+    "minus_law": 83.7201,
+    "low95": 55.8977,
+    "high95": 111.1132,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9424,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0922
+   },
+   "power law in R2, R3, Ne": {
+    "loss": 7073.486,
+    "minus_law": 190.3391,
+    "low95": 153.83,
+    "high95": 227.3795,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9272,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0928
+   },
+   "Pilyugin+06 eq. 11, refitted": {
+    "loss": 10546.9989,
+    "minus_law": 3663.8519,
+    "low95": 3364.9584,
+    "high95": 3964.6516,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0465,
+    "amplitude_error": 0.0037,
+    "scatter_dex": 0.188
+   },
+   "Pilyugin+06 eq. 14, refitted": {
+    "loss": 7350.0415,
+    "minus_law": 466.8945,
+    "low95": 348.8232,
+    "high95": 583.678,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0046,
+    "amplitude_error": 0.0033,
+    "scatter_dex": 0.1071
+   },
+   "Perez-Diaz+26, refitted": {
+    "loss": 7007.9762,
+    "minus_law": 124.8293,
+    "low95": 99.2087,
+    "high95": 150.1803,
+    "share_law_wins": 1.0,
+    "amplitude": 0.9308,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0903
+   },
+   "quadratic in R2, R3": {
+    "loss": 6793.6627,
+    "minus_law": -89.4843,
+    "low95": -137.0162,
+    "high95": -40.9464,
+    "share_law_wins": 0.0002,
+    "amplitude": 0.9416,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0865
+   },
+   "quadratic in R2, R3, Ne": {
+    "loss": 6970.8652,
+    "minus_law": 87.7183,
+    "low95": -33.2798,
+    "high95": 226.2752,
+    "share_law_wins": 0.9168,
+    "amplitude": 0.9366,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0911
+   },
+   "Pilyugin+06 eq. 11, published": {
+    "loss": 12188.8754,
+    "minus_law": 5305.7285,
+    "low95": 4946.4451,
+    "high95": 5666.531,
+    "share_law_wins": 1.0,
+    "amplitude": 1.2742,
+    "amplitude_error": 0.0045,
+    "scatter_dex": 0.183
+   },
+   "Pilyugin+06 eq. 14, published": {
+    "loss": 12189.3698,
+    "minus_law": 5306.2229,
+    "low95": 4945.7216,
+    "high95": 5667.881,
+    "share_law_wins": 1.0,
+    "amplitude": 1.2718,
+    "amplitude_error": 0.0045,
+    "scatter_dex": 0.1866
+   },
+   "Perez-Diaz+26, published": {
+    "loss": 17864.6949,
+    "minus_law": 10981.548,
+    "low95": 9377.7811,
+    "high95": 12734.2297,
+    "share_law_wins": 1.0,
+    "amplitude": 0.8107,
+    "amplitude_error": 0.0017,
+    "scatter_dex": 0.186
+   },
+   "Perez-Diaz+26, published, density rule": {
+    "loss": 15171.014,
+    "minus_law": 8287.867,
+    "low95": 6977.1372,
+    "high95": 9703.0694,
+    "share_law_wins": 1.0,
+    "amplitude": 0.8692,
+    "amplitude_error": 0.002,
+    "scatter_dex": 0.1769
+   },
+   "Gaussian process": {
+    "loss": 6411.7953,
+    "minus_law": -471.3516,
+    "low95": -554.4396,
+    "high95": -386.154,
+    "share_law_wins": 0.0,
+    "amplitude": 0.9422,
+    "amplitude_error": 0.003,
+    "scatter_dex": 0.0699
+   }
+  }
+ },
+ "JWST": {
+  "galaxies": 654,
+  "with 4363 above 5 sigma": 45,
+  "scores": {
+   "law: ln[R3 (a + 1/R2^2)]": {
+    "loss": 470.053,
+    "minus_law": 0.0,
+    "low95": 0.0,
+    "high95": 0.0,
+    "share_law_wins": 0.0,
+    "amplitude": 1.0065,
+    "amplitude_error": 0.0175,
+    "scatter_dex": 0.117
+   },
+   "a sqrt(R3/R2)": {
+    "loss": 482.7207,
+    "minus_law": 12.6677,
+    "low95": 2.4204,
+    "high95": 23.0038,
+    "share_law_wins": 0.9925,
+    "amplitude": 1.0571,
+    "amplitude_error": 0.0184,
+    "scatter_dex": 0.1479
+   },
+   "constant": {
+    "loss": 799.5543,
+    "minus_law": 329.5012,
+    "low95": 270.9939,
+    "high95": 390.8659,
+    "share_law_wins": 1.0,
+    "amplitude": 1.4721,
+    "amplitude_error": 0.027,
+    "scatter_dex": 0.1428
+   },
+   "a R3": {
+    "loss": 681.0225,
+    "minus_law": 210.9695,
+    "low95": 164.2484,
+    "high95": 260.072,
+    "share_law_wins": 1.0,
+    "amplitude": 1.18,
+    "amplitude_error": 0.022,
+    "scatter_dex": 0.2445
+   },
+   "a / (R2 + b)": {
+    "loss": 460.6339,
+    "minus_law": -9.4191,
+    "low95": -32.1443,
+    "high95": 13.2892,
+    "share_law_wins": 0.2198,
+    "amplitude": 0.9681,
+    "amplitude_error": 0.0167,
+    "scatter_dex": 0.1356
+   },
+   "power law in R3/R2": {
+    "loss": 479.712,
+    "minus_law": 9.659,
+    "low95": 2.7976,
+    "high95": 16.752,
+    "share_law_wins": 0.998,
+    "amplitude": 1.0214,
+    "amplitude_error": 0.0178,
+    "scatter_dex": 0.1518
+   },
+   "power law in R2, R3": {
+    "loss": 480.7737,
+    "minus_law": 10.7207,
+    "low95": 3.6433,
+    "high95": 18.0769,
+    "share_law_wins": 0.9985,
+    "amplitude": 1.0237,
+    "amplitude_error": 0.0178,
+    "scatter_dex": 0.1555
+   },
+   "power law in R2, R3, Ne": {
+    "loss": 476.1798,
+    "minus_law": 6.1268,
+    "low95": -8.9697,
+    "high95": 22.2574,
+    "share_law_wins": 0.7812,
+    "amplitude": 0.9538,
+    "amplitude_error": 0.0164,
+    "scatter_dex": 0.1351
+   },
+   "Pilyugin+06 eq. 11, refitted": {
+    "loss": 1035.1509,
+    "minus_law": 565.0979,
+    "low95": 480.6059,
+    "high95": 655.1056,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0776,
+    "amplitude_error": 0.024,
+    "scatter_dex": 0.6525
+   },
+   "Pilyugin+06 eq. 14, refitted": {
+    "loss": 683.5567,
+    "minus_law": 213.5037,
+    "low95": 160.7016,
+    "high95": 268.869,
+    "share_law_wins": 1.0,
+    "amplitude": 1.2776,
+    "amplitude_error": 0.0236,
+    "scatter_dex": 0.2202
+   },
+   "Perez-Diaz+26, refitted": {
+    "loss": 473.4647,
+    "minus_law": 3.4116,
+    "low95": -4.9919,
+    "high95": 11.4911,
+    "share_law_wins": 0.8022,
+    "amplitude": 0.9972,
+    "amplitude_error": 0.0173,
+    "scatter_dex": 0.1459
+   },
+   "quadratic in R2, R3": {
+    "loss": 507.5821,
+    "minus_law": 37.5291,
+    "low95": 15.7931,
+    "high95": 62.0937,
+    "share_law_wins": 1.0,
+    "amplitude": 1.0068,
+    "amplitude_error": 0.0176,
+    "scatter_dex": 0.129
+   },
+   "quadratic in R2, R3, Ne": {
+    "loss": 1285.2109,
+    "minus_law": 815.1579,
+    "low95": 548.9589,
+    "high95": 1113.6495,
+    "share_law_wins": 1.0,
+    "amplitude": 0.5448,
+    "amplitude_error": 0.0084,
+    "scatter_dex": 0.2178
+   },
+   "Pilyugin+06 eq. 11, published": {
+    "loss": 1042.147,
+    "minus_law": 572.094,
+    "low95": 484.4948,
+    "high95": 662.4822,
+    "share_law_wins": 1.0,
+    "amplitude": 1.5519,
+    "amplitude_error": 0.0342,
+    "scatter_dex": 0.5314
+   },
+   "Pilyugin+06 eq. 14, published": {
+    "loss": 1042.8595,
+    "minus_law": 572.8065,
+    "low95": 485.3253,
+    "high95": 663.7142,
+    "share_law_wins": 1.0,
+    "amplitude": 1.5946,
+    "amplitude_error": 0.035,
+    "scatter_dex": 0.5114
+   },
+   "Perez-Diaz+26, published": {
+    "loss": 8273.7011,
+    "minus_law": 7803.6481,
+    "low95": 6656.1004,
+    "high95": 8960.4561,
+    "share_law_wins": 1.0,
+    "amplitude": 0.1183,
+    "amplitude_error": 0.0025,
+    "scatter_dex": 0.4461
+   },
+   "Perez-Diaz+26, published, density rule": {
+    "loss": 7498.0191,
+    "minus_law": 7027.9661,
+    "low95": 5922.5399,
+    "high95": 8149.4263,
+    "share_law_wins": 1.0,
+    "amplitude": 0.1207,
+    "amplitude_error": 0.0027,
+    "scatter_dex": 0.4461
+   },
+   "Gaussian process": {
+    "loss": 454.9335,
+    "minus_law": -15.1195,
+    "low95": -47.6885,
+    "high95": 17.899,
+    "share_law_wins": 0.1872,
+    "amplitude": 1.0165,
+    "amplitude_error": 0.0177,
+    "scatter_dex": 0.1377
+   }
+  }
+ },
+ "law against Perez-Diaz+26 below 13,500 K": {
+  "SDSS: Perez-Diaz+26, published": {
+   "galaxies": 568,
+   "law lower by": 0.616
+  },
+  "SDSS: Perez-Diaz+26, published, density rule": {
+   "galaxies": 573,
+   "law lower by": 0.629
+  },
+  "DESI: Perez-Diaz+26, published": {
+   "galaxies": 6555,
+   "law lower by": 0.237
+  },
+  "DESI: Perez-Diaz+26, published, density rule": {
+   "galaxies": 6591,
+   "law lower by": 0.247
+  },
+  "JWST: Perez-Diaz+26, published": {
+   "galaxies": 223,
+   "law lower by": 0.158
+  },
+  "JWST: Perez-Diaz+26, published, density rule": {
+   "galaxies": 234,
+   "law lower by": 0.194
+  }
+ },
+ "controls": {
+  "SDSS": {
+   "loss of the law, a refitted": 488.318,
+   "loss of a constant": 1081.393,
+   "shuffled R2 and R3, best": 1489.074,
+   "R2 shuffled at fixed R3, best": 661.434,
+   "share as good as real (R2)": 0.0,
+   "R3 shuffled at fixed R2, best": 594.283,
+   "share as good as real (R3)": 0.0,
+   "mock without a relation: largest gain of the law": -587.03,
+   "mock with the law: a recovered": [
+    0.581,
+    0.01
+   ],
+   "no dust correction: amplitude, loss, constant": [
+    0.984,
+    490.196,
+    1066.557
+   ]
+  },
+  "DESI": {
+   "loss of the law, a refitted": 6676.542,
+   "loss of a constant": 10508.59,
+   "shuffled R2 and R3, best": 13492.174,
+   "R2 shuffled at fixed R3, best": 9141.118,
+   "share as good as real (R2)": 0.0,
+   "R3 shuffled at fixed R2, best": 6874.13,
+   "share as good as real (R3)": 0.0,
+   "mock without a relation: largest gain of the law": -4970.593,
+   "mock with the law: a recovered": [
+    0.58,
+    0.0
+   ],
+   "no dust correction: amplitude, loss, constant": [
+    0.928,
+    6946.785,
+    10521.423
+   ]
+  },
+  "JWST": {
+   "loss of the law, a refitted": 469.636,
+   "loss of a constant": 693.28,
+   "shuffled R2 and R3, best": 788.757,
+   "R2 shuffled at fixed R3, best": 702.734,
+   "share as good as real (R2)": 0.0,
+   "R3 shuffled at fixed R2, best": 457.67,
+   "share as good as real (R3)": 0.068,
+   "mock without a relation: largest gain of the law": -248.504,
+   "mock with the law: a recovered": [
+    0.582,
+    0.032
+   ],
+   "no dust correction: amplitude, loss, constant": [
+    0.994,
+    467.962,
+    808.803
+   ]
+  }
+ },
+ "bins": [
+  {
+   "set": "train",
+   "column": "R2",
+   "from": 0.6,
+   "to": 0.9,
+   "n": 18,
+   "A": 1.0098,
+   "error": 0.0305,
+   "x": 0.8007,
+   "model": 2.6234
+  },
+  {
+   "set": "train",
+   "column": "R2",
+   "from": 0.9,
+   "to": 1.3,
+   "n": 32,
+   "A": 1.0239,
+   "error": 0.0264,
+   "x": 1.1112,
+   "model": 2.1517
+  },
+  {
+   "set": "train",
+   "column": "R2",
+   "from": 1.3,
+   "to": 1.8,
+   "n": 73,
+   "A": 0.9935,
+   "error": 0.0195,
+   "x": 1.5633,
+   "model": 1.7123
+  },
+  {
+   "set": "train",
+   "column": "R2",
+   "from": 1.8,
+   "to": 2.4,
+   "n": 205,
+   "A": 0.9604,
+   "error": 0.013,
+   "x": 2.1032,
+   "model": 1.3382
+  },
+  {
+   "set": "train",
+   "column": "R2",
+   "from": 2.4,
+   "to": 3,
+   "n": 237,
+   "A": 1.0138,
+   "error": 0.0158,
+   "x": 2.6417,
+   "model": 1.0742
+  },
+  {
+   "set": "train",
+   "column": "R2",
+   "from": 3,
+   "to": 8,
+   "n": 59,
+   "A": 1.1192,
+   "error": 0.0386,
+   "x": 3.2205,
+   "model": 0.9048
+  },
+  {
+   "set": "train",
+   "column": "R3",
+   "from": 3,
+   "to": 3.5,
+   "n": 106,
+   "A": 1.0222,
+   "error": 0.0367,
+   "x": 3.2709,
+   "model": 0.8586
+  },
+  {
+   "set": "train",
+   "column": "R3",
+   "from": 3.5,
+   "to": 4,
+   "n": 153,
+   "A": 1.0232,
+   "error": 0.0203,
+   "x": 3.7391,
+   "model": 1.0043
+  },
+  {
+   "set": "train",
+   "column": "R3",
+   "from": 4,
+   "to": 5,
+   "n": 220,
+   "A": 0.9993,
+   "error": 0.0131,
+   "x": 4.5051,
+   "model": 1.2996
+  },
+  {
+   "set": "train",
+   "column": "R3",
+   "from": 5,
+   "to": 6,
+   "n": 108,
+   "A": 0.9943,
+   "error": 0.0148,
+   "x": 5.3856,
+   "model": 1.6847
+  },
+  {
+   "set": "train",
+   "column": "R3",
+   "from": 6,
+   "to": 7,
+   "n": 34,
+   "A": 0.9739,
+   "error": 0.0233,
+   "x": 6.4172,
+   "model": 2.3772
+  },
+  {
+   "set": "train",
+   "column": "R3",
+   "from": 7,
+   "to": 12,
+   "n": 10,
+   "A": 0.8989,
+   "error": 0.0386,
+   "x": 7.2678,
+   "model": 2.7794
+  },
+  {
+   "set": "train",
+   "column": "z",
+   "from": 0,
+   "to": 0.05,
+   "n": 143,
+   "A": 1.0335,
+   "error": 0.0154,
+   "x": 0.0362,
+   "model": 1.506
+  },
+  {
+   "set": "train",
+   "column": "z",
+   "from": 0.05,
+   "to": 0.1,
+   "n": 198,
+   "A": 1.015,
+   "error": 0.0133,
+   "x": 0.0735,
+   "model": 1.4853
+  },
+  {
+   "set": "train",
+   "column": "z",
+   "from": 0.1,
+   "to": 0.2,
+   "n": 180,
+   "A": 0.9737,
+   "error": 0.0149,
+   "x": 0.1408,
+   "model": 1.5021
+  },
+  {
+   "set": "train",
+   "column": "z",
+   "from": 0.2,
+   "to": 0.5,
+   "n": 111,
+   "A": 0.9488,
+   "error": 0.0235,
+   "x": 0.25,
+   "model": 1.7808
+  },
+  {
+   "set": "train",
+   "column": "N2",
+   "from": -1,
+   "to": 0.02,
+   "n": 41,
+   "A": 1.1458,
+   "error": 0.0238,
+   "x": 0.0152,
+   "model": 2.4927
+  },
+  {
+   "set": "train",
+   "column": "N2",
+   "from": 0.02,
+   "to": 0.04,
+   "n": 127,
+   "A": 1.0547,
+   "error": 0.0143,
+   "x": 0.0313,
+   "model": 1.7432
+  },
+  {
+   "set": "train",
+   "column": "N2",
+   "from": 0.04,
+   "to": 0.07,
+   "n": 265,
+   "A": 0.9541,
+   "error": 0.0127,
+   "x": 0.0533,
+   "model": 1.2986
+  },
+  {
+   "set": "train",
+   "column": "N2",
+   "from": 0.07,
+   "to": 0.1,
+   "n": 132,
+   "A": 0.9308,
+   "error": 0.0206,
+   "x": 0.0826,
+   "model": 1.1615
+  },
+  {
+   "set": "train",
+   "column": "N2",
+   "from": 0.1,
+   "to": 0.15,
+   "n": 62,
+   "A": 0.999,
+   "error": 0.0346,
+   "x": 0.1193,
+   "model": 0.9987
+  },
+  {
+   "set": "train",
+   "column": "O32",
+   "from": 0,
+   "to": 2,
+   "n": 362,
+   "A": 1.0018,
+   "error": 0.0131,
+   "x": 1.5147,
+   "model": 1.0592
+  },
+  {
+   "set": "train",
+   "column": "O32",
+   "from": 2,
+   "to": 4,
+   "n": 199,
+   "A": 0.9804,
+   "error": 0.0122,
+   "x": 2.6476,
+   "model": 1.4713
+  },
+  {
+   "set": "train",
+   "column": "O32",
+   "from": 4,
+   "to": 8,
+   "n": 55,
+   "A": 1.0307,
+   "error": 0.0194,
+   "x": 5.6676,
+   "model": 2.193
+  },
+  {
+   "set": "train",
+   "column": "O32",
+   "from": 8,
+   "to": 16,
+   "n": 14,
+   "A": 0.9863,
+   "error": 0.0358,
+   "x": 10.8721,
+   "model": 3.0671
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 0,
+   "to": 0.8,
+   "n": 31,
+   "A": 1.0956,
+   "error": 0.0702,
+   "x": 0.7582,
+   "model": 0.7596
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 0.8,
+   "to": 1,
+   "n": 161,
+   "A": 1.0312,
+   "error": 0.0231,
+   "x": 0.9274,
+   "model": 0.9298
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 1,
+   "to": 1.25,
+   "n": 168,
+   "A": 0.9832,
+   "error": 0.0167,
+   "x": 1.1257,
+   "model": 1.1298
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 1.25,
+   "to": 1.5,
+   "n": 135,
+   "A": 0.9827,
+   "error": 0.0153,
+   "x": 1.3621,
+   "model": 1.3652
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 1.5,
+   "to": 1.8,
+   "n": 65,
+   "A": 0.9692,
+   "error": 0.0193,
+   "x": 1.6186,
+   "model": 1.6235
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 1.8,
+   "to": 2.2,
+   "n": 36,
+   "A": 1.0214,
+   "error": 0.0268,
+   "x": 1.9823,
+   "model": 1.9883
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 2.2,
+   "to": 2.8,
+   "n": 23,
+   "A": 1.02,
+   "error": 0.0261,
+   "x": 2.4316,
+   "model": 2.4411
+  },
+  {
+   "set": "train",
+   "column": "model",
+   "from": 2.8,
+   "to": 3.6,
+   "n": 10,
+   "A": 1.0337,
+   "error": 0.043,
+   "x": 3.0828,
+   "model": 3.0972
+  },
+  {
+   "set": "SDSS",
+   "column": "R2",
+   "from": 0.6,
+   "to": 0.9,
+   "n": 18,
+   "A": 1.0114,
+   "error": 0.0324,
+   "x": 0.7779,
+   "model": 2.6725
+  },
+  {
+   "set": "SDSS",
+   "column": "R2",
+   "from": 0.9,
+   "to": 1.3,
+   "n": 39,
+   "A": 1.1136,
+   "error": 0.0236,
+   "x": 1.1076,
+   "model": 2.1449
+  },
+  {
+   "set": "SDSS",
+   "column": "R2",
+   "from": 1.3,
+   "to": 1.8,
+   "n": 73,
+   "A": 1.0048,
+   "error": 0.0194,
+   "x": 1.5963,
+   "model": 1.6756
+  },
+  {
+   "set": "SDSS",
+   "column": "R2",
+   "from": 1.8,
+   "to": 2.4,
+   "n": 209,
+   "A": 0.9516,
+   "error": 0.0126,
+   "x": 2.1098,
+   "model": 1.3481
+  },
+  {
+   "set": "SDSS",
+   "column": "R2",
+   "from": 2.4,
+   "to": 3,
+   "n": 225,
+   "A": 1.0062,
+   "error": 0.0164,
+   "x": 2.6389,
+   "model": 1.0762
+  },
+  {
+   "set": "SDSS",
+   "column": "R2",
+   "from": 3,
+   "to": 8,
+   "n": 51,
+   "A": 1.0741,
+   "error": 0.0405,
+   "x": 3.2818,
+   "model": 0.8637
+  },
+  {
+   "set": "SDSS",
+   "column": "R3",
+   "from": 3,
+   "to": 3.5,
+   "n": 124,
+   "A": 1.0229,
+   "error": 0.0299,
+   "x": 3.2888,
+   "model": 0.8519
+  },
+  {
+   "set": "SDSS",
+   "column": "R3",
+   "from": 3.5,
+   "to": 4,
+   "n": 120,
+   "A": 0.9509,
+   "error": 0.0244,
+   "x": 3.7434,
+   "model": 1.0252
+  },
+  {
+   "set": "SDSS",
+   "column": "R3",
+   "from": 4,
+   "to": 5,
+   "n": 209,
+   "A": 0.9797,
+   "error": 0.0127,
+   "x": 4.5096,
+   "model": 1.2891
+  },
+  {
+   "set": "SDSS",
+   "column": "R3",
+   "from": 5,
+   "to": 6,
+   "n": 123,
+   "A": 1.0342,
+   "error": 0.0142,
+   "x": 5.4306,
+   "model": 1.7088
+  },
+  {
+   "set": "SDSS",
+   "column": "R3",
+   "from": 6,
+   "to": 7,
+   "n": 39,
+   "A": 1.0101,
+   "error": 0.0216,
+   "x": 6.4182,
+   "model": 2.3492
+  },
+  {
+   "set": "SDSS",
+   "column": "R3",
+   "from": 7,
+   "to": 12,
+   "n": 8,
+   "A": 0.9516,
+   "error": 0.0497,
+   "x": 7.419,
+   "model": 3.1576
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0,
+   "to": 0.05,
+   "n": 142,
+   "A": 1.0429,
+   "error": 0.014,
+   "x": 0.035,
+   "model": 1.5842
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.05,
+   "to": 0.1,
+   "n": 184,
+   "A": 0.9915,
+   "error": 0.0134,
+   "x": 0.0736,
+   "model": 1.4576
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.1,
+   "to": 0.2,
+   "n": 179,
+   "A": 0.9852,
+   "error": 0.0155,
+   "x": 0.1424,
+   "model": 1.5615
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.2,
+   "to": 0.5,
+   "n": 118,
+   "A": 0.9555,
+   "error": 0.0248,
+   "x": 0.2535,
+   "model": 1.6477
+  },
+  {
+   "set": "SDSS",
+   "column": "N2",
+   "from": -1,
+   "to": 0.02,
+   "n": 49,
+   "A": 1.1291,
+   "error": 0.022,
+   "x": 0.0144,
+   "model": 2.4276
+  },
+  {
+   "set": "SDSS",
+   "column": "N2",
+   "from": 0.02,
+   "to": 0.04,
+   "n": 137,
+   "A": 1.074,
+   "error": 0.0138,
+   "x": 0.0323,
+   "model": 1.7191
+  },
+  {
+   "set": "SDSS",
+   "column": "N2",
+   "from": 0.04,
+   "to": 0.07,
+   "n": 225,
+   "A": 0.9442,
+   "error": 0.0131,
+   "x": 0.0532,
+   "model": 1.3206
+  },
+  {
+   "set": "SDSS",
+   "column": "N2",
+   "from": 0.07,
+   "to": 0.1,
+   "n": 144,
+   "A": 0.9279,
+   "error": 0.0204,
+   "x": 0.0828,
+   "model": 1.1463
+  },
+  {
+   "set": "SDSS",
+   "column": "N2",
+   "from": 0.1,
+   "to": 0.15,
+   "n": 64,
+   "A": 0.9303,
+   "error": 0.0341,
+   "x": 0.1135,
+   "model": 0.983
+  },
+  {
+   "set": "SDSS",
+   "column": "O32",
+   "from": 0,
+   "to": 2,
+   "n": 359,
+   "A": 0.9884,
+   "error": 0.0129,
+   "x": 1.5374,
+   "model": 1.0732
+  },
+  {
+   "set": "SDSS",
+   "column": "O32",
+   "from": 2,
+   "to": 4,
+   "n": 194,
+   "A": 0.9849,
+   "error": 0.0121,
+   "x": 2.6724,
+   "model": 1.478
+  },
+  {
+   "set": "SDSS",
+   "column": "O32",
+   "from": 4,
+   "to": 8,
+   "n": 52,
+   "A": 1.0865,
+   "error": 0.0193,
+   "x": 5.4617,
+   "model": 2.1494
+  },
+  {
+   "set": "SDSS",
+   "column": "O32",
+   "from": 8,
+   "to": 16,
+   "n": 17,
+   "A": 0.9804,
+   "error": 0.0326,
+   "x": 10.7285,
+   "model": 3.0777
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 0,
+   "to": 0.8,
+   "n": 32,
+   "A": 1.1217,
+   "error": 0.0655,
+   "x": 0.7531,
+   "model": 0.7551
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 0.8,
+   "to": 1,
+   "n": 145,
+   "A": 0.994,
+   "error": 0.0246,
+   "x": 0.9109,
+   "model": 0.9149
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 1,
+   "to": 1.25,
+   "n": 172,
+   "A": 0.949,
+   "error": 0.0168,
+   "x": 1.1335,
+   "model": 1.1375
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 1.25,
+   "to": 1.5,
+   "n": 123,
+   "A": 0.9707,
+   "error": 0.0151,
+   "x": 1.3563,
+   "model": 1.3602
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 1.5,
+   "to": 1.8,
+   "n": 80,
+   "A": 1.0369,
+   "error": 0.0183,
+   "x": 1.6091,
+   "model": 1.613
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 1.8,
+   "to": 2.2,
+   "n": 30,
+   "A": 1.0701,
+   "error": 0.0264,
+   "x": 1.9745,
+   "model": 1.9809
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 2.2,
+   "to": 2.8,
+   "n": 29,
+   "A": 1.0696,
+   "error": 0.0251,
+   "x": 2.3971,
+   "model": 2.4088
+  },
+  {
+   "set": "SDSS",
+   "column": "model",
+   "from": 2.8,
+   "to": 3.6,
+   "n": 9,
+   "A": 0.9688,
+   "error": 0.0442,
+   "x": 3.2172,
+   "model": 3.2367
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 0,
+   "to": 0.4,
+   "n": 24,
+   "A": 0.8527,
+   "error": 0.0289,
+   "x": 0.3179,
+   "model": 4.2158
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 0.4,
+   "to": 0.6,
+   "n": 60,
+   "A": 0.9431,
+   "error": 0.0177,
+   "x": 0.5179,
+   "model": 3.2824
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 0.6,
+   "to": 0.9,
+   "n": 151,
+   "A": 0.9558,
+   "error": 0.0117,
+   "x": 0.7552,
+   "model": 2.7105
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 0.9,
+   "to": 1.3,
+   "n": 577,
+   "A": 0.9721,
+   "error": 0.0073,
+   "x": 1.1172,
+   "model": 2.1367
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 1.3,
+   "to": 1.8,
+   "n": 1402,
+   "A": 0.954,
+   "error": 0.0057,
+   "x": 1.5649,
+   "model": 1.7049
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 1.8,
+   "to": 2.4,
+   "n": 2821,
+   "A": 0.9145,
+   "error": 0.0055,
+   "x": 2.0956,
+   "model": 1.3432
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 2.4,
+   "to": 3,
+   "n": 2329,
+   "A": 0.9183,
+   "error": 0.0086,
+   "x": 2.6427,
+   "model": 1.0664
+  },
+  {
+   "set": "DESI",
+   "column": "R2",
+   "from": 3,
+   "to": 8,
+   "n": 568,
+   "A": 0.8892,
+   "error": 0.0203,
+   "x": 3.2184,
+   "model": 0.9145
+  },
+  {
+   "set": "DESI",
+   "column": "R3",
+   "from": 3,
+   "to": 3.5,
+   "n": 1020,
+   "A": 0.9203,
+   "error": 0.0157,
+   "x": 3.2712,
+   "model": 0.9278
+  },
+  {
+   "set": "DESI",
+   "column": "R3",
+   "from": 3.5,
+   "to": 4,
+   "n": 1517,
+   "A": 0.9266,
+   "error": 0.0108,
+   "x": 3.7801,
+   "model": 1.091
+  },
+  {
+   "set": "DESI",
+   "column": "R3",
+   "from": 4,
+   "to": 5,
+   "n": 3164,
+   "A": 0.9626,
+   "error": 0.0054,
+   "x": 4.5247,
+   "model": 1.379
+  },
+  {
+   "set": "DESI",
+   "column": "R3",
+   "from": 5,
+   "to": 6,
+   "n": 1645,
+   "A": 0.974,
+   "error": 0.0051,
+   "x": 5.4605,
+   "model": 1.7928
+  },
+  {
+   "set": "DESI",
+   "column": "R3",
+   "from": 6,
+   "to": 7,
+   "n": 491,
+   "A": 0.8758,
+   "error": 0.0071,
+   "x": 6.3837,
+   "model": 2.2375
+  },
+  {
+   "set": "DESI",
+   "column": "R3",
+   "from": 7,
+   "to": 12,
+   "n": 95,
+   "A": 0.7742,
+   "error": 0.0137,
+   "x": 7.4265,
+   "model": 2.8784
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0,
+   "to": 0.05,
+   "n": 2339,
+   "A": 0.9638,
+   "error": 0.0047,
+   "x": 0.0287,
+   "model": 1.8633
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.05,
+   "to": 0.1,
+   "n": 2070,
+   "A": 0.9193,
+   "error": 0.0058,
+   "x": 0.0705,
+   "model": 1.7567
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.1,
+   "to": 0.2,
+   "n": 1829,
+   "A": 0.9299,
+   "error": 0.0068,
+   "x": 0.1463,
+   "model": 1.5022
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.2,
+   "to": 0.5,
+   "n": 1694,
+   "A": 0.9102,
+   "error": 0.0085,
+   "x": 0.2846,
+   "model": 1.4572
+  },
+  {
+   "set": "DESI",
+   "column": "N2",
+   "from": -1,
+   "to": 0.02,
+   "n": 952,
+   "A": 1.0355,
+   "error": 0.006,
+   "x": 0.0139,
+   "model": 2.4115
+  },
+  {
+   "set": "DESI",
+   "column": "N2",
+   "from": 0.02,
+   "to": 0.04,
+   "n": 2562,
+   "A": 0.9709,
+   "error": 0.0049,
+   "x": 0.0297,
+   "model": 1.6786
+  },
+  {
+   "set": "DESI",
+   "column": "N2",
+   "from": 0.04,
+   "to": 0.07,
+   "n": 2842,
+   "A": 0.8567,
+   "error": 0.0057,
+   "x": 0.0527,
+   "model": 1.3348
+  },
+  {
+   "set": "DESI",
+   "column": "N2",
+   "from": 0.07,
+   "to": 0.1,
+   "n": 1182,
+   "A": 0.8222,
+   "error": 0.0112,
+   "x": 0.0817,
+   "model": 1.1104
+  },
+  {
+   "set": "DESI",
+   "column": "N2",
+   "from": 0.1,
+   "to": 0.15,
+   "n": 374,
+   "A": 0.8258,
+   "error": 0.0218,
+   "x": 0.1156,
+   "model": 1.0047
+  },
+  {
+   "set": "DESI",
+   "column": "N2",
+   "from": 0.15,
+   "to": 0.6,
+   "n": 20,
+   "A": 0.7424,
+   "error": 0.0777,
+   "x": 0.157,
+   "model": 0.909
+  },
+  {
+   "set": "DESI",
+   "column": "O32",
+   "from": 0,
+   "to": 2,
+   "n": 3924,
+   "A": 0.9138,
+   "error": 0.0065,
+   "x": 1.5456,
+   "model": 1.0719
+  },
+  {
+   "set": "DESI",
+   "column": "O32",
+   "from": 2,
+   "to": 4,
+   "n": 3029,
+   "A": 0.9489,
+   "error": 0.0045,
+   "x": 2.8103,
+   "model": 1.515
+  },
+  {
+   "set": "DESI",
+   "column": "O32",
+   "from": 4,
+   "to": 8,
+   "n": 818,
+   "A": 0.9531,
+   "error": 0.0059,
+   "x": 5.2645,
+   "model": 2.1081
+  },
+  {
+   "set": "DESI",
+   "column": "O32",
+   "from": 8,
+   "to": 16,
+   "n": 140,
+   "A": 0.9007,
+   "error": 0.0113,
+   "x": 10.418,
+   "model": 3.0386
+  },
+  {
+   "set": "DESI",
+   "column": "O32",
+   "from": 16,
+   "to": 1000,
+   "n": 21,
+   "A": 0.7876,
+   "error": 0.0289,
+   "x": 20.8006,
+   "model": 4.2077
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 0,
+   "to": 0.8,
+   "n": 301,
+   "A": 0.8938,
+   "error": 0.0323,
+   "x": 0.7568,
+   "model": 0.7579
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 0.8,
+   "to": 1,
+   "n": 1327,
+   "A": 0.9004,
+   "error": 0.0133,
+   "x": 0.9136,
+   "model": 0.9169
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 1,
+   "to": 1.25,
+   "n": 2301,
+   "A": 0.9169,
+   "error": 0.0077,
+   "x": 1.1323,
+   "model": 1.1368
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 1.25,
+   "to": 1.5,
+   "n": 1828,
+   "A": 0.9281,
+   "error": 0.0064,
+   "x": 1.371,
+   "model": 1.3746
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 1.5,
+   "to": 1.8,
+   "n": 1144,
+   "A": 0.9707,
+   "error": 0.0065,
+   "x": 1.6365,
+   "model": 1.6411
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 1.8,
+   "to": 2.2,
+   "n": 655,
+   "A": 0.9557,
+   "error": 0.007,
+   "x": 1.9622,
+   "model": 1.9686
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 2.2,
+   "to": 2.8,
+   "n": 252,
+   "A": 0.9312,
+   "error": 0.0093,
+   "x": 2.4159,
+   "model": 2.4266
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 2.8,
+   "to": 3.6,
+   "n": 95,
+   "A": 0.9117,
+   "error": 0.0135,
+   "x": 3.0945,
+   "model": 3.1084
+  },
+  {
+   "set": "DESI",
+   "column": "model",
+   "from": 3.6,
+   "to": 5,
+   "n": 26,
+   "A": 0.8411,
+   "error": 0.0265,
+   "x": 3.9931,
+   "model": 4.0153
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 0,
+   "to": 0.4,
+   "n": 29,
+   "A": 0.823,
+   "error": 0.0584,
+   "x": 0.2907,
+   "model": 4.3148
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 0.4,
+   "to": 0.6,
+   "n": 46,
+   "A": 1.0705,
+   "error": 0.0512,
+   "x": 0.4966,
+   "model": 3.2564
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 0.6,
+   "to": 0.9,
+   "n": 72,
+   "A": 1.0346,
+   "error": 0.0392,
+   "x": 0.7343,
+   "model": 2.6703
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 0.9,
+   "to": 1.3,
+   "n": 112,
+   "A": 1.1391,
+   "error": 0.0364,
+   "x": 1.099,
+   "model": 2.0965
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 1.3,
+   "to": 1.8,
+   "n": 132,
+   "A": 0.9333,
+   "error": 0.0484,
+   "x": 1.5433,
+   "model": 1.6713
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 1.8,
+   "to": 2.4,
+   "n": 125,
+   "A": 0.9707,
+   "error": 0.0427,
+   "x": 2.0563,
+   "model": 1.4724
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 2.4,
+   "to": 3,
+   "n": 74,
+   "A": 0.8186,
+   "error": 0.0856,
+   "x": 2.676,
+   "model": 1.1715
+  },
+  {
+   "set": "JWST",
+   "column": "R2",
+   "from": 3,
+   "to": 8,
+   "n": 64,
+   "A": 0.8372,
+   "error": 0.1178,
+   "x": 3.7248,
+   "model": 1.0711
+  },
+  {
+   "set": "JWST",
+   "column": "R3",
+   "from": 3,
+   "to": 3.5,
+   "n": 49,
+   "A": 1.2695,
+   "error": 0.1111,
+   "x": 3.2552,
+   "model": 1.2625
+  },
+  {
+   "set": "JWST",
+   "column": "R3",
+   "from": 3.5,
+   "to": 4,
+   "n": 82,
+   "A": 1.102,
+   "error": 0.0548,
+   "x": 3.7874,
+   "model": 1.7387
+  },
+  {
+   "set": "JWST",
+   "column": "R3",
+   "from": 4,
+   "to": 5,
+   "n": 198,
+   "A": 1.0297,
+   "error": 0.0348,
+   "x": 4.4398,
+   "model": 2.4678
+  },
+  {
+   "set": "JWST",
+   "column": "R3",
+   "from": 5,
+   "to": 6,
+   "n": 193,
+   "A": 1.0325,
+   "error": 0.0328,
+   "x": 5.5095,
+   "model": 2.157
+  },
+  {
+   "set": "JWST",
+   "column": "R3",
+   "from": 6,
+   "to": 7,
+   "n": 93,
+   "A": 0.9408,
+   "error": 0.0424,
+   "x": 6.4725,
+   "model": 2.5502
+  },
+  {
+   "set": "JWST",
+   "column": "R3",
+   "from": 7,
+   "to": 12,
+   "n": 39,
+   "A": 0.9078,
+   "error": 0.0432,
+   "x": 7.948,
+   "model": 2.6848
+  },
+  {
+   "set": "JWST",
+   "column": "z",
+   "from": 0.5,
+   "to": 1.5,
+   "n": 12,
+   "A": 1.1095,
+   "error": 0.1652,
+   "x": 1.3065,
+   "model": 2.9859
+  },
+  {
+   "set": "JWST",
+   "column": "z",
+   "from": 1.5,
+   "to": 2.5,
+   "n": 175,
+   "A": 1.0413,
+   "error": 0.0364,
+   "x": 2.0599,
+   "model": 1.647
+  },
+  {
+   "set": "JWST",
+   "column": "z",
+   "from": 2.5,
+   "to": 3.5,
+   "n": 177,
+   "A": 1.0656,
+   "error": 0.0393,
+   "x": 3.1062,
+   "model": 2.1651
+  },
+  {
+   "set": "JWST",
+   "column": "z",
+   "from": 3.5,
+   "to": 5,
+   "n": 166,
+   "A": 1.023,
+   "error": 0.0328,
+   "x": 4.1313,
+   "model": 2.2086
+  },
+  {
+   "set": "JWST",
+   "column": "z",
+   "from": 5,
+   "to": 7,
+   "n": 80,
+   "A": 0.9748,
+   "error": 0.0458,
+   "x": 6.0513,
+   "model": 3.0001
+  },
+  {
+   "set": "JWST",
+   "column": "z",
+   "from": 7,
+   "to": 10,
+   "n": 44,
+   "A": 0.8565,
+   "error": 0.0489,
+   "x": 7.8811,
+   "model": 3.2261
+  },
+  {
+   "set": "JWST",
+   "column": "N2",
+   "from": -1,
+   "to": 0.02,
+   "n": 71,
+   "A": 1.1776,
+   "error": 0.0605,
+   "x": 0.001,
+   "model": 2.7919
+  },
+  {
+   "set": "JWST",
+   "column": "N2",
+   "from": 0.02,
+   "to": 0.04,
+   "n": 61,
+   "A": 1.0476,
+   "error": 0.0487,
+   "x": 0.0315,
+   "model": 2.6086
+  },
+  {
+   "set": "JWST",
+   "column": "N2",
+   "from": 0.04,
+   "to": 0.07,
+   "n": 107,
+   "A": 1.0598,
+   "error": 0.0414,
+   "x": 0.0565,
+   "model": 2.2116
+  },
+  {
+   "set": "JWST",
+   "column": "N2",
+   "from": 0.07,
+   "to": 0.1,
+   "n": 59,
+   "A": 0.8968,
+   "error": 0.053,
+   "x": 0.0858,
+   "model": 1.7509
+  },
+  {
+   "set": "JWST",
+   "column": "N2",
+   "from": 0.1,
+   "to": 0.15,
+   "n": 60,
+   "A": 0.7739,
+   "error": 0.0677,
+   "x": 0.12,
+   "model": 1.349
+  },
+  {
+   "set": "JWST",
+   "column": "N2",
+   "from": 0.15,
+   "to": 0.6,
+   "n": 23,
+   "A": 1.4766,
+   "error": 0.1707,
+   "x": 0.1863,
+   "model": 1.5203
+  },
+  {
+   "set": "JWST",
+   "column": "O32",
+   "from": 0,
+   "to": 2,
+   "n": 154,
+   "A": 0.9055,
+   "error": 0.062,
+   "x": 1.5084,
+   "model": 1.0686
+  },
+  {
+   "set": "JWST",
+   "column": "O32",
+   "from": 2,
+   "to": 4,
+   "n": 225,
+   "A": 1.0083,
+   "error": 0.0327,
+   "x": 2.9084,
+   "model": 1.5568
+  },
+  {
+   "set": "JWST",
+   "column": "O32",
+   "from": 4,
+   "to": 8,
+   "n": 178,
+   "A": 1.1013,
+   "error": 0.0306,
+   "x": 5.787,
+   "model": 2.2506
+  },
+  {
+   "set": "JWST",
+   "column": "O32",
+   "from": 8,
+   "to": 16,
+   "n": 82,
+   "A": 0.9929,
+   "error": 0.0359,
+   "x": 10.708,
+   "model": 3.1505
+  },
+  {
+   "set": "JWST",
+   "column": "O32",
+   "from": 16,
+   "to": 1000,
+   "n": 15,
+   "A": 0.6919,
+   "error": 0.0671,
+   "x": 21.8919,
+   "model": 4.4876
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 0,
+   "to": 0.8,
+   "n": 17,
+   "A": 0.9039,
+   "error": 0.2999,
+   "x": 0.701,
+   "model": 0.7037
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 0.8,
+   "to": 1,
+   "n": 54,
+   "A": 0.9996,
+   "error": 0.1314,
+   "x": 0.9146,
+   "model": 0.9161
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 1,
+   "to": 1.25,
+   "n": 78,
+   "A": 0.929,
+   "error": 0.0662,
+   "x": 1.1349,
+   "model": 1.139
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 1.25,
+   "to": 1.5,
+   "n": 111,
+   "A": 0.928,
+   "error": 0.058,
+   "x": 1.3927,
+   "model": 1.3954
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 1.5,
+   "to": 1.8,
+   "n": 112,
+   "A": 1.0405,
+   "error": 0.0423,
+   "x": 1.6443,
+   "model": 1.6479
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 1.8,
+   "to": 2.2,
+   "n": 99,
+   "A": 1.0911,
+   "error": 0.0446,
+   "x": 1.998,
+   "model": 2.0051
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 2.2,
+   "to": 2.8,
+   "n": 100,
+   "A": 1.0916,
+   "error": 0.0359,
+   "x": 2.4765,
+   "model": 2.4879
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 2.8,
+   "to": 3.6,
+   "n": 55,
+   "A": 1.0004,
+   "error": 0.0447,
+   "x": 3.1567,
+   "model": 3.1664
+  },
+  {
+   "set": "JWST",
+   "column": "model",
+   "from": 3.6,
+   "to": 5,
+   "n": 25,
+   "A": 0.8139,
+   "error": 0.0612,
+   "x": 3.955,
+   "model": 3.9798
+  }
+ ],
+ "same galaxies in both surveys": {
+  "galaxies": 437,
+  "amplitude SDSS": [
+   0.992,
+   0.009
+  ],
+  "amplitude DESI": [
+   0.879,
+   0.009
+  ]
+ },
+ "detection cut": {
+  "SDSS": {
+   "4363 above 0 sigma": [
+    0.999,
+    0.008
+   ],
+   "4363 above 3 sigma": [
+    1.007,
+    0.008
+   ],
+   "4363 above 5 sigma": [
+    1.013,
+    0.008
+   ]
+  },
+  "DESI": {
+   "4363 above 0 sigma": [
+    0.936,
+    0.003
+   ],
+   "4363 above 3 sigma": [
+    0.977,
+    0.003
+   ],
+   "4363 above 5 sigma": [
+    0.973,
+    0.003
+   ]
+  },
+  "JWST": {
+   "4363 above 0 sigma": [
+    1.006,
+    0.018
+   ],
+   "4363 above 3 sigma": [
+    1.134,
+    0.02
+   ],
+   "4363 above 5 sigma": [
+    1.126,
+    0.023
+   ]
+  }
+ },
+ "temperature": {
+  "SDSS": {
+   "galaxies": 155,
+   "median ratio": 0.985,
+   "scatter": 0.06
+  },
+  "DESI": {
+   "galaxies": 667,
+   "median ratio": 1.013,
+   "scatter": 0.084
+  }
+ }
+}

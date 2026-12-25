@@ -1,0 +1,6 @@
+star,telescope,filter,date,image,fainter_by_mag,scatter_of_neighbours,neighbours
+13538264002560,Hubble,F153M,2011-05,hst_12182_49_wfc3_ir_f153m_ibij49,-0.355,0.119,8
+13538264002560,Hubble,F153M,2012-09,hst_12663_01_wfc3_ir_f153m_ibpe01,-0.302,0.174,9
+13538264002560,Hubble,F153M,2014-02,hst_13049_01_wfc3_ir_f153m_ic0d01,-0.199,0.157,10
+13538264002560,JWST,F212N,2026-09-18,jw10678-o061_t061_nircam_clear-f212n,3.217,0.1,6
+13493210005469,JWST,F212N,2026-09-13,jw10678-o117_t117_nircam_clear-f212n,2.134,0.077,10

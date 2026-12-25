@@ -1,0 +1,170 @@
+{
+  "gpu_kernels": {
+    "gpu_device": "NVIDIA GeForce RTX 4090",
+    "fermi_viterbi_exact_reduction": {
+      "blocks": 24,
+      "templates": 48,
+      "frequencies": 218450,
+      "cpu_enum_2pow24_ms_per_stream": 94.9626,
+      "cpu_dp_ms_per_stream": 0.010361,
+      "cpu_algorithmic_speedup": 9165.0,
+      "gpu_ms_per_stream": 4.026485744378014e-07,
+      "gpu_total_speedup_vs_enum": 235844962.3,
+      "gpu_dp_updates_per_sec_billions": 59.61,
+      "est_1280_targets_dp_sec": 5.404,
+      "fp64_max_abs_err_vit": 2.1316282072803006e-14,
+      "fp64_max_abs_err_win": 2.842170943040401e-14,
+      "fp64_max_abs_err_stat": 1.4210854715202004e-14,
+      "fp32_max_rel_err_vit": 2.6352601477023705e-07,
+      "enum_vs_dp_exact_abs_err": 0.0
+    },
+    "xmm_viterbi_fp64_tiled": {
+      "batch_size": 200,
+      "segments_k": 37,
+      "frequencies": 8152,
+      "prior_l4_pytorch_ms": 723.38,
+      "rtx4090_pytorch_ms": 76.556,
+      "cuda_fp64_resident_ms": 10.548,
+      "cuda_fp64_host_inclusive_ms": 45.714,
+      "speedup_resident_vs_l4": 68.58,
+      "speedup_host_vs_l4": 15.82,
+      "speedup_resident_vs_4090_pytorch": 7.26,
+      "fp64_max_abs_err_profile": 2.842170943040401e-14,
+      "fp64_max_abs_err_scores": 2.842170943040401e-14,
+      "argmax_exact_match": "200/200"
+    }
+  },
+  "fermi_lat_survey": {
+    "n_weeks": 958,
+    "week_range": [
+      10,
+      968
+    ],
+    "span_years": 18.4,
+    "train_days": 4374.88,
+    "holdout_days": 2336.47,
+    "holdout_years": 6.4,
+    "n_unassociated_sources": 1280,
+    "n_controls_blind_pass": 3,
+    "n_controls_total": 4,
+    "ls_i_61_303_viterbi_gain_ts": 112.59,
+    "n_scrambled_null_trials": 256,
+    "n_displaced_sky_nulls": 64,
+    "frozen_fwer_thresholds": {
+      "TS_vit": 56.1,
+      "TS_win": 67.26,
+      "TS_stat": 41.66
+    },
+    "survey_stats": {
+      "vit_med": 13.99,
+      "vit_p95": 23.18,
+      "vit_max": 268.56,
+      "win_med": 16.45,
+      "win_max": 269.18,
+      "stat_med": 24.41,
+      "stat_max": 1026.02,
+      "n_exceed_vit": 5,
+      "n_exceed_win": 4,
+      "n_exceed_stat": 20,
+      "n_validated_holdout": 0
+    },
+    "top25_median_holdout_ts": -5.99,
+    "n_validated_holdout": 0,
+    "strata_cp95_upper_bounds_pct": {
+      "all_1280": {
+        "n": 1280,
+        "detections": 0,
+        "cp95_pct": 0.23
+      },
+      "plane_lt5": {
+        "n": 308,
+        "detections": 0,
+        "cp95_pct": 0.97
+      },
+      "mid_5_20": {
+        "n": 434,
+        "detections": 0,
+        "cp95_pct": 0.69
+      },
+      "high_ge20": {
+        "n": 538,
+        "detections": 0,
+        "cp95_pct": 0.56
+      },
+      "high_info_w2_ge300": {
+        "n": 41,
+        "detections": 0,
+        "cp95_pct": 7.05
+      }
+    }
+  },
+  "xmm_newton_survey": {
+    "n_obsids_attempted": 415,
+    "n_obsids_ok": 408,
+    "n_unique_targets_valid": 600,
+    "n_visits_valid": 1260,
+    "total_clean_exposure_Ms": 75.223,
+    "non_lmcx4_unique_targets": 599,
+    "non_lmcx4_valid_visits": 1257,
+    "non_lmcx4_max_s_vit": 14.6276,
+    "s_vit_median": 6.267,
+    "s_bkg_median": 6.494,
+    "frozen_s_vit_threshold": 18.5,
+    "null_calibration": {
+      "total_trials": 2400,
+      "exceedances": 0,
+      "empirical_p": 0.000416,
+      "null_p99": 13.001,
+      "null_max": 18.141
+    },
+    "blind_lmc_x4_visits_recovered": 3,
+    "novel_pulsators_detected": 0,
+    "strata_cp95_upper_bounds_pct": {
+      "all_non_lmcx4_599": {
+        "n": 599,
+        "detections": 0,
+        "cp95_pct": 0.5
+      },
+      "non_lmcx4_visits_1257": {
+        "n": 1257,
+        "detections": 0,
+        "cp95_pct": 0.24
+      },
+      "walton22_ulx": {
+        "n": 304,
+        "detections": 0,
+        "cp95_pct": 0.98
+      },
+      "bernadich22_ulx": {
+        "n": 48,
+        "detections": 0,
+        "cp95_pct": 6.05
+      },
+      "bernadich22_lum_xrb": {
+        "n": 247,
+        "detections": 0,
+        "cp95_pct": 1.21
+      },
+      "pf95_dc100_le20": {
+        "n": 70,
+        "detections": 0,
+        "cp95_pct": 4.19
+      },
+      "pf95_dc50_le20": {
+        "n": 50,
+        "detections": 0,
+        "cp95_pct": 5.82
+      },
+      "pf95_dc25_le20": {
+        "n": 37,
+        "detections": 0,
+        "cp95_pct": 7.78
+      },
+      "pf95_dc10_le30": {
+        "n": 41,
+        "detections": 0,
+        "cp95_pct": 7.05
+      }
+    }
+  }
+}

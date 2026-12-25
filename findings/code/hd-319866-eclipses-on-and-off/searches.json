@@ -1,0 +1,66 @@
+{
+ "object": "HD 319866 = ASASSN-V J173005.67-335457.2 = TIC 163091620 = Gaia DR3 and DR4 5975971350526917376",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary change or stop?",
+ "answer": "No report found. The star is a known eclipsing binary. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "HD 319866 by name",
+   "result": "type EB* (eclipsing binary), spectral type A, four papers, all catalogues: 2023A&A...674A..16M (Gaia DR3 eclipsing binaries), 2019MNRAS.490.3158C and 2014ASPC..485..223B (stellar diameters), 1995A&AS..110..367N (Henry Draper extension charts); none on a change"
+  },
+  {
+   "service": "VSX, copy at VizieR (CfA mirror), B/vsx",
+   "query": "position, 8 arcsec",
+   "result": "ASASSN-V J173005.67-335457.2, type EA, 11.84 mag with amplitude 0.48 mag (g), 1.4442 d, eclipse at 2458725.418 (August 2019); no remark on a change"
+  },
+  {
+   "service": "VSX, live page",
+   "query": "OID 2300488",
+   "result": "page opens; last revision 2022-08-11, 'Initial database population'; no remark on a change seen"
+  },
+  {
+   "service": "VizieR (CfA mirror)",
+   "query": "position, 5 to 30 arcsec: ASAS-SN J/MNRAS/517/2190 and II/366; Gaia DR3 I/358/veb; TESS J/ApJS/258/16, J/ApJS/279/50 and J/A+A/652/A120; seven binaries with changing depth J/AJ/170/331; doubly eclipsing J/A+A/682/A164; multiple stars J/ApJS/235/6; KELT J/AJ/155/39; Bochum survey J/AN/336/590; ATLAS J/AJ/156/241; ASAS-3 II/264; Hipparcos and Tycho I/239, I/259",
+   "result": "J/MNRAS/517/2190: eclipsing binary, 1.4442 d, amplitudes 0.25 mag (V) and 0.34 mag (g), tilt 82.4 degrees, no remark on a change; I/358/veb: eclipsing binary, 1.44418 d, depths 0.28 and 0.16 mag; I/259 (Tycho-2): four observations; II/366: type ROT: (uncertain rotating star), V = 11.74 mag, amplitude 0.21 mag, no period. Not in the others"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, vari_eclipsing_binary and seven non-single-star tables",
+   "result": "RUWE 0.97; eclipsing binary, 1.44418 d, depths 0.33 and 0.17 mag; in nss_two_body_orbit as EclipsingBinary with goodness of fit 32; not in the tables of accelerations, multiple orbits, multiplicity, resolved pairs or velocity trends"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": "HD 319866, HD319866, TIC number, Gaia number, TYC 7383-394-1, 2MASS and ASAS-SN names",
+   "result": "0 papers. Control: V907 Sco, 36 papers"
+  },
+  {
+   "service": "NASA ADS abstracts",
+   "query": "changing inclination, nodal precession, changing eclipse depth, eclipses that stopped or returned",
+   "result": "lists read by title; none on this star. Closest: 1999AJ....117..541L and 2023AJ....165...81Z (V907 Sco), 2025AJ....170..331B (seven binaries), 2022AAS...24020503B, arXiv:2611.41608"
+  },
+  {
+   "service": "arXiv",
+   "query": "HD 319866; changing eclipses, newest first",
+   "result": "0 papers by name; 23 on the subject, none on this star by title. Control: V907 Sco found"
+  },
+  {
+   "service": "Zenodo",
+   "query": "HD 319866, TIC number, Gaia number",
+   "result": "0 records (weak test: V907 Sco also gives 0)"
+  },
+  {
+   "service": "Skydex",
+   "query": "HD 319866, TIC number, V907 Sco in the main branch; titles of the 12 open pull requests",
+   "result": "nothing on this star. Control: V507 Mon found. Similar objects: mnic-v69-eclipses-come-and-go, an-puppis-fading-eclipses, v507-mon-fading-eclipses"
+  }
+ ],
+ "not_reached": [
+  "ASAS-SN light curves (2016 to today): not requested",
+  "KELT, SuperWASP and INTEGRAL-OMC light curves: no public light curve found in a quick look",
+  "Bochum survey light curves (2010 to 2015): not opened",
+  "Main site of SIMBAD (error page); VizieR main site (error page)",
+  "Zenodo files behind other titles, for example lists of candidate multiple stars",
+  "ATLAS forced photometry: needs an account; not used"
+ ]
+}

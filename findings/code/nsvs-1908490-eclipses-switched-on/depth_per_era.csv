@@ -1,0 +1,16 @@
+source,from_year,to_year,plates,main_depth_mag,main_error,main_eclipses_covered,second_depth_mag,second_error,second_eclipses_covered,main_against_neighbours,second_against_neighbours,limit_any_clock_95
+"Harvard plates, all",1885,1912,417,0.020,0.033,34,0.053,0.029,32,0.025,0.058,0.091
+"Harvard plates, all",1912,1926,261,-0.011,0.044,17,0.016,0.039,17,-0.077,-0.051,0.136
+"Harvard plates, all",1926,1934,647,0.007,0.027,35,-0.025,0.024,46,0.044,-0.004,0.068
+"Harvard plates, all",1934,1943,775,0.024,0.024,51,-0.004,0.029,31,0.049,0.029,0.079
+"Harvard plates, all",1943,1955,685,0.047,0.022,40,0.008,0.022,41,0.057,-0.004,0.100
+"Harvard plates, all",1965,1980,113,0.150,0.109,6,0.197,0.062,8,0.143,0.189,
+"Harvard plates, all",1980,1993,231,0.218,0.053,9,0.153,0.045,15,0.232,0.165,
+"Harvard plates, all",1885,1955,2785,0.023,0.012,177,0.006,0.012,167,0.037,0.010,
+"Harvard plates, sharp",1885,1955,1294,0.006,0.017,80,-0.001,0.016,90,0.019,0.009,
+"Harvard plates, coarse",1885,1955,1491,0.043,0.018,103,0.016,0.019,84,0.059,0.011,
+"Harvard plates, all",1965,1993,344,0.201,0.047,15,0.167,0.037,23,0.210,0.173,
+"Harvard plates, coarse",1965,1993,341,0.189,0.046,14,0.167,0.037,23,0.201,0.172,
+"Gaia DR4, model of all visits",2014,2020,126,0.321,0.008,,0.297,0.004,,,,
+TESS sector 58,2022.9,2022.9,,0.254,0.005,,0.242,0.005,,,,
+TESS sector 85,2024.9,2024.9,,0.253,0.005,,0.240,0.005,,,,

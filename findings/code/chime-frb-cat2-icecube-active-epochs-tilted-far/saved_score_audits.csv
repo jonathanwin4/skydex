@@ -1,0 +1,8 @@
+dataset,kind,threshold_ge,hits,n,exact,lo,hi,estimate,se,gain,survey_context
+Gaia scrambled pre-veto,control,53,84,123681,0.0006791665656002134,0.0005417648957025186,0.0008407864365494004,0.0006815572319111261,3.0373367740784296e-06,1476.5573913737499,Gaia DR4 archival epoch-astrometry scrambled null control (pre-veto)
+Gaia scrambled pre-veto,control,69,53,123681,0.00042852176162870613,0.0003210081679192676,0.0005604800200088248,0.00042843605727638034,1.916426703714203e-06,2332.090903324769,Gaia DR4 archival epoch-astrometry scrambled null control (pre-veto)
+Fermi scrambled vit,control,56.1,0,256,0.0,0,0.014306362729039375,0.0,,,Fermi-LAT archival gamma-ray scrambled Viterbi control
+Fermi measured vit,science,56.1,5,1280,0.00390625,,,0.003921562500000001,1.7469321547810095e-05,255.99447843386054,Fermi-LAT archival gamma-ray measured Viterbi science sample
+Fermi scrambled stat,control,41.66,0,256,0.0,0,0.014306362729039375,0.0,,,Fermi-LAT archival gamma-ray scrambled stationary control
+Fermi measured stat,science,41.66,20,1280,0.015625,,,0.015636875,6.987780289787493e-05,63.04589489532044,Fermi-LAT archival gamma-ray measured stationary science sample
+Gaia selected scaled,selected,69,7,7,1.0,,,1.0,,,Gaia DR4 archival selected high-score subset

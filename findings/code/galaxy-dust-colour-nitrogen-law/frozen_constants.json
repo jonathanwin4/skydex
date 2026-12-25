@@ -1,0 +1,72 @@
+{
+ "This law": [
+  1.451,
+  -0.143,
+  0.114,
+  0.091
+ ],
+ "PySR cubic": [
+  0.68888,
+  0.09779,
+  1.10293
+ ],
+ "Colour only": [
+  0.65719,
+  1.19325,
+  1.69432,
+  -1.57686
+ ],
+ "Stasinska & Sodre 2001 (two equivalent widths)": [
+  0.68244,
+  0.06257
+ ],
+ "Garn & Best 2010 (mass)": [
+  0.60054,
+  0.11772,
+  0.02061,
+  -0.01473,
+  -0.00344
+ ],
+ "Maheson+ 2024 (mass, metallicity, line width)": [
+  0.63104,
+  0.05183,
+  0.0003,
+  -0.00102
+ ],
+ "Maheson+ 2024, weights free": [
+  0.62206,
+  0.05762,
+  0.00255,
+  -0.00098,
+  3.84131,
+  1.80178
+ ],
+ "Xiao+ 2012 (Halpha luminosity, metallicity, tilt)": [
+  -2.06129,
+  2.80197,
+  0.15456,
+  -0.80594,
+  -0.36131,
+  -0.97214
+ ],
+ "Xiao+ 2012 (Halpha surface brightness, metallicity, tilt)": [
+  -2.12637,
+  2.88012,
+  0.22284,
+  -0.75479,
+  -0.15255,
+  -1.21514
+ ],
+ "Koyama+ 2015 (Halpha/ultraviolet, Halpha width)": [
+  0.51919,
+  -0.12837,
+  0.15596,
+  -0.01947
+ ],
+ "Koyama+ 2015 (Halpha/ultraviolet, mass)": [
+  0.5833,
+  0.06946,
+  0.08987,
+  0.04756
+ ]
+}

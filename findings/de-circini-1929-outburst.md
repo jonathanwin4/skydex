@@ -1,8 +1,8 @@
 ---
 id: de-circini-1929-outburst
 name: DE Circini and the 1929 outburst on Harvard plates
-short_description: Harvard plates show a 1929 outburst near DE Circini. Conflicting positions leave recurrence uncertain.
-claim: The 1929 position favors the proposed counterpart of DE Circini. Monard’s published 2003 position favors a neighboring star, leaving a common origin uncertain.
+short_description: A Harvard plate search uncovered a previously overlooked 1929 outburst near DE Circini
+claim: Three April 1929 plates place the outburst 0.33″ from DE Circini’s proposed counterpart, making it a candidate earlier eruption. Monard’s published position for the 2003 nova favors a neighboring star.
 claim_type: precovery
 kind: Candidate recurrent nova
 uat:
@@ -111,7 +111,7 @@ reported_to: Zenodo preprint and supplement, 2026-12-17, doi:10.5281/zenodo.2532
 
 ## Plain-language summary
 
-A star brightened sharply in March 1929 near the site of a nova seen in 2003. The events could mark two eruptions of one system 74.6 years apart. Monard’s published position for the 2003 nova lies closer to a neighboring star.
+I directed a search of Harvard’s photographic plates that uncovered a previously overlooked outburst near DE Circini in March 1929. The source faded by about 3.4 magnitudes in just over two weeks. If the same star erupted again in 2003, the two eruptions were 74.6 years apart. Conflicting positions for the 2003 nova leave that identification open.
 
 ## Introduction
 

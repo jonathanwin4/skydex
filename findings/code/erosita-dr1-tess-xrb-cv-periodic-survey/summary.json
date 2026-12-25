@@ -1,0 +1,82 @@
+{
+  "survey": "eROSITA eRASS1 DR1 x NASA TESS 200-sec FFI Periodic Compact-Binary Survey",
+  "funnel": {
+    "xray_point_sources": 427241,
+    "catalog_selected": 1800,
+    "catalog_rejected_agn_or_no_galactic_motion": 120125,
+    "catalog_rejected_chance_alignment": 7811,
+    "catalog_rejected_coronal": 131767,
+    "catalog_rejected_hot_wd_photosphere": 26,
+    "catalog_rejected_no_optical": 206,
+    "catalog_rejected_optical_loading": 620,
+    "catalog_rejected_outside_error_circle": 11680,
+    "catalog_rejected_too_faint": 163301,
+    "catalog_unique_gaia_targets": 1800,
+    "catalog_tier_A": 1454,
+    "catalog_tier_B": 346,
+    "with_tess_200s": 1737,
+    "in_this_run": 1737,
+    "searched": 1737,
+    "no_usable_data": 0,
+    "search_errors": 0,
+    "never_processed": 0,
+    "no_signal": 749,
+    "triggered": 988,
+    "triggered_controls": 24,
+    "T1": 0,
+    "T2": 315,
+    "KNOWN": 147,
+    "REJECTED": 502,
+    "NOT_VETTED": 0
+  },
+  "control_gate": {
+    "testable": 22,
+    "recovered": 20,
+    "recovered_fraction": 0.909,
+    "survive_vetting": 20,
+    "survive_fraction": 1.0,
+    "passed": true
+  },
+  "held_out_recall": {
+    "Schwope+24 known CVs": {
+      "published": 416,
+      "in_association_table": 331,
+      "selected": 271,
+      "recall": 0.819
+    },
+    "Schwope+26 new CVs": {
+      "published": 156,
+      "in_association_table": 149,
+      "selected": 140,
+      "recall": 0.94
+    }
+  },
+  "t2_incomplete_total": 110,
+  "t2_incomplete_clean_multisector": 50,
+  "audited_total": 34,
+  "audited_pixel_clean": 31,
+  "audit_buckets": {
+    "A_known_published_total": 8,
+    "A_known_full_period": 3,
+    "A_known_blended": 1,
+    "A_known_unlisted_tess_period": 4,
+    "B_atlas_unclassified_variable": 1,
+    "C_sdb_bright_low_fx_suspects": 7,
+    "D_wuma_contact_binary_suspects": 3,
+    "E_unpublished_zero_hit_total": 15,
+    "E_unpublished_pixel_clean": 14,
+    "E_unpublished_blended": 1
+  },
+  "top25_false_novelty_count": 14,
+  "top25_false_novelty_fraction": 0.56,
+  "caveats": {
+    "simbad_gaia_dr4_tap_outage": true,
+    "fang26_mrt_north_dec_minus30_unpublished_or_atlas_count": 4,
+    "fang26_mrt_affected_ero_names": [
+      "1eRASS J083152.4-220309",
+      "1eRASS J071132.1-193333",
+      "1eRASS J072410.4-281008",
+      "1eRASS J070857.9+110408"
+    ]
+  }
+}

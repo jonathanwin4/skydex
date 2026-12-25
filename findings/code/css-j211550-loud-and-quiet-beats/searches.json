@@ -1,0 +1,30 @@
+{
+ "object": "CSS J211550.4+105257 = TIC 262227705 = Gaia DR3/DR4 1744774663786432640 = 2MASS J21155046+1052571 = USNO-B1.0 1008-0596897; 318.960331 +10.882539 deg (J2000)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported two periods, a Blazhko effect or a change of the leading period of this star?",
+ "answer": "No report found. Catalogues list one beat each, 0.5225 to 0.5228 days or 0.5195 to 0.5197 days, depending on the years they cover.",
+ "searches": [
+  {"service": "VizieR, Harvard mirror", "query": "B/vsx (VizieR copy), within 4 arcsec", "result": "CSS_J211550.4+105257: RRAB, 0.522654 d, swing 0.72 mag"},
+  {"service": "VizieR, Harvard mirror", "query": "J/ApJS/213/9 (Catalina periodic variables, arXiv:1405.4290)", "result": "class 4 (RRab), 0.5226540 d, 0.72 mag"},
+  {"service": "VizieR, Harvard mirror", "query": "J/AJ/153/204 (Pan-STARRS RR Lyrae stars)", "result": "0.5226005 d, class ab with score 0.83, swing 0.96 mag in g"},
+  {"service": "VizieR, Harvard mirror", "query": "II/366 (ASAS-SN variable stars)", "result": "J211550.46+105256.4: RRAB, 0.52253 d, 0.56 mag in V"},
+  {"service": "VizieR, Harvard mirror", "query": "J/ApJS/249/18 (ZTF periodic variables, 2020)", "result": "ZTFJ211550.47+105257.2: RR, 0.5197159 d in g, 0.5196940 d in r, 0.41 and 0.27 mag"},
+  {"service": "VizieR, Harvard mirror", "query": "J/ApJS/281/38 (RR Lyrae stars from Gaia DR3 and ZTF, arXiv:2510.07705), tables 1 to 3", "result": "table 1 (all RR Lyrae stars): 0.5228017 d, 595 points, no two-beat flag; not in table 2 (two-beat stars) or table 3"},
+  {"service": "VizieR, Harvard mirror", "query": "I/358/vrrlyr (Gaia DR3 RR Lyrae table)", "result": "RRab, 0.5195001 d"},
+  {"service": "VizieR, Harvard mirror", "query": "J/AJ/156/241 (ATLAS variable stars)", "result": "J318.9603+10.8825: class LPV, no pulsation period"},
+  {"service": "VizieR, Harvard mirror", "query": "J/ApJ/763/32, J/AJ/146/21, B/gcvs, V/156, V/164 (LAMOST), J/A+A/607/A11 (SuperWASP RR Lyrae stars)", "result": "not listed"},
+  {"service": "Gaia DR4", "query": "RR Lyrae table, by position", "result": "no row; nearest entry 10 arcminutes away"},
+  {"service": "Gaia DR3 (VizieR I/355)", "query": "all sources around the star", "result": "two within 15 arcsec: 1744774663787929984, 3.0 arcsec, G 20.2; 1744774668080747392, 5.9 arcsec, G 21.1"},
+  {"service": "Peremennye Zvezdy, lists of two-beat and beat-changing RR Lyrae stars, 2012 to 2026", "query": "468 positions", "result": "nearest entry 0.9 degrees away"},
+  {"service": "Skydex main branch, all text files", "query": "every position, and the short name J2115+1052; control: a star with an entry", "result": "none for the star; the control is found"},
+  {"service": "Skydex, pull requests", "query": "J211550; RR Lyrae, all states", "result": "0 for the star; none of the RR Lyrae entries is about it"},
+  {"service": "arXiv, exact phrases", "query": "J211550.4+105257; J211550.46+105256.4; J211550.47+105257.2; J211550.48+105257.1; J2115+1052; J2115+1053; 21155046+1052571; 1744774663786432640; 262227705; 505-139644; 1008-0596897", "result": "0 each"},
+  {"service": "Zenodo", "query": "the same names without the two short ones; control: RR Lyrae", "result": "0 each; the control finds 205 records"},
+  {"service": "Web search", "query": "J211550.4+105257, J2115+1052, J211550.47+105257.2", "result": "nothing on this star"},
+  {"service": "NASA ADS, full text", "query": "six names of the star and its position; RR Lyrae stars with two states or a changing Blazhko effect (62 papers, the 25 newest read by title); papers citing arXiv:1405.3854 (35, the 25 newest read by title)", "result": "0 papers name the star; the position queries give only other objects; no title reports a star whose side wave leads for years"},
+  {"service": "arXiv", "query": "Blazhko with side peaks, two states, disappearance, temporal change, OGLE, extreme or phase modulation", "result": "no paper on this star; no such change of the leading wave in the titles"},
+  {"service": "arXiv, read in full text", "query": "1405.3854, 2504.05434, astro-ph/0308019, 2001.00754, 1909.02248, 1411.2447", "result": "RR Lyrae itself alternates between two states with nearly equal periods; the Blazhko effect comes and goes within years in field stars and in M3; side waves reach 0.55 of the main wave in an extreme star of the Large Magellanic Cloud"}
+ ],
+ "not_reached": ["SIMBAD"],
+ "not_covered": "The search for Blazhko stars in LINEAR and ZTF data (arXiv:2504.05434) covers right ascensions of 120 to 268 degrees only."
+}

@@ -1,0 +1,82 @@
+planet,satellite,registry_key,itf_groups,itf_positions,designated_groups,designated_positions,median_itf_group_rms_as
+Jupiter,S/2017 J 3,J064S,16,52,0,0,0.68785
+Jupiter,Pasiphae,J008S,15,59,0,0,0.1981
+Jupiter,Himalia,J006S,13,49,0,0,0.1128
+Jupiter,Elara,J007S,10,42,0,0,0.1928
+Jupiter,Sinope,J009S,6,25,0,0,0.29155
+Jupiter,S/2017 J 1,J059S,6,18,0,0,0.63
+Jupiter,Carme,J011S,5,20,0,0,0.1588
+Jupiter,Pandia,J065S,5,12,0,0,1.3158
+Jupiter,S/2017 J 11,SK17J110,5,10,0,0,0.3717
+Jupiter,Lysithea,J010S,4,12,0,0,0.52865
+Jupiter,Arche,J043S,4,10,0,0,0.71735
+Jupiter,Helike,J045S,4,23,0,0,0.55255
+Jupiter,Eirene,J057S,4,20,0,0,0.2715
+Jupiter,S/2017 J 9,J070S,4,12,0,0,0.60095
+Jupiter,S/2011 J 1,J072S,4,12,0,0,0.643
+Jupiter,Dia,J053S,3,12,0,0,0.199
+Jupiter,S/2003 J 18,J055S,3,9,0,0,0.4175
+Jupiter,Eupheme,J060S,3,8,0,0,0.4766
+Jupiter,S/2017 J 2,J063S,3,9,0,0,0.9303
+Jupiter,Ersa,J071S,3,14,0,0,0.2336
+Jupiter,S/2011 J 5,SK11J050,3,6,0,0,0.5271
+Jupiter,Callisto,504,2,5,0,0,0.79175
+Jupiter,Ananke,J012S,2,8,0,0,0.56295
+Jupiter,Thelxinoe,J042S,2,5,0,0,0.6581
+Jupiter,Philophrosyne,J058S,2,8,0,0,0.34315
+Jupiter,S/2017 J 5,J066S,2,6,0,0,0.85745
+Jupiter,S/2003 J 4,SK03J040,2,4,0,0,0.7225
+Jupiter,S/2017 J 16,SK17J160,2,9,0,0,0.3329
+Jupiter,S/2017 J 17,SK17J170,2,4,0,0,0.13325
+Jupiter,Ganymede,503,1,2,0,0,0.4445
+Jupiter,Leda,J013S,1,4,0,0,0.2358
+Jupiter,Chaldene,J021S,1,2,0,0,0.6691
+Jupiter,Thyone,J029S,1,3,0,0,0.7163
+Jupiter,S/2010 J 1,J051S,1,6,0,0,0.2367
+Jupiter,S/2016 J 1,J054S,1,3,0,0,0.2869
+Jupiter,S/2017 J 6,J067S,1,4,0,0,0.4224
+Jupiter,S/2003 J 16,SK03J160,1,6,0,0,0.5057
+Jupiter,S/2021 J 4,SK21J040,1,2,0,0,0.6023
+Saturn,Hyperion,607,63,223,0,0,0.0896
+Saturn,Titan,606,36,127,0,0,0.06095
+Saturn,Iapetus,608,33,111,2,12,0.0521
+Saturn,Rhea,605,28,113,0,0,0.0434
+Saturn,Dione,604,24,81,0,0,0.05435
+Saturn,Tethys,603,13,59,0,0,0.0627
+Saturn,S/2019 S 24,SK19S240,6,12,0,0,0.57685
+Saturn,Enceladus,602,5,16,0,0,0.1704
+Saturn,S/2019 S 6,SK19S060,5,10,0,0,0.5416
+Saturn,S/2019 S 7,SK19S070,5,10,0,0,0.5459
+Saturn,Jarnsaxa,S050S,4,10,0,0,0.3913
+Saturn,S/2019 S 12,SK19S120,4,8,0,0,0.63495
+Saturn,Mimas,601,2,6,0,0,0.3153
+Saturn,Phoebe,S009S,2,6,0,0,0.55515
+Saturn,S/2004 S 56,SK04S560,2,4,0,0,1.05885
+Saturn,S/2007 S 6,SK07S060,2,4,0,0,0.9791
+Saturn,S/2020 S 9,SK20S090,2,4,0,0,0.5947
+Saturn,S/2023 S 41,SK23S410,2,4,0,0,0.56495
+Saturn,Paaliaq,S020S,1,3,0,0,0.3448
+Saturn,Albiorix,S026S,1,2,0,0,0.5764
+Saturn,Siarnaq,S029S,1,3,0,0,0.1064
+Saturn,Gunnlod,S062S,1,2,0,0,0.516
+Saturn,Thiazzi,S063S,1,2,0,0,0.6551
+Saturn,S/2004 S 31,SK04S310,1,2,0,0,0.4041
+Saturn,S/2004 S 37,SK04S370,1,2,0,0,0.322
+Saturn,S/2004 S 44,SK04S440,1,2,0,0,0.7263
+Saturn,S/2004 S 46,SK04S460,1,2,0,0,0.9903
+Saturn,S/2004 S 48,SK04S480,1,2,0,0,0.269
+Saturn,S/2004 S 51,SK04S510,1,2,0,0,0.6024
+Saturn,S/2006 S 20,SK06S200,1,3,0,0,1.1846
+Saturn,S/2019 S 1,SK19S010,1,6,0,0,0.6183
+Saturn,S/2019 S 14,SK19S140,1,2,0,0,0.8638
+Saturn,S/2019 S 28,SK19S280,1,2,0,0,1.0746
+Saturn,S/2019 S 36,SK19S360,1,2,0,0,0.2725
+Saturn,S/2019 S 37,SK19S370,1,2,0,0,1.1618
+Saturn,S/2020 S 8,SK20S080,1,3,0,0,0.4788
+Uranus,Oberon,704,35,99,0,0,0.0758
+Uranus,Titania,703,22,64,0,0,0.0852
+Uranus,Umbriel,702,1,3,0,0,0.1173
+Uranus,Francisco,U022S,1,3,0,0,0.4188
+Neptune,Triton,801,75,192,0,0,0.0586
+Neptune,Nereid,N002S,5,13,0,0,0.074
+Neptune,Psamathe,N010S,1,3,0,0,1.0184

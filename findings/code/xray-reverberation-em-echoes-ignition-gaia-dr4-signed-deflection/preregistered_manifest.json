@@ -1,0 +1,265 @@
+{
+  "version": "1.0-frozen-preregistered",
+  "created_utc": "2026-12-23T01:33:00Z",
+  "xray_reverberation_em_echo": {
+    "description": "Cross-mass-scale (10 Msun to 3.8e7 Msun) 2D Fourier X-ray reverberation lag & EM horizon-echo reflectivity R_EM(epsilon) search on zero-egress s3://nasa-heasarc/{nicer,xmm}/",
+    "lag_convention": "C(f) = <H*(f) S(f)>; tau(f) = arg(C(f)) / (2*pi*f); negative tau(f) means soft/reflected band lags hard continuum (Uttley+2014, Fabian+2009, Kara+2019).",
+    "nicer_bhxrbs": {
+      "targets": [
+        "MAXI_J1820+070",
+        "Cyg_X-1",
+        "GX_339-4",
+        "Swift_J1727.8-1613",
+        "GRS_1915+105"
+      ],
+      "mandatory_positive_control": "MAXI_J1820+070 (hard-state 0.5-1.0 vs 2.0-5.0 keV soft lag ~1-5 ms at 2-30 Hz, Kara+2019 Nature)",
+      "dt_s": 0.00048828125,
+      "segment_s": 8.0,
+      "soft_band_keV": [
+        0.5,
+        1.0
+      ],
+      "hard_band_keV": [
+        2.0,
+        5.0
+      ],
+      "fe_k_band_keV": [
+        5.5,
+        7.5
+      ],
+      "energy_bins_2d_keV": [
+        [
+          0.5,
+          0.8
+        ],
+        [
+          0.8,
+          1.2
+        ],
+        [
+          1.2,
+          2.0
+        ],
+        [
+          2.0,
+          3.0
+        ],
+        [
+          3.0,
+          4.5
+        ],
+        [
+          4.5,
+          6.0
+        ],
+        [
+          6.0,
+          7.5
+        ],
+        [
+          7.5,
+          10.0
+        ]
+      ],
+      "min_rate_cps": 50.0
+    },
+    "xmm_nls1_agn": {
+      "targets": [
+        "1H_0707-495",
+        "IRAS_13224-3809",
+        "Ark_564",
+        "MCG-6-30-15",
+        "NGC_4151"
+      ],
+      "mandatory_positive_controls": [
+        "1H_0707-495 (0.3-1.0 vs 1.0-4.0 keV soft lag ~20-50 s at 5e-4 to 3e-3 Hz, Fabian+2009 Nature)",
+        "IRAS_13224-3809 (0.3-1.0 vs 1.0-4.0 keV soft lag ~50-200 s at 2e-4 to 1.5e-3 Hz, Kara+2013)"
+      ],
+      "dt_s": 10.0,
+      "segment_s": 10240.0,
+      "soft_band_keV": [
+        0.3,
+        1.0
+      ],
+      "hard_band_keV": [
+        1.0,
+        4.0
+      ],
+      "fe_k_band_keV": [
+        5.0,
+        7.0
+      ],
+      "energy_bins_2d_keV": [
+        [
+          0.3,
+          0.5
+        ],
+        [
+          0.5,
+          0.8
+        ],
+        [
+          0.8,
+          1.2
+        ],
+        [
+          1.2,
+          2.0
+        ],
+        [
+          2.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          5.0,
+          7.0
+        ],
+        [
+          7.0,
+          10.0
+        ]
+      ],
+      "epic_pn_filters": "PATTERN <= 4, FLAG == 0, source radius <= 35 arcsec, background flare clip < 3x median"
+    },
+    "em_echo_search": {
+      "dimensionless_delay_grid_rg_c": {
+        "min": 15.0,
+        "max": 450.0,
+        "n_grid": 180,
+        "spacing": "log"
+      },
+      "log10_epsilon_mapping": "Delta_t_echo = (4 * G * M / c^3) * |ln(epsilon)| => log10(epsilon) = -xi / (4 * ln(10))",
+      "detection_threshold_global_sigma": 4.5,
+      "cross_mass_coherence_gate": "Require coherent positive excess at identical dimensionless xi = Delta_t / (GM/c^3) across >= 2 mass decades (BHXRBs + NLS1s)",
+      "injection_grid_R_EM": [
+        0.05,
+        0.15,
+        0.3,
+        0.5
+      ],
+      "injection_xi_values": [
+        30.0,
+        80.0,
+        180.0,
+        360.0
+      ]
+    }
+  },
+  "surface_ignition_bound": {
+    "description": "NICER + RXTE blind Type-I thermonuclear X-ray burst (FRED, 5-60 s, cooling blackbody tail) search across 5 NS LMXB positive controls and 12 accreting BHXRBs (>5 Ms total exposure)",
+    "ns_positive_controls": [
+      "4U_1636-536",
+      "GS_1826-24",
+      "4U_1728-34",
+      "Aql_X-1",
+      "MXB_1730-335"
+    ],
+    "bhxrb_targets": [
+      "MAXI_J1820+070",
+      "Cyg_X-1",
+      "GX_339-4",
+      "GRS_1915+105",
+      "Swift_J1727.8-1613",
+      "XTE_J1550-564",
+      "GRO_J1655-40",
+      "H1743-322",
+      "4U_1543-47",
+      "MAXI_J1348-630",
+      "LMC_X-3",
+      "LMC_X-1"
+    ],
+    "binning_dt_s": 1.0,
+    "fred_template_grid": {
+      "t_rise_s": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "t_decay_s": [
+        5.0,
+        12.0,
+        25.0,
+        50.0
+      ]
+    },
+    "selection_cuts": {
+      "matched_filter_snr_min": 8.0,
+      "min_peak_excess_over_local_std": 6.0,
+      "asymmetry_t_decay_over_t_rise_min": 1.8,
+      "cooling_tail_gate": "Softening hardness ratio (HR_tail < HR_peak) required for thermonuclear blackbody cooling confirmation; non-cooling spikes/flares flagged separately",
+      "edge_guard_s": 15.0,
+      "min_gti_duration_s": 120.0
+    },
+    "transplant_injection_calibration": {
+      "description": "Transplant real recovered NS Type-I burst profiles (scaled in amplitude/duration) into real BHXRB light curves to measure exact completeness epsilon_i(F, tau) for 95% CL rate bound R_95 = 2.996 / sum(epsilon_i * T_i)."
+    }
+  },
+  "gaia_dr4_signed_deflection": {
+    "description": "Signed 2D multi-star astrometric deflection-field matched filter (E-mode radial divergence nabla.delta_theta: +E outward for M>0 IMBHs vs -E inward for M<0 repulsive wormholes; 90-deg curl B-mode null control) across ~300M dense Gaia DR4 AllSourceAstrometry stars",
+    "fields": [
+      "Galactic_Bulge",
+      "Galactic_Plane",
+      "LMC",
+      "SMC",
+      "GC_Controls"
+    ],
+    "star_quality_cuts": {
+      "unreliable_astrometry": false,
+      "max_pm_error_mas_yr": 2.5,
+      "max_parallax_error_mas": 1.5,
+      "max_abs_pm_mas_yr": 60.0,
+      "require_finite_pm_and_parallax": true
+    },
+    "matched_filter_geometry": {
+      "inner_radius_arcsec": 12.0,
+      "outer_radius_arcsec": 180.0,
+      "scale_radii_arcsec": [
+        30.0,
+        60.0,
+        120.0
+      ],
+      "grid_spacing_arcsec": 30.0,
+      "min_stars_in_aperture": 25,
+      "local_bulk_flow_subtraction": "Subtract inverse-variance-weighted local median (pmra, pmdec) in 6'-15' outer annulus",
+      "e_mode_estimator": "Signed radial projection of residual proper-motion field onto radial kernel w(r) = (r_0 / r^2) * exp(-r^2 / (2 * r_out^2)) (outward +E for M>0, inward -E for M<0) and dipolar lensing proper-motion quadrupole",
+      "b_mode_null_estimator": "Exact 90-degree rotated tangential projection (-sin phi, +cos phi) on identical stars and weights",
+      "parallax_tomography_gate": "Split stars into background (parallax < pi_cut) vs foreground (parallax > pi_cut + 2*sigma_pi); genuine lens at distance d_L = 1/pi_cut produces E_bg != 0 with E_fg consistent with 0 (|E_fg| < 0.35*|E_bg| and |E_bg - E_fg| significant)",
+      "tomography_pi_cuts_mas": [
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "detection_threshold_sigma": 6.0
+    },
+    "synthetic_injections": {
+      "masses_msun": [
+        100,
+        1000,
+        10000,
+        -100,
+        -1000,
+        -10000
+      ],
+      "distances_kpc": [
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "transverse_velocity_km_s": 220.0,
+      "injections_per_cell": 20,
+      "model": "Exact astrometric lensing proper-motion shift delta_mu = +/- (theta_E^2 / b^2) * (v_L / d_L) * [2 (r_hat . v_hat) r_hat - v_hat] PLUS radial expansion/contraction test kernel delta_theta_rad = +/- (theta_E^2 / b) r_hat (for crossing/epoch shift over Gaia DR4 5.5 yr baseline)"
+    },
+    "globular_cluster_controls": [
+      "47_Tuc_NGC104",
+      "Omega_Cen_NGC5139",
+      "M22_NGC6656",
+      "M4_NGC6121"
+    ]
+  }
+}

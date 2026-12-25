@@ -1,0 +1,51 @@
+{
+ "acceleration_mas_yr2": [
+  0.0014,
+  0.0033
+ ],
+ "error_mas_yr2": [
+  0.0066,
+  0.0061
+ ],
+ "extra_scatter_mas": 0.0,
+ "chi2": 53.5,
+ "n_passages": 67,
+ "significance_sigma": 0.57,
+ "gain_in_2lnL": 0.33,
+ "limit_95_mas_yr2": 0.0167,
+ "directions": "excluded in 90% of directions",
+ "third_star": [
+  {
+   "share_of_G_light": 0.1,
+   "mass_msun": 0.75,
+   "excluded_inside_au": 55.6,
+   "arcsec": 0.29,
+   "if_its_light_is_ignored_au": 64.1
+  },
+  {
+   "share_of_G_light": 0.2,
+   "mass_msun": 0.83,
+   "excluded_inside_au": 49.3,
+   "arcsec": 0.26,
+   "if_its_light_is_ignored_au": 67.4
+  },
+  {
+   "share_of_G_light": 0.3,
+   "mass_msun": 0.89,
+   "excluded_inside_au": 39.7,
+   "arcsec": 0.21,
+   "if_its_light_is_ignored_au": 69.5
+  },
+  {
+   "share_of_G_light": 0.4,
+   "mass_msun": 0.92,
+   "excluded_inside_au": 24.8,
+   "arcsec": 0.13,
+   "if_its_light_is_ignored_au": 71.0
+  }
+ ],
+ "nothing_excluded_near": {
+  "share_of_G_light": 0.46,
+  "mass_msun": 0.94
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "f087": {
+  "early_njy": 319,
+  "early_err": 104,
+  "late_njy": 1240,
+  "late_err": 40,
+  "ratio": 3.89,
+  "comparison_sources": 19,
+  "comparison_median_ratio": 0.996,
+  "comparison_scatter": 0.035
+ },
+ "f129": {
+  "early_njy": 380,
+  "early_err": 96,
+  "late_njy": 842,
+  "late_err": 43,
+  "ratio": 2.21,
+  "comparison_sources": 21,
+  "comparison_median_ratio": 0.964,
+  "comparison_scatter": 0.037
+ },
+ "f146": {
+  "early_njy": 224,
+  "early_err": 58,
+  "late_njy": 775,
+  "late_err": 34,
+  "ratio": 3.46,
+  "comparison_sources": 26,
+  "comparison_median_ratio": 0.975,
+  "comparison_scatter": 0.016
+ },
+ "f158": {
+  "early_njy": 232,
+  "early_err": 65,
+  "late_njy": 523,
+  "late_err": 34,
+  "ratio": 2.26,
+  "comparison_sources": 29,
+  "comparison_median_ratio": 0.974,
+  "comparison_scatter": 0.061
+ }
+}

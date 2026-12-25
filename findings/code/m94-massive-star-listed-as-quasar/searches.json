@@ -1,0 +1,122 @@
+{
+ "object": "J125045.84+410408.3 (RA 192.691002, Dec +41.068977), Gaia DR3 and DR4 1527951898500731776",
+ "date": "2026-12-23",
+ "question": "Has anyone reported this star as a massive star in M94, published its spectrum as that of a star, or its swings?",
+ "answer": "One catalogue (Maravelias et al. 2026) predicts a B[e] supergiant from colours. No report of the spectrum as a star's or of the swings found. Quasar candidate since 2007, suspected ZTF variable since 2020, variable in Gaia DR4.",
+ "searches": [
+  {
+   "service": "arXiv:2504.01232, Maravelias et al. 2026, A&A 709, A218 (full text) and its table",
+   "query": "NGC 4736, class BeBR",
+   "result": "BeBR stands for B[e] supergiants; 18 predicted in M94, ours is NGC_4736-120; no spectrum, no light curve, the star is not discussed in the text"
+  },
+  {
+   "service": "arXiv:1901.05277, Solovyeva et al. 2019, MNRAS 484, L24 (full text)",
+   "query": "positions of the candidates in NGC 4736",
+   "result": "three stars: 12:50:57.264 +41:07:23.13, 12:50:55.844 +41:06:25.44, 12:51:03.358 +41:06:35.37; 234, 178 and 247 arcsec from ours"
+  },
+  {
+   "service": "arXiv:2109.05891 (full text)",
+   "query": "new data for the luminous blue variable in NGC 4736",
+   "result": "only the three stars of 2019"
+  },
+  {
+   "service": "arXiv:2011.03324 (full text)",
+   "query": "brightest stars in M94",
+   "result": "four stars with H alpha light in Hubble ACS images (programme 10402, F435W, F555W, F658N, F814W), three of them those of 2019; the fourth has no printed position. MAST lists no ACS image that contains our star, so it is another one"
+  },
+  {
+   "service": "MAST",
+   "query": "Hubble and Webb observations that contain the position",
+   "result": "only WFPC2 images of 19 May 2005 (programme 10402, F439W and F814W)"
+  },
+  {
+   "service": "arXiv (abstracts and full records)",
+   "query": "\"NGC 4736\" with luminous blue variable, LBV, H alpha, emission-line, massive stars, supergiants, planetary nebulae, X-ray sources; M94 with the same; \"USNO-A2.0 1275-08148804\"; \"J125045.84+410408.3\"; luminous blue variable with DESI, with Gaia and quasar; candidates since 2024; B[e] supergiants since 2023; \"brightest stars\"",
+   "result": "control: the query for NGC 4736 and luminous blue variable finds arXiv:1901.05277. No paper on our star among the titles"
+  },
+  {
+   "service": "VizieR (Harvard copy), all catalogues",
+   "query": "position, 3 arcsec",
+   "result": "complete answer, 506 tables named, 197 of them journal tables. Rows on the star: all-sky surveys; J/A+A/709/A218 (Maravelias et al. 2026, NGC_4736-120, predicted B[e] supergiant); J/A+A/691/A221 (J-PLUS, quasar 0.974); J/MNRAS/515/4711 (WISE and Pan-STARRS, quasar 0.932); J/A+A/706/A362 (Quaia sample); J/ApJ/664/53 (quasar candidate, Atlee & Gould 2007); VII/298 (QUAC, candidate quasar); I/356 (Gaia DR3, redshift 4.366); J/ApJ/964/69 (Quaia, 1.878); J/ApJS/271/54 and J/ApJS/279/54 (CatNorth and CatGlobe, 2.711); J/A+A/668/A99 (quasar); J/ApJS/249/18 table 3 (ZTF suspected variable, periods 916 d in g and 50 d in r); J/A+A/648/A44 (list of Gaia DR2 sources tested for large amplitudes, in none of its groups of variables); J/A+A/674/A22 and J/AJ/153/204 (Pan-STARRS RR Lyrae candidate, final score 0.22, period 0.367 d); J/ApJS/228/5 (Spitzer); J/ApJS/275/34 (UVIT)"
+  },
+  {
+   "service": "ZTF light curve",
+   "query": "test of the RR Lyrae period of 0.367 d in g",
+   "result": "semi-amplitude 0.007 mag, like random periods (median 0.006): no pulsation"
+  },
+  {
+   "service": "VSX, 4XMM-DR13, CSC 2.1 and 1.1, ASAS-SN catalogue II/366, ZTF periodic variables table 2 (VizieR copies)",
+   "query": "position, 3 arcsec",
+   "result": "not listed"
+  },
+  {
+   "service": "Sesame name resolver (SIMBAD, Harvard copy)",
+   "query": "position and Gaia number",
+   "result": "USNO-A2.0 1275-08148804, type blue object; no list of references seen"
+  },
+  {
+   "service": "Gaia archive, gaiadr4.qso_candidates",
+   "query": "source 1527951898500731776",
+   "result": "variable, class active galaxy (0.9998), redshift 1.348, second choice 2.456, marked as a source of the reference frame"
+  },
+  {
+   "service": "Zenodo",
+   "query": "\"NGC 4736\" or M94 with \"luminous blue variable\"; the name; the Gaia number",
+   "result": "nothing; control query for luminous blue variable and Gaia finds 2 records"
+  },
+  {
+   "service": "Crossref",
+   "query": "NGC 4736 luminous blue variable; M94 massive stars; DESI spectrum misclassified",
+   "result": "only the paper of 2019"
+  },
+  {
+   "service": "Skydex, all text files of the main branch",
+   "query": "position",
+   "result": "not listed; control ngc4490-lbv-eruption found"
+  },
+  {
+   "service": "SIMBAD pages, NED",
+   "query": "",
+   "result": "not reached (SIMBAD page unavailable, NED 503)"
+  },
+  {
+   "service": "Transient Name Server",
+   "query": "",
+   "result": "not asked"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J125045\" OR full:\"J125046\" OR full:\"J125045.84\" OR full:\"ZTFJ125045.84\" OR full:\"J125045.83\" OR full:\"J125045.81\" OR full:\"J125045.8\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J1250+4104\" OR full:\"J1251+4104\") OR (full:J125045* AND full:4104*) OR (full:J125046* AND full:4104*) OR (full:\"12 50 45\" AND full:\"41 04 08\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(abs:\"NGC 4736\" OR abs:\"M94\" OR abs:\"M 94\") AND (abs:\"luminous blue variable\" OR abs:\"luminous blue variables\" OR abs:\"LBV\" OR abs:\"LBVs\" OR abs:\"B[e] supergiant\" OR abs:\"B[e] supergiants\" OR abs:\"massive stars\" OR abs:\"supergiants\" OR abs:\"emission-line stars\") AND year:1990-2027",
+    "papers": 18
+   },
+   {
+    "query": "(abs:\"quasar\" OR abs:\"quasars\" OR abs:\"QSO\") AND (abs:\"misclassified\" OR abs:\"contaminants\" OR abs:\"false\" OR abs:\"spurious redshift\") AND (abs:\"massive stars\" OR abs:\"luminous blue variable\" OR abs:\"emission-line stars\" OR abs:\"nearby galaxies\") AND year:2015-2027",
+    "papers": 45
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2504.01232\") OR identifier:\"arXiv:2504.01232\")",
+    "papers": 7
+   },
+   {
+    "query": "(citations(bibcode:\"2007ApJ...664...53A\") OR bibcode:\"2007ApJ...664...53A\")",
+    "papers": 24
+   },
+   {
+    "query": "(full:\"J125045.84+410408.3\" OR full:\"1527951898500731776\" OR full:\"USNO-A2.0 1275-08148804\" OR full:\"1310-0232409\" OR full:\"ZTFJ125045.84+410408.4\" OR full:\"TIC 950220672\" OR full:\"TIC950220672\" OR full:\"950220672\" OR full:\"CatWISE J125045.83+410408.4\" OR full:\"SSTSL2 J125045.81+410408.3\" OR full:\"DESI 39633095476908100\" OR full:\"1275-08148804\" OR full:\"J125045.8+410408\")",
+    "papers": 0
+   }
+  ]
+ }
+}

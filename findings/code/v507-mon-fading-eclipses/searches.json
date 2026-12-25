@@ -1,0 +1,32 @@
+{
+ "object": "V507 Mon = HBV 449 = TIC 301597239 = Gaia DR3 and DR4 3125738423345810048",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary change?",
+ "answer": "No report found. The star is a known eclipsing binary. What could not be reached is listed at the end.",
+ "searches": [
+  {"service": "SIMBAD, South African mirror", "query": "V507 Mon by name", "result": "V* V507 Mon, eclipsing binary, 11 papers, none about a change by title. Control: HS Hya, 123 references"},
+  {"service": "VSX, live page and VizieR copy B/vsx; GCVS", "query": "name, position", "result": "type EA/KE:, 1.0790233 d, 13.7 to 14.3 mag (photographic), no remark on a change. Control: HS Hya shows its present range of 0.007 mag"},
+  {"service": "VizieR, older catalogues of eclipsing binaries", "query": "position", "result": "V/124 (Svechnikov and Kuznetsova 1990) and J/A+A/417/263 (Budding et al. 2004): tilt 76 degrees, approximate; J/A+A/446/785 (2006) and J/AN/334/860 (2013): depth 0.60 mag. No remark on a change"},
+  {"service": "VizieR, recent lists of eclipsing and multiple stars", "query": "position, 6 arcsec: TESS J/ApJS/258/16 and J/ApJS/279/50; ZTF J/ApJS/249/18; ASAS-SN J/MNRAS/517/2190; Gaia DR3 I/358/veb; seven binaries with changing depth J/AJ/170/331; multiple stars J/ApJS/235/6; doubly eclipsing J/A+A/682/A164", "result": "not listed. Control: every table returns rows"},
+  {"service": "ASAS-SN catalogue of variable stars, VizieR II/366", "query": "position", "result": "listed: type EA, 1.0790 d, amplitude 0.09 mag in V; no remark on a change"},
+  {"service": "Gaia DR4", "query": "source id in vari_eclipsing_binary and all non-single-star tables", "result": "eclipsing binary with 2.158 d, twice the true period, in vari_eclipsing_binary and nss_two_body_orbit; not in the tables of accelerations, multiple orbits or resolved pairs"},
+  {"service": "NASA ADS full text", "query": "V507 Mon, V0507 Mon, HBV 449, Gaia number, TIC number", "result": "three papers by name (2015MNRAS.454.3597D, 1999IBVS.4676....1S, 1997AJ....113.1788H), one by Gaia number (2019ApJS..245...13B, December 2018 TESS light curve shown as a detached eclipsing binary); none on a change. Control: V505 Mon, 17 papers"},
+  {"service": "NASA ADS abstracts", "query": "changing, fading or disappearing eclipses, entered since 2026-12-10", "result": "10 papers, none on this star by title or abstract"},
+  {"service": "Eclipse timings", "query": "IBVS 5889, 5918 and 5960", "result": "three eclipse times (December 2008, January 2009, December 2010), no depths"},
+  {"service": "arXiv", "query": "V507 Mon; changing eclipse depths, newest first", "result": "0 papers by name; arXiv:2611.41608 and arXiv:2612.32025, read in full, treat other stars. Control: NGC 2282, 3 papers"},
+  {"service": "Zenodo search", "query": "name, HBV 449, TIC number, Gaia number; eclipses with fading, vanishing, changing depth, triple, precession since 2026-12-10", "result": "no record on this star"},
+  {"service": "Zenodo, files searched for the star's names, numbers and position", "query": "25013090, 25292580, 25488115, 25405999, 25333072, 25174899, 25551665, 25507298, 25184090, 25131255, 23271306, 25283447, 25456684, 24946743, 24817706, 24972171, 25047082, 25134781, 25210453, 25226268, 25244484, 25307447, 25320279, 25327250, 25408167, 25422101, 25430212, 25461945, 25462000, 25539883, 25540009, 25548630, 25552723, 25539040, 25451082, 25294672, 25445862, 25417358, 25540644, 25111993, 25503098, 25315937, 25124032, 25180811, 25523057, 25426265, 25151639; without their largest files 25456074, 25384688, 25533526", "result": "not in them. Control: other stars' numbers are readable in most of them"},
+  {"service": "GitHub code search", "query": "name, Gaia number", "result": "plotting code of the CDIPS survey and one copied SIMBAD list; the search by TIC number failed"},
+  {"service": "Skydex", "query": "name, numbers, cluster name in all files of the main branch and in pull requests", "result": "nothing on this star. Similar objects: css-j120035-3-035530-fading-eclipses, ogle-lmc-ecl-01166-fading-eclipses. Control: TIC 272824008 found"},
+  {"service": "Web search", "query": "names of the star", "result": "nothing on a change (weak test)"}
+ ],
+ "not_reached": [
+  "Wachmann 1966, Astronomische Abhandlungen der Hamburger Sternwarte 7, 339 (HBV 437 to 474): not online",
+  "Zenodo 25401404, 124 candidate multiple-star systems among known eclipsing binaries: closed; it could contain this star",
+  "TESS eclipsing binary list in ApJS 285, 5 (2026): no table at VizieR yet",
+  "Light-curve sheets of the German variable-star association BAV: behind a web form; they may show the eclipses of December 2008 and January 2009",
+  "Zenodo 25534949: one file of 28 MB, not opened",
+  "ATLAS forced photometry: needs an account; not used",
+  "SIMBAD's main site and its copy at CfA: no answer"
+ ]
+}

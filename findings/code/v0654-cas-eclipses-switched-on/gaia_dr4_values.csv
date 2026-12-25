@@ -1,0 +1,48 @@
+table,column,value
+"nss_two_body_orbit, Orbital",solution_type,Orbital
+"nss_two_body_orbit, Orbital",period,565.965454644149
+"nss_two_body_orbit, Orbital",period_error,3.0612144
+"nss_two_body_orbit, Orbital",t_periastron,-208.82491740576347
+"nss_two_body_orbit, Orbital",t_periastron_error,25.716185
+"nss_two_body_orbit, Orbital",eccentricity,0.24143260994449914
+"nss_two_body_orbit, Orbital",eccentricity_error,0.07031704
+"nss_two_body_orbit, Orbital",inclination,102.2183088427012
+"nss_two_body_orbit, Orbital",inclination_error,2.4188073
+"nss_two_body_orbit, Orbital",arg_periastron,320.4302533419812
+"nss_two_body_orbit, Orbital",arg_periastron_error,17.341293
+"nss_two_body_orbit, Orbital",semi_major_axis,0.34157573197657093
+"nss_two_body_orbit, Orbital",semi_major_axis_error,0.01516482
+"nss_two_body_orbit, Orbital",significance,22.52422
+"nss_two_body_orbit, Orbital",gof,6.882544
+"nss_two_body_orbit, Orbital",rv_used,1
+"nss_two_body_orbit, EclipsingBinary",solution_type,EclipsingBinary
+"nss_two_body_orbit, EclipsingBinary",period,4.9421656160796985
+"nss_two_body_orbit, EclipsingBinary",t_periastron,1.5417950426103495
+"nss_two_body_orbit, EclipsingBinary",t_periastron_error,3.5344315E-4
+"nss_two_body_orbit, EclipsingBinary",eccentricity,0.0
+"nss_two_body_orbit, EclipsingBinary",inclination,84.89202311191768
+"nss_two_body_orbit, EclipsingBinary",inclination_error,0.099584036
+"nss_two_body_orbit, EclipsingBinary",arg_periastron,0.0
+"nss_two_body_orbit, EclipsingBinary",significance,0.0
+"nss_two_body_orbit, EclipsingBinary",gof,21.238596
+"nss_two_body_orbit, EclipsingBinary",mass_ratio,0.19563816801405043
+"nss_two_body_orbit, EclipsingBinary",r_sphere_sum,0.4621381989552497
+"nss_two_body_orbit, EclipsingBinary",temperature_primary,19286.683835710777
+"nss_two_body_orbit, EclipsingBinary",temperature_secondary,7575.77197265625
+gaia_source,parallax,0.6007097210082433
+gaia_source,parallax_error,0.011653878
+gaia_source,tentative_parallax_bias,-0.05663460153272335
+gaia_source,radial_velocity,-37.863277
+gaia_source,radial_velocity_error,6.2585216
+gaia_source,rv_nb_transits,33
+gaia_source,ipd_frac_multi_peak,0
+vari_eclipsing_binary,frequency,0.20234044701910162
+vari_eclipsing_binary,g_median,10.794905
+vari_eclipsing_binary,derived_primary_ecl_depth,1.5341033
+vari_eclipsing_binary,derived_primary_ecl_depth_error,0.066396534
+vari_eclipsing_binary,derived_secondary_ecl_depth,0.103569984
+vari_eclipsing_binary,derived_secondary_ecl_depth_error,0.006642911
+vari_eclipsing_binary,g_num_obs,95
+vari_summary,range_mag_g_fov,1.6066304
+vari_summary,range_mag_bp,1.773808
+vari_summary,range_mag_rp,1.4494646

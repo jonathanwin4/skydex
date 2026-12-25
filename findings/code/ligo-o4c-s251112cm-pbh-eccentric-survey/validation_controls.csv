@@ -1,0 +1,13 @@
+category,target,h1_snr,h1_chi2,l1_snr,l1_chi2,net_snr,net_rwsnr,qc_net_snr,snr_gain_vs_qc,max_delta_snr_vs_fp64,status,note
+real_o4c_gwtc,GW250328_054027-v1,14.8867,2.3413,11.4376,1.3997,18.773,14.916,,,0.00134,OFFSET_GLITCH_CONTROL,offset_L1_transient_in_64s_control_window
+real_o4c_gwtc,GW250331_013448-v1,19.2124,1.8542,7.9495,1.3335,20.792,17.089,,,0.01701,PASS,clean_coincident_recovery
+real_o4c_gwtc,GW251014_113323-v1,10.542,1.2409,17.4097,2.2829,20.353,16.153,,,0.002,PASS,clean_coincident_recovery
+real_o4c_gwtc,GW250813_021200-v1,16.5387,1.1559,12.4639,0.9298,20.709,20.194,,,0.00259,PASS,clean_coincident_recovery
+real_o4c_gwtc,GW250830_102418-v1,14.0928,1.6492,11.0676,1.1209,17.919,16.032,,,0.0045,PASS,clean_coincident_recovery
+real_o4c_gwtc,GW251116_232221-v1,11.2745,0.6628,14.2548,0.8088,18.175,18.175,,,0.00908,PASS,clean_coincident_recovery
+synth_pbh_td,0.25+0.25 M_sun,14.9362,1.887,13.0025,1.6459,19.803,16.224,,,0.00842,PASS,"mc=0.217638,chi=0.0"
+synth_pbh_td,0.4+0.4 M_sun,12.4805,2.4734,9.1391,1.4493,15.469,11.988,,,0.0118,PASS,"mc=0.34822,chi=-0.15"
+synth_pbh_td,0.6+0.8 M_sun,15.6384,0.9734,12.334,1.4493,19.917,19.101,,,0.01333,PASS,"mc=0.601893,chi=0.15"
+synth_pbh_td,0.9+1.1 M_sun,13.8988,1.1195,12.8075,1.5413,18.9,17.476,,,0.00856,PASS,"mc=0.865317,chi=0.0"
+synth_ecc_td,24.0+16.0 M_sun (e=0.4),12.2964,0.9861,10.5288,1.0226,16.188,16.149,14.158,2.03,0.01437,PASS,EccentricFD_injection_in_real_O4c_strain
+synth_ecc_td,55.0+35.0 M_sun (e=0.4),10.4326,1.2176,9.2042,1.4202,13.912,12.855,12.982,0.93,0.00215,PASS,EccentricFD_injection_in_real_O4c_strain

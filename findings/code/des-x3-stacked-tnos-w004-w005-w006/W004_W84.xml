@@ -1,0 +1,477 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ades version="2022">
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo-DECam</name>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>Steve Kent</name>
+        <name>Rich Kron</name>
+        <name>Andres Plazas</name>
+        <name>E. Luque</name>
+        <name>B. Santiago</name>
+        <name>D. James</name>
+        <name>James Annis</name>
+        <name>Christopher Davis</name>
+        <name>A.E.Krause</name>
+        <name>Dillon Brout</name>
+        <name>K.Bechtol</name>
+        <name>Eric Neilsen</name>
+        <name>Jelena Aleksic</name>
+        <name>Kathy Romer</name>
+        <name>Antonella Palmese</name>
+        <name>C.Bonnett</name>
+        <name>A.Zenteno</name>
+        <name>Rutuparna Das</name>
+        <name>Daniel Nagasawa</name>
+        <name>J. Allyn Smith</name>
+        <name>Eduardo Balbinot</name>
+        <name>David Gerdes</name>
+        <name>Stephanie Jouvel</name>
+        <name>Anthony Kremin</name>
+        <name>Carles Sanchez</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m telescope</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>NEW TNO candidate from public archival images (NOIRLab, DECam InstCal, DES SN field X3).</line>
+        <line>Weak or unseen in single exposures: every position is a stack of one half of a night, its</line>
+        <line>exposures added along the motion of that night; the two stacks share no exposure (note K).</line>
+        <line>Arc 2014-08-21 to 2016-01-15; 13 nights. Archival observations reported by a third party.</line>
+        <line>Places are tied to Gaia DR3, exposure by exposure; obsTime is the weighted mean time (UTC).</line>
+        <line>V is derived from g, r, i, z stacks with assumed colours (V-r 0.30, V-i 0.60, V-z 0.78).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-08-21T07:38:51.5Z</obsTime>
+        <ra>37.007380</ra>
+        <dec>-5.222004</dec>
+        <rmsRA>0.153</rmsRA>
+        <rmsDec>0.113</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 12 exposures, S/N 7.2</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-08-21T08:32:45.8Z</obsTime>
+        <ra>37.007244</ra>
+        <dec>-5.222315</dec>
+        <rmsRA>0.122</rmsRA>
+        <rmsDec>0.091</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.6</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 7 exposures, S/N 9.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-09-15T05:14:29.1Z</obsTime>
+        <ra>36.770854</ra>
+        <dec>-5.456210</dec>
+        <rmsRA>0.131</rmsRA>
+        <rmsDec>0.110</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.4</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 5 exposures, S/N 8.0</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-09-15T05:55:27.6Z</obsTime>
+        <ra>36.770423</ra>
+        <dec>-5.456548</dec>
+        <rmsRA>0.206</rmsRA>
+        <rmsDec>0.171</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.3</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 6 exposures, S/N 5.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-09-24T05:01:43.3Z</obsTime>
+        <ra>36.627577</ra>
+        <dec>-5.543776</dec>
+        <rmsRA>0.058</rmsRA>
+        <rmsDec>0.059</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.7</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 6 exposures, S/N 14.0</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-09-24T05:55:07.9Z</obsTime>
+        <ra>36.626906</ra>
+        <dec>-5.544153</dec>
+        <rmsRA>0.070</rmsRA>
+        <rmsDec>0.070</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 13 exposures, S/N 11.5</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-13T02:12:38.9Z</obsTime>
+        <ra>37.320089</ra>
+        <dec>-4.629253</dec>
+        <rmsRA>0.194</rmsRA>
+        <rmsDec>0.199</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 19 exposures, S/N 8.2</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-13T04:34:03.8Z</obsTime>
+        <ra>37.317802</ra>
+        <dec>-4.629578</dec>
+        <rmsRA>0.198</rmsRA>
+        <rmsDec>0.204</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.7</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 3 exposures, S/N 8.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-19T03:30:11.8Z</obsTime>
+        <ra>37.182747</ra>
+        <dec>-4.645766</dec>
+        <rmsRA>0.088</rmsRA>
+        <rmsDec>0.086</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 11 exposures, S/N 8.8</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-19T04:27:33.0Z</obsTime>
+        <ra>37.181869</ra>
+        <dec>-4.645861</dec>
+        <rmsRA>0.094</rmsRA>
+        <rmsDec>0.092</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 10 exposures, S/N 8.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-29T04:24:55.6Z</obsTime>
+        <ra>36.968262</ra>
+        <dec>-4.655963</dec>
+        <rmsRA>0.080</rmsRA>
+        <rmsDec>0.098</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 4 exposures, S/N 7.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-29T04:43:19.7Z</obsTime>
+        <ra>36.968016</ra>
+        <dec>-4.655956</dec>
+        <rmsRA>0.054</rmsRA>
+        <rmsDec>0.065</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.4</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 4 exposures, S/N 11.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-30T01:01:38.6Z</obsTime>
+        <ra>36.950960</ra>
+        <dec>-4.655780</dec>
+        <rmsRA>0.081</rmsRA>
+        <rmsDec>0.090</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.6</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 7 exposures, S/N 9.2</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-11-30T02:01:57.5Z</obsTime>
+        <ra>36.950095</ra>
+        <dec>-4.655798</dec>
+        <rmsRA>0.084</rmsRA>
+        <rmsDec>0.095</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.6</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 7 exposures, S/N 8.8</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-09T01:41:25.9Z</obsTime>
+        <ra>36.780102</ra>
+        <dec>-4.644029</dec>
+        <rmsRA>0.063</rmsRA>
+        <rmsDec>0.079</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 3 exposures, S/N 8.2</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-09T02:08:50.8Z</obsTime>
+        <ra>36.779741</ra>
+        <dec>-4.643980</dec>
+        <rmsRA>0.046</rmsRA>
+        <rmsDec>0.056</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.7</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 5 exposures, S/N 11.9</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-10T01:51:17.4Z</obsTime>
+        <ra>36.762428</ra>
+        <dec>-4.641517</dec>
+        <rmsRA>0.093</rmsRA>
+        <rmsDec>0.105</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.9</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 7 exposures, S/N 5.9</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-10T02:29:41.4Z</obsTime>
+        <ra>36.762044</ra>
+        <dec>-4.641479</dec>
+        <rmsRA>0.085</rmsRA>
+        <rmsDec>0.096</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.9</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 7 exposures, S/N 6.4</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-16T01:39:22.2Z</obsTime>
+        <ra>36.664770</ra>
+        <dec>-4.621947</dec>
+        <rmsRA>0.079</rmsRA>
+        <rmsDec>0.096</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 4 exposures, S/N 8.1</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-16T02:11:10.4Z</obsTime>
+        <ra>36.664383</ra>
+        <dec>-4.621894</dec>
+        <rmsRA>0.078</rmsRA>
+        <rmsDec>0.094</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.9</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 4 exposures, S/N 8.2</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-17T02:01:16.5Z</obsTime>
+        <ra>36.649474</ra>
+        <dec>-4.617846</dec>
+        <rmsRA>0.103</rmsRA>
+        <rmsDec>0.103</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>25.0</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 8 exposures, S/N 5.6</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-17T02:33:12.0Z</obsTime>
+        <ra>36.649151</ra>
+        <dec>-4.617761</dec>
+        <rmsRA>0.087</rmsRA>
+        <rmsDec>0.087</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 6 exposures, S/N 6.7</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-31T01:56:38.4Z</obsTime>
+        <ra>36.479261</ra>
+        <dec>-4.537258</dec>
+        <rmsRA>0.059</rmsRA>
+        <rmsDec>0.056</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 12 exposures, S/N 11.2</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-12-31T02:29:32.2Z</obsTime>
+        <ra>36.479022</ra>
+        <dec>-4.537116</dec>
+        <rmsRA>0.085</rmsRA>
+        <rmsDec>0.080</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>25.0</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 2 exposures, S/N 7.6</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2016-01-15T01:41:42.1Z</obsTime>
+        <ra>36.390911</ra>
+        <dec>-4.404971</dec>
+        <rmsRA>0.103</rmsRA>
+        <rmsDec>0.096</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>25.2</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 1 of 2, 5 exposures, S/N 5.4</remarks>
+      </optical>
+      <optical>
+        <trkSub>W004</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2016-01-15T02:19:14.1Z</obsTime>
+        <ra>36.390760</ra>
+        <dec>-4.404692</dec>
+        <rmsRA>0.077</rmsRA>
+        <rmsDec>0.072</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>24.8</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Vj</band>
+        <notes>K</notes>
+        <remarks>stack 2 of 2, 6 exposures, S/N 7.4</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+</ades>

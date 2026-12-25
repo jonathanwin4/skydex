@@ -1,0 +1,52 @@
+category,tic,name,p_min,tpf_offset_arcsec,reason
+PUBLISHED_2020_2026_WD,1102346472,SBSS 1452+600,7.635,,Already published DAV (Romero et al.; ZTF 17.5 sigma) missing from VSX
+PUBLISHED_2020_2026_WD,158068117,UCAC4 218-007746,4.474,,Already published DAV (Romero et al. 2022) missing from VSX
+PUBLISHED_2020_2026_WD,63281499,PHL 5207,5.342,,Already published DAV (Romero et al. 2022) missing from VSX
+PUBLISHED_2020_2026_WD,631238061,EC 02251-6933,7.865,,Already published DAV (Romero et al. 2022) missing from VSX
+PUBLISHED_2020_2026_WD,610754879,PB 6365,27.344,,Already published magnetic WD rotator (P_rot/2; Kilic et al. 2021; ZTF 10.4 sigma)
+PUBLISHED_2020_2026_WD,188087204,TIC 188087204,10.958,,Already published ZZ Ceti / DAV missing from VSX
+PUBLISHED_2020_2026_WD,1989122424,EC 21140-5540,6.724,,Already published DAV missing from VSX
+PUBLISHED_2020_2026_WD,72637474,HE 0205-2945,12.989,,Already published DAV missing from VSX
+PUBLISHED_2020_2026_WD,344130696,TIC 344130696,17.626,,Already published DAV missing from VSX
+PUBLISHED_2020_2026_SDB,471013461,EC 03530-4024,6.148,,Already published sdB pulsator (Baran/Sahoo et al.) missing from VSX
+PUBLISHED_2020_2026_SDB,411514560,PG 2354+157,5.806,,Already published sdB pulsator (Baran et al.; ZTF 9.1 sigma) missing from VSX
+PUBLISHED_2020_2026_SDB,199715319,PG 1656+553,5.932,,Already published sdB pulsator (Baran et al.) missing from VSX
+PUBLISHED_2020_2026_SDB,186484490,FBS 0117+396,5.620,,Already published sdB+dM pulsator (Ostensen et al. 2013; ZTF 9.5 sigma)
+PUBLISHED_2020_2026_SDB,382267824,EC 05313-5402,2.098,,Already published sdB pulsator (Baran et al.) missing from VSX
+PUBLISHED_2020_2026_SDB,28148366,GALEX J221746.3+263913,2.025,,Already published sdB pulsator (Baran et al.; ZTF 5.5 sigma) missing from VSX
+PUBLISHED_2020_2026_SDB,443554222,TIC 443554222,26.948,,Already published KU Leuven TESS sdB survey pulsator (ZTF 5.3 sigma)
+PUBLISHED_2020_2026_SDB,157141133,UCAC2 28287515,4.424,,Already published sdB pulsator (Baran/Uzundag et al. 2024; ZTF 6.3 sigma)
+PUBLISHED_2020_2026_SDB,968226,PHL 211,5.610,,Already published ZTF-sdBV16 pulsator (ZTF 6.6 sigma)
+PUBLISHED_2020_2026_SDB,241771689,TIC 241771689,3.255,,Already published hybrid sdBV missing from VSX
+PUBLISHED_2020_2026_SDB,137502282,TIC 137502282,2.356,,Already published sdB pulsator (Baran et al.; ZTF 8.8 sigma)
+PUBLISHED_2020_2026_SDB,471015194,TIC 471015194,2.763,,Already published sdB pulsator (Baran et al.; ZTF 8.2 sigma)
+PUBLISHED_2020_2026_SDB,33526769,SB 744,2.313,,Already published sdB pulsator (arXiv:2107.03270)
+PUBLISHED_2020_2026_SDB,169285097,TIC 169285097,6.453,,Already published sdB pulsator missing from VSX
+PUBLISHED_2020_2026_SDB,457168745,PG 0342+026,27.925,,Already published sdB pulsator missing from VSX
+STAGE3A_TPF_KILL,95752908,TIC 95752908,4.5232,87.3,Off-target TPF centroid (4.16 px = 87.3 arcsec) and weak core SNR (2.9)
+STAGE3A_TPF_KILL,25836205,TIC 25836205,9.1701,79.7,Off-target TPF centroid (3.80 px = 79.7 arcsec) and weak core SNR (2.4)
+STAGE3A_TPF_KILL,355754830,TIC 355754830,8.6749,123.5,Off-target TPF centroid (5.88 px = 123.5 arcsec) and weak core SNR (1.3)
+STAGE3A_TPF_KILL,157271533,TIC 157271533,13.9599,26.0,Off-target TPF centroid (1.24 px = 26.0 arcsec)
+STAGE3A_TPF_KILL,139481265,TIC 139481265,5.2726,121.1,Off-target TPF centroid (5.77 px = 121.1 arcsec) and weak core SNR (2.4)
+STAGE3A_TPF_KILL,49511186,TIC 49511186,9.4243,10.1,Weak TPF core SNR (1.6)
+STAGE3A_TPF_KILL,68495594,TIC 68495594,9.8855,123.5,Off-target TPF centroid (5.88 px = 123.5 arcsec) and weak core SNR (1.6)
+STAGE3A_TPF_KILL,30339103,TIC 30339103,10.7478,88.1,Off-target TPF centroid (88.1 arcsec) and weak core SNR (2.6) and incoherent single-sector glitch (R=0.3442)
+STAGE3A_TPF_KILL,441725813,TIC 441725813,6.0203,6.0,Weak TPF core SNR (2.8) and published in 2020-2026 arXiv
+STAGE3A_TPF_KILL,260749705,TIC 260749705,2.0876,110.2,Off-target TPF centroid (5.25 px = 110.2 arcsec)
+STAGE3A_TPF_KILL,685248413,TIC 685248413,2.3191,119.8,Off-target TPF centroid (5.71 px = 119.8 arcsec)
+STAGE3A_TPF_KILL,156073827,TIC 156073827,11.3918,99.6,Off-target TPF centroid (4.74 px = 99.6 arcsec)
+STAGE3A_TPF_KILL,89148712,TIC 89148712,2.5155,144.2,Off-target TPF centroid (6.87 px = 144.2 arcsec)
+STAGE3A_TPF_KILL,201251043,TIC 201251043,7.0379,101.1,Off-target TPF centroid (4.81 px = 101.1 arcsec) and weak core SNR (2.4)
+STAGE3A_TPF_KILL,262548040,TIC 262548040,6.3687,15.9,Weak TPF core SNR (4.1)
+STAGE3A_TPF_KILL,99499703,TIC 99499703,1.4803,8.6,Weak TPF core SNR (4.2)
+STAGE3A_TPF_KILL,371148005,TIC 371148005,1.6816,92.4,Off-target TPF centroid (4.40 px = 92.4 arcsec)
+STAGE3A_TPF_KILL,155871645,TIC 155871645,4.1570,9.8,Weak TPF core SNR (4.2)
+STAGE3A_TPF_KILL,345297807,TIC 345297807,13.5490,4.8,Weak TPF core SNR (4.4)
+STAGE3A_TPF_KILL,348798660,TIC 348798660,2.0063,106.6,Off-target TPF centroid (5.08 px = 106.6 arcsec)
+STAGE3A_TPF_KILL,456730531,TIC 456730531,2.9722,5.8,Weak TPF core SNR (1.8)
+STAGE3A_TPF_KILL,308994213,TIC 308994213,1.6722,10.5,Weak TPF core SNR (3.1)
+STAGE3A_TPF_KILL,435263600,TIC 435263600,14.9054,11.2,Weak TPF core SNR (1.3)
+STAGE3A_TPF_KILL,143699381,TIC 143699381,5.8064,121.6,Off-target TPF centroid (5.79 px = 121.6 arcsec)
+STAGE3A_TPF_KILL,730507,TIC 730507,23.8247,1.4,Weak TPF core SNR (3.5)
+STAGE3A_TPF_KILL,232521983,TIC 232521983,26.8786,1.8,Weak TPF core SNR (3.8)
+STAGE3A_TPF_KILL,162583323,TIC 162583323,29.8905,92.4,Off-target TPF centroid (4.40 px = 92.4 arcsec)

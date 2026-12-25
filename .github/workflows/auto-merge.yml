@@ -1,11 +1,11 @@
 name: auto-merge
 
-# Triggered strictly on `main` after `check-finding` succeeds on a PR.
-# Works for fork PRs without `pull_request_target`, never checks out PR code,
+# Triggered strictly on `main` after `check-finding` or `check-unchecked-prs` completes.
+# Works for all fork PRs without `pull_request_target`, never checks out PR code,
 # and verifies via GitHub API that the PR touches ONLY `findings/**` before merging.
 on:
   workflow_run:
-    workflows: ["check-finding"]
+    workflows: ["check-finding", "check-unchecked-prs"]
     types: [completed]
   workflow_dispatch:
   schedule:
@@ -23,7 +23,8 @@ jobs:
     if: >
       github.event_name == 'workflow_dispatch' ||
       github.event_name == 'schedule' ||
-      ((github.event.workflow_run.event == 'pull_request' || github.event.workflow_run.event == 'pull_request_target') && github.event.workflow_run.conclusion == 'success')
+      (github.event.workflow_run.name == 'check-finding' && github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success') ||
+      (github.event.workflow_run.name == 'check-unchecked-prs' && github.event.workflow_run.conclusion == 'success')
     concurrency:
       group: auto-merge-main
       cancel-in-progress: false

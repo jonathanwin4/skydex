@@ -1,0 +1,99 @@
+{
+ "unseen SDSS, z < 0.2": {
+  "galaxies": 57293,
+  "rms": 0.0367
+ },
+ "emission lines removed from the bands": {
+  "constants": [
+   1.365,
+   -0.182,
+   0.163,
+   0.084
+  ],
+  "rms": 0.0368
+ },
+ "measured instead of expected Hbeta: change of colour": 0.00044,
+ "slope of log Halpha/Hbeta with colour": {
+  "real": 0.943,
+  "mock without a link, Hbeta light left in the band": 0.0049
+ },
+ "colour from the spectrum": {
+  "constants": [
+   1.223,
+   -0.195,
+   0.154,
+   0.063
+  ],
+  "rms": 0.0349
+ },
+ "Halpha S/N > 15": {
+  "galaxies": 160228,
+  "rms": 0.0411,
+  "median": -0.0036,
+  "best published": "Stasinska & Sodre 2001 (two equivalent widths)",
+  "its rms": 0.0447
+ },
+ "Halpha S/N > 60": {
+  "galaxies": 866,
+  "rms": 0.0411,
+  "median": 0.0014,
+  "best published": "Colour only",
+  "its rms": 0.0445
+ },
+ "star-forming by the BPT diagram": {
+  "galaxies": 52565,
+  "rms": 0.0344,
+  "median": 0.0002,
+  "best published": "Colour only",
+  "its rms": 0.0376
+ },
+ "composite or active nucleus by the BPT diagram": {
+  "galaxies": 4096,
+  "rms": 0.059,
+  "median": -0.0168,
+  "best published": "Stasinska & Sodre 2001 (two equivalent widths)",
+  "its rms": 0.059
+ },
+ "galaxies in both surveys": {
+  "galaxies": 19252,
+  "DESI minus SDSS, log Halpha/Hbeta: median": -0.0082,
+  "scatter": 0.0393,
+  "law refitted (k, c0, nitrogen, softness, offset)": {
+   "all from SDSS": [
+    1.385,
+    -0.147,
+    0.102,
+    0.066,
+    0.016
+   ],
+   "DESI colour": [
+    1.432,
+    -0.169,
+    0.096,
+    0.05,
+    0.02
+   ],
+   "DESI [N II] width": [
+    1.355,
+    -0.143,
+    0.089,
+    0.061,
+    0.019
+   ],
+   "DESI Halpha/Hbeta": [
+    1.627,
+    -0.142,
+    0.092,
+    0.083,
+    -0.017
+   ],
+   "all from DESI": [
+    1.587,
+    -0.167,
+    0.083,
+    0.054,
+    -0.007
+   ]
+  }
+ }
+}

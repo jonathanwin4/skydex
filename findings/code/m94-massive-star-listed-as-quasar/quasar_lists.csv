@@ -1,0 +1,11 @@
+list,vizier_table,redshift,what_it_says
+"Atlee & Gould 2007, ApJ 664, 53",J/ApJ/664/53/table2,,"quasar candidate from GALEX ultraviolet colours, probability 0.62"
+"QUasar Atlas and Catalogue (QUAC)",VII/298/catalog,,"candidate quasar, name 1275-08148804"
+"Gaia DR3 quasar candidates",I/356/qsocand,4.3658,"quasar, probability 1.00"
+"Gaia DR4 quasar candidates",gaiadr4.qso_candidates (Gaia archive),1.3476322,"active galaxy by its variability (0.9998); redshift 1.3456 to 1.3497; second choice 2.456; marked as a source of the reference frame"
+"Quaia, Storey-Fisher et al. 2024, ApJ 964, 69",J/ApJ/964/69/quaiag200,1.878,"Gaia and unWISE quasar, redshift error 0.57"
+"CatNorth, Fu et al. 2024, ApJS 271, 54",J/ApJS/271/54/table4,2.711,"quasar candidate, probability 0.989"
+"DESI DR1 pipeline",V/161/zcatdr1,0.312281,"galaxy, no warning (ZWARN 0)"
+"J-PLUS, del Pino et al. 2024, A&A 691, A221",J/A+A/691/A221,,"quasar, probability 0.974"
+"WISE and Pan-STARRS, Beck et al. 2022, MNRAS 515, 4711",J/MNRAS/515/4711,,"quasar, probability 0.932"
+"Massive stars in nearby galaxies, Maravelias et al. 2026, A&A 709, A218",J/A+A/709/A218/tablea2,,"NGC_4736-120: B[e] supergiant (BeBR), predicted from Spitzer and Pan-STARRS colours by all three methods; no spectral type from the literature"

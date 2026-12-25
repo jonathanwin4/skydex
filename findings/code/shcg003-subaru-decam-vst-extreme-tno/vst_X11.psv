@@ -1,0 +1,21 @@
+# version=2022
+# observatory
+! mpcCode X11
+! name VLT Survey Telescope, Paranal
+# submitter
+! name B. C. Vu
+! institution Independent researcher
+# observers
+! name Unknown
+# measurers
+! name B. C. Vu
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+! name VST 2.6-m + OmegaCAM
+# comment
+! line ESO Science Archive images. One stack along the orbit. Time is the mean mid-time.
+! line Revised measurements. Original submission membership is recorded by exposure in residuals.csv.
+ trkSub|mode|stn|                 obsTime|        ra|     dec|rmsRA|rmsDec|astCat|notes|                                                                      remarks
+SHCG003| CCD|X11|2020-12-03T02:05:31.100Z|352.952400|0.272713| 0.08|  0.08| Gaia3|    K|Stack of 4 exposures S/N 6.9 - omitted originally: stack of several exposures

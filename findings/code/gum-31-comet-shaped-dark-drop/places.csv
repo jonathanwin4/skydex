@@ -1,0 +1,10 @@
+name,ra_deg,dec_deg,what,source
+drop,159.42474,-58.75570,centre of the dark core,this work
+sibling,159.55393,-58.50983,centre of the dark core,this work
+HD 92206 A,159.34283602,-58.62301460,O6V star of NGC 3324,SIMBAD
+HD 92206 B,159.34568785,-58.62304432,O6V star of NGC 3324,SIMBAD
+HD 92206 C (CD-57 3378),159.32762510,-58.62827187,O8V + O9.7V stars of NGC 3324,SIMBAD
+HD 92207,159.36278387,-58.73333782,A0 supergiant,SIMBAD
+NGC 3324,159.33666667,-58.62388889,cluster centre,SIMBAD
+clump 37,159.44166667,-58.76472222,gas clump 64 x 60 arcsec,J/A+A/582/A2
+clump 47,159.54583333,-58.51277778,gas clump 90 x 81 arcsec,J/A+A/582/A2

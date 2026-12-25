@@ -1,0 +1,46 @@
+quantity,spectrum,exposure,grism,tilt_deg,value,error,unit
+[O III] 5008 in one exposure,SE image,10611,RGS000,-4,16855.9,3.2,Angstrom
+[O III] 5008 in one exposure,SE image,10612,RGS180,0,16852.6,1.9,Angstrom
+[O III] 5008 in one exposure,SE image,10613,RGS000,0,16844.9,2.1,Angstrom
+[O III] 5008 in one exposure,SE image,10614,RGS180,4,16856.1,2.4,Angstrom
+[O III] 5008 in one exposure,SE image,10676,RGS180,0,16844.5,2.3,Angstrom
+"redshift from [O III], all exposures",SE image,all,,,2.3648,,
+[O III] 5008 flux of the SE image,SE image,all,,,14.81,0.38,1e-16 erg/s/cm2
+[O III] 5008 flux of the SE image,ring centre,all,,,24.91,0.94,1e-16 erg/s/cm2
+"redshift from [O III], all exposures",NW image,all,,,2.3643,,
+[O III] 5008 flux of the NW image,SE image,all,,,6.01,0.46,1e-16 erg/s/cm2
+[O III] 5008 flux of the NW image,ring centre,all,,,42.40,1.88,1e-16 erg/s/cm2
+"redshift from [O III], all exposures",NE image,all,,,2.3654,,
+[O III] 5008 flux of the NE image,SE image,all,,,1.24,0.26,1e-16 erg/s/cm2
+[O III] 5008 flux of the NE image,ring centre,all,,,7.77,0.65,1e-16 erg/s/cm2
+"chi2, every point emits",both,all,,,723,,453 values
+"chi2, no line from the SE image",both,all,,,1843,,453 values
+"chi2, H-alpha and [N II] at z = 1.57",both,all,,,1318,,453 values
+"chi2, one line instead of the pair",both,all,,,1335,,453 values
+"chi2, SE line moved by -0.4 arcsec along the spreading direction",both,all,,,920,,453 values
+"chi2, SE line moved by -0.3 arcsec along the spreading direction",both,all,,,904,,453 values
+"chi2, SE line moved by -0.2 arcsec along the spreading direction",both,all,,,876,,453 values
+"chi2, SE line moved by -0.1 arcsec along the spreading direction",both,all,,,788,,453 values
+"chi2, SE line moved by +0.0 arcsec along the spreading direction",both,all,,,723,,453 values
+"chi2, SE line moved by +0.1 arcsec along the spreading direction",both,all,,,724,,453 values
+"chi2, SE line moved by +0.2 arcsec along the spreading direction",both,all,,,757,,453 values
+"chi2, SE line moved by +0.3 arcsec along the spreading direction",both,all,,,865,,453 values
+"chi2, SE line moved by +0.4 arcsec along the spreading direction",both,all,,,1024,,453 values
+[O II] 3729,SE image,combined,,,1.04,0.55,1e-16 erg/s/cm2
+[Ne III] 3870,SE image,combined,,,2.47,0.45,1e-16 erg/s/cm2
+narrow H-beta,SE image,combined,,,0.99,0.39,1e-16 erg/s/cm2
+[O II] 3729,ring centre,combined,,,14.61,2.60,1e-16 erg/s/cm2
+[Ne III] 3870,ring centre,combined,,,13.95,2.23,1e-16 erg/s/cm2
+narrow H-beta,ring centre,combined,,,7.53,1.94,1e-16 erg/s/cm2
+continuum at H-beta,SE image,combined,,,72.3,,microjansky
+"[O III] 5008, equivalent width",SE image,combined,,,58.9,,"Angstrom, rest frame"
+"narrow H-beta, equivalent width",SE image,combined,,,4.1,,"Angstrom, rest frame"
+"broad H-beta 3000 km/s wide, 4600 to 5150 Angstrom, straight continuum",SE image,combined,,,0.2,3.7,"Angstrom, rest frame"
+"broad H-beta 3000 km/s wide, 4600 to 5150 Angstrom, curved continuum",SE image,combined,,,-0.6,4.1,"Angstrom, rest frame"
+"broad H-beta 3000 km/s wide, 4000 to 5300 Angstrom, straight continuum",SE image,combined,,,3.7,3.6,"Angstrom, rest frame"
+"broad H-beta 5000 km/s wide, 4600 to 5150 Angstrom, straight continuum",SE image,combined,,,1.8,4.4,"Angstrom, rest frame"
+"broad H-beta 5000 km/s wide, 4600 to 5150 Angstrom, curved continuum",SE image,combined,,,1.2,5.7,"Angstrom, rest frame"
+"broad H-beta 5000 km/s wide, 4000 to 5300 Angstrom, straight continuum",SE image,combined,,,7.4,4.1,"Angstrom, rest frame"
+"broad H-beta 8000 km/s wide, 4600 to 5150 Angstrom, straight continuum",SE image,combined,,,2.5,5.6,"Angstrom, rest frame"
+"broad H-beta 8000 km/s wide, 4600 to 5150 Angstrom, curved continuum",SE image,combined,,,2.0,9.2,"Angstrom, rest frame"
+"broad H-beta 8000 km/s wide, 4000 to 5300 Angstrom, straight continuum",SE image,combined,,,10.6,4.9,"Angstrom, rest frame"

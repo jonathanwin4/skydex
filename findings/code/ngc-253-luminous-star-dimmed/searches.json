@@ -1,0 +1,151 @@
+{
+ "object": "J004731.83-251742.6 (RA 11.882607, Dec -25.295170)",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported that this star fades, or listed it as variable, massive star, cluster, radio or X-ray source?",
+ "answer": "No report of the fading found. A Spitzer catalogue lists the infrared source.",
+ "searches": [
+  {
+   "service": "SIMBAD (IDIA copy)",
+   "query": "position, 6 arcsec",
+   "result": "nothing. Control: 3 arcsec around the centre of NGC 253 returns more than 20 radio, infrared and cluster entries"
+  },
+  {
+   "service": "VizieR J/A+A/587/A121, Spitzer point sources in the fields of nearby galaxies (Williams and Bonanos 2016, arXiv:1601.06970)",
+   "query": "position, 4 arcsec",
+   "result": "one source at 0.30 arcsec: [3.6] 11.59, [4.5] 11.13, [5.8] 9.62, [8.0] 8.39 mag"
+  },
+  {
+   "service": "VizieR J/A+A/709/A218, automatic classes of massive stars (Maravelias et al. 2026)",
+   "query": "position",
+   "result": "NGC_253-9 at 0.33 arcsec: B[e] supergiant with a score of 0.32, from a fifth of the usual data; no word on variability"
+  },
+  {
+   "service": "VizieR J/A+A/686/A77, dusty massive stars (Bonanos et al. 2024, arXiv:2312.04626)",
+   "query": "table 7 by position, 15 arcmin, on two VizieR copies",
+   "result": "79 entries, nearest NGC253-1 at 35.5 arcsec; our star is not listed"
+  },
+  {
+   "service": "VizieR B/vsx (Variable Star Index), IX/69 (4XMM-DR13), VIII/65 (NVSS), II/366 (ASAS-SN variables)",
+   "query": "position, 15 arcmin each",
+   "result": "nearest entries at 52, 16.8, 31 and 713 arcsec"
+  },
+  {
+   "service": "VizieR as a whole",
+   "query": "position, 3 arcsec, all tables",
+   "result": "no usable reply (cut off or empty), so tables from journals were searched only where this log names them. Not in the two copies used: J/ApJ/488/621, J/AJ/132/1333, J/AJ/147/5 (radio), J/A+A/342/101, J/A+A/365/L174, J/ApJ/797/79 (X-ray), J/ApJ/869/126 (clusters), J/ApJS/183/67 (Hubble photometry)"
+  },
+  {
+   "service": "arXiv:2202.11040, 1901.00871, 1701.01151, infrared transients and variables found with Spitzer",
+   "query": "full text for NGC 253",
+   "result": "the galaxy is not mentioned"
+  },
+  {
+   "service": "VizieR J/ApJ/877/110, Spitzer variables (Karambelkar et al. 2019)",
+   "query": "position, 15 arcmin",
+   "result": "no entries in this field, so no statement"
+  },
+  {
+   "service": "VizieR IX/57/csc2master, Chandra Source Catalog 2",
+   "query": "position, 60 arcsec",
+   "result": "34 sources, nearest 7.0 arcsec"
+  },
+  {
+   "service": "VizieR J/ApJ/488/621, radio sources of NGC 253 (Ulvestad and Antonucci 1997)",
+   "query": "position",
+   "result": "table not in the copy; SIMBAD, which holds these and later radio sources, has none within 6 arcsec"
+  },
+  {
+   "service": "VizieR II/246, 2MASS point sources",
+   "query": "position, 8 arcsec",
+   "result": "00473184-2517424 at 0.35 arcsec, H 14.39 +- 0.36, K 13.16 +- 0.13 (blend); two more at 3 and 6 arcsec"
+  },
+  {
+   "service": "VizieR II/367 (VHS), II/328 (AllWISE), II/363 (unWISE), II/365 (CatWISE)",
+   "query": "position, 8 arcsec",
+   "result": "nothing; VHS and unWISE have no sources at all within an arcminute or two here"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive) and DR3",
+   "query": "position, 6 arcsec",
+   "result": "one source, 2344029876975753728, G 21.7, at 3.3 arcsec; unrelated"
+  },
+  {
+   "service": "Hubble Source Catalog v3",
+   "query": "position",
+   "result": "entry 70951268 at 0.11 arcsec, F160W 18.83, F110W 20.49 AB; no variability stated"
+  },
+  {
+   "service": "MAST",
+   "query": "position, all Hubble and JWST images",
+   "result": "images named in the README; no other infrared Hubble image after 2014; JWST programme 10046 planned"
+  },
+  {
+   "service": "ESO archive, reduced images (ObsCore)",
+   "query": "position",
+   "result": "visible light only (VST, VIMOS) and one ALMA image; raw data not searched"
+  },
+  {
+   "service": "arXiv listing",
+   "query": "NGC 253 with JWST, supergiant, variable star, NICMOS, luminous blue variable, massive stars; failed supernova with JWST",
+   "result": "seven, three, four, none, one, 24 and six papers; none reports this star. Full text of 2609.16190, 2611.23367, 2611.34127, 2612.20928, 2609.26715 searched for our position: no hit"
+  },
+  {
+   "service": "Crossref",
+   "query": "titles: NGC 253 with NICMOS, variable stars, luminous red supergiant, JWST point sources",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases, newest first: \"NGC 253\" with JWST, variable, faded, disappeared, \"disappearing star\", supergiant, \"failed supernova\", dimmed, star; \"NGC253\"; J004731.8; the position to four decimals; jw01701",
+   "result": "nothing on this star. Records 18474428 and 24481367 treat embedded clusters near the nucleus, 15529136 gas clouds"
+  },
+  {
+   "service": "Skydex, entries and pull requests",
+   "query": "\"NGC 253\", NGC253, J0047; open pull requests by title; every position in the text files of the main branch, 4 arcsec",
+   "result": "three entries mention the galaxy in lists (dwarf galaxies, SPHEREx); none on this star, by name or position (control star found)"
+  },
+  {
+   "service": "Transient Name Server",
+   "query": "",
+   "result": "not asked"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J004731.83-251742.6\" OR full:\"J00473184-2517424\" OR full:\"TIC 63784740\" OR full:\"TIC63784740\" OR full:\"63784740\" OR full:\"70951268\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J004731\" OR full:\"J004732\" OR full:\"J004731.83\" OR full:\"J00473184\") AND database:astronomy",
+    "papers": 12
+   },
+   {
+    "query": "((full:\"J0047-2517\" OR full:\"J0048-2518\") OR (full:J004731* AND full:2517*) OR (full:J004732* AND full:2517*) OR (full:\"00 47 31\" AND full:\"25 17 42\")) AND database:astronomy",
+    "papers": 13
+   },
+   {
+    "query": "(full:\"NGC 253\") AND (full:\"SPIRITS\") AND (full:\"Spitzer\") AND (abs:\"variable\" OR abs:\"variables\" OR abs:\"transients\" OR abs:\"infrared\")",
+    "papers": 9
+   },
+   {
+    "query": "(abs:\"NGC 253\") AND (abs:\"red supergiant\" OR abs:\"red supergiants\" OR abs:\"massive stars\" OR abs:\"evolved stars\" OR abs:\"variable stars\" OR abs:\"luminous stars\") AND year:2005-2027",
+    "papers": 196
+   },
+   {
+    "query": "(abs:\"failed supernova\" OR abs:\"disappearing star\" OR abs:\"vanishing star\" OR abs:\"disappearance of a\" OR abs:\"faded\") AND (full:\"NGC 253\") AND year:2015-2027",
+    "papers": 260
+   },
+   {
+    "query": "(citations(bibcode:\"2016A&A...587A.121W\") OR bibcode:\"2016A&A...587A.121W\")",
+    "papers": 15
+   },
+   {
+    "query": "(citations(bibcode:\"2024A&A...686A..77B\") OR bibcode:\"2024A&A...686A..77B\")",
+    "papers": 22
+   }
+  ]
+ }
+}

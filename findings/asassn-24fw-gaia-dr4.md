@@ -1,8 +1,8 @@
 ---
 id: asassn-24fw-gaia-dr4
 name: ASASSN-24fw
-short_description: Gaia disfavors a single faint companion of at most 0.080 solar masses, depending on how errors are shared.
-claim: Under the stated assumptions, the Gaia motion disfavors a single faint companion of at most 0.080 solar masses at any bound orbital period. The result is sensitive to correlated errors.
+short_description: Gaia disfavors a faint companion ≤0.080 solar masses as the sole cause of ASASSN-24fw’s acceleration at any bound period
+claim: Under the adopted model, Gaia disfavors a single faint companion of at most 0.080 solar masses as the sole cause of the acceleration across all bound periods, eccentricities, phases and viewing directions. The result is sensitive to correlated measurement errors.
 claim_type: constraint
 kind: Astrometric binary candidate
 uat:
@@ -503,13 +503,13 @@ reproduce:
   - path: findings/code/asassn-24fw-gaia-dr4/lookup.py
     label: lookup.py
   - path: findings/code/asassn-24fw-gaia-dr4/observations.csv
-    label: Gaia DR4 target measurements, selected columns
+    label: Gaia DR4 input, ESA/Gaia/DPAC, CC BY-NC 3.0 IGO
   - path: findings/code/asassn-24fw-gaia-dr4/original_union.cpp
     label: original_union.cpp
   - path: findings/code/asassn-24fw-gaia-dr4/reproduce.py
     label: Recompute fits and run both orbital checks
   - path: findings/code/asassn-24fw-gaia-dr4/residuals.csv
-    label: Measured graph data
+    label: Fitted residuals and input uncertainties by Gaia transit
   - path: findings/code/asassn-24fw-gaia-dr4/stress20_11_10.5.txt
     label: stress20_11_10.5.txt
   - path: findings/code/asassn-24fw-gaia-dr4/stress20_15_9.91.txt
@@ -520,7 +520,7 @@ reproduce:
     label: Control-star subsets
   - path: findings/code/asassn-24fw-gaia-dr4/weights.py
     label: weights.py
-  data_inputs: ESA Gaia DR4 EPOCH_ASTROMETRY and NSS, source 3152916838954800512. Python 3.12 with NumPy, SciPy and python-flint. Full checks need g++ with OpenMP
+  data_inputs: observations.csv contains ESA/Gaia/DPAC data under CC BY-NC 3.0 IGO. ESA Gaia DR4 EPOCH_ASTROMETRY and NSS, source 3152916838954800512. Python 3.12 with NumPy, SciPy and python-flint. Full checks need g++ with OpenMP
     and C++20. Omit --cover for a quick check.
 credit:
   observed_by: ESA Gaia mission
@@ -529,7 +529,7 @@ credit:
 data:
   survey: ESA/Gaia/DPAC
   release: Gaia DR4
-  usage_rules: 'Public archive, ESA/Gaia/DPAC attribution. Gaia Collaboration (2016), The Gaia mission, and Gaia Collaboration (2026), Gaia Data Release 4: content
+  usage_rules: 'ESA/Gaia/DPAC inputs retain CC BY-NC 3.0 IGO https://creativecommons.org/licenses/by-nc/3.0/igo/ and https://www.cosmos.esa.int/web/esdc/terms-and-conditions. Gaia Collaboration (2016), The Gaia mission, and Gaia Collaboration (2026), Gaia Data Release 4: content
     and properties.'
 known_check:
   date: '2026-12-19'
@@ -550,7 +550,7 @@ reported_to: Preliminary Zenodo research note and data, 2026-12-19, doi:10.5281/
 
 ## Plain-language summary
 
-Before ASASSN-24fw dimmed, Gaia saw a bend in its path across the sky. The measurements argue against a single faint companion with at most 8% of the Sun’s mass causing that bend. The evidence weakens if observations close in time share larger errors.
+Before ASASSN-24fw dimmed, Gaia saw a bend in its path across the sky. I tested whether a single faint companion with at most 8% of the Sun’s mass could cause the entire bend. Across all bound orbital periods, the measurements argue against that explanation under the adopted model. The evidence weakens if observations close in time share larger errors.
 
 ## Introduction
 
@@ -559,6 +559,8 @@ Before ASASSN-24fw dimmed, Gaia saw a bend in its path across the sky. The measu
 ## Methods
 
 I retrieved [Gaia mission](https://arxiv.org/abs/1609.04153) measurements from the [ESA archive](https://gea.esac.esa.int/archive/), using [DR4 epoch astrometry for source 3152916838954800512](https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=3152916838954800512&RELEASE=Gaia+DR4&FORMAT=CSV&DATA_STRUCTURE=DATAMODEL_STANDARD). Six of 79 visits had no accepted measurements. I averaged 639 accepted along-scan measurements over 73 visits. Gaps over four days divided them into 33 groups.
+
+`observations.csv` contains nine Gaia fields selected for 73 of 79 transits. Gaia DR4 inputs (ESA/Gaia/DPAC) retain [CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/) and the [ESA archive terms](https://www.cosmos.esa.int/web/esdc/terms-and-conditions). The Skydex licenses here cover Wicoff’s original contributions only.
 
 I assumed a primary mass of at least 1.18 solar masses and a constant companion light fraction no greater than twice its fraction of the total mass. For this sensitivity test I allowed an upward correction of at most 0.085 milliarcseconds to the annual parallax. Alongside formal errors, the Gaussian model adds 20 microarcseconds (µas) independently per visit and one shared offset per group.
 

@@ -1,0 +1,137 @@
+{
+ "object": "QX Cas = SVS 969 = TIC 326815804 = Gaia DR3 and DR4 2011888476756645504",
+ "date": "2026-12-23",
+ "question": "Has anyone reported when the eclipses of this known former eclipsing binary began?",
+ "answer": "No report found. That the eclipses stopped is known (2007, 2009 and 2012). A separate paper on the star is announced.",
+ "searches": [
+  {
+   "service": "AAVSO, JAAVSO volume 40 number 1 (2012), article page",
+   "query": "read",
+   "result": "Guinan, Bonaro, Engle and Prsa, abstract only. Sources named: discovery by Erleksova 1954 (Astr. Circ. 155), photometry by Sandage 1958 (ApJ 128, 150) and Sandage and Tammann 1969 (ApJ 157, 683), own UBVRI photometry on more than 110 nights with the 0.8-m Four College telescope. Depths about 0.32 and 0.28 mag, second eclipse at 0.37 of the period. No eclipses any more. No old plates and no start of the eclipses mentioned"
+  },
+  {
+   "service": "Web search",
+   "query": "abstract of the 213th AAS meeting (2009), same group",
+   "result": "seen only as an extract: eclipses have ceased; causes discussed are a disrupted binary, a close encounter or, more likely, a bound third star. No plates and no start in the extract"
+  },
+  {
+   "service": "arXiv:2107.10954 (AJ 162, 189, HS Hydrae)",
+   "query": "passages on QX Cas read",
+   "result": "TESS: weak wave with the 6.00-day period, a 1.7-day variation and possible 1.04-day eclipses; no Harvard plates of QX Cas used"
+  },
+  {
+   "service": "AJ 170, 331 (2025), journal page",
+   "query": "passages on QX Cas",
+   "result": "listed as former eclipsing binary; left out there, a separate paper on it is announced; no data, no start"
+  },
+  {
+   "service": "Crossref and arXiv",
+   "query": "that announced paper; QX Cas, QX Cassiopeiae; former eclipsing binary",
+   "result": "not found. arXiv searches titles and abstracts only (control: SS Lacertae found)"
+  },
+  {
+   "service": "IBVS 2413 (Moffett and Barnes 1983)",
+   "query": "read",
+   "result": "30 measurements in BVRI, 1979 to 1982; no comment on the depth. Used here"
+  },
+  {
+   "service": "IBVS 4116 (1994), IBVS 2112 (1982)",
+   "query": "read",
+   "result": "identification of the star; list of luminous variable stars; nothing on a change"
+  },
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "QX Cas, identifiers and references",
+   "result": "eclipsing binary, B1V, 56 papers; five of them opened (listed here), the others not"
+  },
+  {
+   "service": "VizieR, South African mirror",
+   "query": "position, 15 arcsec: B/gcvs, B/vsx, II/366, J/ApJS/249/18 (tables 2 and 3), J/AJ/170/331, J/A+A/548/A79, I/239, I/259, I/355, I/358/veb, B/mk",
+   "result": "GCVS: EA, V = 10.18, 10.70 and 10.50 in the eclipses, 6.00471 d, B1V+B1V; VSX: EA/DM, 10.19 to 10.70 V; II/366: GCAS (probability 0.37), amplitude 0.34 mag, no period; Gaia DR3: not in the table of eclipsing binaries. Not in the ZTF catalogue of periodic variables (control: other stars of the field found)"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, vari_eclipsing_binary, vari_classifier_result, vari_rad_vel_statistics and seven non-single-star tables",
+   "result": "class BE|GCAS; 17 velocities; pair with 2011888476746983424 in nss_multiplicity; no row in the tables of orbits, multiple orbits, accelerations, velocity trends, resolved pairs, variability-induced motion or eclipsing binaries. Control: V0654 Cas has two rows"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases QX Cas, QX Cassiopeiae, 326815804",
+   "result": "0 records (weak test: the control phrase V491 Sco also gives 0)"
+  },
+  {
+   "service": "Zenodo record 24842129 (33 variable-star results)",
+   "query": "README searched",
+   "result": "QX Cas not mentioned (control: V491 Sco found)"
+  },
+  {
+   "service": "Skydex",
+   "query": "position against every table in the main branch (copy of 2026-12-23, 10:42 UT); names and Gaia number in pull requests",
+   "result": "nothing on this star (control: V507 Mon found). Similar: tic-333716609, gaia-dr4-tic134100174-disappearing-eclipses-quadruple"
+  },
+  {
+   "service": "ADS scans",
+   "query": "1959MitVS...1..411A, 1960PZ.....13...41E (both titled QX Cassiopeiae)",
+   "result": "read in full: minima from October 1933 to 1958, both eclipses on Moscow plates of 1937 to 1941; nothing on years without eclipses; discovery of the eclipses by Lange 1943"
+  }
+ ],
+ "not_reached": [
+  "Lange 1943, Erleksova 1954 (first notes); Sandage 1958 itself; the light curve of Sandage and Tammann 1969",
+  "AAVSO page on QX Cas (access refused)",
+  "Hipparcos and Tycho epoch photometry, 1989 to 1993; ASAS-SN light curves"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"QX Cas\" OR full:\"QX Cassiopeiae\") AND database:astronomy",
+    "papers": 33
+   },
+   {
+    "query": "(full:\"SVS 969\" OR full:\"CSV 5816\" OR full:\"TIC 326815804\" OR full:\"TIC326815804\" OR full:\"326815804\" OR full:\"2011888476756645504\" OR full:\"TYC 4281-1230-1\" OR full:\"GSC 04281-01230\" OR full:\"2MASS J23584316+6109395\" OR full:\"AllWISE J235843.17+610939.6\" OR full:\"LS I +60 64\" OR full:\"Hilt 1251\" OR full:\"J23584316+6109395\" OR full:\"J235843.17+610939.6\" OR full:\"1511-0378796\" OR full:\"GSC 4281-1230\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"UCAC4 756-083218\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"ALS 13338\") AND full:\"eclipsing\" AND database:astronomy",
+    "papers": 38
+   },
+   {
+    "query": "(full:\"J235843\" OR full:\"J23584316\" OR full:\"J235843.17\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J2358+6109\" OR full:\"J2359+6110\") OR (full:J235843* AND full:6109*) OR (full:\"23 58 43\" AND full:\"61 09 39\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"QX Cas\" OR full:\"QX Cassiopeiae\") AND year:1900-2009",
+    "papers": 25
+   },
+   {
+    "query": "author:\"Kjurkchieva\" AND year:2007",
+    "papers": 3
+   },
+   {
+    "query": "author:\"Guinan\" AND (full:\"QX Cas\" OR full:\"QX Cassiopeiae\")",
+    "papers": 5
+   },
+   {
+    "query": "(citations(bibcode:\"2012JAVSO..40..417G\") OR bibcode:\"2012JAVSO..40..417G\")",
+    "papers": 8
+   },
+   {
+    "query": "(citations(bibcode:\"2025AJ....170..331B\") OR bibcode:\"2025AJ....170..331B\")",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"eclipse depth variations\" OR abs:\"changing eclipse depths\" OR abs:\"eclipse depth changes\" OR abs:\"variable eclipse depth\" OR abs:\"inclination variations\" OR abs:\"eclipses disappeared\" OR abs:\"disappearing eclipses\") AND year:2023-2027",
+    "papers": 64
+   }
+  ]
+ }
+}

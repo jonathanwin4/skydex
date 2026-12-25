@@ -1,0 +1,205 @@
+key,value,what
+ztf_first,March 2018,first ZTF exposure searched
+ztf_last,October 2024,last ZTF exposure searched
+ztf_faint,13,ZTF light curve: faint or missing in eclipse
+ztf_in,23,ZTF light curve: usable exposures in eclipse
+ztf_nights,13,local nights with the star faint or missing in eclipse
+ztf_out_faint,20,ZTF light curve: faint or missing outside
+ztf_out,"1,062",ZTF light curve: usable exposures outside
+quarter_ztf_faint,0,ZTF light curve: faint or missing within half an eclipse width of phase 0.25
+quarter_ztf,24,ZTF light curve: usable exposures there
+half_ztf_faint,1,ZTF light curve: faint or missing within half an eclipse width of phase 0.5
+half_ztf,28,ZTF light curve: usable exposures there
+three_quarters_ztf_faint,0,ZTF light curve: faint or missing within half an eclipse width of phase 0.75
+three_quarters_ztf,25,ZTF light curve: usable exposures there
+skipped_ztf_faint,1,"ZTF light curve: faint or missing within half an eclipse width of a quarter, half or three quarters of an orbit"
+skipped_ztf,77,ZTF light curve: usable exposures there
+ztf_brightest,0.4,"largest rise above normal in any ZTF detection, mag"
+later_cycles,1,cycles with ZTF alerts of a fading star after the searched data
+later_on_time,1,"of these, no more than 1.0 min outside half the eclipse width"
+alerts,3,ZTF alerts of a fading star
+alerts_rising,0,ZTF alerts of a brighter star
+alert_offset,0.3,"mean place of the lost light against the star, arcsec"
+alert_farthest,0.5,"the farthest single alert, arcsec"
+atlas_n,882,ATLAS exposures measured
+atlas_first,January 2016,first ATLAS exposure
+atlas_last,November 2026,last ATLAS exposure
+atlas_faint,19,ATLAS exposures in eclipse below half light
+atlas_in,65,ATLAS exposures in eclipse
+atlas_nights,19,local nights of those below half light
+atlas_out_faint,61,ATLAS exposures outside below half light
+atlas_out,794,ATLAS exposures outside
+atlas_out_pct,8,"the same, percent"
+atlas_below,52,ATLAS exposures in eclipse below normal light
+atlas_out_below_pct,49,"ATLAS exposures outside below normal light, percent"
+atlas_in_nights,63,local nights with an ATLAS exposure in eclipse
+depth,31,"ATLAS mean depth, percent"
+depth_err,3,its error
+atlas_error,27,"typical (median) error of one ATLAS exposure, percent of normal light"
+depth_c,29,"mean depth in ATLAS filter c, percent (13 exposures)"
+depth_c_err,5,its error
+depth_o,32,"mean depth in ATLAS filter o, percent (52 exposures)"
+depth_o_err,4,its error
+comparison_stars,3,nearby stars measured on the same ATLAS images
+comparison_1,-3 +- 2,"mean loss of Gaia DR3 666098781356093440 during this star's eclipses, percent"
+measured_1,19,"of the star's 19 ATLAS exposures below half light in eclipse, those on which Gaia DR3 666098781356093440 is measured too"
+comparison_2,0 +- 1,"mean loss of Gaia DR3 666075111793050112 during this star's eclipses, percent"
+measured_2,19,"of the star's 19 ATLAS exposures below half light in eclipse, those on which Gaia DR3 666075111793050112 is measured too"
+comparison_3,0 +- 10,"mean loss of Gaia DR3 666074901337927424 during this star's eclipses, percent"
+measured_3,17,"of the star's 19 ATLAS exposures below half light in eclipse, those on which Gaia DR3 666074901337927424 is measured too"
+all_in,61,ATLAS exposures in eclipse with all three comparison stars measured
+all_faint,17,"of these, below half light"
+all_depth,31,"mean depth of these, percent"
+all_depth_err,3,its error
+all_below,49,"of these, below normal light"
+half_atlas,0,ATLAS exposures within half an eclipse width of half an orbit
+other_phases,32,"other orbital phases tried, at least 5 ATLAS exposures each"
+other_max,13,"largest mean ATLAS loss at any of them, percent"
+other_max_err,5,its error
+other_sigma,2.6,largest loss at any of them in units of its error
+depth_sigma,10,the loss in eclipse in units of its error
+depth_even,26 +- 5,"mean ATLAS depth in every second eclipse (even cycles), percent"
+depth_odd,34 +- 4,"mean ATLAS depth in every second eclipse (odd cycles), percent"
+image_eclipse_faint,18,our photometry on ZTF images: faint in eclipse
+image_eclipse,26,usable ZTF images in eclipse
+image_eclipse_light,72,"their mean light, percent of normal"
+image_eclipse_light_err,3,its error
+image_beside_faint,1,our photometry on ZTF images: faint just beside the eclipse
+image_beside,5,usable ZTF images just beside the eclipse
+image_beside_light,79,"their mean light, percent of normal"
+image_beside_light_err,5,its error
+image_control_faint,0,"our photometry on ZTF images: faint at a control time, a quarter of an orbit away"
+image_control,34,"usable ZTF images at a control time, a quarter of an orbit away"
+image_control_light,97,"their mean light, percent of normal"
+image_control_light_err,2,its error
+beside_from,0.7,minutes from mid-eclipse of the nearest of those just beside it
+beside_to,1.0,and of the farthest
+image_g,6,"usable ZTF images in eclipse, filter g"
+image_g_light,74,"their mean light, percent of normal"
+image_g_light_err,4,its error
+image_r,17,"usable ZTF images in eclipse, filter r"
+image_r_light,71,"their mean light, percent of normal"
+image_r_light_err,3,its error
+image_i,3,"usable ZTF images in eclipse, filter i"
+image_i_light,75,"their mean light, percent of normal"
+image_i_light_err,16,its error
+image_gr,23,"usable ZTF images in eclipse, g and r together"
+image_gr_light,72,"their mean light, percent of normal"
+image_gr_light_err,2,its error
+gaia_transits,60,Gaia DR4 transits of the star
+gaia_in,1,"of these, within half an eclipse width of predicted mid-eclipse"
+gaia_light,72,"light left in it, percent of the median"
+gaia_min,0.4,"its distance from predicted mid-eclipse, minutes"
+gaia_lowest_other,95,"the faintest other transit, percent"
+gaia_scatter,3,"scatter of the other transits, percent"
+gaia_light_err,3,"error of the light left: its own or the scatter of the other transits, whichever is larger"
+ptf_in,1,PTF images wholly inside a predicted eclipse
+ptf_light,66,"light left, 2011-12-31 07:52 UTC, percent of normal"
+ptf_light_err,6,its error
+ptf_controls,13,PTF images at least one eclipse width away
+ptf_low,75,"the faintest of them, percent"
+ptf_high,171,the brightest
+null_tested,904,ordinary white dwarfs that ATLAS could test
+null_confirmed,0,"of these, confirmed"
+null_short,248,"of the tested, with a search window of 3 minutes or less, as this star has"
+null_limit,1.2,"95% limit on false detections per star with so short a window, percent"
+distance,341,"distance from the Gaia DR4 parallax, parsecs"
+light_J,25.7,"measured in J, microjansky"
+light_J_err,3.9,its error
+white_dwarf_J,28.6,a lone white dwarf there
+light_H,25.3,"measured in H, microjansky"
+light_H_err,5.2,its error
+white_dwarf_H,19.2,a lone white dwarf there
+light_K,24.1,"measured in K, microjansky"
+light_K_err,5.9,its error
+white_dwarf_K,11.4,a lone white dwarf there
+light_W1,9.3,"measured in W1, microjansky"
+light_W1_err,2.0,its error
+white_dwarf_W1,5.5,a lone white dwarf there
+M9_J,32,"what an M9 dwarf at that distance would add in J, microjansky"
+M9_K,43,and in K
+type_M7,8.3,"companion of type M7: worse than the best type by, sigma"
+type_M8,7.0,"companion of type M8: worse than the best type by, sigma"
+type_M9,6.2,"companion of type M9: worse than the best type by, sigma"
+type_L0,5.3,"companion of type L0: worse than the best type by, sigma"
+type_L1,4.6,"companion of type L1: worse than the best type by, sigma"
+type_L2,3.7,"companion of type L2: worse than the best type by, sigma"
+type_L3,3.3,"companion of type L3: worse than the best type by, sigma"
+type_L4,1.8,"companion of type L4: worse than the best type by, sigma"
+type_L5,1.3,"companion of type L5: worse than the best type by, sigma"
+type_L6,0.3,"companion of type L6: worse than the best type by, sigma"
+type_L7,0.0,"companion of type L7: worse than the best type by, sigma"
+type_L8,0.6,"companion of type L8: worse than the best type by, sigma"
+keck_pairs,22,"pairs of Keck exposures, one blue and one red"
+keck_orbits,1.8,orbits they span
+k1,46,"velocity amplitude of the white dwarf from the Keck spectra, km/s"
+k1_err,4,its statistical error
+k1_sys,4,"its systematic error: half the range of keck_versions.csv, ways that use all blue lines"
+k1_exact,45.8,the amplitude with one more digit
+k1_err_exact,4.1,its statistical error
+k1_sys_exact,4.3,its systematic error
+k1_total,6.0,both errors together
+k1_snr,11,amplitude in units of the statistical error
+k1_phase,1,"phase left free: distance of its eclipse from the one ZTF predicts, minutes"
+k1_phase_err,1,its error
+k1_free,46,"amplitude with the phase left free, km/s"
+k1_shuffled,34,"largest amplitude in 10,000 random orders of the exposures, km/s"
+k1_line_low,32,"lowest amplitude of a single line or pair of lines, blue arm, km/s"
+k1_line_high,68,highest
+k1_red,52.2,"red arm alone, km/s"
+k1_red_err,18.6,its error
+second_k1,43,"velocity amplitude from the second analysis of the same spectra, km/s"
+second_k1_err,4,its statistical error
+second_k1_sys,5,"its systematic error, keck_versions.csv"
+second_k1_sys_exact,5.3,its systematic error with one more digit
+second_k1_exact,42.9,the amplitude with one more digit
+second_k1_err_exact,4.5,its statistical error
+m2,0.053,"mass of the companion, solar masses, first analysis"
+m2_low,0.037,"95% range, from"
+m2_high,0.071,to
+limit_share,1.9,"probability of 0.072 solar masses or more from the velocities of the first analysis, white dwarf's mass uncertain, percent"
+star_share,0.9,the same for 0.075 solar masses
+second_m2,0.050,"mass of the companion, solar masses, second analysis"
+second_m2_low,0.032,"95% range, from"
+second_m2_high,0.069,to
+second_limit_share,1.3,"probability of 0.072 solar masses or more from the velocities of the second analysis, white dwarf's mass uncertain, percent"
+second_star_share,0.6,the same for 0.075 solar masses
+both_exact,44.4,"mean of the two amplitudes, km/s"
+both_total,6.9,"the larger of the two total errors, km/s"
+both_k1,45,"both analyses: velocity amplitude, km/s, to the nearest 5"
+both_err,4,larger statistical error
+both_sys,5,larger systematic error
+both_m2,0.05,"both analyses: mass of the companion, solar masses"
+both_low,0.032,lower end of the two 95% ranges
+both_high,0.071,upper end
+both_jup,50,"in Jupiter masses, to the nearest 10"
+share_low,1,"probability of 0.072 solar masses or more, percent, from"
+share_high,2,to
+star_speed,63,"amplitude a star of 0.075 solar masses would cause, km/s"
+limit_speed,60,"amplitude for 0.072 solar masses, km/s"
+second_long,36 +- 5,"second analysis, the three long-wavelength Balmer lines, km/s"
+second_short,63 +- 8,and the three short-wavelength ones
+long_k1,38,"first analysis, H beta, H gamma and H delta, km/s"
+long_k1_err,5,its error
+short_k1,63,"first analysis, H epsilon, H8 and H9, km/s"
+short_k1_err,8,its error
+lines_sigma,2.5,"difference of the two, sigma"
+short_m2,0.075,"mass of the companion from the short-wavelength lines alone, solar masses"
+wd_speed,110,"amplitude a second white dwarf of 0.16 solar masses would cause if the main one has 0.60, km/s, to the nearest 10"
+wd_speed_used,122,the same for the white dwarf's mass used here
+donor_speed,14,"amplitude a body of 0.013 solar masses (13 Jupiter masses) would cause if the white dwarf has 0.40, km/s"
+desi_step,31,"difference of the two DESI velocities, km/s"
+desi_step_err,25,its error
+desi_expected,31,"difference the Keck orbit predicts, km/s"
+desi_k1,46,"velocity amplitude from the two DESI exposures alone, km/s"
+desi_k1_err,37,its error
+separation,0.45,"distance between the two, solar radii"
+lobe,0.094,"radius of the companion's Roche lobe, solar radii"
+lobe_0.03,0.078,"radius of the Roche lobe of a companion of 0.03 solar masses, solar radii"
+lobe_0.04,0.086,"radius of the Roche lobe of a companion of 0.04 solar masses, solar radii"
+lobe_0.05,0.092,"radius of the Roche lobe of a companion of 0.05 solar masses, solar radii"
+lobe_0.06,0.097,"radius of the Roche lobe of a companion of 0.06 solar masses, solar radii"
+lobe_0.07,0.102,"radius of the Roche lobe of a companion of 0.07 solar masses, solar radii"
+central,4,"a companion of 0.09 solar radii passing centrally would hide the white dwarf completely for, minutes"
+neighbours,2,measured sources within 8 arcsec
+neighbours_joint,17,"dip if they all vanished together, percent, 3 sigma worst case, worst filter"

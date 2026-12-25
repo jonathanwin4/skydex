@@ -1,0 +1,305 @@
+{
+ "vlass": {
+  "archive": "CADC",
+  "images": [
+   "nrao:VLASS/VLASS1.1.ql.T11t35.J230600+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS2.1.ql.T11t35.J230600+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS3.1.ql.T11t35.J230600+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS4.1.ql.T11t35.J230600+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS2.1.se.T11t35.J230600+003000.06.2048.v1.I.iter3.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS3.1.se.T11t35.J230600+003000.06.2048.v2.I.iter3.image.pbcor.tt0.subim.fits"
+  ],
+  "cutout": "radius 12 arcmin around the supernova; the four full Quick Look images for the chance rate and the field sources"
+ },
+ "askap": {
+  "archive": "CASDA",
+  "cutout": "radius 10 arcmin around the supernova",
+  "images": [
+   {
+    "cube": "cube-86074",
+    "scan": "SB21040",
+    "survey": "RACS",
+    "file": "image.i.RACS_2317+00.SB21040.cont.taylor.0.restored.conv.fits",
+    "mjd": 59223.3787,
+    "MHz": 1367,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-87634",
+    "scan": "SB21148",
+    "survey": "RACS",
+    "file": "image.i.RACS_2255+00.SB21148.cont.taylor.0.restored.conv.fits",
+    "mjd": 59225.35423,
+    "MHz": 1367,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-350220",
+    "scan": "SB36355",
+    "survey": "RACS",
+    "file": "image.i.RACS_2255+00.SB36355.cont.taylor.0.restored.conv.fits",
+    "mjd": 59602.32309,
+    "MHz": 1655,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-352726",
+    "scan": "SB36514",
+    "survey": "RACS",
+    "file": "image.i.RACS_2317+00.SB36514.cont.taylor.0.restored.conv.fits",
+    "mjd": 59605.3217,
+    "MHz": 1655,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-429391",
+    "scan": "SB39656",
+    "survey": "RACS",
+    "file": "image.i.RACS_2257+00.SB39656.cont.taylor.0.restored.conv.fits",
+    "mjd": 59689.08375,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-163985",
+    "scan": "SB51303",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB51303.cont.taylor.0.restored.conv.fits",
+    "mjd": 60131.87148,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-192889",
+    "scan": "SB52550",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB52550.cont.taylor.0.restored.conv.fits",
+    "mjd": 60190.69361,
+    "MHz": 887,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-208751",
+    "scan": "SB54521",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB54521.cont.taylor.0.restored.conv.fits",
+    "mjd": 60248.46109,
+    "MHz": 887,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-263274",
+    "scan": "SB56559",
+    "survey": "RACS",
+    "file": "image.i.RACS_2255+00.SB56559.cont.taylor.0.restored.conv.fits",
+    "mjd": 60311.3779,
+    "MHz": 943,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-246034",
+    "scan": "SB56629",
+    "survey": "RACS",
+    "file": "image.i.RACS_2317+00.SB56629.cont.taylor.0.restored.conv.fits",
+    "mjd": 60312.38889,
+    "MHz": 943,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-342876",
+    "scan": "SB62463",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB62463.cont.taylor.0.restored.conv.fits",
+    "mjd": 60448.91963,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-370048",
+    "scan": "SB62806",
+    "survey": "FLASH",
+    "file": "image.i.FLASH_580.SB62806.cont.taylor.0.restored.conv.fits",
+    "mjd": 60473.01124,
+    "MHz": 855,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-384070",
+    "scan": "SB63738",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB63738.cont.taylor.0.restored.conv.fits",
+    "mjd": 60506.76475,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-409989",
+    "scan": "SB65728",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB65728.cont.taylor.0.restored.conv.fits",
+    "mjd": 60563.65175,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-438551",
+    "scan": "SB67578",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB67578.cont.taylor.0.restored.conv.fits",
+    "mjd": 60620.53537,
+    "MHz": 887,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-555861",
+    "scan": "SB69365",
+    "survey": "RACS",
+    "file": "image.i.RACS_2317+00.SB69365.cont.taylor.0.restored.conv.fits",
+    "mjd": 60659.43498,
+    "MHz": 1367,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-451985",
+    "scan": "SB70020",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB70020.cont.taylor.0.restored.conv.fits",
+    "mjd": 60677.31447,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-558965",
+    "scan": "SB70656",
+    "survey": "RACS",
+    "file": "image.i.RACS_2255+00.SB70656.cont.taylor.0.restored.conv.fits",
+    "mjd": 60715.22911,
+    "MHz": 1367,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-469630",
+    "scan": "SB72061",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB72061.cont.taylor.0.restored.conv.fits",
+    "mjd": 60756.15754,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-497180",
+    "scan": "SB74551",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB74551.cont.taylor.0.restored.conv.fits",
+    "mjd": 60852.80685,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-525030",
+    "scan": "SB75985",
+    "survey": "WALLABY",
+    "file": "image.i.WALLABY_2255-00A.SB75985.cont.taylor.0.restored.conv.fits",
+    "mjd": 60905.60341,
+    "MHz": 1367,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-519177",
+    "scan": "SB76661",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB76661.cont.taylor.0.restored.conv.fits",
+    "mjd": 60926.60183,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-539962",
+    "scan": "SB78735",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB78735.cont.taylor.0.restored.conv.fits",
+    "mjd": 60982.45067,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-585349",
+    "scan": "SB81296",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB81296.cont.taylor.0.restored.conv.fits",
+    "mjd": 61061.22877,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-608597",
+    "scan": "SB83284",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB83284.cont.taylor.0.restored.conv.fits",
+    "mjd": 61130.04105,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-619772",
+    "scan": "SB84855",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB84855.cont.taylor.0.restored.conv.fits",
+    "mjd": 61186.99293,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-639729",
+    "scan": "SB87064",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB87064.cont.taylor.0.restored.conv.fits",
+    "mjd": 61250.72063,
+    "MHz": 887,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-651036",
+    "scan": "SB89231",
+    "survey": "VAST",
+    "file": "image.i.VAST_2257+00.SB89231.cont.taylor.0.restored.conv.fits",
+    "mjd": 61323.611,
+    "MHz": 887,
+    "quality": "GOOD"
+   }
+  ],
+  "not_used": [
+   {
+    "cube": "cube-71013",
+    "file": "RACS-DR1_2257+00A.fits",
+    "date": "April 2019",
+    "reason": "too shallow at this position, 0.5 +- 0.9 mJy"
+   }
+  ]
+ },
+ "other": [
+  {
+   "data": "VLA 1.4 GHz survey of Stripe 82, 2007 to 2009",
+   "archive": "SkyView, survey Stripe82VLA",
+   "paper": "arXiv:1103.5749"
+  },
+  {
+   "data": "JVLA 1-2 GHz survey of Stripe 82, project 13B-272",
+   "file": "ftp://ftp.atnf.csiro.au/pub/people/hey036/Stripe82/EAST/Stripe82_east_I_patch1.fits",
+   "paper": "arXiv:1605.09079"
+  },
+  {
+   "data": "NEOWISE single exposures",
+   "archive": "IRSA, table neowiser_p1bs_psd",
+   "cone": "7 arcsec around 346.6492 +0.6119, cc_flags 00 in W1 and W2"
+  },
+  {
+   "data": "ZTF alerts ZTF20abgbuly",
+   "archive": "ALeRCE"
+  },
+  {
+   "data": "Legacy Surveys DR10 colour image",
+   "archive": "legacysurvey.org"
+  }
+ ]
+}

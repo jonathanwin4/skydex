@@ -1,0 +1,13 @@
+dataset,url,date,units
+strict_mom1,https://almascience.eso.org/almadata/lp/PHANGS/phangs_groups/group.uid___A001_X1284_X2774.lp_schinner/group.uid___A001_X1284_X2774.lp_schinner.ngc3621_12m7mtp_co21_strict_mom1.fits,2017-11-16T10:46:44.832,km.s-1
+broad_mom0,https://almascience.eso.org/almadata/lp/PHANGS/phangs_groups/group.uid___A001_X1284_X2774.lp_schinner/group.uid___A001_X1284_X2774.lp_schinner.ngc3621_12m7mtp_co21_broad_mom0.fits,2017-11-16T10:46:44.832,K.km.s-1
+broad_emom0,https://almascience.eso.org/almadata/lp/PHANGS/phangs_groups/group.uid___A001_X1284_X2774.lp_schinner/group.uid___A001_X1284_X2774.lp_schinner.ngc3621_12m7mtp_co21_broad_emom0.fits,2017-11-16T10:46:44.832,K.km.s-1
+co21,https://almascience.eso.org/almadata/lp/PHANGS/phangs_groups/group.uid___A001_X1284_X2774.lp_schinner/group.uid___A001_X1284_X2774.lp_schinner.ngc3621_12m7mtp_co21.pbcor.fits,2017-11-16T10:46:44.832,K
+spw19,https://almascience.eso.org/dataPortal/member.uid___A001_X1284_X2775.NGC3621_sci.spw19.mfs.I.pbcor.fits,2018-08-16T17:59:43.583999,Jy/beam
+cont0,https://almascience.eso.org/dataPortal/member.uid___A001_X1284_X2775.NGC3621_sci.spw19_25_27_29.cont.I.pbcor.fits,2018-08-16T17:59:43.583999,Jy/beam
+cont1,https://almascience.eso.org/dataPortal/member.uid___A001_X2d20_X2d45.NGC3621_sci.spw25_27_29_31.cont.I.pbcor.fits,2024-01-15T06:22:32.880000,Jy/beam
+v01,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS1.2.ql.T02t23.J111630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,2019-07-14T23:21:03.375000,Jy/beam
+v02,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS2.2.ql.T02t23.J111630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,2022-02-03T09:53:12.300000,Jy/beam
+v03,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS3.2.ql.T02t23.J111630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,2024-09-22T17:32:50.550000,Jy/beam
+cohi,https://almascience.eso.org/soda/sync?ID=member.uid___A001_X1284_X2775.NGC3621_sci.spw25.cube.I.pbcor.fits&CIRCLE=169.553735+-32.828286+0.004,2018-08-16T17:59:43.583999,Jy/beam
+co10,https://almascience.eso.org/soda/sync?ID=member.uid___A001_X2d20_X2d45.NGC3621_sci.spw31.cube.I.pbcor.fits&CIRCLE=169.553735+-32.828286+0.004,2024-01-16T09:36:06.000000,Jy/beam

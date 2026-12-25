@@ -1,0 +1,70 @@
+key,value,what
+ztf_first,March 2018,first ZTF exposure searched
+ztf_last,September 2024,last ZTF exposure searched
+ztf_faint,28,ZTF light curve: faint or missing in eclipse
+ztf_in,28,ZTF light curve: usable exposures in eclipse
+ztf_nights,28,local nights with the star faint or missing in eclipse
+ztf_out_faint,46,ZTF light curve: faint or missing outside
+ztf_out,965,ZTF light curve: usable exposures outside
+quarter_ztf_faint,1,ZTF light curve: faint or missing within half an eclipse width of phase 0.25
+quarter_ztf,38,ZTF light curve: usable exposures there
+half_ztf_faint,1,ZTF light curve: faint or missing within half an eclipse width of phase 0.5
+half_ztf,41,ZTF light curve: usable exposures there
+three_quarters_ztf_faint,1,ZTF light curve: faint or missing within half an eclipse width of phase 0.75
+three_quarters_ztf,32,ZTF light curve: usable exposures there
+later_cycles,3,cycles with ZTF alerts of a fading star after the searched data
+later_on_time,3,"of these, inside the eclipse window of the search"
+atlas_n,"1,175",ATLAS exposures measured
+atlas_first,March 2016,first ATLAS exposure
+atlas_last,September 2026,last ATLAS exposure
+atlas_faint,135,ATLAS exposures in eclipse below half light
+atlas_in,161,ATLAS exposures in eclipse
+atlas_nights,126,local nights of those below half light
+atlas_out_faint,163,ATLAS exposures outside below half light
+atlas_out,984,ATLAS exposures outside
+atlas_out_pct,17,"the same, percent"
+depth,105,"ATLAS mean depth, percent"
+depth_err,4,its error
+atlas_error,52,"typical (median) error of one ATLAS exposure, percent of normal light"
+comparison_stars,3,nearby stars measured on the same ATLAS images
+comparison_1,-7 +- 4,"mean loss of Gaia DR3 1234396415736779008 during this star's eclipses, percent"
+comparison_2,2 +- 3,"mean loss of Gaia DR3 1234372913675731328 during this star's eclipses, percent"
+comparison_3,3 +- 5,"mean loss of Gaia DR3 1234396557470868096 during this star's eclipses, percent"
+half_atlas,0,ATLAS exposures within half an eclipse width of half an orbit
+other_phases,32,other orbital phases tried
+other_max,15,"largest mean ATLAS loss at any of them, percent"
+other_max_err,7,its error
+image_eclipse_faint,32,our photometry on ZTF images: faint during predicted eclipses
+image_eclipse,33,usable ZTF images during predicted eclipses
+image_eclipse_light,-0.5,"their mean light, percent of normal"
+image_eclipse_light_err,4.0,"its error: from the scatter or from the errors of the exposures, whichever is larger"
+image_control_faint,0,"our photometry on ZTF images: faint at the control time, a quarter of an orbit away"
+image_control,27,"usable ZTF images at the control time, a quarter of an orbit away"
+image_control_light,99.4,"their mean light, percent of normal"
+image_control_light_err,2.4,"its error: from the scatter or from the errors of the exposures, whichever is larger"
+offset_max,0.25,"largest difference between the two ephemerides in those files, minutes"
+opposite_g,-0.001,"brighter opposite the eclipse than beside it in g, mag"
+opposite_g_err,0.018,its error
+opposite_r,-0.021,"brighter opposite the eclipse than beside it in r, mag"
+opposite_r_err,0.016,its error
+opposite_i,0.029,"brighter opposite the eclipse than beside it in i, mag"
+opposite_i_err,0.043,its error
+radius_low,0.08,"smallest companion radius, solar radii"
+radius_high,0.10,the same for the heaviest pair
+G_abs,12.2,"absolute G magnitude from the Gaia parallax, not corrected for dust"
+bp_rp,0.27,"Gaia BP-RP colour, not corrected for dust"
+catalogue_period_diff,+0.0012,"catalogue period minus ours, seconds"
+catalogue_time_diff,-0.25,"catalogue eclipse time minus ours at our mid-eclipse, minutes; half a ZTF exposure is 0.25"
+extra_i,1,"extra light in i, percent of a lone white dwarf"
+extra_i_err,6,its error
+extra_z,6,"extra light in z, percent of a lone white dwarf"
+extra_z_err,8,its error
+extra_y,-64,"extra light in y, percent of a lone white dwarf"
+extra_y_err,9,its error
+M9_y,37,"what an M9 dwarf would add in y, percent"
+extra_W1,273,"extra light in W1, percent of a lone white dwarf"
+extra_W1_err,65,its error
+M9_W1,467,"what an M9 dwarf would add in W1, percent"
+M9_W1_low,320,"the same for W1 with the parallax one error smaller, to the nearest 10"
+M9_W1_high,640,and one error larger
+neighbours,0,measured sources within 8 arcsec

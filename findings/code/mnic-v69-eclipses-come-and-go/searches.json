@@ -1,0 +1,78 @@
+{
+ "object": "MNIC V69 = TIC 421860644 = Gaia DR3 and DR4 2198515972683388928",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary change?",
+ "answer": "No report found. The star is a known eclipsing binary. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "VSX, copy at VizieR (CfA mirror), B/vsx",
+   "query": "position, 8 arcsec; all names starting with MNIC",
+   "result": "MNIC V69: EA, 12.45 to 13.10 mag (V), 3.693605 d, eclipse at 2451337.53 (June 1999); no remark on a change. 147 MNIC stars listed"
+  },
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "position, 14 arcsec",
+   "result": "not listed. Control: seven other objects within 12 arcmin found"
+  },
+  {
+   "service": "VizieR (CfA mirror)",
+   "query": "position, 6 arcsec: TESS J/ApJS/258/16, J/ApJS/279/50 and J/A+A/652/A120; ZTF J/ApJS/249/18; ASAS-SN J/MNRAS/517/2190 and II/366; Gaia DR3 I/358/veb; seven binaries with changing depth J/AJ/170/331; multiple stars J/ApJS/235/6; doubly eclipsing J/A+A/682/A164; ATLAS J/AJ/156/241; KELT J/AJ/155/39",
+   "result": "II/366: J221935.74+572308.7, EA, 0.7612 d (wrong period), 0.35 mag; J/AJ/156/241: ATO J334.8990+57.3857, dubious; not in the others. Control: J/AJ/170/331 returns rows"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, vari_eclipsing_binary and all non-single-star tables",
+   "result": "RUWE 1.03; eclipsing binary with 1.8467 d, half the true period; not in any non-single-star table"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": "MNIC V69 (three spellings), TIC number, Gaia number, 2MASS and ASAS-SN names",
+   "result": "0 papers. Control: V505 Mon, 17 papers; MNIC, 3 papers, one of them naming MNIC V99 as reported in VSX by N. Mishevskiy (2021ApJ...922...30R). MNIC is his AAVSO observer code (observer list in 2022arXiv221209318B). The VSX page of MNIC V69 itself, with its discoverer field, was not reached"
+  },
+  {
+   "service": "NASA ADS abstracts",
+   "query": "fading, disappearing or returning eclipses and changing inclination, entered since October 2026",
+   "result": "40 papers, first ten titles of each list read, none on this star by title"
+  },
+  {
+   "service": "arXiv",
+   "query": "MNIC V69; TIC number; changing eclipse depths, newest first",
+   "result": "0 papers by name; the lists show other stars only. Control: the subject searches return 20 and 4 papers"
+  },
+  {
+   "service": "Zenodo",
+   "query": "name, TIC number, Gaia number",
+   "result": "0 records"
+  },
+  {
+   "service": "VarAstro, star catalogue",
+   "query": "MNIC V69",
+   "result": "page opens, no entry for the star seen; address of the old O-C gateway gives an error"
+  },
+  {
+   "service": "GitHub code search",
+   "query": "name, TIC number, Gaia number",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Skydex",
+   "query": "name, TIC number, MNIC in the main branch, titles of open pull requests",
+   "result": "nothing on this star. Similar objects: v507-mon-fading-eclipses, css-j120035-3-035530-fading-eclipses. Control: V507 Mon found"
+  },
+  {
+   "service": "Web search",
+   "query": "MNIC V69; MNIC list of variable stars",
+   "result": "nothing (weak test)"
+  }
+ ],
+ "not_reached": [
+  "VSX live page and its revision history: behind a browser check",
+  "The light curve behind the VSX depth of 0.65 mag",
+  "NSVS server (1999 to 2000 light curves): no connection",
+  "The old O-C gateway of the Czech Astronomical Society",
+  "Main sites of SIMBAD and VizieR",
+  "Zenodo 25401404, 124 candidate multiple-star systems among known eclipsing binaries: closed; it could contain this star",
+  "TESS eclipsing binary list in ApJS 285, 5 (2026): not looked up",
+  "ATLAS forced photometry: needs an account; not used"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "B_verified": 512,
+  "n_injected": 64,
+  "chi2_5_max_rel_err": 3.447171517478484e-13,
+  "raw_tc_dchi2_raw_median_rel_err": 0.0007346630934166195,
+  "raw_tc_dchi2_raw_p99_rel_err": 0.012376561521917274,
+  "raw_tc_dchi2_raw_max_rel_err": 0.07310646961150383,
+  "raw_tc_dchi2_scaled_max_rel_err": 0.07310646961150383,
+  "gpu_polished_dchi2_scaled_max_rel_err": 0.00044322421836904917,
+  "gpu_polished_dchi2_scaled_p99_rel_err": 9.63817850556399e-13,
+  "gpu_ms_2048": 6.907,
+  "gpu_stars_per_s": 296515.9,
+  "cpu_1core_stars_per_s": 1305.8,
+  "cpu_allcore_stars_per_s": 12424.3,
+  "n_cpu_cores": 128,
+  "speedup_gpu_vs_1core_cpp": 227.1,
+  "speedup_gpu_vs_allcore_cpp": 23.9,
+  "acgw_accumulated_transits": 589775
+}

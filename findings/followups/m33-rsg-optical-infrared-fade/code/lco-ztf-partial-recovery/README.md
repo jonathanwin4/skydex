@@ -1,6 +1,6 @@
 # A partial recovery at LGGS J013310.71+302714.9
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3 in analysis, code and drafting. Prepared 2026-12-22 UTC.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI) in analysis, code and drafting. Prepared 2026-12-22 UTC.
 
 ## Replay
 
@@ -28,3 +28,7 @@ The initial objective and subsequent exploratory window choices are in protocol.
 Calibrate each archive and band separately with four passes of median field normalization, requiring control scatter below 0.25 mag and coverage ≥40% with a fallback if fewer than five stars meet those limits. Exclude the target from the ensemble and omit each control itself in its last calibration step. Require ≥8 controls, field scatter ≤0.16 mag and finite target magnitude. Of 257 measured images, 187 pass, giving 100 ZTF r, 43 LCO r′ and 32 LCO i′ series-nights. Compare medians of nightly medians. Include controls measured on at least two nights and at least half the nights in each window. These stars are local checks with different colors and magnitudes. Their ranks do not supply event probabilities.
 
 In results/changes.csv, change means later minus earlier magnitude, so negative values indicate brightening. lo and hi are 2.5 and 97.5 percentiles from 4,000 independent resamples of nights in each window. Strict scatter, camera, field, alternate-night and aperture tests assess sensitivity. For difference images subtract median stacks of normalized nightly images and fit a Gaussian plus a tilted plane within radius √32 arcsec. Compare fixed sigma 1.9 arcsec centered at the target and at the neighbor. In centroids.csv, subset 0 uses all nights, 1 and 2 use alternating nights in each window. No astrometric error model is implied. The two-night early i′ comparison has a 2.34 arcsec offset and four larger control changes, so its attribution is poor.
+
+## Reproducing the new view
+
+Run `python3 presentation.py --gif` in this directory with Python 3.12, NumPy, pandas, Matplotlib, SciPy, Astropy, requests and Pillow with WebP support. Omit the flag for WebP alone. The figure uses tests 0, 1 and 3 in results/changes.csv. It reconstructs the 13 by 13 pixel maps from results/difference.csv, with the same orientation and peak normalization as figure.py. The points show the first window’s median magnitude minus the measured nightly magnitude. The script checks the counts and median differences against results/changes.csv.

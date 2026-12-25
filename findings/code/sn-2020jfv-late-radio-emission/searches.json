@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-22",
+ "object": "SN 2020jfv",
+ "position_deg": [
+  346.64893,
+  0.61214
+ ],
+ "searches": [
+  {
+   "source": "NASA ADS, full text",
+   "queries": [
+    "\"2020jfv\"",
+    "\"SN2020jfv\"",
+    "\"AT2020jfv\"",
+    "\"ZTF20abgbuly\"",
+    "\"ATLAS20lsf\"",
+    "\"Gaia20chn\"",
+    "\"2020jfv\" with radio, VLA, VLASS or ASKAP"
+   ],
+   "result": "Ten records: discovery (2020TNSTR1243) and classification (2020TNSCR1948), the optical study arXiv:2107.14503 and its data, arXiv:2405.14663 (comparison object), the type IIn report 2024TNSAN.375, the HST paper arXiv:2603.29043, and three 2026 notes on optical and infrared rebrightening (2026TNSAN.238, .241, .243). None reports radio emission from SN 2020jfv in its title, abstract or the text read (arXiv:2107.14503 and arXiv:2603.29043 in full; the notes by abstract only)."
+  },
+  {
+   "source": "Conference abstract 2026AAS...24731502S and the public GitHub repository of its authors",
+   "queries": [
+    "SN 2020jfv",
+    "ZTF20abgbuly",
+    "control SN 2018hon, SN 2019njv"
+   ],
+   "result": "A cross-match of about 10,000 ZTF Bright Transient Survey objects with VLASS epochs 1 to 3. SN 2020jfv is in the input list. A public table gives 0.06 (noise 0.09), 0.19 (0.16) and 0.45 (0.15) mJy for it in the three epochs, not marked as a detection. It is not in the public table of the 17 supernovae."
+  },
+  {
+   "source": "VLA programme lists (public Science Program pages, web archive)",
+   "queries": [
+    "titles on supernovae, 2024 to 2026"
+   ],
+   "result": "VLA/26B-294, \"Late-Time Multi-band Follow-up of VLASS Detected Type IIb Supernovae\", is running; its targets are not public, so SN 2020jfv may be among them. VLA/26B-351 (rebrightening core-collapse supernovae) and VLA/26A-408 and 26B-254 (strongly interacting supernovae, triggered) are also possible; no source names SN 2020jfv."
+  },
+  {
+   "source": "NRAO archive",
+   "queries": [],
+   "result": "Could not be reached on 2026-12-22. VLA observations of SN 2020jfv are not excluded."
+  },
+  {
+   "source": "GMRT schedules, Cycles 36 to 51",
+   "queries": [
+    "rise and set times of the position",
+    "controls SN 2014C, SN 2016coi, SN 2021bmf"
+   ],
+   "result": "No slot at this position after the explosion. Director's time was not checked."
+  },
+  {
+   "source": "Archives of ATCA, ALMA and of Swift, Chandra, XMM-Newton and NuSTAR",
+   "queries": [
+    "position",
+    "controls with known supernovae"
+   ],
+   "result": "No radio observation. One Swift visit on 2021-12-13."
+  },
+  {
+   "source": "HST and JWST programmes",
+   "queries": [
+    "name"
+   ],
+   "result": "HST 16657 (2022-10-05) and HST 18016 (2026-05-11) observed it in the ultraviolet; it is a target of JWST 8878. No radio time is mentioned."
+  },
+  {
+   "source": "MeerKAT archive",
+   "queries": [],
+   "result": "Not checked, its search needs a login."
+  },
+  {
+   "source": "GitHub code search",
+   "queries": [
+    "SN 2020jfv",
+    "ZTF20abgbuly",
+    "ATLAS20lsf"
+   ],
+   "result": "Optical data and target lists, and the VLASS table named above."
+  },
+  {
+   "source": "arXiv, all fields",
+   "queries": [
+    "\"2020jfv\"",
+    "\"ZTF20abgbuly\"",
+    "control \"SN 2014C\""
+   ],
+   "result": "arXiv:2107.14503 only. The control returns 24 papers."
+  },
+  {
+   "source": "Zenodo",
+   "queries": [
+    "\"2020jfv\"",
+    "\"ZTF20abgbuly\"",
+    "control \"SN 2014C\""
+   ],
+   "result": "No record. The control returns 3 records."
+  },
+  {
+   "source": "Published radio samples of supernovae and tidal disruption events held here (1,048 objects, 887 references)",
+   "queries": [
+    "name",
+    "position"
+   ],
+   "result": "Not listed; nearest entry 1.8 degrees away."
+  },
+  {
+   "source": "Published lists of VLASS, RACS and VAST variables (25 lists with coordinates)",
+   "queries": [
+    "position"
+   ],
+   "result": "Nearest entry 2.7 degrees away."
+  },
+  {
+   "source": "Radio catalogues (VizieR: NVSS, FIRST, VLA Stripe 82 at 1.4 GHz, JVLA Stripe 82 at 1-2 GHz, CNSS pilot, RACS-low DR1, RACS-mid, VLASS epoch 1)",
+   "queries": [
+    "cone, 5 arcmin"
+   ],
+   "result": "No source within 4 arcmin of the supernova."
+  },
+  {
+   "source": "Skydex main branch and 1 open pull request",
+   "queries": [
+    "2020jfv",
+    "ZTF20abgbuly",
+    "ATLAS20lsf",
+    "Gaia20chn",
+    "244,318 positions in entries and tables"
+   ],
+   "result": "No mention of the object; nearest position 24 arcmin away."
+  },
+  {
+   "source": "NED",
+   "queries": [
+    "cone, 1 arcmin"
+   ],
+   "result": "The supernova and its galaxy WISEA J230635.97+003641.9; no radio source."
+  },
+  {
+   "source": "Transient Name Server",
+   "queries": [],
+   "result": "Not queried."
+  }
+ ]
+}

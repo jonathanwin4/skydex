@@ -1,0 +1,4 @@
+product,date,GHz,beam_major_arcsec,beam_minor_arcsec,beam_pa_deg,target_uJy,control_median_uJy,rms_uJy,n_controls
+VLASS epoch 1,2019-05-19,3.000,2.613,2.294,73.19,-44.109,-23.938,136.459,139
+VLASS epoch 2,2021-10-24,3.000,2.693,2.482,62.58,123.631,-10.205,122.782,140
+VLASS epoch 3,2024-05-25,3.000,3.589,2.185,-82.84,-29.028,-15.700,118.855,139

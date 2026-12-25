@@ -1,0 +1,11 @@
+{
+ "supernova": {"ra_deg": 346.64893, "dec_deg": 0.61214, "error_arcsec": 0.1, "source": "mean of 69 ZTF alerts brighter than r or g = 19 (346.64893, 0.61214) and the Gaia alert Gaia20chn (346.64894, 0.61211)"},
+ "explosion_mjd": {"value": 58969.0, "source": "2020-04-30, adopted as discovery and explosion date in arXiv:2107.14503, which calls it uncertain; type IIb turning into IIn"},
+ "galaxy": {"name": "WISEA J230635.97+003641.9", "centre_positions": {"SDSS": [346.649930, 0.611550], "Pan-STARRS stack": [346.649936, 0.611629]}, "distance_mpc": 69.7, "distance_err_mpc": 2.4, "log_sfr_msun_yr": -0.77, "log_sfr_err": 0.06, "log_stellar_mass": 8.90, "source": "ALFALFA-SDSS catalogue, VizieR J/AJ/160/271, AGC 334356 (22 micron star-formation rate); heliocentric redshift 0.0162 in NED"},
+ "sfr_calibration": {"log_L1p4_per_msun_yr": 28.20, "source": "arXiv:1204.3552; spectral index -0.8 assumed"},
+ "askap_1367_beam": [9.70, 8.40, -78.07],
+ "askap_1367_centroid_err": [0.60, 0.48],
+ "vlass_tile": {"tile": "T11t35.J230600+003000", "pixels_searched": 12943610, "pixels_reaching_supernova_level": 14, "separate_places": 10, "definition": "matched-filter flux over the 1 square degree image; mean of epochs 3.1 and 4.1 at least 4.82 times its local noise and rise from epochs 1.1 and 2.1 at least 4.01 times its error, the values at the pixel of the supernova; places with any source above 1.2 mJy left out", "supernovae_searched": 11357, "pixels_any_split": 49, "places_any_split": 24, "any_split": "same two thresholds for one, two or three earlier epochs against the later ones (2, 14 and 37 pixels)"},
+ "vla_stripe82_1p4ghz": {"flux_mjy": 0.073, "err_mjy": 0.081, "years": "2007 to 2009", "beam_arcsec": 1.8, "source": "image from SkyView, survey arXiv:1103.5749; error from 800 empty positions"},
+ "jvla_stripe82_1p5ghz": {"flux_mjy": 0.018, "err_mjy": 0.078, "project": "13B-272", "beam_arcsec": [16, 10], "faint_source_recovery": 0.44, "source": "public mosaic, survey arXiv:1605.09079; 12 field sources of 0.29 to 0.79 mJy in the August 2025 ASKAP image are recorded there with 44 per cent of that flux on average, so this image is not used as a limit"}
+}

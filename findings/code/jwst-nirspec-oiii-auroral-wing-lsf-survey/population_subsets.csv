@@ -1,0 +1,7 @@
+subset,n_unique,n_well_conditioned,global_p10_delta_r,global_p10_err,global_p10_z_analytic,global_p10_z_boot,selfcal_hg_delta_r,selfcal_hg_err,selfcal_hg_z_analytic,selfcal_hg_z_boot
+all_wing_unique,102,88,0.03365,0.00741,4.54,2.64,0.01012,0.00782,1.29,1.04
+nlr_only,98,85,0.03029,0.00744,4.07,2.36,0.00613,0.00786,0.78,0.66
+nlr_excl_rxcj2248,97,84,,,,,0.0059,0.00901,0.66,0.52
+g235m_nom,71,61,0.01829,0.00941,1.94,1.38,0.00779,0.00985,0.79,0.57
+g395m_nom,22,21,0.05888,0.01221,4.82,2.87,0.01273,0.01308,0.97,0.67
+blr_agn_only,4,3,0.395,0.07718,5.12,3.04,,,,

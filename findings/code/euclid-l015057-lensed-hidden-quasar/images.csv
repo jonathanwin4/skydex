@@ -1,0 +1,6 @@
+part,east_arcsec,north_arcsec,VIS_relative,Y_relative,J_relative,H_relative,note
+SE image,1.70,-1.19,1.000,1.000,1.000,1.000,"as compact as a star in VIS; Euclid catalogue 6.48 uJy in VIS (22nd magnitude), 34.7 uJy in H"
+NW image,-0.60,0.42,0.282,0.595,0.613,0.702,"point on the ring; 0.33 in VIS when the lens model describes the ring"
+NE image,1.45,0.49,0.046,0.245,0.230,0.218,"faint point on the ring"
+lens galaxy 1,0.28,0.11,,,,,"centre of its light, held fixed in the lens model"
+lens galaxy 2,0.44,-1.12,,,,,"centre of its light, held fixed in the lens model"

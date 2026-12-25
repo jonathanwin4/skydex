@@ -1,0 +1,17 @@
+table,column,value,error,meaning
+gaia_source,source_id,1976448708737194112,,V2173 Cygni
+gaia_source,parallax,2.8963,0.0963,mas
+gaia_source,pmra,5.0115,0.0500,mas a year (2014-2020)
+gaia_source,pmdec,0.4304,0.0522,mas a year
+gaia_source,phot_g_mean_mag,6.5670,,magnitude in G
+gaia_source,ruwe,7.8886,,poor fit of the positions (good: about 1)
+gaia_source,astrometric_excess_noise,1.5516,,mas
+gaia_source,phot_variable_best_class,SPB,,automatic class: slowly pulsating B star
+nss_two_body_orbit,solution_type,EclipsingBinary,,automatic model of the light curve
+nss_two_body_orbit,period,0.6313325,,days
+nss_two_body_orbit,inclination,56.96,2.29,degrees
+nss_two_body_orbit,mass_ratio,0.069,0.022,smaller over larger mass
+nss_two_body_orbit,fill_factor_primary,1.0007,,1 = fills its share of the common surface
+nss_two_body_orbit,fill_factor_secondary,1.0031,0.0076,same for the smaller star
+gaia_source,source_id (neighbour),1976447987185308160,,"G 10.55, 48.6 arcsec away, parallax 2.85, motion 4.24 and 0.15 mas a year"
+gaia_source,source_id (neighbour),1976448708737195776,,"G 13.61, 20.5 arcsec away, background star (parallax 0.32)"

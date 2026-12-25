@@ -1,0 +1,36 @@
+id,subtype,orbit_status,best_h95_hz,P_orb_days,n_orbits_o4,eccentricity,asini_compact_lts,K1_kms,df_orb_semi_100hz_bins,df_orb_pp_100hz_bins,df_orb_pp_fbest_bins,o4_window_pp_100hz_bins,o4_window_pp_fbest_bins,intra_sft_max_100hz_bins,intra_sft_max_fbest_bins,h95_degradation_100hz,h95_degradation_fbest,orbit_reference
+CygX1,XRB_BH,binary_isolated_kernel_severe,370.0,5.5998,163.2,0.019,36.9340,143.82,86.35,172.71,639.01,172.71,639.01,2.097,7.759,4.82x,6.68x,"Miller-Jones et al. 2021 (Science 371, 1046)"
+CygX3,XRB_BH,binary_isolated_kernel_severe,370.0,0.1997,4576.5,0.000,3.1567,344.62,206.92,413.83,1531.18,413.83,1531.18,135.630,501.830,6.19x,9.25x,"Zdziarski et al. 2013 (MNRAS 429, L104; WR+CO)"
+GRS1915,XRB_BH,binary_isolated_kernel_severe,330.0,33.8500,27.0,0.000,9.3003,5.99,3.59,7.19,23.72,7.19,23.72,0.014,0.046,2.15x,2.93x,"Reid et al. 2014 (ApJ 796, 2); Steeghs et al. 2013"
+V404Cyg,XRB_BH,binary_isolated_kernel_severe,370.0,6.4710,141.2,0.000,3.7488,12.63,7.58,15.16,56.10,15.16,56.10,0.153,0.567,2.61x,3.64x,"Khargharia et al. 2010 (ApJ 716, 1105)"
+GROJ1655,XRB_BH,binary_isolated_kernel_severe,350.0,2.6216,348.6,0.000,7.6851,63.91,38.37,76.74,268.60,76.74,268.60,1.916,6.706,3.93x,5.38x,Beer & Podsiadlowski 2002; Orosz & Bailyn 1997
+GX339-4,XRB_BH,binary_isolated_kernel_severe,350.0,1.7587,519.7,0.000,3.9084,48.45,29.09,58.18,203.62,58.18,203.62,2.165,7.578,3.67x,5.02x,"Heida et al. 2017 (ApJ 846, 132; q=0.18, i=37-78 deg)"
+XTEJ1550,XRB_BH,binary_isolated_kernel_severe,370.0,1.5420,592.7,0.000,0.8466,11.97,7.19,14.38,53.20,14.38,53.20,0.610,2.258,2.57x,3.59x,"Orosz et al. 2011 (ApJ 730, 75)"
+LMCX1,XRB_BH,binary_isolated_kernel_severe,390.0,3.9092,233.8,0.000,37.4235,208.71,125.31,250.62,977.42,250.62,977.42,4.196,16.364,5.29x,7.42x,"Orosz et al. 2009 (ApJ 697, 573)"
+LMCX3,XRB_BH,binary_isolated_kernel_severe,390.0,1.7048,536.1,0.000,9.7949,125.26,75.21,150.41,586.61,150.41,586.61,5.775,22.521,4.65x,6.53x,"Orosz et al. 2014 (ApJ 794, 154)"
+M33X7,XRB_BH,binary_isolated_kernel_severe,290.0,3.4530,264.7,0.000,77.4891,489.25,293.75,587.51,1703.77,587.51,1703.77,11.136,32.294,6.55x,8.58x,"Orosz et al. 2007 (Nature 449, 872)"
+4U1543-47,XRB_BH,binary_isolated_kernel_severe,350.0,1.1164,818.6,0.000,1.7513,34.20,20.53,41.06,143.72,41.06,143.72,2.407,8.426,3.36x,4.59x,"Orosz 2003 (IAU Symp. 212, 365)"
+A0620-00,XRB_BH,binary_isolated_kernel_severe,290.0,0.3230,2829.5,0.000,0.3905,26.36,15.83,31.65,91.80,31.65,91.80,6.414,18.601,3.13x,4.09x,"Cantrell et al. 2010 (ApJ 710, 1127)"
+MAXIJ1820,XRB_BH,binary_isolated_kernel_severe,250.0,0.6855,1333.2,0.000,0.9993,31.78,19.08,38.16,95.40,38.16,95.40,3.643,9.109,3.29x,4.14x,"Torres et al. 2020 (ApJ 893, L37; q=0.072)"
+MAXIJ1348,XRB_BH,binary_isolated_kernel_unmeasured_orbit,350.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Confirmed transient BH LMXB; orbital period unmeasured (isolated-kernel limit only)
+MAXIJ1535,XRB_BH,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Confirmed transient BH LMXB; orbital period unmeasured (isolated-kernel limit only)
+H1743-322,XRB_BH,binary_isolated_kernel_unmeasured_orbit,350.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Recurrent BH LMXB (P_orb >~ 10 hr inferred); no full orbital ephemeris (isolated-kernel limit only)
+4U1630-47,XRB_BH,binary_isolated_kernel_unmeasured_orbit,350.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Recurrent BH LMXB; orbital period unmeasured (isolated-kernel limit only)
+GaiaBH1,Gaia_BH,binary_isolated_kernel_severe,390.0,185.5900,4.92,0.451,49.3173,6.491,3.90,7.79,30.40,7.79,30.40,0.0081,0.0317,1.75x,2.77x,"El-Badry et al. 2023 (MNRAS 518, 1057)"
+GaiaBH2,Gaia_BH,binary_isolated_kernel_moderate,370.0,1276.7000,0.72,0.518,151.3756,3.022,1.81,3.63,13.43,3.42,12.65,0.0007,0.0025,1.07x,1.16x,"El-Badry et al. 2023 (MNRAS 521, 4323)"
+GaiaBH3,Gaia_BH,binary_isolated_kernel_mild_o4_apastron,390.0,4253.1000,0.21,0.729,175.6009,1.315,0.79,1.58,6.16,0.25,0.98,0.0002,0.0009,1.00x,1.10x,"Gaia Collaboration / Panuzzo et al. 2024 (A&A 686, L2)"
+M82X1,ULX,binary_isolated_kernel_unmeasured_orbit,350.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting ULX/IMBH binary (62 d candidate modulation); no orbital demodulation (isolated-kernel limit only)
+NGC1313X1,ULX,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+NGC1313X2,ULX,binary_isolated_kernel_unmeasured_orbit,370.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Pulsating NS ULX binary (~6.1 d candidate optical period); no orbital demodulation (isolated-kernel limit only)
+HolmIX_X1,ULX,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+HolmII_X1,ULX,binary_isolated_kernel_unmeasured_orbit,370.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+IC342X1,ULX,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+NGC5408X1,ULX,binary_isolated_kernel_unmeasured_orbit,350.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+NGC5204X1,ULX,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+M101ULX1,ULX,binary_isolated_kernel_unmeasured_orbit,430.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,"WR+BH accreting binary (P_orb = 8.2 d, Liu et al. 2013); no full a_1 sin i demodulation (isolated-kernel limit only)"
+CircULX5,ULX,binary_isolated_kernel_unmeasured_orbit,350.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting extragalactic ULX binary; orbital parameters unmeasured (isolated-kernel limit only)
+NGC5907X1,ULX,binary_isolated_kernel_severe,390.0,5.3000,172.4,0.000,2.4991,10.28,6.17,12.35,48.16,12.35,48.16,0.152,0.595,2.48x,3.50x,"Israel et al. 2017 (Science 355, 817; PULX NS)"
+NGC7793P13,ULX,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,"Pulsating NS ULX binary (P_orb ~ 64 d, Fuerst et al. 2018); no orbital demodulation (isolated-kernel limit only)"
+NGC300X1,ULX,binary_isolated_kernel_unmeasured_orbit,370.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,"Pulsating NS ULX + RSG binary (wide orbit, Heida et al. 2019); no orbital demodulation (isolated-kernel limit only)"
+M51ULX7,ULX,binary_isolated_kernel_severe,350.0,2.0000,457.0,0.000,27.9999,305.22,183.26,366.52,1282.82,366.52,1282.82,11.994,41.980,5.81x,7.91x,"Rodriguez Castillo et al. 2020 (ApJ 895, 60; PULX NS)"
+HLX1,ULX,binary_isolated_kernel_unmeasured_orbit,390.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Accreting IMBH candidate (~370 d outburst recurrence); no orbital demodulation (isolated-kernel limit only)

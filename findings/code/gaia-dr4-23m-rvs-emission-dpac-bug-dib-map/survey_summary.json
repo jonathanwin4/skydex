@@ -1,0 +1,101 @@
+{
+  "survey": "Gaia DR4 All-Sky 22.92M-Spectrum RVS Tensor-Core Archival Survey",
+  "archive_source": "ESA Gaia DR4 RvsMeanSpectrum (846-870 nm, R=11,500, 961 vacuum pixels)",
+  "sweep": {
+    "n_parquet_files_total_archive": 6535,
+    "n_parquet_files_streamed": 589,
+    "n_spectra_total": 22915372,
+    "n_spectra_clean": 18299738,
+    "n_spectra_inv_rv_clean": 10555640,
+    "total_gb_streamed": 162.46,
+    "elapsed_s": 969.2,
+    "sustained_end_to_end_spec_per_s": 23644.4
+  },
+  "benchmark_and_parity": {
+    "n_parity_spectra": 256,
+    "fp64_vs_gpu_median_abs_dsnr": 7.778384505385816e-06,
+    "fp64_vs_gpu_p95_abs_dsnr": 0.001383992921910604,
+    "cpu_fp64_direct_lag_spec_per_s": 12.41,
+    "gpu_core_spec_per_s": 130227.4,
+    "gpu_full_verified_spec_per_s": 83209.0,
+    "speedup_over_1core_cpu_fp64": 10489.6
+  },
+  "real_null_controls": {
+    "n_clean_null_spectra": 505381,
+    "emission_flip_nulls": 3,
+    "emission_flip_fdr_pct": 0.00059,
+    "sb2_flip_nulls": 0,
+    "sb2_flip_fdr_pct": 0.0,
+    "hvs_flip_nulls": 2284,
+    "dib_inv_nulls_snr65": 458,
+    "dib_inv_mean_ew_mA": 163.39
+  },
+  "synthetic_injections": {
+    "hvs_paschen_plus1017_kms_snr_ge_10_recovery_pct": 100.0,
+    "d6_wd_caii_minus1650_kms_snr_ge_10_recovery_pct": 100.0,
+    "dib_8620_injected_ew_mA": 200.0,
+    "dib_8620_injected_v_kms": -48.0,
+    "dib_8620_recovered_median_ew_mA": 213.9,
+    "dib_8620_recovered_median_v_kms": -48.0
+  },
+  "channels": {
+    "emission_accretors": {
+      "total_detections": 159,
+      "top_vetted_count": 30,
+      "dpac_confirmed_in_top30": 23,
+      "dpac_missed_zero_flag_in_top30": 7,
+      "dpac_missed_fraction_pct": 23.3,
+      "rescued_double_peaked_disk_emitters_from_hvs_audit": 120
+    },
+    "hvs_and_d6_wd": {
+      "raw_triggers": 268,
+      "visually_audited_top": 150,
+      "double_peaked_emission_valley_impostors": 120,
+      "weak_paschen_or_continuum_ripples": 30,
+      "confirmed_new_bright_hvs_grvs_lt_14p5": 0,
+      "real_controls": [
+        {
+          "name": "S5-HVS1 (+1017 km/s)",
+          "source_id": 6513109241989477504,
+          "combined_transits": 56,
+          "invalid_radial_velocity": true,
+          "med_snr_pix": 1.41,
+          "abs_snr": 3.66,
+          "abs_multi_snr": 2.34
+        },
+        {
+          "name": "LP 40-365 (+498 km/s)",
+          "source_id": 1711956376295435520,
+          "combined_transits": 46,
+          "invalid_radial_velocity": true,
+          "med_snr_pix": 1.77,
+          "abs_snr": 4.05,
+          "abs_multi_snr": 1.89
+        }
+      ]
+    },
+    "pass2_sb2": {
+      "raw_triggers": 3973,
+      "flip_null_count": 0,
+      "dominant_astrophysical_mimic": "A/early-F stars (BP-RP=0.33-0.50) where intrinsic Pa15 854.773 nm (+115 km/s redward of Ca II 854.444 nm) mimics a secondary component at dv=+56..+64 km/s",
+      "cool_star_wide_split_survivor_source_id": 4399927741139830144
+    },
+    "dib_8620_allsky_3d": {
+      "n_warm_stars": 1069737,
+      "n_healpix_nside32_pixels": 1722,
+      "n_sightlines_snr_ge_6p5": 4829,
+      "high_lat_ge45_floor_mA": 109.38,
+      "plane_lt10_med_raw_mA": 156.7,
+      "plane_lt10_med_excess_mA": 47.32,
+      "plane_lt10_p90_excess_mA": 99.17,
+      "plane_b2_peak_med_excess_mA": 63.3,
+      "mid_lat_15_35_med_raw_mA": 113.8,
+      "mid_lat_15_35_med_excess_mA": 4.42,
+      "high_lat_ge35_med_excess_mA": 0.21,
+      "max_pixel_excess_mA": 162.5,
+      "parallax_tomography_n_verified": 107,
+      "parallax_tomography_dist_min_kpc": 0.11,
+      "parallax_tomography_dist_max_kpc": 9.93
+    }
+  }
+}

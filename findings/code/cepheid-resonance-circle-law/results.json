@@ -1,0 +1,504 @@
+{
+ "velocity law, Hocde+24": {
+  "stars": 154,
+  "resonance_period_d": 8.89,
+  "period_95": [
+   8.71,
+   9.09
+  ],
+  "Re x0": [
+   0.9488,
+   0.0048
+  ],
+  "Im x0": [
+   -0.0734,
+   0.0047
+  ],
+  "Re k": [
+   0.0381,
+   0.0015
+  ],
+  "Im k": [
+   0.0004,
+   0.0012
+  ],
+  "Re a": [
+   -1.5691,
+   0.0282
+  ],
+  "Im a": [
+   0.314,
+   0.0193
+  ],
+  "phase of k, deg": [
+   0.6,
+   1.8
+  ]
+ },
+ "velocity law, unseen VELOCE stars only": {
+  "stars": 61,
+  "resonance_period_d": 9.23,
+  "period_95": [
+   8.86,
+   9.93
+  ],
+  "Re x0": [
+   0.965,
+   0.0132
+  ],
+  "Im x0": [
+   -0.0813,
+   0.0077
+  ],
+  "Re k": [
+   0.0415,
+   0.0032
+  ],
+  "Im k": [
+   0.0015,
+   0.0023
+  ],
+  "Re a": [
+   -1.5053,
+   0.0709
+  ],
+  "Im a": [
+   0.431,
+   0.0533
+  ],
+  "phase of k, deg": [
+   2.0,
+   3.2
+  ]
+ },
+ "velocity law, all VELOCE": {
+  "stars": 151,
+  "resonance_period_d": 9.01,
+  "period_95": [
+   8.8,
+   9.32
+  ],
+  "Re x0": [
+   0.9546,
+   0.0062
+  ],
+  "Im x0": [
+   -0.0757,
+   0.0041
+  ],
+  "Re k": [
+   0.0378,
+   0.0015
+  ],
+  "Im k": [
+   0.0,
+   0.001
+  ],
+  "Re a": [
+   -1.554,
+   0.032
+  ],
+  "Im a": [
+   0.3354,
+   0.0176
+  ],
+  "phase of k, deg": [
+   0.0,
+   1.6
+  ]
+ },
+ "light law, LMC odd (training)": {
+  "stars": 1104,
+  "resonance_period_d": 8.63,
+  "period_95": [
+   8.27,
+   8.88
+  ],
+  "Re x0": [
+   0.9359,
+   0.0088
+  ],
+  "Im x0": [
+   -0.1766,
+   0.0061
+  ],
+  "Re k": [
+   -0.0319,
+   0.0027
+  ],
+  "Im k": [
+   0.0458,
+   0.0021
+  ],
+  "Re c0": [
+   -0.1357,
+   0.0095
+  ],
+  "Im c0": [
+   -0.1448,
+   0.0093
+  ],
+  "Re a": [
+   -0.9914,
+   0.0377
+  ],
+  "Im a": [
+   -1.1953,
+   0.0772
+  ],
+  "Re b": [
+   1.3763,
+   0.0281
+  ],
+  "Im b": [
+   0.2193,
+   0.0474
+  ],
+  "phase of k, deg": [
+   124.9,
+   3.0
+  ]
+ },
+ "light law refitted, LMC even": {
+  "stars": 1204,
+  "resonance_period_d": 8.68,
+  "period_95": [
+   8.33,
+   8.92
+  ],
+  "Re x0": [
+   0.9385,
+   0.0088
+  ],
+  "Im x0": [
+   -0.1978,
+   0.0074
+  ],
+  "Re k": [
+   -0.0345,
+   0.0035
+  ],
+  "Im k": [
+   0.0516,
+   0.0025
+  ],
+  "Re c0": [
+   -0.1441,
+   0.0109
+  ],
+  "Im c0": [
+   -0.1307,
+   0.0104
+  ],
+  "Re a": [
+   -1.0039,
+   0.0455
+  ],
+  "Im a": [
+   -1.2242,
+   0.0762
+  ],
+  "Re b": [
+   1.3902,
+   0.0435
+  ],
+  "Im b": [
+   0.1402,
+   0.0426
+  ],
+  "phase of k, deg": [
+   123.8,
+   3.2
+  ]
+ },
+ "light law refitted, SMC": {
+  "stars": 2535,
+  "resonance_period_d": 8.23,
+  "period_95": [
+   7.85,
+   8.61
+  ],
+  "Re x0": [
+   0.9152,
+   0.0111
+  ],
+  "Im x0": [
+   -0.1763,
+   0.0093
+  ],
+  "Re k": [
+   -0.0244,
+   0.0032
+  ],
+  "Im k": [
+   0.044,
+   0.0029
+  ],
+  "Re c0": [
+   -0.0661,
+   0.0103
+  ],
+  "Im c0": [
+   -0.1943,
+   0.0091
+  ],
+  "Re a": [
+   -1.3895,
+   0.0312
+  ],
+  "Im a": [
+   -0.9763,
+   0.0326
+  ],
+  "Re b": [
+   1.5327,
+   0.0372
+  ],
+  "Im b": [
+   0.1581,
+   0.036
+  ],
+  "phase of k, deg": [
+   119.0,
+   3.6
+  ]
+ },
+ "light law refitted, Milky Way": {
+  "stars": 911,
+  "resonance_period_d": 8.98,
+  "period_95": [
+   8.82,
+   9.16
+  ],
+  "Re x0": [
+   0.9533,
+   0.005
+  ],
+  "Im x0": [
+   -0.1691,
+   0.0048
+  ],
+  "Re k": [
+   -0.0371,
+   0.0024
+  ],
+  "Im k": [
+   0.0394,
+   0.0018
+  ],
+  "Re c0": [
+   -0.1173,
+   0.0119
+  ],
+  "Im c0": [
+   -0.1788,
+   0.0137
+  ],
+  "Re a": [
+   -1.0273,
+   0.0803
+  ],
+  "Im a": [
+   -1.0547,
+   0.058
+  ],
+  "Re b": [
+   1.1961,
+   0.0562
+  ],
+  "Im b": [
+   0.2465,
+   0.0277
+  ],
+  "phase of k, deg": [
+   133.3,
+   2.5
+  ]
+ },
+ "held-out velocity: train Hocde+24, test unseen VELOCE": {
+  "stars": 61,
+  "law": {
+   "constants": 6,
+   "E": 0.1123,
+   "law_minus_this_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "one polynomial, degree 5 (Tanvir+05 form)": {
+   "constants": 14,
+   "E": 0.1444,
+   "law_minus_this_95": [
+    -0.0498,
+    -0.0148
+   ]
+  },
+  "one polynomial, degree 7": {
+   "constants": 18,
+   "E": 0.1268,
+   "law_minus_this_95": [
+    -0.029,
+    -0.0
+   ]
+  },
+  "two quadratics split at 10 d (Yoachim+09 form)": {
+   "constants": 14,
+   "E": 0.107,
+   "law_minus_this_95": [
+    -0.0166,
+    0.0253
+   ]
+  },
+  "two cubics split at 10 d (Yoachim+09 form)": {
+   "constants": 18,
+   "E": 0.1161,
+   "law_minus_this_95": [
+    -0.0153,
+    0.0064
+   ]
+  }
+ },
+ "held-out light: train LMC odd, test LMC even": {
+  "stars": 1204,
+  "law": {
+   "constants": 10,
+   "E": 0.0616,
+   "law_minus_this_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "one polynomial, degree 5 (Tanvir+05 form)": {
+   "constants": 16,
+   "E": 0.0706,
+   "law_minus_this_95": [
+    -0.013,
+    -0.006
+   ]
+  },
+  "one polynomial, degree 7": {
+   "constants": 20,
+   "E": 0.0682,
+   "law_minus_this_95": [
+    -0.0094,
+    -0.0007
+   ]
+  },
+  "two quadratics split at 10 d (Yoachim+09 form)": {
+   "constants": 16,
+   "E": 0.0637,
+   "law_minus_this_95": [
+    -0.005,
+    0.0019
+   ]
+  },
+  "two cubics split at 10 d (Yoachim+09 form)": {
+   "constants": 20,
+   "E": 0.06,
+   "law_minus_this_95": [
+    -0.0009,
+    0.0044
+   ]
+  }
+ },
+ "held-out light: train LMC odd, test SMC": {
+  "stars": 2535,
+  "law": {
+   "constants": 10,
+   "E": 0.0894,
+   "law_minus_this_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "one polynomial, degree 5 (Tanvir+05 form)": {
+   "constants": 16,
+   "E": 0.0937,
+   "law_minus_this_95": [
+    -0.0069,
+    -0.0012
+   ]
+  },
+  "one polynomial, degree 7": {
+   "constants": 20,
+   "E": 0.0943,
+   "law_minus_this_95": [
+    -0.0075,
+    -0.0024
+   ]
+  },
+  "two quadratics split at 10 d (Yoachim+09 form)": {
+   "constants": 16,
+   "E": 0.0891,
+   "law_minus_this_95": [
+    -0.0018,
+    0.0024
+   ]
+  },
+  "two cubics split at 10 d (Yoachim+09 form)": {
+   "constants": 20,
+   "E": 0.0883,
+   "law_minus_this_95": [
+    -0.0009,
+    0.0032
+   ]
+  }
+ },
+ "held-out light: train LMC odd, test Milky Way": {
+  "stars": 911,
+  "law": {
+   "constants": 10,
+   "E": 0.0795,
+   "law_minus_this_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "one polynomial, degree 5 (Tanvir+05 form)": {
+   "constants": 16,
+   "E": 0.0946,
+   "law_minus_this_95": [
+    -0.0181,
+    -0.0123
+   ]
+  },
+  "one polynomial, degree 7": {
+   "constants": 20,
+   "E": 0.0866,
+   "law_minus_this_95": [
+    -0.0092,
+    -0.0051
+   ]
+  },
+  "two quadratics split at 10 d (Yoachim+09 form)": {
+   "constants": 16,
+   "E": 0.0819,
+   "law_minus_this_95": [
+    -0.0043,
+    -0.0006
+   ]
+  },
+  "two cubics split at 10 d (Yoachim+09 form)": {
+   "constants": 20,
+   "E": 0.0796,
+   "law_minus_this_95": [
+    -0.0016,
+    0.0014
+   ]
+  }
+ },
+ "control: shuffled periods": {
+  "E real": 0.0819,
+  "E shuffled, mean and lowest of 60": [
+   0.1604,
+   0.1536
+  ]
+ },
+ "control: mocks without a resonance": {
+  "cost of law minus two quadratics, real data": -184.7,
+  "same, 60 mocks, mean and lowest": [
+   192.5,
+   109.4
+  ]
+ }
+}

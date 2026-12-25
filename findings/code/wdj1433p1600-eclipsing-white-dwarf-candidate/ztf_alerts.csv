@@ -1,0 +1,11 @@
+ztf_object,mjd_utc_start,band,sign,minutes_from_predicted_mid_eclipse,cycle,after_searched_data
+ZTF19aavrutl,58633.25602,g,-1,-2.05,-6359,0
+ZTF19aavrutl,58639.23311,g,-1,-0.91,-6309,0
+ZTF19aavrutl,59348.34164,g,-1,-0.21,-376,0
+ZTF19aavrutl,59722.31704,g,-1,-2.19,2753,0
+ZTF19aavrutl,60064.26206,g,-1,-1.51,5614,0
+ZTF19aavrutl,60080.27862,g,-1,-0.69,5748,0
+ZTF19aavrutl,60502.18774,g,-1,1.79,9278,0
+ZTF19aavrutl,60789.38687,r,-1,-1.26,11681,1
+ZTF19aavrutl,60814.36769,r,-1,-0.28,11890,1
+ZTF19aavrutl,60821.29959,g,-1,-1.03,11948,1

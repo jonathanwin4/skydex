@@ -1,0 +1,4 @@
+dataset,url,date,units
+v11,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS1.2.ql.T21t23.J221816+403000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,2019-05-19T10:40:04.125000,Jy/beam
+v12,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS2.2.ql.T21t23.J221816+403000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,2021-10-24T05:53:11.850000,Jy/beam
+v13,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS3.2.ql.T21t23.J221816+403000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,2024-05-25T09:05:22.200000,Jy/beam

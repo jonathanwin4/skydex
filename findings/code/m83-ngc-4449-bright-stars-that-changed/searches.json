@@ -1,0 +1,184 @@
+{
+ "objects": "The four stars of stars.csv",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported that these stars changed, or listed them as variable or massive stars?",
+ "answer": "No report of the changes found. Star 4 is flagged as variable in Gaia DR4.",
+ "searches": [
+  {
+   "service": "SIMBAD (IDIA copy)",
+   "query": "position, 4 arcsec, all four",
+   "result": "Nothing within 2 arcsec. Star 1: X-ray source [LET2019] NGC 5236 366 and radio source [RWL2020] 226, both 2.2 arcsec away. Star 2: cluster candidate [SL2011] NGC 5236 1 550 at 2.0 arcsec. Star 4: cluster [WCK2011] 15 at 2.6 arcsec. Star 3: nothing. Controls: the centres of M83 and NGC 4449 return the galaxies and several sources"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "sources near the four; gaia_source, vari_summary, vari_classifier_result, vari_cepheid, vari_long_period_variable for star 4; epoch photometry",
+   "result": "Star 4 is 6175800446347157248 at 0.01 arcsec: flag VARIABLE, 58 selected G transits, G 19.17 to 20.08, automatic class Cepheid with probability 0.98, not in the Cepheid or long-period tables. Stars 1 to 3: no source within 4 arcsec"
+  },
+  {
+   "service": "Hubble Source Catalog v3 (MAST)",
+   "query": "position",
+   "result": "All four listed, numbers in stars.csv"
+  },
+  {
+   "service": "Hubble Catalog of Variables (MAST; Bonanos et al. 2019, A&A 630, A92)",
+   "query": "0.1 degrees around M83 and NGC 4449",
+   "result": "No entries, so neither galaxy is covered. Control: M31, M101 and IC 1613 return thousands"
+  },
+  {
+   "service": "VizieR J/A+A/578/A100, infrared massive stars of M83 (Williams et al. 2015)",
+   "query": "position, 3,240 entries",
+   "result": "nearest 3.3 arcsec (star 4)"
+  },
+  {
+   "service": "VizieR J/A+A/686/A77, dusty massive stars (Bonanos et al. 2024)",
+   "query": "position, 59 entries in M83",
+   "result": "nearest 6.5 arcsec (star 2)"
+  },
+  {
+   "service": "VizieR J/ApJ/923/239, novae in M83",
+   "query": "position, 17 entries",
+   "result": "nearest 16 arcsec (star 1)"
+  },
+  {
+   "service": "VizieR J/ApJ/877/110 and J/ApJ/839/88, Spitzer variables and transients",
+   "query": "position, 53 and 5 entries in M83",
+   "result": "nearest 27 arcsec (star 4)"
+  },
+  {
+   "service": "VizieR J/ApJS/228/5, Spitzer point sources in M83 (Khan 2017)",
+   "query": "position, 8,969 entries",
+   "result": "A source of 15.1 mag at 3.6 um lies 1.0 arcsec from star 4; it is far brighter than star 4 in JWST's images and belongs to its neighbours. Nearest to stars 1 and 2: 3.8 and 2.3 arcsec"
+  },
+  {
+   "service": "VizieR J/ApJ/889/154, star clusters in NGC 4449 (Whitmore et al. 2020)",
+   "query": "position, 594 entries",
+   "result": "nearest 5.5 arcsec from star 3"
+  },
+  {
+   "service": "arXiv:2208.05892 (Solovyeva et al. 2021, MNRAS 507, 4352)",
+   "query": "source text with all tables: the four stars studied, by position",
+   "result": "J122810.94+440540.6, J122811.70+440550.9, J122809.72+440514.8 and J122817.83+440630.8; none is star 3 (nearest J122817.83+440630.8, 39 arcsec). The paper classifies J122809.72+440514.8 and J122817.83+440630.8 as luminous blue variables"
+  },
+  {
+   "service": "Cepheids in M83 from the Very Large Telescope: astro-ph/0303101 (12 stars) and astro-ph/0304440 (112 stars)",
+   "query": "field of view, from the positions in the tables of the source texts",
+   "result": "The field ends at about Dec -29:50:23 and RA 13:36:59.6; stars 1, 2 and 4 lie outside, more than 1 arcminute south of it"
+  },
+  {
+   "service": "arXiv:2507.03420, stars of NGC 4449 in the JWST images of programme 1783",
+   "query": "source text: single stars, variable stars",
+   "result": "Describes groups of stars, among them massive giants as bright as star 3; no list of single stars, no comparison of dates"
+  },
+  {
+   "service": "arXiv:1507.05823 (Reynolds et al. 2015, MNRAS 453, 2885), Hubble search for vanished stars",
+   "query": "list of galaxies in the source text",
+   "result": "neither M83 nor NGC 4449 is mentioned"
+  },
+  {
+   "service": "The Astronomer's Telegram 4723, 4732",
+   "query": "luminous red variable and novae in M83",
+   "result": "The red variable at 13:36:54.74 -29:53:03.5 is EQ J133654.7-295302.5, the disappearing star of doi:10.5281/zenodo.25109287; it lies 83 arcsec from star 4 and further from the others"
+  },
+  {
+   "service": "NASA ADS",
+   "query": "M83 or NGC 4449 with variable, supergiant, massive stars, luminous blue variable, vanished or failed supernova; full text of the four J-names",
+   "result": "No paper on these stars; no hit for the names. Reviews of failed supernovae and one proposal text for JWST programme 3589 (cool supergiants in NGC 4449) read as abstracts"
+  },
+  {
+   "service": "arXiv listing",
+   "query": "M83 with JWST and red supergiant; NGC 4449 variable; disappearing stars with JWST; failed supernova with JWST and search",
+   "result": "nothing on these stars"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases, newest first: \"NGC 4449\" (alone, with JWST, with variable); \"NGC 5236\" with JWST; \"M83\" with disappearing, failed supernova, luminous blue variable; the four J-names in short form; the positions to four decimals; the Gaia number; \"disappearing star\" with JWST; \"FEAST\" with red supergiant",
+   "result": "One relevant record: doi:10.5281/zenodo.25109287 (Coll Rovira, 12 December 2026, CC BY 4.0) on the disappearing star EQ J133654.7-295302.5 in M83 at 204.2280466, -29.8842567. None of our four stars: 83 arcsec from star 4, more from the others. Nothing on variable stars in NGC 4449, nothing for our names, positions or the Gaia number"
+  },
+  {
+   "service": "Skydex, all entries (state of 2026-12-23 10:42 UTC) and pull requests",
+   "query": "the four positions within 4 arcsec against every position in the text files up to 400 kB; M83, NGC 4449 by name",
+   "result": "None of the four. By name only two outer Solar System objects found in images centred on M83. Control: a star of another entry was found again. 84 larger files were not read"
+  }
+ ],
+ "not_covered": [
+  "Tables that the VizieR copies did not return for these galaxies: the red supergiants of Chun et al. (2017, MNRAS 467, 102) in NGC 4449, the dusty stars of Khan et al. (2013, 2015), the clusters of Chandar et al. (2010) in M83",
+  "A search of all VizieR catalogues at once timed out",
+  "The Transient Name Server was not asked",
+  "Ground-based images of 2013 to 2026 (DECam, Legacy Surveys) were not measured; the combined Spitzer image was looked at for star 2 only (no source, but too coarse to tell)",
+  "Unpublished work on the same public images, for instance by the teams of JWST programmes 1783 and 3589"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J133709.03-295127.2\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J133709\" OR full:\"J133708\" OR full:\"J133709.03\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J1337-2951\") OR (full:J133709* AND full:2951*) OR (full:J133708* AND full:2951*) OR (full:\"13 37 09\" AND full:\"29 51 27\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"J133701.88-295129.5\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J133701\" OR full:\"J133702\" OR full:\"J133701.88\") AND database:astronomy",
+    "papers": 13
+   },
+   {
+    "query": "((full:\"J1337-2951\") OR (full:J133701* AND full:2951*) OR (full:J133702* AND full:2951*) OR (full:\"13 37 01\" AND full:\"29 51 29\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"J122816.53+440554.6\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J122816\" OR full:\"J122817\" OR full:\"J122816.53\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J1228+4405\" OR full:\"J1228+4406\") OR (full:J122816* AND full:4405*) OR (full:J122817* AND full:4405*) OR (full:\"12 28 16\" AND full:\"44 05 54\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J133700.55-295229.5\" OR full:\"6175800446347157248\" OR full:\"6175800446343795968\" OR full:\"TIC 1055724459\" OR full:\"TIC1055724459\" OR full:\"1055724459\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J133700\" OR full:\"J133701\" OR full:\"J133700.55\") AND database:astronomy",
+    "papers": 18
+   },
+   {
+    "query": "((full:\"J1337-2952\") OR (full:J133700* AND full:2952*) OR (full:J133701* AND full:2952*) OR (full:\"13 37 00\" AND full:\"29 52 29\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((abs:\"M83\") OR (abs:\"M 83\" OR abs:\"NGC 5236\" OR abs:\"NGC 4449\")) AND (abs:\"red supergiant\" OR abs:\"red supergiants\" OR abs:\"variable stars\" OR abs:\"Cepheids\" OR abs:\"luminous stars\" OR abs:\"supergiants\") AND year:2005-2027",
+    "papers": 49
+   },
+   {
+    "query": "(full:\"NGC 4449\" OR full:\"M83\") AND (full:\"SPIRITS\") AND (full:\"Spitzer\") AND (abs:\"variable\" OR abs:\"variables\" OR abs:\"transients\" OR abs:\"infrared\")",
+    "papers": 6
+   },
+   {
+    "query": "author:\"Maravelias\" AND (full:\"NGC 4449\" OR full:\"M83\" OR full:\"NGC 5236\") AND year:2021-2027",
+    "papers": 5
+   },
+   {
+    "query": "(citations(bibcode:\"2017MNRAS.467..102C\") OR bibcode:\"2017MNRAS.467..102C\")",
+    "papers": 9
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2507.03420\") OR identifier:\"arXiv:2507.03420\")",
+    "papers": 16
+   }
+  ]
+ }
+}

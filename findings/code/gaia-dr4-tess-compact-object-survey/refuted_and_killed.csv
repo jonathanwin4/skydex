@@ -1,0 +1,19 @@
+stream,target,verdict,reason
+Gaia DR4 (MS+NS),UCAC4 197-186074 (6475655404885617920),KILLED,Already published as J2034-5037 (Yamaguchi+24 arXiv:2309.15905 UM-WD; El-Badry+26 arXiv:2608.06453)
+Gaia DR4 (MS+NS),LP 218-63 (1522897482203494784),KILLED,Already published as J1314+3818 (Shahaf+23b; Yamaguchi+24 arXiv:2309.15905; El-Badry+24/26 UM-WD)
+Gaia DR4 (MS+NS),UCAC4 594-128559 (1801110822095134848),KILLED,Already published as J2145+2837 (El-Badry+24 arXiv:2405.00089; El-Badry+26)
+Gaia DR4 (MS+NS),Gaia DR4 2828547783337411200,KILLED,Prior Zenodo 10.5281/zenodo.24805011 (Kadlec 2026-12-04) + circular M_2 below M_Ch under -10% M_1
+Gaia DR4 (MS+NS),Gaia DR4 1106573382943852032,KILLED,Prior Zenodo 10.5281/zenodo.24805011 (Kadlec 2026-12-04) + M_2 below M_Ch under -10% M_1
+Gaia DR4 (MS+NS),UCAC4 336-074303 (6228408122067661952),KILLED,32.2-yr e=0.930 astrometric extrapolation on 5.5-yr baseline; optical G-band K+K triple drops 8.8 to 1.4 sig
+Gaia DR4 (MS+NS),Gaia DR4 5923041483554674048,DOWNGRADED,Optical G-band K+K triple exclusion drops 8.2 to 2.7 sig; TESScut S66 shows 29.2% ptp active variability
+Gaia DR4 (ESA BHOI),Gaia-BHOI-044 (TIC 280762308),KILLED,"13.662 d TESS orbit alias + TESScut S14 diff peak 55.4"" north off-target (not a BH refutation)"
+Gaia DR4 (ESA BHOI),Gaia-BHOI-065 (TIC 79871597),KILLED,"SPOC S33 TPF diff peak 73.9"" south at 26 sig on TIC 744437558/79871642 (target negative in diff)"
+Gaia DR4 (ESA BHOI),Gaia-BHOI-108 (TIC 316570267),DOWNGRADED,"Confirmed 1.2"" on-target (13.509 d), but already cataloged in VSX as ASAS J133426-6352.4 (EC)"
+TESS SPOC 2-min (sdO),EC 22464-6822 (TIC 469981019),KILLED,"S67 TPF diff peak 67.4"" off-target (SNR 340.6) landing 0.75"" from TIC 469981025 (68.2"" away, outside 60"" cut) + published Worters+26"
+TESS 200-sec FFI (WD),2MASS J10394153-0325345 (TIC 62846288),KILLED,"Already published in Oliveira da Rosa+24/25 (arXiv:2407.05214 Table 5, P=30.0544 min) & Kilic+20"
+TESS 200-sec FFI (WD),SDSS J175909.01+231155.7 (TIC 1507548590),KILLED,"Already published in Oliveira da Rosa+24/25 (arXiv:2407.05214 Fig. 2 & Table 5, P=115.632 min)"
+TESS 200-sec FFI (WD),2QZ J120515.8-024223 (WD 1202-024),KILLED,Famous K2 71.23 min WD+BD binary (Rappaport+17; Parsons+17 arXiv:1705.05856); raw -125% bin was Earth-shine spike
+TESS 200-sec FFI (sdB),SDSS J175509.68+540929.2 (TIC 1400704733),KILLED,Double kill: Baran+ / Gaia DR4 0.3637 d HW Vir EB + claimed 65.5/130.9 min was 8f/4f eclipse harmonic alias (ZTF 523.72m)
+TESS 200-sec FFI (sdB),UCAC4 716-006410 (TIC 240783347),KILLED,"Already published in Krzesinski & Balona (2022, arXiv:2204.01604 Table 3) multi-mode g-mode sdBV"
+TESS 200-sec FFI (sdB),UCAC4 212-056737 (TIC 178621334),KILLED,Already published in Sahoo+20 (J/MNRAS/499/5508) & Worters+26 (MNRAS stag1945) multi-mode g-mode sdBV
+TESS 200-sec FFI (Stage-4 blend),"15/31 Stage-4 off-target blends (up to 130.8"")",KILLED,"231"" 11x11 diff-image & flux-conservation rejections incl. Gaia 4996506979251027584 (106.3"", 121% p2p), 6307356875169802752 (113.5"", n105=0), 6260329800780772608 (130.8"", 164% p2p)"

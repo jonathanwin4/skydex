@@ -1,0 +1,133 @@
+{
+  "control1_injections_v2": {
+    "all": {
+      "total": 300,
+      "gpu35": 179,
+      "gate_v2": 99,
+      "pct": 33.0
+    },
+    "snr_ge_10": {
+      "total": 102,
+      "gpu35": 102,
+      "gate_v2": 84,
+      "pct": 82.4
+    },
+    "snr_ge_12": {
+      "total": 82,
+      "gpu35": 82,
+      "gate_v2": 71,
+      "pct": 86.6
+    },
+    "snr_ge_15": {
+      "total": 61,
+      "gpu35": 61,
+      "gate_v2": 56,
+      "pct": 91.8
+    }
+  },
+  "control1_median_dt0_d": 13.26,
+  "control1_snr12_fail_reasons": {
+    "dBIC_kep": 10,
+    "dBIC_acc": 1,
+    "dBIC_jerk": 3,
+    "scan": 2
+  },
+  "control2_ulens_summary": {
+    "n_found": 20,
+    "n_gpu35": 13,
+    "n_vet50": 13,
+    "n_gate_v2": 9
+  },
+  "control2_predicted_lenses": {
+    "Stein_2051_B": {
+      "error": "The read operation timed out"
+    },
+    "LAWD_37": {
+      "n_stars_14arcsec": 19,
+      "stars": [
+        {
+          "sid": 5332606522595646336,
+          "G": 16.56,
+          "plx": 0.16
+        },
+        {
+          "sid": 5332606522595638400,
+          "G": 16.59,
+          "plx": 0.02
+        },
+        {
+          "sid": 5332606522595639424,
+          "G": 17.27,
+          "plx": 0.47
+        },
+        {
+          "sid": 5332606522600611456,
+          "G": 18.78,
+          "plx": 0.69
+        },
+        {
+          "sid": 5332606518267058816,
+          "G": 19.4,
+          "plx": 0.32
+        }
+      ]
+    },
+    "Proxima_Cen": {
+      "n_stars_14arcsec": 20,
+      "stars": [
+        {
+          "sid": 5853495719522344576,
+          "G": 18.38,
+          "plx": 0.6
+        },
+        {
+          "sid": 5853498674459850112,
+          "G": 18.59,
+          "plx": 0.24
+        },
+        {
+          "sid": 5853498678800801920,
+          "G": 18.69,
+          "plx": 0.26
+        },
+        {
+          "sid": 5853498678821076992,
+          "G": 18.75,
+          "plx": 0.25
+        },
+        {
+          "sid": 5853498674459840384,
+          "G": 18.76,
+          "plx": 0.61
+        }
+      ]
+    }
+  },
+  "control3_nulls_v2": {
+    "time_shuffled_pass": 0,
+    "time_shuffled_total": 24250,
+    "time_shuffled_fp_pct": 0.0,
+    "binary_pass_v2": 8,
+    "binary_pass_strict": 0,
+    "binary_total": 2000
+  },
+  "control4_acgw_48files": {
+    "n_pop_pix": 58,
+    "n_valid_bins": 103,
+    "expected_P": 0.0032,
+    "f35_E2_cross": 0.0010040214807606742,
+    "f35_E2_snr": 405.94597197121016,
+    "f35_B2_cross": 3.8774639182999937e-05,
+    "f65_E2_cross": 0.0001589698352540222,
+    "f65_E2_snr": 84.8316840288924,
+    "f65_B2_cross": 3.14206240468587e-05,
+    "f35_cross_col": 0.0010221361492794465,
+    "f35_diff_col": 2.8081730470477947e-05,
+    "f35_cross_G": 0.0009326061402873001,
+    "f35_diff_G": 0.00011176600424381656,
+    "notch_yr_before": 3.923259497477553e-05,
+    "notch_yr_after": 4.2164002554907404e-08,
+    "notch_63_before": 0.00011460940086285081,
+    "notch_63_after": 4.986933352351935e-08
+  }
+}

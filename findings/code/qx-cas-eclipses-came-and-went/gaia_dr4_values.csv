@@ -1,0 +1,19 @@
+table,column,value,note
+gaia_source,source_id,2011888476756645504,
+gaia_source,phot_g_mean_mag,10.1288,mag
+gaia_source,parallax,0.3107,mas
+gaia_source,parallax_error,0.0105,mas
+gaia_source,tentative_parallax_bias,-0.0561,mas
+gaia_source,phot_variable_best_class,BE|GCAS,
+vari_summary,num_selected_g_fov,97,"visits, 2014 to 2020"
+vari_summary,range_mag_g_fov,0.0263,"mag, whole range in G"
+vari_rad_vel_statistics,num_selected_rv,17,velocities
+vari_rad_vel_statistics,min_rv,-214.8,km/s
+vari_rad_vel_statistics,max_rv,38.7,km/s
+vari_rad_vel_statistics,std_dev_rv,75.3,km/s
+nss_multiplicity,related_sources,2011888476746983424,"the star 3.7 arcsec away, G = 13.68, with the same parallax and motion"
+nss_two_body_orbit,(rows),0,no orbit listed
+nss_multiple_orbits,(rows),0,no third star listed
+nss_acceleration_astro,(rows),0,no acceleration listed
+nss_non_linear_spectro,(rows),0,no velocity trend listed
+vari_eclipsing_binary,(rows),0,not listed as eclipsing

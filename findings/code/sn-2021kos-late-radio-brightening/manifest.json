@@ -1,0 +1,77 @@
+[
+ {
+  "file": "assets/sn-2021kos-late-radio-brightening/figure.webp",
+  "bytes": 54910,
+  "sha256": "b29a9738857b1e739950112be9ff2200da16c732f82dbd12bff45cfbd276cacd"
+ },
+ {
+  "file": "assets/sn-2021kos-late-radio-brightening/vlass-after.webp",
+  "bytes": 5898,
+  "sha256": "6b61936f503619f9f6a6bf0dc079d89faa115cbf5b8046c850882e76f74492ee"
+ },
+ {
+  "file": "assets/sn-2021kos-late-radio-brightening/vlass-before.webp",
+  "bytes": 5416,
+  "sha256": "1e4aca2ab8563910fcdda940c76bfcc271d500ca841f4cd91b0e4da047044c58"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/archive.json",
+  "bytes": 7482,
+  "sha256": "03b9a460c4f973182b1e9af593229dc786b395cef8f1af1e8e874dde91d34853"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/askap_1367_difference.csv",
+  "bytes": 7787,
+  "sha256": "bf154deb1c0e64896afbcad9af38738aacadec43775190d474d23492f32c57fc"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/askap_888_difference.csv",
+  "bytes": 7782,
+  "sha256": "44ebcb9b819eb00b795b5360fbc0da3255fcddde95ffa78b8f18150b63cb428b"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/askap_888_epochs.csv",
+  "bytes": 2591,
+  "sha256": "81905954e249ef8e602384858bcf99a06bcf5b257cad2f4e0ee84ede971f430c"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/measurements.json",
+  "bytes": 3560,
+  "sha256": "62d7fdc3bd31bfa93e7ec43780fbb9fe91ad3dd36c9315204eaf174c07f31926"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/neighbours.csv",
+  "bytes": 2613,
+  "sha256": "a8843160f03e9e621d09dc46b5d3d3da08b40ad0104ad2975fe6bb9cc29a4007"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/searches.json",
+  "bytes": 4543,
+  "sha256": "0817f0a8e6220f009e6a6f7d5fc878e2e59f2006bc3b54d372ce46f234bce18d"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/verify.py",
+  "bytes": 8327,
+  "sha256": "cd7a8e2745fd1bdb1ef4624b4b1a0c3a56d450145b38f3e8fd33b74a52ecd000"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/vlass_after.csv",
+  "bytes": 39956,
+  "sha256": "a3a063e76ac71c24a012937140c5818a2e607826539aadfb0ba9762e34ac7049"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/vlass_before.csv",
+  "bytes": 39898,
+  "sha256": "1e0f7ca2714f7541212cb9735598dca36001868c6494d735d622aa12737f232e"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/vlass_controls.csv",
+  "bytes": 64721,
+  "sha256": "2db78ff82f80dedbf5d46195139114870d014d4ab8a1bbfc979b910d252d6f81"
+ },
+ {
+  "file": "code/sn-2021kos-late-radio-brightening/vlass_epochs.csv",
+  "bytes": 458,
+  "sha256": "bea988e2def05507148497f764ecc35e1894073a4bb730cd7b9639293a0e2645"
+ }
+]

@@ -1,0 +1,735 @@
+{
+  "slug": "tyche-2026-xmmom-desi-vandels-cosmic-noon-lyc-null",
+  "hunt": "high-z-lyman-continuum-leakers",
+  "date": "2026-12-22",
+  "counts": {
+    "total_spec_catalog": 74630,
+    "desi_sv1_sv3_unique": 73981,
+    "vandels_dr4_secure": 649,
+    "xmm_om_uv_sources": 34652,
+    "xmm_om_uvm2_3sig": 28459,
+    "xmm_om_uvw2_3sig": 9366,
+    "spec_in_xmm_om_fov": 6250,
+    "non_agn_galaxy_tests_in_fov": 3353,
+    "pure_z185_galaxy_tests_in_fov": 746,
+    "qso_agn_in_fov": 2897,
+    "qso_positive_controls_detected": 70,
+    "qso_controls_with_4xmm": 67,
+    "qso_controls_z185": 28,
+    "qso_controls_z200": 16,
+    "raw_galaxy_matches_3arcsec": 14,
+    "vetted_lyc_survivors": 0,
+    "h2_hidden_agn_bllac_kills": 3,
+    "h3_foreground_star_wd_blend_kills": 3,
+    "h4_artifact_noise_falsez_kills": 8,
+    "skydex_dedup_files_checked": 2009,
+    "skydex_dedup_overlaps": 0
+  },
+  "depths_and_area": {
+    "uvm2_median_3sig_ab": 21.767,
+    "uvm2_p90_3sig_ab": 22.694,
+    "uvw2_median_3sig_ab": 21.148,
+    "uvw2_p90_3sig_ab": 22.174,
+    "effective_overlap_area_deg2": 55.62,
+    "occupied_0p15deg_cells": 2472
+  },
+  "strata": [
+    {
+      "label": "z=1.50-1.70 (DESI ELG/Gal + VANDELS)",
+      "z_lo": 1.5,
+      "z_hi": 1.7,
+      "n_any": 2569,
+      "n_uvm2": 2287,
+      "n_uvw2": 1008
+    },
+    {
+      "label": "z=1.70-2.00 (DESI ext + VANDELS)",
+      "z_lo": 1.7,
+      "z_hi": 2.0,
+      "n_any": 66,
+      "n_uvm2": 58,
+      "n_uvw2": 26
+    },
+    {
+      "label": "z=2.00-2.60 (Pure LyC >=98.5% UVM2)",
+      "z_lo": 2.0,
+      "z_hi": 2.6,
+      "n_any": 223,
+      "n_uvm2": 216,
+      "n_uvw2": 163
+    },
+    {
+      "label": "z=2.60-3.50 (High-z VANDELS + DESI)",
+      "z_lo": 2.6,
+      "z_hi": 3.5,
+      "n_any": 495,
+      "n_uvm2": 492,
+      "n_uvw2": 482
+    },
+    {
+      "label": "All z=1.50-3.50 (Full Sample)",
+      "z_lo": 1.5,
+      "z_hi": 3.5,
+      "n_any": 3353,
+      "n_uvm2": 3053,
+      "n_uvw2": 1679
+    },
+    {
+      "label": "Pure Cosmic Noon z=1.85-3.50",
+      "z_lo": 1.85,
+      "z_hi": 3.5,
+      "n_any": 746,
+      "n_uvm2": 732,
+      "n_uvw2": 657
+    }
+  ],
+  "injection_recovery": [
+    {
+      "m_lyc_ab": 20.0,
+      "c_uvm2": 0.957,
+      "c_uvw2": 0.8904,
+      "c_comb": 0.9423,
+      "f_lyc_95_full": 0.00095,
+      "f_lyc_95_pure_z185": 0.00426,
+      "sigma_95_deg2": 0.0572
+    },
+    {
+      "m_lyc_ab": 20.5,
+      "c_uvm2": 0.9106,
+      "c_uvw2": 0.778,
+      "c_comb": 0.8814,
+      "f_lyc_95_full": 0.00101,
+      "f_lyc_95_pure_z185": 0.00456,
+      "sigma_95_deg2": 0.0611
+    },
+    {
+      "m_lyc_ab": 21.0,
+      "c_uvm2": 0.8268,
+      "c_uvw2": 0.5782,
+      "c_comb": 0.7721,
+      "f_lyc_95_full": 0.00116,
+      "f_lyc_95_pure_z185": 0.0052,
+      "sigma_95_deg2": 0.0698
+    },
+    {
+      "m_lyc_ab": 21.5,
+      "c_uvm2": 0.648,
+      "c_uvw2": 0.3532,
+      "c_comb": 0.5831,
+      "f_lyc_95_full": 0.00153,
+      "f_lyc_95_pure_z185": 0.00689,
+      "sigma_95_deg2": 0.0924
+    },
+    {
+      "m_lyc_ab": 22.0,
+      "c_uvm2": 0.4118,
+      "c_uvw2": 0.1742,
+      "c_comb": 0.3595,
+      "f_lyc_95_full": 0.00249,
+      "f_lyc_95_pure_z185": 0.01117,
+      "sigma_95_deg2": 0.1498
+    },
+    {
+      "m_lyc_ab": 22.5,
+      "c_uvm2": 0.2048,
+      "c_uvw2": 0.0756,
+      "c_comb": 0.1764,
+      "f_lyc_95_full": 0.00507,
+      "f_lyc_95_pure_z185": 0.02277,
+      "sigma_95_deg2": 0.3054
+    },
+    {
+      "m_lyc_ab": 23.0,
+      "c_uvm2": 0.083,
+      "c_uvw2": 0.025,
+      "c_comb": 0.0702,
+      "f_lyc_95_full": 0.01272,
+      "f_lyc_95_pure_z185": 0.05717,
+      "sigma_95_deg2": 0.7668
+    }
+  ],
+  "svo_purity_grid": [
+    {
+      "z": 1.4,
+      "uvm2_lyc_purity": 0.22669,
+      "uvw2_lyc_purity": 0.66888,
+      "uvw1_lyc_purity": 0.00498
+    },
+    {
+      "z": 1.45,
+      "uvm2_lyc_purity": 0.33158,
+      "uvw2_lyc_purity": 0.75331,
+      "uvw1_lyc_purity": 0.00622
+    },
+    {
+      "z": 1.5,
+      "uvm2_lyc_purity": 0.41661,
+      "uvw2_lyc_purity": 0.8072,
+      "uvw1_lyc_purity": 0.00754
+    },
+    {
+      "z": 1.55,
+      "uvm2_lyc_purity": 0.5224,
+      "uvw2_lyc_purity": 0.85891,
+      "uvw1_lyc_purity": 0.00987
+    },
+    {
+      "z": 1.6,
+      "uvm2_lyc_purity": 0.62516,
+      "uvw2_lyc_purity": 0.89645,
+      "uvw1_lyc_purity": 0.01356
+    },
+    {
+      "z": 1.65,
+      "uvm2_lyc_purity": 0.7024,
+      "uvw2_lyc_purity": 0.91863,
+      "uvw1_lyc_purity": 0.01822
+    },
+    {
+      "z": 1.7,
+      "uvm2_lyc_purity": 0.78893,
+      "uvw2_lyc_purity": 0.93898,
+      "uvw1_lyc_purity": 0.02794
+    },
+    {
+      "z": 1.75,
+      "uvm2_lyc_purity": 0.8475,
+      "uvw2_lyc_purity": 0.95096,
+      "uvw1_lyc_purity": 0.04121
+    },
+    {
+      "z": 1.8,
+      "uvm2_lyc_purity": 0.90443,
+      "uvw2_lyc_purity": 0.9621,
+      "uvw1_lyc_purity": 0.07008
+    },
+    {
+      "z": 1.85,
+      "uvm2_lyc_purity": 0.93649,
+      "uvw2_lyc_purity": 0.96882,
+      "uvw1_lyc_purity": 0.1073
+    },
+    {
+      "z": 1.9,
+      "uvm2_lyc_purity": 0.96243,
+      "uvw2_lyc_purity": 0.97525,
+      "uvw1_lyc_purity": 0.17151
+    },
+    {
+      "z": 1.95,
+      "uvm2_lyc_purity": 0.9775,
+      "uvw2_lyc_purity": 0.98005,
+      "uvw1_lyc_purity": 0.24538
+    },
+    {
+      "z": 2.0,
+      "uvm2_lyc_purity": 0.98478,
+      "uvw2_lyc_purity": 0.98307,
+      "uvw1_lyc_purity": 0.30406
+    },
+    {
+      "z": 2.05,
+      "uvm2_lyc_purity": 0.99037,
+      "uvw2_lyc_purity": 0.98606,
+      "uvw1_lyc_purity": 0.37358
+    },
+    {
+      "z": 2.1,
+      "uvm2_lyc_purity": 0.99316,
+      "uvw2_lyc_purity": 0.98798,
+      "uvw1_lyc_purity": 0.42637
+    },
+    {
+      "z": 2.15,
+      "uvm2_lyc_purity": 0.99542,
+      "uvw2_lyc_purity": 0.98992,
+      "uvw1_lyc_purity": 0.48974
+    },
+    {
+      "z": 2.2,
+      "uvm2_lyc_purity": 0.99661,
+      "uvw2_lyc_purity": 0.9912,
+      "uvw1_lyc_purity": 0.53859
+    },
+    {
+      "z": 2.25,
+      "uvm2_lyc_purity": 0.99763,
+      "uvw2_lyc_purity": 0.99253,
+      "uvw1_lyc_purity": 0.59772
+    },
+    {
+      "z": 2.3,
+      "uvm2_lyc_purity": 0.9982,
+      "uvw2_lyc_purity": 0.99341,
+      "uvw1_lyc_purity": 0.64331
+    },
+    {
+      "z": 2.35,
+      "uvm2_lyc_purity": 0.9987,
+      "uvw2_lyc_purity": 0.99436,
+      "uvw1_lyc_purity": 0.69702
+    },
+    {
+      "z": 2.4,
+      "uvm2_lyc_purity": 0.99905,
+      "uvw2_lyc_purity": 0.99513,
+      "uvw1_lyc_purity": 0.74469
+    },
+    {
+      "z": 2.45,
+      "uvm2_lyc_purity": 0.99924,
+      "uvw2_lyc_purity": 0.99563,
+      "uvw1_lyc_purity": 0.7779
+    },
+    {
+      "z": 2.5,
+      "uvm2_lyc_purity": 0.99942,
+      "uvw2_lyc_purity": 0.99615,
+      "uvw1_lyc_purity": 0.81541
+    },
+    {
+      "z": 2.55,
+      "uvm2_lyc_purity": 0.99954,
+      "uvw2_lyc_purity": 0.99653,
+      "uvw1_lyc_purity": 0.84351
+    },
+    {
+      "z": 2.6,
+      "uvm2_lyc_purity": 0.99965,
+      "uvw2_lyc_purity": 0.99694,
+      "uvw1_lyc_purity": 0.87564
+    },
+    {
+      "z": 2.65,
+      "uvm2_lyc_purity": 0.99973,
+      "uvw2_lyc_purity": 0.99724,
+      "uvw1_lyc_purity": 0.8981
+    },
+    {
+      "z": 2.7,
+      "uvm2_lyc_purity": 0.99979,
+      "uvw2_lyc_purity": 0.99755,
+      "uvw1_lyc_purity": 0.92202
+    },
+    {
+      "z": 2.75,
+      "uvm2_lyc_purity": 0.99984,
+      "uvw2_lyc_purity": 0.99777,
+      "uvw1_lyc_purity": 0.93799
+    },
+    {
+      "z": 2.8,
+      "uvm2_lyc_purity": 0.99988,
+      "uvw2_lyc_purity": 0.99801,
+      "uvw1_lyc_purity": 0.95417
+    },
+    {
+      "z": 2.85,
+      "uvm2_lyc_purity": 0.99991,
+      "uvw2_lyc_purity": 0.99821,
+      "uvw1_lyc_purity": 0.96637
+    },
+    {
+      "z": 2.9,
+      "uvm2_lyc_purity": 0.99993,
+      "uvw2_lyc_purity": 0.99835,
+      "uvw1_lyc_purity": 0.9738
+    },
+    {
+      "z": 2.95,
+      "uvm2_lyc_purity": 0.99995,
+      "uvw2_lyc_purity": 0.99853,
+      "uvw1_lyc_purity": 0.98088
+    },
+    {
+      "z": 3.0,
+      "uvm2_lyc_purity": 0.99997,
+      "uvw2_lyc_purity": 0.99865,
+      "uvw1_lyc_purity": 0.98514
+    },
+    {
+      "z": 3.05,
+      "uvm2_lyc_purity": 0.99998,
+      "uvw2_lyc_purity": 0.9988,
+      "uvw1_lyc_purity": 0.98914
+    },
+    {
+      "z": 3.1,
+      "uvm2_lyc_purity": 0.99999,
+      "uvw2_lyc_purity": 0.9989,
+      "uvw1_lyc_purity": 0.99153
+    },
+    {
+      "z": 3.15,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99902,
+      "uvw1_lyc_purity": 0.99374
+    },
+    {
+      "z": 3.2,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99911,
+      "uvw1_lyc_purity": 0.99505
+    },
+    {
+      "z": 3.25,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99921,
+      "uvw1_lyc_purity": 0.99626
+    },
+    {
+      "z": 3.3,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.9993,
+      "uvw1_lyc_purity": 0.99715
+    },
+    {
+      "z": 3.35,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99936,
+      "uvw1_lyc_purity": 0.99768
+    },
+    {
+      "z": 3.4,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99943,
+      "uvw1_lyc_purity": 0.99818
+    },
+    {
+      "z": 3.45,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99948,
+      "uvw1_lyc_purity": 0.99849
+    },
+    {
+      "z": 3.5,
+      "uvm2_lyc_purity": 1.0,
+      "uvw2_lyc_purity": 0.99954,
+      "uvw1_lyc_purity": 0.9988
+    }
+  ],
+  "forensic_14_galaxies": [
+    {
+      "survey": "VANDELS_DR4",
+      "obj_id": "VANDELS_CDFS_020583",
+      "om_iauname": "XMMOM J033207.4-274404",
+      "ra": 53.030789,
+      "dec": -27.734895,
+      "z": 3.4932,
+      "sep_arcsec": 0.892,
+      "band": "UVW2",
+      "uv_ab_mag": 22.348,
+      "uv_signif": 3.68,
+      "uv_qf": 1,
+      "lyc_purity_pct": 99.95,
+      "g_sp_ab": 26.07,
+      "g_om_ab": 26.42,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "XMM-OM quality_flag=1 artifact + unphysical UVW2-g=-3.72 mag (f_esc>1000%)"
+    },
+    {
+      "survey": "VANDELS_DR4",
+      "obj_id": "VANDELS_CDFS_023052",
+      "om_iauname": "XMMOM J033202.2-274228",
+      "ra": 53.009012,
+      "dec": -27.708446,
+      "z": 3.1702,
+      "sep_arcsec": 2.537,
+      "band": "UVW2",
+      "uv_ab_mag": 21.602,
+      "uv_signif": 3.03,
+      "uv_qf": 0,
+      "lyc_purity_pct": 99.91,
+      "g_sp_ab": 26.14,
+      "g_om_ab": 29.54,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 2.54\" 3.0sig noise spike on empty sky (g_om=29.54, UVW2-g=-7.94)"
+    },
+    {
+      "survey": "VANDELS_DR4",
+      "obj_id": "VANDELS_CDFS_003347",
+      "om_iauname": "XMMOM J033221.1-275255",
+      "ra": 53.087872,
+      "dec": -27.881303,
+      "z": 2.801,
+      "sep_arcsec": 2.542,
+      "band": "UVW2",
+      "uv_ab_mag": 21.377,
+      "uv_signif": 3.16,
+      "uv_qf": 0,
+      "lyc_purity_pct": 99.8,
+      "g_sp_ab": 23.76,
+      "g_om_ab": 26.4,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 2.54\" 3.2sig noise/ghost on empty sky (g_om=26.40, UVW2-g=-5.02)"
+    },
+    {
+      "survey": "VANDELS_DR4",
+      "obj_id": "VANDELS_CDFS_019185",
+      "om_iauname": "XMMOM J033230.5-274459",
+      "ra": 53.126484,
+      "dec": -27.75031,
+      "z": 2.5734,
+      "sep_arcsec": 2.8,
+      "band": "UVM2",
+      "uv_ab_mag": 21.751,
+      "uv_signif": 6.2,
+      "uv_qf": 0,
+      "lyc_purity_pct": 99.96,
+      "g_sp_ab": 24.42,
+      "g_om_ab": 20.0,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 19.43,
+      "gaia_pm_masyr": 4.28,
+      "winning_model": "H3",
+      "verdict": "REJECTED",
+      "forensic_reason": "Gaia DR4 foreground star blend (G=19.43, pm=4.28 mas/yr, sep_om=0.42\", g_om=20.00)"
+    },
+    {
+      "survey": "VANDELS_DR4",
+      "obj_id": "VANDELS_CDFS_006129",
+      "om_iauname": "XMMOM J033251.3-275113",
+      "ra": 53.214171,
+      "dec": -27.853026,
+      "z": 2.436,
+      "sep_arcsec": 2.315,
+      "band": "UVW2",
+      "uv_ab_mag": 21.786,
+      "uv_signif": 5.32,
+      "uv_qf": 0,
+      "lyc_purity_pct": 99.55,
+      "g_sp_ab": 24.92,
+      "g_om_ab": 27.3,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 2.31\" CDFS scattered-light artifact on empty sky (g_om=27.30, UVW2-g=-5.51)"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39633140901219370",
+      "om_iauname": "XMMOM J160410.2+432615",
+      "ra": 241.042589,
+      "dec": 43.437409,
+      "z": 1.6751,
+      "sep_arcsec": 0.647,
+      "band": "UVM2",
+      "uv_ab_mag": 18.762,
+      "uv_signif": 23.17,
+      "uv_qf": 0,
+      "lyc_purity_pct": 73.85,
+      "g_sp_ab": 19.12,
+      "g_om_ab": 19.24,
+      "xray_4xmm_flux": 2.1394503871416046e-14,
+      "xray_4xmm_ml": 1.5,
+      "gaia_g_mag": 17.99,
+      "gaia_pm_masyr": 0.01,
+      "winning_model": "H2",
+      "verdict": "REJECTED",
+      "forensic_reason": "Featureless-continuum X-ray/IR BL Lac (4XMM F=2.1e-14, W1-W2=+0.58 AB, B-S/N=22.1, 0 lines)"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39628417146029126",
+      "om_iauname": "XMMOM J125721.4+265239",
+      "ra": 194.3391,
+      "dec": 26.877507,
+      "z": 1.628,
+      "sep_arcsec": 0.243,
+      "band": "UVM2",
+      "uv_ab_mag": 21.986,
+      "uv_signif": 6.5,
+      "uv_qf": 0,
+      "lyc_purity_pct": 66.45,
+      "g_sp_ab": 21.28,
+      "g_om_ab": 21.4,
+      "xray_4xmm_flux": 7.864360746824561e-14,
+      "xray_4xmm_ml": 9110.9,
+      "gaia_g_mag": 20.59,
+      "gaia_pm_masyr": 1.84,
+      "winning_model": "H2",
+      "verdict": "REJECTED",
+      "forensic_reason": "X-ray-loud BL Lac / AGN (4XMM F=7.9e-14, DET_ML=9111, 0 emission lines, dchi2=32.1)"
+    },
+    {
+      "survey": "DESI_SV1",
+      "obj_id": "39627664629174657",
+      "om_iauname": "XMMOM J022452.1-045304",
+      "ra": 36.217687,
+      "dec": -4.883846,
+      "z": 1.5758,
+      "sep_arcsec": 2.398,
+      "band": "UVM2",
+      "uv_ab_mag": 21.516,
+      "uv_signif": 4.31,
+      "uv_qf": 0,
+      "lyc_purity_pct": 56.41,
+      "g_sp_ab": 23.01,
+      "g_om_ab": 21.43,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H3",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 2.40\" foreground optical/IR blend (g_om=21.43 vs g_sp=23.01, W1-W2=+2.20)"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39628417146030082",
+      "om_iauname": "XMMOM J125735.6+270632",
+      "ra": 194.398265,
+      "dec": 27.108774,
+      "z": 1.5698,
+      "sep_arcsec": 0.151,
+      "band": "UVM2",
+      "uv_ab_mag": 21.842,
+      "uv_signif": 7.36,
+      "uv_qf": 0,
+      "lyc_purity_pct": 56.41,
+      "g_sp_ab": 22.02,
+      "g_om_ab": 22.01,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Redrock ZWARN=0 false-z (dchi2=12.2, 0 lines: [OII]+0.2s) + 46.4% UVM2 non-LyC red-wing leak"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39627914966205709",
+      "om_iauname": "XMMOM J135533.1+051211",
+      "ra": 208.888506,
+      "dec": 5.203215,
+      "z": 1.5593,
+      "sep_arcsec": 2.786,
+      "band": "UVM2",
+      "uv_ab_mag": 22.612,
+      "uv_signif": 3.48,
+      "uv_qf": 0,
+      "lyc_purity_pct": 54.33,
+      "g_sp_ab": 23.38,
+      "g_om_ab": 26.81,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 2.79\" 3.5sig noise spike on empty sky (g_om=26.81, UVM2-g=-4.20)"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39628417146031639",
+      "om_iauname": "XMMOM J125756.3+270410",
+      "ra": 194.484516,
+      "dec": 27.069217,
+      "z": 1.5471,
+      "sep_arcsec": 1.383,
+      "band": "UVM2",
+      "uv_ab_mag": 19.652,
+      "uv_signif": 13.25,
+      "uv_qf": 0,
+      "lyc_purity_pct": 52.24,
+      "g_sp_ab": 20.16,
+      "g_om_ab": 20.02,
+      "xray_4xmm_flux": 2.242331855948059e-14,
+      "xray_4xmm_ml": 28.0,
+      "gaia_g_mag": 19.56,
+      "gaia_pm_masyr": 0.09,
+      "winning_model": "H2",
+      "verdict": "REJECTED",
+      "forensic_reason": "X-ray broad-line AGN (4XMM F=2.2e-14, DET_ML=28, broad MgII +7.0s, Gaia sep_om=0.64\")"
+    },
+    {
+      "survey": "DESI_SV1",
+      "obj_id": "39628501820640886",
+      "om_iauname": "XMMOM J130558.4+305354",
+      "ra": 196.493346,
+      "dec": 30.898348,
+      "z": 1.5332,
+      "sep_arcsec": 0.342,
+      "band": "UVM2",
+      "uv_ab_mag": 20.515,
+      "uv_signif": 8.97,
+      "uv_qf": 0,
+      "lyc_purity_pct": 50.14,
+      "g_sp_ab": 20.07,
+      "g_om_ab": 20.01,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 19.69,
+      "gaia_pm_masyr": 57.1,
+      "winning_model": "H3",
+      "verdict": "REJECTED",
+      "forensic_reason": "High-PM DC white dwarf (Gaia DR4 G=19.69, pm=57.10 mas/yr, sep_om=0.20\", Redrock false-z)"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39632986294980754",
+      "om_iauname": "XMMOM J142632.0+351344",
+      "ra": 216.632987,
+      "dec": 35.228386,
+      "z": 1.5321,
+      "sep_arcsec": 2.291,
+      "band": "UVM2",
+      "uv_ab_mag": 22.352,
+      "uv_signif": 3.22,
+      "uv_qf": 0,
+      "lyc_purity_pct": 48.03,
+      "g_sp_ab": 24.29,
+      "g_om_ab": 25.66,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 2.29\" 3.2sig noise spike on empty sky (g_om=25.66, UVM2-g=-3.31)"
+    },
+    {
+      "survey": "DESI_SV3",
+      "obj_id": "39628449274399644",
+      "om_iauname": "XMMOM J125948.3+282418",
+      "ra": 194.951985,
+      "dec": 28.404812,
+      "z": 1.5258,
+      "sep_arcsec": 1.887,
+      "band": "UVM2",
+      "uv_ab_mag": 21.788,
+      "uv_signif": 3.49,
+      "uv_qf": 0,
+      "lyc_purity_pct": 48.03,
+      "g_sp_ab": 23.82,
+      "g_om_ab": 26.52,
+      "xray_4xmm_flux": 0.0,
+      "xray_4xmm_ml": 0.0,
+      "gaia_g_mag": 0.0,
+      "gaia_pm_masyr": 0.0,
+      "winning_model": "H4",
+      "verdict": "REJECTED",
+      "forensic_reason": "Off-axis 1.89\" 3.5sig noise spike on empty sky (g_om=26.52, UVM2-g=-4.73)"
+    }
+  ]
+}

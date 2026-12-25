@@ -1,0 +1,21 @@
+fit,row,east_arcsec,north_arcsec,magnification,nearest_observed_image,distance_arcsec,note
+A all three images tied,source position,0.594,-0.289,,,,"Einstein radii 0.76 and 0.78 arcsec, axis ratios 0.88 and 0.20, outside shear 0.13, 4.3 per pixel in reduced chi2"
+A all three images tied,SE image traced back to the source,0.624,-0.327,,,0.049,
+A all three images tied,NW image traced back to the source,0.633,-0.352,,,0.074,
+A all three images tied,NE image traced back to the source,0.526,-0.187,,,0.122,
+A all three images tied,predicted image of that source,1.70,-1.07,4.1,SE,0.12,
+A all three images tied,predicted image of that source,1.18,0.76,-3.4,NE,0.38,
+A all three images tied,predicted image of that source,0.02,1.17,6.7,none,0.97,"no point seen here, only the ring"
+A all three images tied,image of the source position of SE,1.70,-1.19,3.6,SE,0.00,
+A all three images tied,image of the source position of SE,-0.67,0.21,-12.6,NW,0.22,
+A all three images tied,image of the source position of SE,-0.68,-0.34,11.1,none,0.76,"no point seen here, only the ring"
+B SE image left free,source position,0.571,-0.263,,,,"Einstein radii 0.75 and 0.75 arcsec, axis ratios 0.84 and 0.24, outside shear 0.13, 4.2 per pixel in reduced chi2"
+B SE image left free,SE image traced back to the source,0.625,-0.325,,,0.082,
+B SE image left free,NW image traced back to the source,0.612,-0.344,,,0.091,
+B SE image left free,NE image traced back to the source,0.530,-0.182,,,0.091,
+B SE image left free,predicted image of that source,1.69,-0.99,4.5,SE,0.20,
+B SE image left free,predicted image of that source,1.20,0.76,-4.1,NE,0.37,
+B SE image left free,predicted image of that source,0.04,1.19,6.2,none,1.01,"no point seen here, only the ring"
+B SE image left free,image of the source position of SE,1.70,-1.19,3.7,SE,0.00,
+B SE image left free,image of the source position of SE,-0.64,0.25,-8.3,NW,0.18,
+B SE image left free,image of the source position of SE,-0.61,-0.50,7.8,none,0.92,"no point seen here, only the ring"

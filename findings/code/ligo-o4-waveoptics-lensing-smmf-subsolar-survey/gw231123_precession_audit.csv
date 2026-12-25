@@ -1,0 +1,5 @@
+model,m1_det_msun,m2_det_msun,chi_eff,chi_p,incl_rad,peak_ll,dlnL_vs_xas,snr_net,residual_lnB_wo,residual_lnB_wo_h1,residual_lnB_wo_l1
+Unlensed Aligned IMRPhenomXAS,179.45,133.07,0.57,0.0,,200.963,0.0,20.048,23.0554,2.7006,17.6988
+Naive 2500-Draw MC IMRPhenomXPHM (shared pol),150.1,68.61,-0.775,0.259,1.172,210.128,9.165,20.5,,,
+"Aligned XAS + Wave-Optics Lens (M_Lz=664.4, y=0.83)",179.45,133.07,0.57,0.0,,233.779,32.816,21.623,,,
+10D Globally Optimized IMRPhenomXPHM (5520 evals),171.91,118.05,-0.21,0.762,1.373,233.103,32.14,21.592,1.076,-0.13,1.15

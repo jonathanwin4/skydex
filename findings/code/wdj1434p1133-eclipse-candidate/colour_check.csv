@@ -1,0 +1,5 @@
+band,survey,magnitude,error,lone_white_dwarf_magnitude,excess_fraction,excess_error,excess_from_an_M9_dwarf
+i,Pan-STARRS mean,19.7973,0.0158,19.756,-0.038,0.047,
+z,Pan-STARRS mean,19.8477,0.0157,19.81,-0.034,0.057,
+y,Pan-STARRS mean,19.7959,0.0660,19.869,0.07,0.095,0.47
+Y_mko,UKIDSS LAS DR9,19.366,0.077,19.294,-0.064,0.099,0.696

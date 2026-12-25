@@ -1,0 +1,21 @@
+test,sample,rule,result,outcome
+P1,LMC even-numbered + SMC + Milky Way light (4650 stars),frozen law below one 5th-degree polynomial with 95% interval below zero,E 0.0616 v 0.0713; 0.0891 v 0.0940; 0.0795 v 0.0953,pass in all three
+P1,same,compared with two polynomials split at 10 d (16-20 constants),ties in LMC and SMC; better than two quadratics in the Milky Way (-0.0044 to -0.0008),matches as expected
+P2,same,one shift of log P per galaxy; SMC longer and Milky Way shorter,best shifts 0.000 to 0.005 dex; expected signs not seen,not confirmed
+P3,LMC V band against I band (same stars),pole moves < 0.03 (period) and < 0.05 (width),+0.005 +- 0.003 and +0.016 +- 0.003,pass
+P3,SMC V band against I band (same stars),same,+0.034 +- 0.006 and +0.010 +- 0.010,narrow fail
+H6,Gaia DR4 G band against I band: LMC / SMC / Milky Way,same,period +0.001 +- 0.007 / +0.016 +- 0.016 / -0.006 +- 0.007,pass in all three
+P4,Hocde+24 velocities against Milky Way light,95% interval of the period difference contains 0 and is narrower than 0.08,+0.004 +- 0.007 dex; velocity resonance is half as wide,pass
+P5,first-overtone light curves LMC / SMC,resonance at 3.7-5.1 d,3.26 d / 2.88 d,fail
+P6,all samples,Im x0 negative,negative everywhere,pass
+G1,Gaia DR4 calcium-triplet velocities (82 unseen stars),six-constant law below each rival,E 0.152 v 0.107-0.132,fail
+G2,same,refit agrees within 0.03 in both parts of x0,period agrees; width 0.175 v 0.073,fail
+G4,VELOCE velocities (61 unseen stars),six-constant law below every published-type rival with 95% interval below zero,beats one polynomial (0.112 v 0.144); ties with two quadratics (0.107) and two cubics (0.116),fail as written
+G5,same,refit agrees within 0.03 in both parts of x0,differences 0.016 and 0.008,pass
+C1,velocities and light,periods shuffled,PySR finds no period term; refitted law has twice the error,control clean
+C2,velocities and light,exp and square (one run each also cos and tanh) offered to PySR,nothing better than the pole; these runs of 1-4 minutes did not find the pole either,weak control
+C3,velocities,60 mocks built from two quadratics without a resonance,law fits mocks worse by 192 on average (lowest 109) but real data better by 185,control clean
+C4,velocities / light,predict A2 directly; or use period only,8.9 d and 9.3 d / 8.5 d and 8.7 d,stable
+C5,LMC light,amplitude; brightness; epoch count; P > 3 d; P > 6.5 d,8.1 to 9.3 d,stable to about 8%
+post hoc,24 stars in both velocity sets with 8 < P < 13 d,each star's own offset from the law,offsets repeat (correlation 0.995; spread 0.036 dex),real star-to-star spread
+post hoc,23 stars with velocities and Gaia light in that range,velocity offset against light offset,rank correlation 0.05 (p = 0.8),no link found

@@ -1,0 +1,142 @@
+{
+ "object": "AY Mus = HD 310592 = TIC 318376741 = Gaia DR3 and DR4 5237244607815093504",
+ "date": "2026-12-23",
+ "question": "The vanishing of the eclipses is known since 1974. Has anyone reported their return?",
+ "answer": "No report found. SIMBAD could not be searched on this day.",
+ "searches": [
+  {
+   "service": "IBVS 885 (Soderhjelm 1974)",
+   "query": "read",
+   "result": "eclipses of 1924 to 1931 gone in January 1973, third star proposed, old plates asked for"
+  },
+  {
+   "service": "arXiv:2201.01243 (Borkovits 2022, review)",
+   "query": "all passages on AY Mus",
+   "result": "total disappearance of the eclipses first found by Soderhjelm; status in the table: no eclipses. Same review: the eclipses of V907 Sco were back in 2021"
+  },
+  {
+   "service": "arXiv:1709.08087 (Jurysek et al. 2018)",
+   "query": "all passages on AY Mus",
+   "result": "listed among eleven binaries of the Milky Way with changing orbital tilt"
+  },
+  {
+   "service": "arXiv:2107.10954 (Davenport et al. 2021, HS Hydrae)",
+   "query": "all passages on AY Mus",
+   "result": "TESS data up to sector 26: weak wave below 1% with the orbital period, no eclipses, now also a former eclipsing binary"
+  },
+  {
+   "service": "AJ 172, 209 (Vanko et al. 2026)",
+   "query": "journal page searched for AY Mus",
+   "result": "one mention: named as an example of the systems left out for incomplete coverage, poor photometry, contamination or excessive noise; no word on eclipses or sectors"
+  },
+  {
+   "service": "arXiv:2604.04004 (Borkovits et al. 2026), arXiv:2610.31200 (2026)",
+   "query": "abstracts",
+   "result": "northern TESS field and eight triply eclipsing systems; not this star"
+  },
+  {
+   "service": "arXiv:2612.32025 (December 2026)",
+   "query": "full text searched for the name and the Gaia number",
+   "result": "third stars of eclipsing binaries in Gaia DR4; not this star"
+  },
+  {
+   "service": "arXiv",
+   "query": "AY Mus; AY Muscae; eclipse depth variations with TESS; former eclipsing binary; eclipses reappear; eclipsing binary ceased",
+   "result": "0 hits for the names (titles and abstracts only); nothing on this star among the others"
+  },
+  {
+   "service": "Crossref",
+   "query": "AY Muscae; eclipses returning; former eclipsing binaries",
+   "result": "nothing on a return"
+  },
+  {
+   "service": "Web search",
+   "query": "AY Mus, AY Muscae, HD 310592, TIC 318376741 with disappeared, returned, reappeared",
+   "result": "only the papers named here"
+  },
+  {
+   "service": "VizieR (South African and Harvard mirrors)",
+   "query": "position, 20 arcsec: B/vsx, B/gcvs, II/366, I/355, I/239, I/259, B/mk, II/336",
+   "result": "VSX: EA+CST, flag non-variable, 3.205558 d. GCVS: EA/DM. ASAS-SN catalogue: VAR, probability 0.30, amplitude 0.21, period 263 d (the star is near its bright limit). Not in the ZTF catalogue (too far south)"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, all_source_rvs, nss_acceleration_astro and seven more tables",
+   "result": "not variable; accelerated path, significance 15.8; no orbit, no eclipsing-binary row"
+  },
+  {
+   "service": "MAST",
+   "query": "TESS sectors at the position",
+   "result": "10, 11, 37, 38, 64, 65, 99, 100; nothing later than March 2026"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases AY Mus, AY Muscae, 318376741, HD 310592, the Gaia number",
+   "result": "0 records"
+  },
+  {
+   "service": "Zenodo 25292580, 25013090, 25451082, 24842129",
+   "query": "tables and descriptions by position and name",
+   "result": "not listed"
+  },
+  {
+   "service": "GitHub, project lost-eclipses (October 2026)",
+   "query": "all notes and tables",
+   "result": "plans a search for vanished eclipses with TESS and Harvard plates; no results, star not named. Same state after its move into the project astr0 (13 December 2026)"
+  },
+  {
+   "service": "Skydex",
+   "query": "position against every table of the main branch (copy of 2026-12-23, 10:42 UT); names in pull requests",
+   "result": "nothing (control V507 Mon found both ways)"
+  },
+  {
+   "service": "ADS scan",
+   "query": "1981PASP...93..225S (Schaefer)",
+   "result": "read: eclipses with the published period on Harvard plates from 1897 to 1943, 14 plates near mid-eclipse at 0.2 to 0.4 mag; nothing on a return"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (Strasbourg, Harvard and South African servers down)",
+  "AAVSO page and observations of the star (access refused)",
+  "ASAS-SN photometry of 2025 and 2026",
+  "Soderhjelm 1975 (A&A 42, 229), Uitterdijk 1932 (BAN 6, 295), Oosterhoff and van Houten 1949 (BAN 11, 63)"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"AY Mus\" OR full:\"AY Muscae\" OR full:\"HD 310592\") AND database:astronomy",
+    "papers": 19
+   },
+   {
+    "query": "(full:\"CPD-64 1669\" OR full:\"TIC 318376741\" OR full:\"TIC318376741\" OR full:\"318376741\" OR full:\"5237244607815093504\" OR full:\"TYC 8980-1540-1\" OR full:\"ASASSN-V J113140.31-651615.1\" OR full:\"ASAS J113140-6516.3\" OR full:\"0247-0227204\" OR full:\"J11314029-6516165\" OR full:\"GSC 08980-01540\" OR full:\"GSC 8980-1540\" OR full:\"UCAC4 124-046216\" OR full:\"J113140.27-651616.4\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J113140\" OR full:\"J113140.31\" OR full:\"J11314029\" OR full:\"J113140.27\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J1131-6516\" OR full:\"J1132-6516\") OR (full:J113140* AND full:6516*) OR (full:\"11 31 40\" AND full:\"65 16 16\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"AY Mus\" OR full:\"AY Muscae\" OR full:\"HD 310592\") AND year:2015-2027",
+    "papers": 9
+   },
+   {
+    "query": "(citations(bibcode:\"1974IBVS..885....1S\") OR bibcode:\"1974IBVS..885....1S\")",
+    "papers": 13
+   },
+   {
+    "query": "author:\"Soderhjelm\" AND year:1974-1976",
+    "papers": 12
+   },
+   {
+    "query": "(abs:\"eclipsing\" OR abs:\"eclipses\") AND (abs:\"return of the eclipses\" OR abs:\"eclipses returned\" OR abs:\"eclipses have returned\" OR abs:\"eclipses reappeared\" OR abs:\"reappearance of eclipses\" OR abs:\"ceased eclipsing\" OR abs:\"former eclipsing\") AND database:astronomy",
+    "papers": 70
+   }
+  ]
+ }
+}

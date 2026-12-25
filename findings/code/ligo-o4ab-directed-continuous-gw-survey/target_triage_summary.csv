@@ -1,0 +1,5 @@
+target_key,target_name,ra_deg,dec_deg,d_kpc,age_yr,h_spindown_limit,total_evals_3skies,raw_clusters,stage1_beats_orth,stage2_unique_sky,stage3_split_half,stage4_clean_psd,converged_bands_60_600,unmasked_bands_60_600,nonconverged_bands_total,best_h95,best_h95_f_mid_hz,best_h95_over_hsd,best_eps95,best_eps95_f_mid_hz
+CasA,Cassiopeia A (G111.7-2.1),350.866,58.812,3.4,340.0,1.144962e-24,6924852000,78,3,0,0,0,25,25,2,1.495117e-25,390.0,0.1306,1.607688e-06,590.0
+VelaJr,Vela Jr (G266.2-1.2),133.006,-46.298,0.75,5100.0,1.340179e-24,6924852000,72,2,0,0,0,24,25,3,1.483984e-25,390.0,0.1107,3.569061e-07,590.0
+G347,G347.3-0.5 (RX J1713.7-3946),258.368,-39.832,1.0,1600.0,1.794524e-24,6924852000,41,1,0,0,0,21,25,6,1.587891e-25,370.0,0.0885,5.041109e-07,590.0
+GC,Galactic Center (Sgr A*),266.417,-29.008,8.2,1000.0,2.768187e-25,6924852000,35,0,0,0,0,5,25,22,2.100000e-25,130.0,0.7586,6.014145e-06,530.0

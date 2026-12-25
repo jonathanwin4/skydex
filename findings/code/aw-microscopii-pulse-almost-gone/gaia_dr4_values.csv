@@ -1,0 +1,10 @@
+table,column,value,meaning
+gaia_source,source_id,6782827484463541760,AW Microscopii
+gaia_source,parallax,1.9816,milliarcseconds (error 0.0093)
+gaia_source,phot_variable_flag,VARIABLE,flagged as variable
+vari_classifier_feature,ls_frequency,3.492196,strongest frequency per day (period 0.28635 d or 6.87 h)
+vari_classifier_feature,ls_frequency_fap_log10_g_fov,-6.49,log10 of the false-alarm probability given by Gaia
+vari_classifier_feature,model_a1_g_fov,0.00526,half swing of that pulse in G (error 0.00057); full swing 0.0105 mag
+vari_gvd_classifier_feature,log_range_mag_g_fov,-1.632,log10 of the full range in G: 0.0233 mag in 77 visits
+vari_classifier_result,prob_other,0.926,class OTHER; probability of any RR Lyrae class below 0.0001
+vari_rrlyrae,,no row,not in the RR Lyrae table

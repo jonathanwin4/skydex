@@ -1,0 +1,103 @@
+{
+ "object": "AW Microscopii = HD 202759 = HIP 105249 = TIC 266636711 = Gaia DR3 and DR4 6782827484463541760",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the 7.3-hour pulse of this star faded, or that the star still pulsates weakly?",
+ "answer": "The loss of the pulse was reported in 2021 (doi:10.32374/atom.2020.2.2), as a star that no longer varies. Two automatic TESS tables list a wave near 0.29 d for the star without comment. We found no earlier report that it still pulsates, of its separate weak pulses, or of when the old pulse faded.",
+ "searches": [
+  {
+   "service": "Journal page (PASP)",
+   "query": "doi:10.1086/129623, An Unusual RR Lyrae-Type Variable (1974)",
+   "result": "read in full: 164 UBV observations on four nights, 26 to 29 September 1973; total range in V up to 0.08 mag; quasi-period 11.5 h; one period does not fit; 7400 K"
+  },
+  {
+   "service": "Journal page (Astronomy Theory, Observations and Methods)",
+   "query": "doi:10.32374/atom.2020.2.2 (2021)",
+   "result": "read in full: 328 observations of August 2020, ASAS-3 and SuperWASP folded at 0.305684 and 0.478 d; concludes that the star does not vary and has not for at least twenty years; scatter of its own data about 0.02 mag; TESS, Hipparcos and single ASAS-3 years not used"
+  },
+  {
+   "service": "arXiv",
+   "query": "astro-ph/0006179 (Kinman et al. 2000), full text",
+   "result": "7522 K, log g 3.05, [Fe/H] about -2; counted among the horizontal-branch stars because of its small swing"
+  },
+  {
+   "service": "arXiv",
+   "query": "2109.07329 (118 RR Lyrae stars in TESS sectors 1 and 2), source text",
+   "result": "star not named; not in the full star list either (VizieR J/ApJS/258/8, by position and Gaia number)"
+  },
+  {
+   "service": "arXiv",
+   "query": "AW Mic, AW Microscopii, HD 202759 (titles, abstracts)",
+   "result": "0 papers"
+  },
+  {
+   "service": "Crossref",
+   "query": "AW Mic; HD 202759; papers of the 1974 authors",
+   "result": "the two papers above"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases \"AW Mic\", \"HD 202759\", \"AW Microscopii\"",
+   "result": "0 records"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "position, 10 to 20 arcsec: B/vsx (state of 2026-10-18), B/gcvs, I/239/hip_main, II/264, II/366, J/ApJS/249/18, I/358 (RR Lyrae, classifier, eclipsing binaries), I/355",
+   "result": "VSX: RRC:, V 9.04 to 9.13, 0.305684 d; GCVS: RRC:, 0.479 d (uncertain); Hipparcos: periodic, 0.31 d; ASAS-SN catalogue of variable stars (II/366): ASASSN-V J211906.01-335506.9, unclassified (VAR), amplitude 0.31 mag, 529 d; not in ASAS variables (II/264), the ZTF catalogue (outside its sky) or the Gaia DR3 variability tables"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "every table, position within 3 arcsec",
+   "result": "J/MNRAS/522/29 (automatic search of TESS for binary stars, 2023): 0.292209 d, half swing 0.35 per cent, score 0; J/A+A/691/A242 (search for eclipsing binaries, 2024): 0.2902 d in 2018, marked sine-like, score 0; J/MNRAS/414/2602 (Hipparcos classes): 0.3056 d, predicted type EB. No table names a pulsation in TESS"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source and the vari tables for RR Lyrae stars, classes, features, short timescales",
+   "result": "VARIABLE, class OTHER, strongest frequency 3.4922 per day (6.87 h); no row in the RR Lyrae table. Its epoch photometry (79 visits) was searched for periods here"
+  },
+  {
+   "service": "Skydex",
+   "query": "position against every table and entry of the main branch, 4 arcsec; AW Mic, AW Microscopii, HD 202759, HIP 105249 as text",
+   "result": "nothing on this star (control: TIC 272824008 found both ways)"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (no answer from two mirrors, control star included)",
+  "OpenAlex and Semantic Scholar beyond the first page (limits)",
+  "vari_summary of Gaia DR4 (time-out)",
+  "ASAS-SN light curves: not requested"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"AW Mic\" OR full:\"AW Microscopii\" OR full:\"HD 202759\" OR full:\"HIP 105249\") AND database:astronomy",
+    "papers": 25
+   },
+   {
+    "query": "(full:\"TYC 7481-15-1\" OR full:\"TIC 266636711\" OR full:\"TIC266636711\" OR full:\"266636711\" OR full:\"6782827484463541760\" OR full:\"2MASS 21190589-3355078\" OR full:\"AllWISE J211906.00-335508.7\" OR full:\"1SWASP J211905.91-335507.9\" OR full:\"ASASSN-V J211906.01-335506.9\" OR full:\"J211906.00-335508.7\" OR full:\"CD-34 14977\" OR full:\"CPD-34 8906\" OR full:\"0560-0874206\" OR full:\"J21190589-3355078\" OR full:\"UCAC4 281-220547\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J211905\" OR full:\"J211906\" OR full:\"J211906.00\" OR full:\"J211905.91\" OR full:\"J211906.01\" OR full:\"J21190589\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J2119-3355\") OR (full:J211905* AND full:3355*) OR (full:J211906* AND full:3355*) OR (full:\"21 19 05\" AND full:\"33 55 07\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"AW Mic\" OR full:\"AW Microscopii\" OR full:\"HD 202759\" OR full:\"HIP 105249\") AND (full:\"TESS\" OR full:\"constant\" OR full:\"non-variable\" OR full:\"ceased\" OR full:\"amplitude\") AND year:1995-2027",
+    "papers": 6
+   },
+   {
+    "query": "author:\"Przybylski\" AND author:\"Bessell\" AND year:1973-1975",
+    "papers": 1
+   },
+   {
+    "query": "(citations(bibcode:\"2023MNRAS.522...29G\") OR bibcode:\"2023MNRAS.522...29G\") AND (full:\"HD 202759\" OR full:\"AW Mic\" OR full:\"HIP 105249\" OR full:\"266636711\")",
+    "papers": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "note": "Depends on a model. The outer period is not settled.",
+ "chi2_without_orbit": 57.0,
+ "transits": 53,
+ "best_period_days": 159.4,
+ "best_chi2_drop": 42.6,
+ "chi2_drop_near": {
+  "158.9": 42.6,
+  "66.0": 38.1,
+  "36.0": 41.4
+ },
+ "shuffles": 5000,
+ "largest_chi2_drop_in_shuffles": 28.2,
+ "shuffles_reaching_the_observed_drop": 0,
+ "trial_periods": {
+  "158.9": {
+   "wobble_mas": 0.173,
+   "mean_likelihood_of_depth_history": 1.64e-05,
+   "best_chi2_of_14_seasons": 6.4,
+   "dark_third_star_solar_masses_68": [
+    0.14,
+    0.17,
+    0.19
+   ],
+   "after_using_the_depths": {
+    "independent_samples": 609,
+    "third_star_solar_masses_95": [
+     0.12,
+     0.16,
+     0.22
+    ],
+    "angle_between_orbits_deg_68": [
+     25,
+     32,
+     64
+    ],
+    "one_turn_of_the_plane_years_68": [
+     145,
+     182,
+     287
+    ],
+    "share_of_samples_with_eclipses_over_10_percent_before_2036": 0.005
+   }
+  },
+  "66.0": {
+   "wobble_mas": 0.173,
+   "mean_likelihood_of_depth_history": 8.05e-08,
+   "best_chi2_of_14_seasons": 10.7,
+   "dark_third_star_solar_masses_68": [
+    0.28,
+    0.32,
+    0.36
+   ]
+  },
+  "36.0": {
+   "wobble_mas": 0.242,
+   "mean_likelihood_of_depth_history": 1.22e-08,
+   "best_chi2_of_14_seasons": 14.4,
+   "dark_third_star_solar_masses_68": [
+    0.51,
+    0.59,
+    0.69
+   ]
+  }
+ },
+ "depth_history_prefers_158.9_d_over": {
+  "66.0": 200.0,
+  "36.0": 1000.0
+ }
+}

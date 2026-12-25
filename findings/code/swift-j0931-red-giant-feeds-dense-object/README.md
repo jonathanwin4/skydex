@@ -1,0 +1,26 @@
+# SWIFT J0931.5-5105: files
+
+`python3 verify.py` recomputes the quoted numbers in a few seconds (standard library only), compares them with the text of the entry, and stops with an error if one differs.
+
+- `xray.csv`: what the X-ray catalogues say. Swift BAT 157-month survey; Swift XRT from LSXPS; eROSITA DR2 (three all-sky passes, J/A+A/712/A171); XMM-Newton slew survey XMMSL3. Fluxes in erg per second and square centimetre, as listed, not corrected for gas in the way. 1SXPS, 2SXPS and 1SWXRT hold the same Swift data and are left out.
+- `stars.csv`: the red giant and the faint star 3.2 arcsec from it, from Gaia.
+- `bright_stars.csv`: 2MASS stars with K below 8.8 within one degree, for the odds of a chance meeting.
+- `spectrum_helium.csv`, `spectrum_red.csv`: three pieces of the VLT X-shooter spectrum of 2 May 2021 (ESO archive, programme 105.20DA.001, products ADP.2021-05-14T07:52:10.975 and ADP.2021-05-14T07:52:11.289; four exposures, together 16 to 17 minutes): helium at 10830 angstroms, H-alpha, titanium oxide and calcium. Wavelengths in air as seen from the telescope; divide by 1 + 120.40 / 299792.458 for the giant's own frame (velocity 109.76 km/s, Earth's motion -10.64 km/s).
+- `giants_helium.csv`, `giants_type.csv`: our star and the 27 M giants of the IRTF spectral library (Rayner et al. 2009, ApJS 185, 289), all at resolving power 2,000, in the frame of each star.
+- `gaia_light.csv`, `gaia_velocity.csv`: single visits of Gaia DR4. Days counted from 2010-01-01.
+- `systems.csv`: seven known systems of the two kinds, brightness from the same Swift BAT list, distances from Gaia DR3 (Bailer-Jones et al. 2021, J/AJ/161/147).
+- `measure.py`: cuts these tables out of the public files (numpy, astropy). `make_figure.py`: draws the figure (numpy, matplotlib, pillow). `searches.json`: catalogues and papers searched.
+
+## Details and limits
+
+**Position.** The odds of 1 in 3,000 hold for one source. This one came out of a comparison of long X-ray lists with Gaia's red giants, where chance pairs do occur, so the position alone would not be enough. LSXPS gives a radius of 3.0 arcsec for 90 percent certainty. eROSITA lists the source twice from the same data: in the main list 0.5 arcsec from the giant with an error of 2.6 arcsec (one sigma), in the hard list, with more photons, 2.7 arcsec from it with an error of 1.3. The faint star (Gaia DR3 5312946704909086976, G 18.3, about 1.1 kpc away, where the Swift BAT brightness would be 1.6e33 erg/s, usual for a white dwarf that feeds on a small star) lies 3.2 arcsec from the Swift position and 3.7 and 5.1 from the two eROSITA ones, so positions alone make it unlikely but do not exclude it. The helium line ties the giant itself to a hot source: it takes away 47 percent of the light of the giant, which outshines the faint star many times in the infrared, so the gas stands in front of the giant. The XMM-Newton slew position is 11 arcsec off, with an error of 4.3 arcsec plus the uncertain pointing during slews.
+
+**Helium line.** The profile has the shape of an outflow: absorption on the blue side, emission on the red. Silicon at 10827 angstroms falls at -90 km/s and adds a little to the absorption (about 4 percent in ordinary giants at resolving power 2,000), so we quote the speed of the deepest point and no top speed. The resolution is 54 km/s. In the same window the 27 library giants, types M0 to M10 and the Miras HD 14386 and HD 69243 among them (HD 14386, Mira itself, has a distant white dwarf companion), scatter by 0.04 angstroms around zero; our star has 0.71. H-alpha is in emission too (1.8 +- 0.2 angstroms) at the giant's velocity. Pulsating giants can show that without a companion, so it does not count as proof. Hydrogen Paschen beta and Brackett gamma are not in emission. The blue arm (below 5560 angstroms) holds almost no light because of the dust in front, so high-excitation lines there cannot be tested.
+
+**Type.** The depth of the titanium oxide band at 8450 angstroms lies between the library stars HD 204585 (M4.5) and HD 175865 (M5). Dust makes the band look shallower by about 0.02, less than the step from one star to the next.
+
+**Distance.** Gaia DR4 parallax 0.0587 +- 0.0244 mas, bias of -0.0687 mas taken off: 7.8 kpc (6.6 to 9.7). The correction is larger than the parallax as measured, and its own error is not in the range. Bailer-Jones et al. (2021) give 5.7 kpc (4.2 to 8.0) from the DR3 parallax and 7.1 kpc (6.7 to 9.2) with colours. At 5.7 kpc the power falls to 3.9e34 erg/s, still between IGR J16194-2810 and RT Cru.
+
+**X-rays.** The gas column from the LSXPS power-law fit is 5.3 (3.7 to 7.3) x 10^22 per cm2. Dust with A_V 5.63 (arXiv:2207.12432) stands for 1.2 x 10^22. XMM-Newton (2 to 12 keV, one passage of 7 seconds, 9.4 photons) lists 9 times the Swift average (0.3 to 10 keV). Over the same energies that is about 7, from 5 to 10 with the counting error of XMM-Newton alone; the two catalogues also assume different spectra. LSXPS by itself gives odds of 0.0004 that the source was equally bright at all visits.
+
+**Orbit.** The 32 usable single velocities of Gaia run from -184 to 316 km/s with quoted errors near 8 km/s. The star is faint for the spectrometer (signal to noise about 1 per visit), so the outliers are taken as failures of the measurement; only the mean, 109.8 +- 1.7 km/s, is used.

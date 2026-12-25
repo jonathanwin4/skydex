@@ -1,0 +1,37 @@
+test,sample,result,outcome
+Rule 1: beats a constant in > 99.9% of resamples,"SDSS, DESI, JWST","loss 55%, 35% and 41% lower; 100% of resamples in each",pass
+Rule 2: beats Pilyugin+06 (published and refitted) in > 97.5% of resamples,"SDSS, DESI, JWST","published: 56%, 44%, 55% lower; refitted eq. 14: 10%, 6%, 31% lower; > 99.9% of resamples",pass
+Rule 2 as amended: beats Perez-Diaz+26 (published and refitted) in > 97.5% of resamples,DESI (blind),"published: 61% lower at fixed density, 55% lower with their density rule (100% of resamples for both); refitted with four constants: 1.8% lower (95%: 1.4-2.1%)",pass
+"Same comparison, not blind","SDSS, JWST","published: 67% and 94% lower at fixed density, 68% and 94% lower with their density rule; refitted: 3.9% lower (1.9-5.9%) and 0.7% lower (-1.1 to 2.4%)","SDSS better, JWST tie"
+"Perez-Diaz+26 as published, only where it gives less than 13,500 K, its stated range","SDSS, DESI, JWST","law 62%, 24% and 16% lower at fixed density, 63%, 25% and 19% lower with their density rule",law better (added later)
+Perez-Diaz+26 with their density rule: named in Amendment 1 but missing from the first version of this entry,"SDSS, DESI, JWST","loss 1518, 15171 and 7498 against 488, 6883 and 470 for the law",departure from the plan; found after submission and added
+Rule 3: at most 2% above the best flexible model,SDSS,1.1% above the Gaussian process,pass
+Rule 3: at most 2% above the best flexible model,DESI,"7.4% above the Gaussian process, 1.3% above a quadratic with six constants",fail
+Rule 4: amplitude 0.95 to 1.05,SDSS,0.999 +- 0.008,pass
+Rule 4: amplitude 0.95 to 1.05,DESI,"0.936 +- 0.003; for 437 galaxies in both surveys DESI gives 0.879 and SDSS 0.992, so the surveys differ by more than the law misses",fail
+Rule 4: amplitude 0.85 to 1.15,JWST,1.006 +- 0.018,pass
+Is the simpler sqrt(R3/R2) within 1% of the law?,SDSS and DESI together,1.2% worse; 2.7% worse in JWST,"no, so the law stays the headline"
+"Simpler PySR equation with [O II] only, a/(R2 + b), two constants","SDSS, DESI, JWST","17% worse in SDSS, 1.5% better in DESI (0.3-2.7%), 2% better in JWST (not significant)",added later; the law is not unique
+C1: R2 and R3 shuffled together,"SDSS, DESI, JWST","no shuffle of 500, 100, 500 comes near the real loss",pass
+C1: R2 shuffled at fixed R3,"SDSS, DESI, JWST",0% as good as the real data,pass
+C1: R3 shuffled at fixed R2,"SDSS, DESI",0% as good as the real data,pass
+C1: R3 shuffled at fixed R2,JWST,7% as good as the real data: JWST alone cannot prove the [O III] term,not significant
+C1: PySR on shuffled training data,training,"loss falls 3.5% at most, against 47% for the law on the real data",pass
+"C2: mock with no relation, real noise, same cuts","SDSS, DESI, JWST",the law never beats a constant in 100 mocks each,pass
+"C3: mock with the law, real noise, same cuts","SDSS, DESI, JWST","a returned as 0.581, 0.580, 0.582 for an input of 0.579",pass
+C4: no dust correction,"SDSS, DESI, JWST","amplitude 0.984, 0.928, 0.994; loss changes by 1% at most",pass
+"C5: other lines ([O III] 4959, Hg, [O II] 3726) in place of 5007, Hb, 3727","SDSS, DESI, JWST","amplitude 1.03, 0.95, 0.96; loss at most 3% below or 1% above the standard lines (JWST: 461 galaxies)",pass
+C5 note,"SDSS, DESI","first run used a wrong 3726-to-doublet factor (1.75) and gave 0.94 and 0.82; repeated with each survey's own median factor (2.11, 2.34)",corrected
+"C6: neon cut on expected, not measured, neon","SDSS, DESI, JWST","amplitude 0.998, 0.936 and 1.006; changing the JWST cut to measured neon gives 0.999",pass
+C6: EW(Hb) above 20 or 80 A,SDSS,"amplitude 1.009, 0.993",pass
+C6: 5007/Hb above 2,SDSS,"amplitude 1.009, but power laws fit 4% better: the law is for 5007/Hb above 3",limit
+C6: 5007/Hb above 4,SDSS,amplitude 1.003,pass
+C6: near and far halves,SDSS; DESI,amplitude 1.017 and 0.977; 0.943 and 0.927,pass
+C6: low and high [N II]/Ha halves,SDSS; DESI,amplitude 1.040 and 0.929; 0.983 and 0.844: a metallicity trend is left,limit
+C6: catalogue errors x1.0 and x2.0 instead of x1.4,"SDSS, DESI, JWST",ranking against published relations unchanged,pass
+C7: only 4363 above 20 sigma,"SDSS (65), DESI (185)","median offset +0.041 and -0.027 dex, scatter 0.09 dex",descriptive
+C8: temperature from the law over temperature from 4363,"SDSS (155), DESI (667)","median 0.985 and 1.013, scatter 6% and 8%, noise included",descriptive
+"Extreme ionization, 5007/3727 above 16",DESI; JWST,amplitude 0.79 +- 0.03; 0.69 +- 0.07: the law overpredicts,limit
+Redshift above 7,JWST (44),amplitude 0.86 +- 0.05,limit
+Requiring 4363 to be detected at 3 sigma,JWST,"would raise the amplitude from 1.006 to 1.134, a pure selection effect",descriptive
+Free the fixed numbers 1/10 and 1 in the law,training,0.098 +- 0.003 for 1/10 with the other fixed; 1.3 +- 0.6 for the 1 in 1/R2^2,consistent

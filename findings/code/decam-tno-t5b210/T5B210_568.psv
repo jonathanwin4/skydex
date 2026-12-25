@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode 568
+! name CFHT MegaCam
+# submitter
+! name J. Ludan
+! institution University of Pennsylvania
+# telescope
+! aperture 3.58
+! design Reflector
+! detector CCD
+# observers
+! name CFHT Queue Service Observing Team
+# measurers
+! name J. Ludan
+# comment
+! line Archival CFHT MegaCam, programs 14AP05 and 15AP05. Archival note Z.
+! line Gaia3 positions at J2016.0 without proper motion corrections.
+! line MegaCam r magnitudes use Gaia G zero points without a color term.
+trkSub |mode|stn |obsTime                 |ra          |dec         |rmsRA |rmsDec|astCat|mag   |rmsMag|band|photCat|logSNR|notes|remarks
+T5B210 |CCD |568 |2014-05-22T09:44:06.084Z| 210.2939764| -10.6436273|0.1168|0.1192|Gaia3 |22.991| 0.238|Sr  |Gaia3  | 0.843|Z    |CFHT/MegaCam 1715382p ext=8 R.MP9601
+T5B210 |CCD |568 |2014-05-28T09:03:56.297Z| 210.1979188| -10.6121788|0.1118|0.1118|Gaia3 |23.227| 0.404|Sr  |Gaia3  | 0.928|Z    |CFHT/MegaCam 1716265p ext=8 R.MP9601
+T5B210 |CCD |568 |2015-04-19T10:02:56.946Z| 212.3395209| -11.4125804|0.1118|0.1118|Gaia3 |22.830| 0.354|Sr  |Gaia3  | 1.111|Z    |CFHT/MegaCam 1796055p ext=18 R.MP9602
+T5B210 |CCD |568 |2015-04-19T11:38:13.332Z| 212.3381927| -11.4121240|0.1118|0.1118|Gaia3 |22.713| 0.355|Sr  |Gaia3  | 1.133|Z    |CFHT/MegaCam 1796070p ext=18 R.MP9602

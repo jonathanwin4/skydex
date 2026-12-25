@@ -1,0 +1,34 @@
+{
+ "object": "VIRAC2 13538264018360, RA 266.45102, Dec -29.01709",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported that this star has faded, or listed it as an unusual variable?",
+ "answer": "No report of the fading found. The star is listed as a probable long-period variable in VIVACE. What was not covered is listed at the end.",
+ "searches": [
+  {"service": "SIMBAD (IDIA copy)", "query": "position, 3 arcsec", "result": "no object"},
+  {"service": "VSX, live", "query": "position, 3 arcsec", "result": "no object. Control: two variables within 1 arcmin"},
+  {"service": "VIVACE, J/MNRAS/509/2566", "query": "position, 3 arcsec", "result": "429920 at 0.01 arcsec: class LPV, probability 0.998, period 1066 days, fitted wave 0.06 mag in Ks. 429919 at 2 arcsec is the red neighbour"},
+  {"service": "VIRAC2, II/387", "query": "position", "result": "the source itself"},
+  {"service": "Most variable VVV sources, arXiv:2401.14471, ancillary table of 222 stars", "query": "position", "result": "not listed; nearest star 225 arcsec away"},
+  {"service": "GALACTICNUCLEUS, J/A+A/653/A133", "query": "position, 2 arcsec", "result": "H 16.39, Ks 13.19 at 0.10 arcsec; dust 2.88 mag at Ks; no remark on variability"},
+  {"service": "Hubble Paschen-alpha survey (2008), J/MNRAS/417/114", "query": "position, 2 arcsec", "result": "14.3 mag at 1.9 micron, at 0.15 arcsec"},
+  {"service": "Hubble Source Catalog, II/342", "query": "position, 2 arcsec", "result": "F153M 19.19 (2011) and 19.13 (2012), AB"},
+  {"service": "2MASS, II/246", "query": "position, 5 arcsec", "result": "no source. Control: sources within 5 arcmin"},
+  {"service": "Spitzer Galactic Centre catalogue, II/295", "query": "position, 3 arcsec", "result": "SSTGC 0547690 at 1.6 arcsec, which matches the red neighbour, not this star"},
+  {"service": "SPICY, J/ApJS/254/33", "query": "position, 5 arcsec", "result": "not listed. Control: 213 rows within 5 arcmin"},
+  {"service": "Galactic Centre variables, J/MNRAS/399/1709 and J/MNRAS/321/77", "query": "position, 5 arcsec", "result": "not listed. Controls: 290 and 142 rows within 5 arcmin"},
+  {"service": "Chandra sources, J/ApJS/235/26", "query": "position, 5 arcsec", "result": "no source. Control: 1267 within 5 arcmin"},
+  {"service": "Spectroscopy of Galactic Centre stars, J/A+A/549/A57, J/A+A/649/A83, J/MNRAS/464/194", "query": "position, 5 arcsec", "result": "no spectrum listed. Controls: 63, 17 and at least 500 rows within 5 arcmin"},
+  {"service": "NASA ADS", "query": "source number in full text; dipping giants; fading or dust-obscured stars in the Galactic Centre 2023-2026; Roman early bulge data; JWST variables in the Galactic Centre", "result": "no paper on this star"},
+  {"service": "arXiv", "query": "dipping giants; Roman and variable stars in the Galactic Centre; dusty giants in the nuclear disc", "result": "only the two VVV papers of 2024"},
+  {"service": "Zenodo", "query": "source number; dipping giant; Roman Galactic Centre variable", "result": "nothing on this star"},
+  {"service": "Skydex, main branch of 23 December 2026 07:29 UTC, and 12 open pull requests", "query": "source number, position, topic", "result": "nothing on this star; nearest listed position 18 arcsec away. Related: vvv-virac2-six-gc-great-dimmers-and-wc9d (six other dimming stars), gc-eruptive-16yr-baseline-candidate (a brightening star)"},
+  {"service": "MAST", "query": "Hubble, JWST and Roman images at the position", "result": "used images are public; JWST programme 5368 (18 August 2026) is proprietary until 2 September 2027"},
+  {"service": "arXiv", "query": "2611.24110, full text (proposal for multi-epoch JWST imaging of the Galactic Centre, 18 November 2026)", "result": "reports 37 high-amplitude variables, confirmed by eye, in 81 square arcminutes with several JWST epochs, and expects about 650; names no star and gives no positions, so an overlap can't be checked"}
+ ],
+ "not_covered": [
+  "2MASS and Spitzer do not separate the star from its neighbours",
+  "Tables J/MNRAS/528/1789, J/MNRAS/504/830 and J/MNRAS/518/1111 are not in VizieR (the first was checked through arXiv)",
+  "J/MNRAS/465/3011, J/MNRAS/471/3617 and J/ApJ/654/L61 returned no rows near the Galactic Centre, so they test nothing",
+  "Images taken by other observatories between 2019 and 2025 were not searched one by one"
+ ]
+}

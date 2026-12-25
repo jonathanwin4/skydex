@@ -1,0 +1,27 @@
+{
+ "steady_stars": 1024660,
+ "definition_steady": "VISTA Ks 12.0 to 14.5, detected in at least 70% of the VISTA images, middle 90% of the Ks values within 0.35 mag, proper motion below 25 mas/yr at the candidate step",
+ "sky_cells": 480,
+ "area": "galactic longitude -1.43 to 1.47, latitude -0.50 to 0.50 degrees",
+ "catalogue_candidates": 377,
+ "dropped_neighbours_fade_together": 11,
+ "sent_to_images": 366,
+ "not_measured_in_images": 39,
+ "measured_in_images": 327,
+ "image_results": {
+  "missing pixels at the star": 170,
+  "spoiled pixels in the star": 38,
+  "not confirmed": 89,
+  "faint": 30
+ },
+ "faint_but_removed": {
+  "13599698012996": "lies in a gap of the Roman image",
+  "13460440006946": "foreground colour (H-Ks 0.92) and a dead pixel in its core"
+ },
+ "candidates": 28,
+ "left_out_neighbours": 3,
+ "not_counted_below_1p3_mag_from_faintest_vista_year": 6,
+ "confirmed": 19,
+ "own_entry": 1,
+ "in_this_entry": 18
+}

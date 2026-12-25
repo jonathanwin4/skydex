@@ -1,0 +1,198 @@
+{
+  "epoch_hst": 2004.35,
+  "epoch_roman": 2026.84,
+  "baseline_yr": 22.49,
+  "n_roman_unique_sources": 885197,
+  "n_roman_multi_det": 246557,
+  "n_hst_in_footprint": 1002020,
+  "n_compact_galaxies_matched": 10552,
+  "raw_frame_offset_mas": [
+    -77.41,
+    1.0
+  ],
+  "holdout_galaxies_n": 5276,
+  "holdout_galaxies_bias_masyr": [
+    0.0411,
+    0.0044
+  ],
+  "holdout_galaxies_mad_rms_masyr": [
+    1.0844,
+    0.7861
+  ],
+  "holdout_galaxies_by_mag": [
+    {
+      "mag_lo": 19.0,
+      "mag_hi": 21.0,
+      "n": 148,
+      "rms_ra_masyr": 1.0005,
+      "rms_dec_masyr": 0.6789
+    },
+    {
+      "mag_lo": 21.0,
+      "mag_hi": 22.0,
+      "n": 559,
+      "rms_ra_masyr": 1.1352,
+      "rms_dec_masyr": 0.7586
+    },
+    {
+      "mag_lo": 22.0,
+      "mag_hi": 23.0,
+      "n": 1054,
+      "rms_ra_masyr": 1.0255,
+      "rms_dec_masyr": 0.7926
+    },
+    {
+      "mag_lo": 23.0,
+      "mag_hi": 23.8,
+      "n": 1508,
+      "rms_ra_masyr": 1.1405,
+      "rms_dec_masyr": 0.7562
+    }
+  ],
+  "mode1_catalog_n": 9832,
+  "mode1_below_gaia_n": 9046,
+  "gaia_blind_controls_n": 315,
+  "gaia_blind_bias_masyr": [
+    -0.3805,
+    -0.0812
+  ],
+  "gaia_blind_mad_rms_masyr": [
+    0.6663,
+    0.5613
+  ],
+  "gaia_blind_pearson_r": [
+    0.99411,
+    0.9942
+  ],
+  "gaia_blind_by_mag": [
+    {
+      "g_lo": 17.5,
+      "g_hi": 18.5,
+      "n": 97,
+      "rms_ra": 0.7454,
+      "rms_dec": 0.5442,
+      "med_gaia_err": 0.0619
+    },
+    {
+      "g_lo": 18.5,
+      "g_hi": 19.5,
+      "n": 167,
+      "rms_ra": 0.8771,
+      "rms_dec": 0.3987,
+      "med_gaia_err": 0.1196
+    },
+    {
+      "g_lo": 19.5,
+      "g_hi": 20.5,
+      "n": 234,
+      "rms_ra": 0.9121,
+      "rms_dec": 0.5692,
+      "med_gaia_err": 0.2389
+    },
+    {
+      "g_lo": 20.5,
+      "g_hi": 21.5,
+      "n": 175,
+      "rms_ra": 1.2273,
+      "rms_dec": 0.8192,
+      "med_gaia_err": 0.795
+    }
+  ],
+  "mode2_wide_stats": [
+    {
+      "r_lo": 0.28,
+      "r_hi": 0.6,
+      "n_real": 12,
+      "n_null_mean": 0.0,
+      "n_in_gaia": 0
+    },
+    {
+      "r_lo": 0.6,
+      "r_hi": 1.0,
+      "n_real": 0,
+      "n_null_mean": 0.0,
+      "n_in_gaia": 0
+    },
+    {
+      "r_lo": 1.0,
+      "r_hi": 1.5,
+      "n_real": 0,
+      "n_null_mean": 0.25,
+      "n_in_gaia": 0
+    },
+    {
+      "r_lo": 1.5,
+      "r_hi": 2.5,
+      "n_real": 1,
+      "n_null_mean": 0.5,
+      "n_in_gaia": 0
+    },
+    {
+      "r_lo": 2.5,
+      "r_hi": 3.5,
+      "n_real": 0,
+      "n_null_mean": 1.5,
+      "n_in_gaia": 0
+    }
+  ],
+  "mode1_mover_classes": {
+    "HALO_WD": 67,
+    "COLD_BD": 11,
+    "DISK_HALO_STAR": 7
+  },
+  "mode2_mover_classes": {
+    "HALO_WD": 9
+  },
+  "three_epoch_wide_confirmed_n": 609,
+  "three_epoch_wide_shifted_sky_null_counts": [
+    0,
+    1,
+    1,
+    2
+  ],
+  "three_epoch_wide_shifted_sky_null_mean": 1.0,
+  "three_epoch_wide_empirical_purity": 0.998358,
+  "three_epoch_catalog_total_n": 658,
+  "three_epoch_catalog_below_gaia_n": 529,
+  "three_epoch_catalog_by_class": {
+    "HALO_WD": {
+      "total": 50,
+      "below_gaia": 49,
+      "below_gaia_strictly_new_to_skydex": 29,
+      "below_gaia_in_pmcao_bulk_only": 2,
+      "below_gaia_in_prior_skydex_candidates_or_entries": 18
+    },
+    "COLD_BD": {
+      "total": 66,
+      "below_gaia": 66,
+      "below_gaia_strictly_new_to_skydex": 36,
+      "below_gaia_in_pmcao_bulk_only": 24,
+      "below_gaia_in_prior_skydex_candidates_or_entries": 6
+    },
+    "HALO_SUBDWARF": {
+      "total": 204,
+      "below_gaia": 203,
+      "below_gaia_strictly_new_to_skydex": 100,
+      "below_gaia_in_pmcao_bulk_only": 96,
+      "below_gaia_in_prior_skydex_candidates_or_entries": 7
+    },
+    "DISK_STAR": {
+      "total": 338,
+      "below_gaia": 211,
+      "below_gaia_strictly_new_to_skydex": 102,
+      "below_gaia_in_pmcao_bulk_only": 108,
+      "below_gaia_in_prior_skydex_candidates_or_entries": 1
+    }
+  },
+  "visual_cutout_audit": {
+    "total_inspected": 16,
+    "passed_crisp_single_source_jump": 15,
+    "flagged_l3_chip_gap": [
+      "HWD-5"
+    ],
+    "displacement_range_arcsec": [
+      0.768,
+      2.421
+    ]
+  }
+}

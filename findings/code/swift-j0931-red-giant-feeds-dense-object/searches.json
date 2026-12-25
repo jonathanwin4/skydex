@@ -1,0 +1,165 @@
+{
+ "object": "SWIFT J0931.5-5105 = Gaia DR3/DR4 5312946704913979776 = 2MASS J09311807-5108456 = TIC 298450166; 142.825274 -51.146018 deg",
+ "date": "2026-12-23",
+ "question": "Has anyone said what kind of object this X-ray source is?",
+ "answer": "No report found. The pairing of the X-ray source with the star is published; the kind is listed as unknown.",
+ "searches": [
+  {
+   "service": "SIMBAD (mirror simbad.idia.ac.za)",
+   "query": "by position",
+   "result": "two entries, not joined: SWIFT J0931.5-5105 (X-ray source, no kind; 4 papers: the 70- and 105-month BAT lists, a list for SVOM, arXiv:2207.12432) and 2MASS J09311807-5108456 (long-period variable; 1 paper, Gaia DR3 long-period variables)"
+  },
+  {
+   "service": "NED",
+   "query": "by name and position",
+   "result": "name known, type empty; at the star an infrared source"
+  },
+  {
+   "service": "Swift BAT 157-month survey, web table",
+   "query": "SWIFT J0931.5-5105",
+   "result": "number 464, type Unknown, no counterpart named"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/235/4 (BAT 105-month list)",
+   "result": "number 464, class 11 (unknown), S/N 7.49, counterpart SWIFT J093118.1-510845"
+  },
+  {
+   "service": "arXiv:2207.12432, Table 3",
+   "query": "Unknown sources close to the Galactic plane",
+   "result": "SWIFT J0931.5-5105 with the position of the red giant (142.825292 -51.146017 = AllWISE J093118.07-510845.6), kind unknown"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/A+A/712/A171 (eROSITA DR2), 30 arcsec",
+   "result": "3eRASS J093118.0-510846 and J093117.8-510847, counterpart Gaia DR3 5312946704913979776; no kind given"
+  },
+  {
+   "service": "VizieR, Harvard mirror and HEASARC",
+   "query": "IX/71 (XMMSL3), xmmslewcln",
+   "result": "XMMSL3 J093116.8-510845, 1 June 2014; possible counterpart 2MASS J09311807-5108456, long-period variable"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/A+A/687/A250 (list of varying XMM-Newton slew sources)",
+   "result": "SWIFT J0931.5-5105, type Unknown"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/A+A/657/A138 (sorting of Swift sources)",
+   "result": "2SXPS J093118.1-510844, ratios of X-ray to visible light, no kind"
+  },
+  {
+   "service": "HEASARC",
+   "query": "swiftlsxps, swiftmastr, xmmmaster, numaster, chanmaster, nicermastr around the position",
+   "result": "LSXPS J093118.0-510845 from 15 Swift visits; no pointed observation by XMM-Newton, NuSTAR, Chandra or NICER within 0.2 degrees"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx (VizieR copy)",
+   "result": "Gaia DR3 5312946704913979776: SR|M, 114.7 days, G 15.65 to 16.14"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "all catalogues within a few arcseconds",
+   "result": "sky surveys and the catalogues above; no list of symbiotic stars or X-ray binaries"
+  },
+  {
+   "service": "New Online Database of Symbiotic Variables",
+   "query": "lists confirmed, likely, possible, suspected and misclassified; control RT Cru",
+   "result": "nearest entry 2 degrees away (WY Vel); control found"
+  },
+  {
+   "service": "ESO archive",
+   "query": "science spectra at the position",
+   "result": "one X-shooter visit, 2 May 2021, programme 105.20DA.001, target name SWIFT J093118.1-510845"
+  },
+  {
+   "service": "arXiv, read in full text",
+   "query": "2601.15577, 2402.10007, 2408.05303 (follow-up of unidentified hard X-ray sources)",
+   "result": "source not named in the text"
+  },
+  {
+   "service": "arXiv, read",
+   "query": "astro-ph/9802137, 0909.1558, 2205.09139, 2510.18959 (helium line in giants and in systems with a dense companion)",
+   "result": "source not named; GX 1+4 shows the same kind of profile"
+  },
+  {
+   "service": "arXiv, read",
+   "query": "2506.20505 (1,674 candidates for symbiotic stars from Gaia DR3)",
+   "result": "needs a parallax of five times its error, which this star has not (0.068 +- 0.082 mas); full table not searched"
+  },
+  {
+   "service": "Web search",
+   "query": "names of the source with symbiotic or X-ray binary",
+   "result": "no report. A talk of 9 September 2026 (Astronomische Gesellschaft, abstract 72) announces symbiotic stars from eROSITA without naming them"
+  },
+  {
+   "service": "Zenodo, poster read",
+   "query": "doi:10.5281/zenodo.20579014 (Cool Stars 23, June 2026; 2026csss.confE..26S), same group as the talk",
+   "result": "3,385 candidate symbiotic stars from eROSITA in three groups (350, 25, 3,010), no names or positions; asks for a Gaia DR3 parallax above three times its error, which this star has not (0.068 +- 0.082 mas)"
+  },
+  {
+   "service": "arXiv, abstract read",
+   "query": "2607.12699 (649 sources that Gaia DR3 sorts as symbiotic stars)",
+   "result": "table not searched; this star stands among the long-period variables of Gaia DR3"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/A+A/709/A12 (Swift BAT 150 months, new sources), J/A+A/692/A147 (unidentified BAT sources), J/MNRAS/510/4796 (INTEGRAL, 17 years), whole tables by name",
+   "result": "source not in them"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases J0931.5-5105, J093118.1-510845, 5312946704913979776; control \"symbiotic X-ray binary\"",
+   "result": "0 each; control 4"
+  },
+  {
+   "service": "Yearly lists of supernovae and transients (Rochester)",
+   "query": "positions 2000 to 2026, controls SN 2011fe and SN 2023ixf",
+   "result": "no alert within 2.9 degrees; controls found"
+  },
+  {
+   "service": "Skydex, main branch",
+   "query": "all positions and names in 14,949 text files (state of 24 December 2026, 00:48 UTC); control TIC 272824008",
+   "result": "star not found; control found"
+  }
+ ],
+ "not_searched": [
+  "Astronomer's Telegrams by full text"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "one paper names the source (the 70-month BAT list); no report of its kind",
+  "queries": [
+   {
+    "query": "full:\"SWIFT J0931.5-5105\" OR full:\"Swift J0931.5-5105\" OR full:\"J0931.5-5105\" OR full:\"SWIFT J0931\" OR full:\"SWIFT J0931.5\" OR full:\"5312946704913979776\"",
+    "papers": 1
+   },
+   {
+    "query": "full:\"J093118\" OR full:\"J093117\" (astronomy)",
+    "papers": 4,
+    "remark": "other objects"
+   },
+   {
+    "query": "J0931-5108, J0931-5109, 09 31 18 with 51 08 45, wild cards (astronomy)",
+    "papers": 0
+   },
+   {
+    "query": "follow-up of unidentified Swift BAT sources with BASS, 2021 to 2027",
+    "papers": 44,
+    "remark": "titles of the newest 25 read"
+   },
+   {
+    "query": "new symbiotic stars and symbiotic X-ray binaries, 2021 to 2027",
+    "papers": 34,
+    "remark": "titles of the newest 25 read"
+   },
+   {
+    "query": "papers citing arXiv:2207.12432",
+    "papers": 187,
+    "remark": "titles of the newest 25 read"
+   }
+  ]
+ }
+}

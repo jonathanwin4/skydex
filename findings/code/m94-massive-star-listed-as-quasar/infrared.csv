@@ -1,0 +1,19 @@
+source,band_um,flux_microjansky,error,note
+Legacy Surveys g (in DESI DR1 table),0.48,82.3,,22.669 nanomaggies x 3.631
+Legacy Surveys r (in DESI DR1 table),0.64,113.8,,31.348 nanomaggies x 3.631; contains H alpha
+Legacy Surveys z (in DESI DR1 table),0.92,96.1,,26.478 nanomaggies x 3.631
+WISE W1 forced (in DESI DR1 table),3.4,83.5,,23.010 nanomaggies x 3.631
+WISE W2 forced (in DESI DR1 table),4.6,113.6,,31.275 nanomaggies x 3.631
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),3.6,185.6,0.7,circle 1 (3.8 arcsec across)
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),4.5,195.5,0.9,circle 1
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),5.8,210.7,3.2,circle 1
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),8.0,217.8,4.4,circle 1
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),3.6,194.9,0.8,circle 2 (5.8 arcsec across)
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),4.5,202.1,1.2,circle 2
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),5.8,228.7,4.0,circle 2
+Spitzer IRAC (SSTSL2 J125045.81+410408.3),8.0,276.0,5.8,circle 2
+"Spitzer, Khan 2017 (J/ApJS/228/5)",3.6,175.6,13,15.51 mag x 280.9 Jy
+"Spitzer, Khan 2017 (J/ApJS/228/5)",4.5,206.5,13,14.85 mag x 179.7 Jy
+"Spitzer, Khan 2017 (J/ApJS/228/5)",5.8,215.2,4,14.32 mag x 115.0 Jy
+"Spitzer, Khan 2017 (J/ApJS/228/5)",8.0,197.3,5,13.78 mag x 64.13 Jy
+"Spitzer, Khan 2017 (J/ApJS/228/5)",24,129,13,11.86 mag x 7.17 Jy

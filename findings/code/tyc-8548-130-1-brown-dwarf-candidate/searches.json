@@ -1,0 +1,40 @@
+{
+ "star": "TYC 8548-130-1 = Gaia DR4 5484304423857522560 (same number in DR3)",
+ "date": "2026-12-22 (EST)",
+ "names_used": ["Gaia DR4/DR3 5484304423857522560", "TYC 8548-130-1", "2MASS J06402554-5812116", "TIC 278822869", "UCAC4 159-008233", "GSC 08548-00130", "WISEA J064025.55-581211.6", "APOGEE 2M06402554-5812116", "GALAH 161217004601180", "position 100.10650 -58.20320 (J2000)"],
+ "found": [
+  {"service": "Gaia DR4, nss_two_body_orbit, nss_masses, rvs_two_body_orbit", "result": "Orbit of 80.74 +- 0.10 d (AstroSpectroSB1), also as OrbitalAlternative (80.85 +- 0.13 d) and from the spectra with the astrometric shape (80.61 +- 0.16 d). Companion 52.7 Jupiter masses (38.1 to 72.2) for a 0.94 solar mass host, light ratio -0.005 (-0.021 to 0.017)."},
+  {"service": "Gaia DR4, nss_orbital_alternative_validation_criteria_k1_a0 (described in arXiv 2612.06171)", "result": "Assessed as a brown dwarf candidate and not selected: probability of a dark companion 0.086, where 0.5 was needed; no candidate number. Controls Gaia-4 and Gaia-ASOI-00780 returned."},
+  {"service": "OpenOrbit v2.4 (arXiv 2612.30798)", "result": "80.80 +- 0.15 d, e 0.52, no flags. Control Gaia BH1 returned."},
+  {"service": "APOGEE DR17 table of single-star orbit samples (method of arXiv 2002.00014)", "result": "5 visits, no unique period."},
+  {"service": "gams-triage.org catalogue of all DR4 orbits", "result": "Listed; no red colour excess. Control Gaia BH1 returned."},
+  {"service": "GALAH DR3 (J/MNRAS/506/150) and DR4 (Data Central)", "result": "One spectrum, 2016-12-17. DR4 finds one velocity component."}
+ ],
+ "no_hit": [
+  {"service": "Gaia DR3 orbit, acceleration, non-linear and binary mass tables", "control": "Gaia-4 returned"},
+  {"service": "APOGEE double-lined catalogues of DR17 (J/AJ/162/184) and DR19 (Saad et al. 2026), and the APOGEE binary list of Seeburger et al. 2026", "control": "31,313, 41,466 and 60,695 rows read; other stars of our list found"},
+  {"service": "APOGEE brown dwarf and binary lists J/AJ/151/85, J/AJ/156/18 and arXiv 2002.00014", "control": "each table's own row returned"},
+  {"service": "Brown dwarf lists J/A+A/652/A127, J/ApJS/262/21 and J/A+A/680/A16", "control": "own rows returned"},
+  {"service": "SB9 (VizieR copy), WDS, J/A+A/623/A72, J/A+A/657/A7", "control": "own rows returned"},
+  {"service": "Wide binaries in Gaia EDR3 (J/MNRAS/506/2269), by Gaia id as either star", "control": "a pair from the table returned"},
+  {"service": "exoplanet.eu, NASA Exoplanet Archive, TESS objects of interest", "control": "HD 209458 b and Gaia-4 b returned"},
+  {"service": "arXiv 2612.33854, 12,228 Gaia DR4 orbits of evolved stars tested against APOGEE velocities", "result": "Not in the text or the printed rows. The full table is promised for the online journal and is not public yet: not with the arXiv source, on Zenodo, DataCite or GitHub. The star cannot be in the sample: it takes stars with a StarFlow training density above 3,000,000,000, and this star has 0.11 and 0.13", "control": "all 10 stars of the printed rows have a density of 3,471,516,400 or more in the same table (SDSS StarFlow_summary)"},
+  {"service": "Uppsala DR4 close pairs (arXiv 2612.32202)", "control": "353,837 rows read; lists only stars it fitted"},
+  {"service": "GitHub v1.0.0 release that tests Gaia DR4 brown dwarf candidates against archival velocities (Zenodo 24885218)", "control": "425 rows read; another star of our list found"},
+  {"service": "NASA ADS full text, all names", "control": "Gaia BH1 returned 19 papers. The 7 references SIMBAD links to the star are surveys, none on binarity"},
+  {"service": "Text and tables of 76 arXiv papers on Gaia DR4 orbits, APOGEE binaries and brown dwarfs", "control": "stars known to be in six of them found"},
+  {"service": "Zenodo titles and descriptions, DataCite, GitHub code, theses in ADS, web search", "control": "Gaia BH1 returned on GitHub"},
+  {"service": "Skydex main branch (entries and data files); open pull requests by title and text", "control": "Gaia BH1 returned"},
+  {"service": "ESO raw archive", "control": "HD 114762 returned; no spectra of this star"}
+ ],
+ "could_not_be_opened": [
+  {"service": "Zenodo 25451894, embargoed to 2027-07-01", "note": "Masses from Gaia DR4 astrometry and velocities for 14 unnamed binaries with compact or stellar-mass companions. This star cannot be excluded."},
+  {"service": "Zenodo 25335268 and other closed records", "note": "Contents unclear from the public description."}
+ ],
+ "not_checked": [
+  "DACE and the SBX binary catalogue (no answer)",
+  "Files inside Zenodo records and tables that papers keep outside their arXiv source",
+  "A thesis on APOGEE companions from 2017 (its data predate this star's first APOGEE visit)",
+  "SIMBAD's own pages (offline; its reference list was read through ADS)"
+ ]
+}

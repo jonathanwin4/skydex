@@ -1,0 +1,26 @@
+survey,season,light,ratio,images
+ztf,2018,zr / zg,0.69,65
+ztf,2019,zr / zg,0.72,124
+ztf,2020,zr / zg,0.69,139
+ztf,2020,zi / zg,0.57,76
+ztf,2021,zr / zg,0.68,244
+ztf,2021,zi / zg,0.48,135
+ztf,2022,zr / zg,0.73,259
+ztf,2022,zi / zg,0.54,118
+ztf,2023,zr / zg,0.74,264
+ztf,2023,zi / zg,0.51,119
+ztf,2024,zr / zg,0.69,287
+ztf,2024,zi / zg,0.55,169
+ztf,2025,zr / zg,0.7,104
+atlas,2016,o / c,0.72,95
+atlas,2017,o / c,0.76,246
+atlas,2018,o / c,0.78,255
+atlas,2019,o / c,0.74,292
+atlas,2020,o / c,0.77,328
+atlas,2021,o / c,0.81,332
+atlas,2022,o / c,0.79,440
+atlas,2023,o / c,0.73,377
+atlas,2024,o / c,0.71,390
+atlas,2025,o / c,0.76,504
+atlas,2026,o / c,0.76,278
+atlas,2018-2025,c / zg,0.844,24

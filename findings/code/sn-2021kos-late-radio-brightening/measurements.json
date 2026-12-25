@@ -1,0 +1,55 @@
+{
+  "positions_deg_icrs": {
+    "supernova": {"ra": 175.079208, "dec": 9.010472, "source": "ZTF Bright Transient Survey; Gaia Alerts lists 175.07921, 9.01046, and the mean of four ZTF detections is 175.079227, 9.010486"},
+    "nucleus": {"ra": 175.0771131, "dec": 9.0100027, "source": "IC 719 in NED (WISE); Pan-STARRS DR2 agrees to 0.5 arcsec"}
+  },
+  "first_ztf_detection_mjd": 59323.226,
+  "last_ztf_limit_before": {"mjd": 59320.175, "band": "g", "limit_mag": 20.68},
+  "distance_mpc": {"value": 29.4, "source": "ATLAS3D, arXiv:1012.1551, Table 3"},
+  "askap_position_errors_arcsec": {
+    "888_MHz": {"east": 0.50, "north": 0.69, "how": "scatter of the same source injected at 200 blank positions of the difference image"},
+    "1367_MHz": {"east": 0.78, "north": 1.02, "how": "same, 250 positions"}
+  },
+  "askap_beams_fwhm_arcsec": {"888_MHz": 18.5, "1367_MHz": 12.6},
+  "askap_888_mean_excess_error_mjy": {"value": 0.13, "how": "scatter of the same fit at 400 blank positions of the stacked difference image"},
+  "askap_1367": {
+    "images": ["SB20797, 2021-01-03", "SB67297, 2024-10-30"],
+    "flux_mjy": [0.30, 2.04],
+    "difference_mjy": 1.74,
+    "noise_mjy": 0.29,
+    "flux_scale_error_mjy": 0.23,
+    "flux_scales": [[0.921, 0.067], [0.997, 0.060]]
+  },
+  "two_source_fits_mjy": {
+    "888_MHz": {"supernova": [1.43, 0.16], "nucleus": [0.44, 0.16]},
+    "1367_MHz": {"supernova": [1.84, 0.30], "nucleus": [0.24, 0.32]}
+  },
+  "vlass_change_at_nucleus_mjy": [-0.11, 0.17],
+  "vlass_empirical_chance": {"value": 1.1e-4, "how": "share of source-free positions within 10 arcmin whose late minus early change is at least as large as at the supernova, either sign; the two overlapping tiles give 1.1e-4 and 0.8e-4"},
+  "objects_measured_in_vlass": 11357,
+  "vlass_beam_common_arcsec": 3.15,
+  "field_tie_arcsec": {
+    "VLASS minus Pan-STARRS (J114014.9+085222)": [0.13, -0.09],
+    "ASKAP 888 MHz minus VLASS (J114028.0+090851)": [-0.27, -0.12],
+    "ASKAP 1367 MHz minus VLASS (J114028.0+090851)": [0.53, -0.55]
+  },
+  "excess_at_888_MHz_in_2022_to_2024_over_2020_mjy": {"with_free_background": [1.08, 0.23], "without_background": [0.45, 0.24], "note": "25 arcsec beam; the host is extended, so the value depends on the method"},
+  "image_of_2026-09-27_mjy": {"with_free_background": [-1.10, 0.37], "without_background": [0.05, 0.60], "note": "SB88807, 22 x 12 arcsec beam, change against the 2022 to 2024 mean at 25 arcsec"},
+  "host": {
+    "nvss_1.4_GHz_mjy": [4.6, 0.5],
+    "vla_1.39_GHz_march_2011": {"rms_mjy_beam": 0.028, "highest_peak_mjy_beam": [0.18, 0.02], "brightest_component_mjy_beam": [0.20, 0.03], "beam_arcsec": [6.31, 4.16], "source": "arXiv:1609.02145"},
+    "vla_5_GHz_2011_to_2013_nucleus_mjy": {"limit_5_sigma": 0.08, "source": "arXiv:1602.05579"},
+    "star_formation_rate_msun_yr": {"value": 0.5, "source": "arXiv:1804.03569"},
+    "racs_low_2020_total_mjy": [9.3, 0.9],
+    "neowise": "W1 - W2 = -0.07 mag at the nucleus, half-yearly W1 medians 2014 to 2024 within 0.06 mag"
+  },
+  "comparison_3_GHz_erg_s_hz": {"SN 2012au (Ib)": 3.0e27, "SN 2004dk (Ib)": 3.34e27, "source": "arXiv:2106.09737, Table of VLASS supernovae"},
+  "vlass_flux_caveat": "VLASS Quick Look peak fluxes run about 15% low and totals about 10% low, with about 15% scatter against calibrators (arXiv:2102.11753); no correction is applied",
+  "results": {
+    "vlass_before_mjy": [0.139, 0.103],
+    "vlass_after_mjy": [0.779, 0.106],
+    "vlass_change_mjy": [0.641, 0.147],
+    "askap_888_rise_mjy": 1.79,
+    "luminosity_3_GHz_nov_2025": 9.1e26
+  }
+}

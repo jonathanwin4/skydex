@@ -1,0 +1,21 @@
+n=118 T=3441.8 d width=2.91e-04 grid=2e-05 peak 65.28650 power 0.3504
+rank 1: 64.2838 d^-1 power 0.3564
+rank 2: 66.2868 d^-1 power 0.3538
+rank 3: 65.2865 d^-1 power 0.3504
+rank 4: 22.5701 d^-1 power 0.3483
+rank 5: 29.7991 d^-1 power 0.3444
+rank 6: 14.4500 d^-1 power 0.3359
+rank 7: 67.2895 d^-1 power 0.3320
+rank 8: 21.5674 d^-1 power 0.3319
+peak power within 0.02 d^-1 of 65.287 on the FAP grid 0.3504
+shuffle 20/200: 0 hits
+shuffle 40/200: 0 hits
+shuffle 60/200: 0 hits
+shuffle 80/200: 0 hits
+shuffle 100/200: 0 hits
+shuffle 120/200: 1 hits
+shuffle 140/200: 1 hits
+shuffle 160/200: 1 hits
+shuffle 180/200: 1 hits
+shuffle 200/200: 1 hits
+global FAP 1/200 = 0.0050 (max over 1-100 d^-1 >= 0.3504)

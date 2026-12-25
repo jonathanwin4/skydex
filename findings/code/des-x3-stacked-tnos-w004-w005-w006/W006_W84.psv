@@ -1,0 +1,57 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name Andres Plazas
+! name Chris Davis
+! name Diego Capozzi
+! name D.Goldstein
+! name N.Kuropatkin
+! name C.Smith
+! name A.E.Krause
+! name Dillon Brout
+! name K.Bechtol
+! name Eric Neilsen
+! name Jelena Aleksic
+! name Kathy Romer
+! name Antonella Palmese
+! name C.Bonnett
+! name A.Zenteno
+! name Rutuparna Das
+! name J. Allyn Smith
+! name Eduardo Balbinot
+! name David Gerdes
+! name Stephanie Jouvel
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! name Victor M. Blanco 4-m telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line NEW TNO candidate from public archival images (NOIRLab, DECam InstCal, DES SN field X3).
+! line Weak or unseen in single exposures: every position is a stack of one half of a night, its
+! line exposures added along the motion of that night; the two stacks share no exposure (note K).
+! line Arc 2014-10-01 to 2015-12-31; 7 nights. Archival observations reported by a third party.
+! line Places are tied to Gaia DR3, exposure by exposure; obsTime is the weighted mean time (UTC).
+! line V is derived from g, r, i, z stacks with assumed colours (V-r 0.30, V-i 0.60, V-z 0.78).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+W006|CCD|W84|2014-10-01T04:42:40.4Z|35.606967|-4.837289|0.078|0.072|Gaia3|24.9|0.2|Vj|K|stack 1 of 2, 11 exposures, S/N 12.8
+W006|CCD|W84|2014-10-01T06:35:53.7Z|35.605534|-4.838180|0.093|0.086|Gaia3|24.9|0.2|Vj|K|stack 2 of 2, 20 exposures, S/N 10.6
+W006|CCD|W84|2015-10-30T02:45:41.7Z|36.944880|-4.903848|0.152|0.149|Gaia3|24.9|0.2|Vj|K|stack 1 of 2, 9 exposures, S/N 5.6
+W006|CCD|W84|2015-10-30T04:01:48.9Z|36.943715|-4.904383|0.152|0.148|Gaia3|24.9|0.2|Vj|K|stack 2 of 2, 7 exposures, S/N 5.6
+W006|CCD|W84|2015-11-13T02:10:34.1Z|36.650851|-5.000640|0.171|0.152|Gaia3|24.8|0.2|Vj|K|stack 1 of 2, 19 exposures, S/N 8.5
+W006|CCD|W84|2015-11-13T04:37:05.0Z|36.648704|-5.001229|0.148|0.132|Gaia3|24.6|0.2|Vj|K|stack 2 of 2, 3 exposures, S/N 9.9
+W006|CCD|W84|2015-11-19T03:23:53.0Z|36.527839|-5.031463|0.115|0.110|Gaia3|25.1|0.2|Vj|K|stack 1 of 2, 11 exposures, S/N 6.3
+W006|CCD|W84|2015-11-19T04:25:45.8Z|36.526987|-5.031657|0.083|0.080|Gaia3|24.7|0.2|Vj|K|stack 2 of 2, 11 exposures, S/N 8.8
+W006|CCD|W84|2015-11-29T04:20:09.4Z|36.336499|-5.066293|0.077|0.078|Gaia3|24.8|0.2|Vj|K|stack 1 of 2, 4 exposures, S/N 6.9
+W006|CCD|W84|2015-11-29T04:43:34.9Z|36.336166|-5.066351|0.070|0.071|Gaia3|24.8|0.2|Vj|K|stack 2 of 2, 4 exposures, S/N 7.7
+W006|CCD|W84|2015-12-16T01:39:43.9Z|36.068640|-5.076438|0.094|0.117|Gaia3|25.0|0.2|Vj|K|stack 1 of 2, 4 exposures, S/N 6.9
+W006|CCD|W84|2015-12-16T02:11:34.3Z|36.068358|-5.076468|0.100|0.124|Gaia3|25.1|0.2|Vj|K|stack 2 of 2, 4 exposures, S/N 6.5
+W006|CCD|W84|2015-12-31T01:53:16.8Z|35.909581|-5.033952|0.083|0.080|Gaia3|25.1|0.2|Vj|K|stack 1 of 2, 12 exposures, S/N 8.5
+W006|CCD|W84|2015-12-31T02:25:13.1Z|35.909393|-5.033845|0.079|0.076|Gaia3|24.8|0.2|Vj|K|stack 2 of 2, 2 exposures, S/N 8.9

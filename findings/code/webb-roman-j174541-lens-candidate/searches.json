@@ -1,0 +1,143 @@
+{
+ "object": "J174541.13-284937.1 = VIRAC2 13521879018723, RA 266.42138, Dec -28.82698",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported this star's brightening, and was it bright or variable before?",
+ "answer": "No report found. The star is in the VISTA, VLT and Hubble catalogues at its normal level. What was not covered is listed at the end.",
+ "searches": [
+  {
+   "service": "OGLE Early Warning System",
+   "query": "2026 and 2025 event lists, by position",
+   "result": "928 and 1,500 events; nearest 53 and 61 arcmin away"
+  },
+  {
+   "service": "KMTNet",
+   "query": "2026 and 2025 event lists, by position",
+   "result": "2,248 and 3,348 events; nearest 52 and 59 arcmin away"
+  },
+  {
+   "service": "VSX, live",
+   "query": "position, 6 arcmin",
+   "result": "73 variables, nearest 67 arcsec away (V4909 Sgr)"
+  },
+  {
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 5 arcsec",
+   "result": "not listed. Control: at least 400 within 5 arcmin"
+  },
+  {
+   "service": "Matsunaga et al. 2009, J/MNRAS/399/1709",
+   "query": "position, 5 arcsec",
+   "result": "not listed. Control: 168 within 5 arcmin"
+  },
+  {
+   "service": "Glass et al. 2001, J/MNRAS/321/77",
+   "query": "position, 10 arcsec",
+   "result": "not listed. Control: 59 within 5 arcmin"
+  },
+  {
+   "service": "SPICY young stars, J/ApJS/254/33",
+   "query": "position, 5 arcsec",
+   "result": "not listed. Control: 82 within 5 arcmin"
+  },
+  {
+   "service": "Young star lists J/ApJ/736/133 and J/ApJ/702/178",
+   "query": "position, 5 arcsec",
+   "result": "not listed. Controls: 11 within 5 arcmin and 7 within 10 arcmin"
+  },
+  {
+   "service": "Chandra, J/ApJS/181/110 and IX/57; 4XMM, IX/69; eRASS1, J/A+A/682/A34",
+   "query": "position, 3, 3, 5 and 10 arcsec",
+   "result": "no source. Controls: 95 and 80 within 3 arcmin, 163 within 5 arcmin, 5 within 15 arcmin"
+  },
+  {
+   "service": "GLIMPSE, II/293; Spitzer Galactic Centre, II/295; 2MASS, II/246; CatWISE, II/365",
+   "query": "position, 3 to 5 arcsec",
+   "result": "only the bright neighbour 1.7 to 2.0 arcsec away; the star is not separated from it"
+  },
+  {
+   "service": "VIRAC2, II/387 and the ESO archive; GALACTICNUCLEUS, J/A+A/653/A133; Hubble, J/MNRAS/417/114",
+   "query": "position",
+   "result": "the star at its normal level in all three"
+  },
+  {
+   "service": "ASAS-SN variables, II/366",
+   "query": "position, 10 arcsec",
+   "result": "not listed. Control: at least 400 within 1 degree"
+  },
+  {
+   "service": "MAST",
+   "query": "all images at the position",
+   "result": "JWST programme 10678 and Roman programme 1054, all marked public; the last from 20 October 2026. No earlier JWST image. A JWST MIRI image at 7.7 µm (observation 64, 18 September 2026) also covers the place and was not measured. On 30 September 2026 the star lies on the edge of a Roman detector"
+  },
+  {
+   "service": "ESO archive, raw data",
+   "query": "all exposures since January 2025 within about 12 arcmin",
+   "result": "2026: no exposure centred within about 4 arcmin of the star. HAWK-I: 879 exposures, all centred at least 9.5 arcmin south (field 7.5 arcmin wide), those of 2026 not yet public. KMOS took spectra in this area on 16 August 2025 (41 exposures, centre 0.6 arcmin away); not opened"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: Roman Space Telescope and commissioning; Galactic Center and Roman; Roman and microlensing; JWST and Galactic Center and variable; the star's names and coordinates",
+   "result": "nothing on this star. Opened and compared by position: 25547245 (twelve lens candidates, nearest 24 arcmin away), 25146629 (lens and eruptive candidates, nearest entry in any of its tables 2.4 arcmin away), 25378307 (ten eclipsing pairs, nearest 10 arcmin away)"
+  },
+  {
+   "service": "arXiv",
+   "query": "Roman and microlensing; Galactic Center and microlensing; Galactic Center and JWST and variable; since September 2026",
+   "result": "no paper on this star. arXiv:2611.24110 reports 37 variables in JWST images of the Galactic Centre without names or positions"
+  },
+  {
+   "service": "Skydex, main branch of 23 December 2026 10:19 UTC, all text files, and the titles and file lists of 11 open pull requests",
+   "query": "coordinates, names, position",
+   "result": "nothing on this star; nearest listed position 58 arcsec away. Related: roman-j175114-290014-bulge-brightening-candidates, roman-j174700-285411-microlensing-candidate, roman-bulge-microlensing-claims-recheck"
+  }
+ ],
+ "not_covered": [
+  "SIMBAD: three servers did not answer or were closed",
+  "Astronomer's Telegrams and GCN circulars: not searched",
+  "MOA and PRIME alert pages: no answer. PRIME observes the Galactic Centre in the infrared, so an alert there is not excluded",
+  "Transient Name Server: not queried",
+  "J/ApJS/235/26 (Chandra), J/A+A/549/A57, J/AcA/63/21, J/ApJ/725/188 and J/ApJS/249/18 returned nothing near the place, so they test nothing",
+  "The JWST team's own list of variable stars is not public"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"13521879018723\" OR full:\"J174541.13-284937.1\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J174541\" OR full:\"J174541.13\") AND database:astronomy",
+    "papers": 8
+   },
+   {
+    "query": "((full:\"J1745-2849\" OR full:\"J1746-2850\") OR (full:J174541* AND full:2849*) OR (full:\"17 45 41\" AND full:\"28 49 37\")) AND database:astronomy",
+    "papers": 32
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"microlensing event\" OR full:\"microlensing events\" OR full:\"microlensing candidate\" OR full:\"lens candidate\" OR full:\"lens candidates\") AND (full:\"commissioning\" OR full:\"first images\") AND year:2026-2027",
+    "papers": 35
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"Galactic Center\" OR full:\"Galactic Centre\" OR full:\"Galactic bulge\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"transient\" OR abs:\"transients\" OR abs:\"faded\" OR abs:\"dimming\") AND year:2026-2027",
+    "papers": 76
+   },
+   {
+    "query": "(abs:\"Galactic Center\" OR abs:\"Galactic Centre\") AND (abs:\"JWST\" OR abs:\"NIRCam\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"variables\" OR abs:\"microlensing\" OR abs:\"dimming\") AND year:2025-2027",
+    "papers": 13
+   },
+   {
+    "query": "(full:\"10678\") AND (full:\"JWST\" OR full:\"NIRCam\") AND year:2026-2027",
+    "papers": 5
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2611.24110\") OR identifier:\"arXiv:2611.24110\")",
+    "papers": 1
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2612.19240\") OR identifier:\"arXiv:2612.19240\")",
+    "papers": 1
+   }
+  ]
+ }
+}

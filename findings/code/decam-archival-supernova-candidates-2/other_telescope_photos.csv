@@ -1,0 +1,37 @@
+dgb_name,telescope,filter,mjd,date,flux_nmgy,flux_err_nmgy,mag,mag_err,sigma,offset_arcsec,note,blank_places_as_bright_pct,counted_as_sighting
+DGB02-188,SkyMapper,g,57686.6533,25 Oct 2016,-0.52,0.81,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,g,57699.5247,7 Nov 2016,-0.28,1.18,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,g,57701.7122,9 Nov 2016,-0.09,0.84,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,g,57759.5682,6 Jan 2017,11.71,1.3,19.83,0.12,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57759.57,6 Jan 2017,12.76,2.31,19.74,0.2,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57760.6241,7 Jan 2017,11.57,3.3,19.84,0.31,,,"only 3.5 sigma, not counted as a night; galaxy subtracted; 5 arcsec aperture",,no
+DGB02-188,SkyMapper,g,57768.5639,15 Jan 2017,10.79,2.19,19.92,0.22,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57768.5658,15 Jan 2017,14.89,2.87,19.57,0.21,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,g,57797.4787,13 Feb 2017,11.0,2.07,19.9,0.2,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57797.4805,13 Feb 2017,13.33,2.78,19.69,0.23,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,g,57798.4761,14 Feb 2017,11.58,1.79,19.84,0.17,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57798.478,14 Feb 2017,7.08,2.58,20.38,0.4,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,g,57800.4878,16 Feb 2017,8.95,0.88,20.12,0.11,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57800.4897,16 Feb 2017,8.28,2.08,20.2,0.27,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,g,57807.4334,23 Feb 2017,10.56,0.84,19.94,0.09,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,57807.4354,23 Feb 2017,12.1,2.11,19.79,0.19,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,g,57810.4973,26 Feb 2017,8.86,0.91,20.13,0.11,,,galaxy subtracted; 5 arcsec aperture,,yes
+DGB02-188,SkyMapper,r,58001.7466,5 Sep 2017,4.59,3.7,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,r,58012.6612,16 Sep 2017,-1.67,2.62,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,g,58012.6781,16 Sep 2017,2.34,1.19,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,g,59104.6434,12 Sep 2020,-0.11,0.9,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-188,SkyMapper,r,59104.6448,12 Sep 2020,0.06,2.17,,,,,other season or before: used as the galaxy-only photo,,
+DGB02-118,SkyMapper,r,57356.5019,30 Nov 2015,,,20.98,0.1,,0.21,"SkyMapper DR4 catalogue brightness, galaxy not subtracted",,yes
+DGB02-060,VST ATLAS,g,56949.36,19 Oct 2014,,,,,5.8,1.1,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),0.2,no
+DGB02-060,VST ATLAS,r,56988.12,27 Nov 2014,,,,,41.9,0.06,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),0.0,yes
+DGB02-060,VST ATLAS,u,57015.11,24 Dec 2014,,,,,0.0,,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),49.8,no
+DGB02-089,VST KiDS,g,57010.06,19 Dec 2014,,,,,6.4,0.22,"taken outside the dates the light was seen by DECam, so it may show a steady faint source; brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct)",3.0,no
+DGB02-089,VST KiDS,g,57065.06,12 Feb 2015,,,,,5.2,0.4,"taken outside the dates the light was seen by DECam, so it may show a steady faint source; brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct)",2.2,no
+DGB02-168,VST KiDS,r,57685.17,24 Oct 2016,,,,,9.8,0.06,"taken outside the dates the light was seen by DECam, so it may show a steady faint source; brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct)",4.2,no
+DGB02-168,VST KiDS,g,57741.04,19 Dec 2016,,,,,0.5,,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),30.8,no
+DGB02-168,VST KiDS,u,57746.04,24 Dec 2016,,,,,0.4,,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),35.2,no
+DGB02-217,VST KiDS,u,58071.25,14 Nov 2017,,,,,1.9,,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),6.6,no
+DGB02-217,VST KiDS,g,58071.28,14 Nov 2017,,,,,5.7,0.09,"taken outside the dates the light was seen by DECam, so it may show a steady faint source; brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct)",5.4,no
+DGB02-217,VST KiDS,r,58111.15,24 Dec 2017,,,,,8.1,0.14,"taken outside the dates the light was seen by DECam, so it may show a steady faint source; brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct)",6.3,no
+DGB02-246,VST KiDS,g,58133.08,15 Jan 2018,,,,,16.8,0.14,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),0.5,yes
+DGB02-260,VST KiDS,i,58458.15,6 Dec 2018,,,,,9.8,0.08,brightness not calibrated; sigma from the scatter of blank places in the same photo (optimistic: see blank_places_as_bright_pct),2.3,yes

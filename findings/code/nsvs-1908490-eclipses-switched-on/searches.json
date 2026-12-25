@@ -1,0 +1,93 @@
+{
+ "object": "NSVS 1908490 = LS V +58 3 = ALS 7051 = TYC 3698-64-1 = TIC 348142795 = Gaia DR3 and DR4 459181417551676672",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary appeared or changed?",
+ "answer": "No report found. The star is a known eclipsing binary. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "VSX, detail page",
+   "query": "NSVS 1908490",
+   "result": "EA/KE, V = 11.35 to 11.65, 1.193639 d, epoch HJD 2456647.388 (20 December 2013), spectral type OB-; second eclipse V = 11.63; type, epoch and period by M. Muro (2014); references: NSVS (2004AJ....127.2436W), J. S. Shaw et al., Finding periodic variables in the NSVS, and 1965LS....C05....0H; no remark on a change"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "position, 10 arcsec: B/gcvs, B/vsx, J/ApJS/249/18 (tables 2 and 3), J/AJ/170/331, J/A+A/652/A120, J/A+A/682/A164, J/A+A/670/A75, J/AJ/138/466, J/ApJS/258/16, J/MNRAS/517/2190, J/AJ/158/138, J/AJ/151/68, J/A+A/674/A27, B/mk, V/125, V/137D, III/75, I/239, I/259, I/358/veb, I/355, IV/39",
+   "result": "VSX as above; B/mk and V/125: OB-, LS V +58 3, ALS 7051; I/358/veb (Gaia DR3): eclipsing binary, depths 0.32 and 0.28 mag, 1.193649 d; I/259 (Tycho-2) and IV/39 (TIC): identifiers. Not in the others, in particular not in the GCVS, the ZTF catalogue of periodic variables (star too bright; control: 20 other stars of the field found) nor among the seven binaries with changing eclipse depth"
+  },
+  {
+   "service": "VizieR, South African mirror",
+   "query": "II/366 (ASAS-SN catalogue of variable stars), position, 15 arcsec",
+   "result": "not listed (control: V0654 Cas found)"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, vari_eclipsing_binary, nss_two_body_orbit, nss_acceleration_astro, nss_multiple_orbits, nss_multiplicity, nss_non_linear_spectro and nss_resolved_pair",
+   "result": "eclipsing binary with depths 0.321 and 0.297 mag; one row in nss_two_body_orbit, the eclipsing pair (1.193638 d, tilt 76.5 degrees); no row in the others"
+  },
+  {
+   "service": "arXiv",
+   "query": "NSVS 1908490; TYC 3698-64-1; newest papers on OB eclipsing binaries in TESS, catalogues of massive eclipsing binaries, changing eclipse depth, eclipsing binaries in Gaia DR4",
+   "result": "0 papers by name (titles and abstracts only, a weak test); no paper on this star among the lists, read by title"
+  },
+  {
+   "service": "Crossref",
+   "query": "NSVS 1908490; LS V +58 3; eclipse depths with KELT and TESS",
+   "result": "nothing on this star; 10.3847/1538-3881/ae0f15 (seven binaries with changing tilt) cited"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases \"NSVS 1908490\", \"TYC 3698-64-1\", \"TIC 348142795\", \"LS V +58 3\", Gaia number; \"eclipses\" AND \"DASCH\"",
+   "result": "0 records by name; the 8 records on eclipses and DASCH are about other stars, by title"
+  },
+  {
+   "service": "Zenodo",
+   "query": "studies of changing eclipse depths in Gaia DR4 eclipsing binaries: tables of records 25292580 (89 stars in three quality classes: 11, 76 and 2, from 113,202 tested) and 25013090 (4 stars); 25451082 (418 eclipsing binaries)",
+   "result": "this star is in none of them (Gaia number, NSVS, TYC and TIC names; position for the first)"
+  },
+  {
+   "service": "Skydex",
+   "query": "position against every table and entry of the main branch, 4 arcsec; name, TYC, TIC and Gaia number in pull requests of all states",
+   "result": "nothing on this star (control: V507 Mon found both ways)"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (mirrors gave no answer)",
+  "The NSVS light curves of 1999 and 2000 (server moved) and the web list of J. S. Shaw",
+  "Gaia DR4 light curve (server error); the DR4 model and the DR3 light curve are used",
+  "ASAS-SN light curves: not requested"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"NSVS 1908490\" OR full:\"LS V +58 3\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TYC 3698-64-1\" OR full:\"TIC 348142795\" OR full:\"TIC348142795\" OR full:\"348142795\" OR full:\"459181417551676672\" OR full:\"2MASS J02174543+5859404\" OR full:\"AllWISE J021745.49+585939.7\" OR full:\"GSC 03698-00064\" OR full:\"UCAC4 745-020649\" OR full:\"J02174543+5859404\" OR full:\"J021745.49+585939.7\" OR full:\"1489-0074804\" OR full:\"GSC 3698-64\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"ALS 7051\") AND full:\"eclipsing\" AND database:astronomy",
+    "papers": 154
+   },
+   {
+    "query": "(full:\"J021745\" OR full:\"J02174543\" OR full:\"J021745.49\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J0217+5859\" OR full:\"J0218+5900\") OR (full:J021745* AND full:5859*) OR (full:\"02 17 45\" AND full:\"58 59 40\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(citations(bibcode:\"2025AJ....170..331B\") OR bibcode:\"2025AJ....170..331B\")",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"eclipse depth variations\" OR abs:\"changing eclipse depths\" OR abs:\"eclipse depth changes\" OR abs:\"variable eclipse depth\" OR abs:\"inclination variations\" OR abs:\"eclipses disappeared\" OR abs:\"disappearing eclipses\") AND year:2023-2027",
+    "papers": 64
+   }
+  ]
+ }
+}

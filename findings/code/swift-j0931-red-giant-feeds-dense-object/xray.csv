@@ -1,0 +1,11 @@
+telescope,catalogue,source_name,from,to,ra,dec,position_error_arcsec,band_keV,flux,flux_low,flux_high,counts,background,remark
+Swift BAT,157-month survey (swift.gsfc.nasa.gov/results/bs157mon),SWIFT J0931.5-5105,2004-12,2017-12,142.8494,-51.1351,,14-195,10.10e-12,7.80e-12,12.70e-12,,,"signal to noise 7.25; photon index 2.48 (2.11 to 2.91); type Unknown, no counterpart named"
+Swift XRT,LSXPS (HEASARC table swiftlsxps),LSXPS J093118.0-510845,2010-12-30,2023-08-29,142.82509,-51.14604,3.0,0.3-10,1.367e-12,1.228e-12,1.506e-12,108,4.04,"15 visits; column 5.31e22 (3.68e22 to 7.31e22) H atoms per cm2, photon index 1.29 (0.78 to 1.85); chance that the brightness is the same at all visits 0.00044"
+Swift XRT,LSXPS (HEASARC table swiftlsxps),LSXPS J093118.0-510845,2010-12-30,2023-08-29,142.82509,-51.14604,3.0,2-10,,,,94,2.18,hard band
+Swift XRT,LSXPS (HEASARC table swiftlsxps),LSXPS J093118.0-510845,2010-12-30,2023-08-29,142.82509,-51.14604,3.0,1-2,,,,12,0.87,medium band
+Swift XRT,LSXPS (HEASARC table swiftlsxps),LSXPS J093118.0-510845,2010-12-30,2023-08-29,142.82509,-51.14604,3.0,0.3-1,,,,1,1.12,soft band
+eROSITA,"DR2 main catalogue (J/A+A/712/A171, erass3-m)",3eRASS J093118.0-510846,2019-12,2021-06,142.82534684,-51.14614578,2.594,2-5,6.315e-13,,,43.4,1.48,band P4; the catalogue names Gaia DR3 5312946704913979776 as counterpart
+eROSITA,"DR2 main catalogue (J/A+A/712/A171, erass3-m)",3eRASS J093118.0-510846,2019-12,2021-06,142.82534684,-51.14614578,2.594,1-2,3.605e-14,,,20.0,1.11,band P3
+eROSITA,"DR2 main catalogue (J/A+A/712/A171, erass3-m)",3eRASS J093118.0-510846,2019-12,2021-06,142.82534684,-51.14614578,2.594,0.2-1,3.31e-15,,,1.9,1.58,bands P1 and P2
+eROSITA,"DR2 hard catalogue (J/A+A/712/A171, erass3-h)",3eRASS J093117.8-510847,2019-12,2021-06,142.82452351,-51.14660318,1.343,2.3-5,,,,65.2,,counts over all three bands of the hard catalogue
+XMM-Newton,"slew survey XMMSL3 (HEASARC table xmmslewcln, VizieR IX/71)",XMMSL3 J093116.8-510845,2014-06-01,2014-06-01,142.82037229,-51.14590267,4.3,2-12,1.234e-11,0.818e-11,1.650e-11,9.4,,"one passage of 7 seconds; the catalogue names 2MASS J09311807-5108456, long-period variable, as possible counterpart"

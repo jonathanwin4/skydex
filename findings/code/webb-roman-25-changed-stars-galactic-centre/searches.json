@@ -1,0 +1,156 @@
+{
+ "objects": "the 25 stars of stars.csv (and the two left out); the same searches were made for all 27",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone listed these stars as variable or reported these changes?",
+ "answer": "No star is listed as variable. A team paper reports 37 strongly variable stars from the same Webb images without names or positions, so some can be the same stars.",
+ "searches": [
+  {
+   "service": "arXiv",
+   "query": "2611.24110, full text (white paper on multi-epoch Webb imaging of the Galactic Centre, November 2026)",
+   "result": "'37 high-amplitude variables (confirmed by eye so far) in the 81 sq arcmin where there are multiple epochs'; about 650 'high-amplitude (factor ten)' variables expected; no names, no positions, no brightness limits for the 37"
+  },
+  {
+   "service": "arXiv listing",
+   "query": "Galactic Center with JWST and variable/variability; Galactic Center with JWST and NIRCam; Central Molecular Zone with JWST; Arches, Quintuplet, Sgr B2 or Brick with JWST; nuclear stellar disc with variable; Early GBTDS; dipping giants",
+   "result": "only 2611.24110 speaks of variable stars in these Webb images; 2612.19240 is the catalogue of the same Roman images"
+  },
+  {
+   "service": "Crossref",
+   "query": "four searches on variable stars near the Galactic Centre with JWST or Roman, from June 2025",
+   "result": "nothing relevant"
+  },
+  {
+   "service": "Zenodo",
+   "query": "records on Roman, Webb and the Galactic Centre; tables of eleven records compared by position, among them 10.5281/zenodo.25547245 (twelve lens candidates), 10.5281/zenodo.25146629 (lens candidates) and 10.5281/zenodo.25378307 (ten eclipsing pairs)",
+   "result": "none of the stars is listed; the nearest listed object is 37 arcsec away"
+  },
+  {
+   "service": "SIMBAD (IDIA copy)",
+   "query": "position, 3 arcsec",
+   "result": "SPICY 62466 (young-star candidate) 0.6 arcsec from J174552.36-284904.3. Five X-ray sources and one submillimetre source at 1.5 to 2.8 arcsec, too far off to be our stars. Control: a known emission-line star found at its place"
+  },
+  {
+   "service": "VSX, copy B/vsx at a VizieR mirror",
+   "query": "cone of 21.7 arcmin (572 rows), match within 1.5 arcsec",
+   "result": "no match"
+  },
+  {
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "same cone (14,953 rows), 0.8 arcsec",
+   "result": "no match; the 13 stars in known_variables.csv were left out because they are listed there"
+  },
+  {
+   "service": "Galactic Centre variables: J/MNRAS/399/1709 (764 rows), J/MNRAS/429/385 (24), J/MNRAS/321/77 (272), J/MNRAS/470/3427 (Hubble, 16,013)",
+   "query": "same cone, 0.8 to 2.5 arcsec",
+   "result": "no match"
+  },
+  {
+   "service": "Miras: J/MNRAS/530/2972 and J/MNRAS/517/257 (450 rows each), OGLE J/ApJS/260/46 (4)",
+   "query": "same cone, 1 to 1.5 arcsec",
+   "result": "no match"
+  },
+  {
+   "service": "Most variable VVV sources, arXiv:2401.14471, tables of 222 and 70 stars",
+   "query": "position (214 of the 222 positions of the first table could be read)",
+   "result": "nearest star 55 arcsec away"
+  },
+  {
+   "service": "SPICY, J/ApJS/254/33 (1,393 rows)",
+   "query": "same cone, 1 arcsec",
+   "result": "62466, class 'uncertain', 0.6 arcsec from J174552.36-284904.3"
+  },
+  {
+   "service": "Young stars near the Galactic Centre J/ApJ/736/133 (66), J/ApJ/702/178 (94); OH masers J/A+A/582/A68 (183); Gaia DR3 variables I/358 (797)",
+   "query": "same cone, 1.5 arcsec",
+   "result": "no match"
+  },
+  {
+   "service": "X-ray sources J/ApJS/235/26 (2,168) and J/ApJS/181/110 (3,904)",
+   "query": "same cone, 2 and 3 arcsec",
+   "result": "CXOGC J174553.4-285146 lies 1.3 arcsec from J174553.50-285145.6 (its position is good to 1.0 arcsec); a chance match is likely. The others are 1.8 arcsec or more away"
+  },
+  {
+   "service": "Gaia DR4 and DR3 (ESA archive)",
+   "query": "position, 1.5 arcsec",
+   "result": "none of the stars is in Gaia. The nearest source, 0.36 arcsec from J174549.53-285202.2, is its neighbour"
+  },
+  {
+   "service": "GALACTICNUCLEUS, J/A+A/631/A20",
+   "query": "position, 0.45 arcsec, and all stars within 13 arcsec to compare the brightness scales",
+   "result": "covers 22 of the 25 stars and lists 18; values in stars.csv"
+  },
+  {
+   "service": "Skydex",
+   "query": "positions and VIRAC2 numbers against 10,573 files of the findings (copy of 18 December 2026 with our entries of today, plus newer entries on the Roman bulge images); titles of open pull requests on 23 December 2026",
+   "result": "no star within 5 arcsec. Control: another star of ours found at its place"
+  }
+ ],
+ "not_covered": [
+  "The live VSX site refused automatic queries; its copy at VizieR was used",
+  "The main VizieR and SIMBAD sites at CDS were not used; the copies at Harvard and IDIA were",
+  "J/AcA/63/21 (OGLE long-period variables), J/MNRAS/528/1789 and J/MNRAS/465/3011 returned no rows at the copies; the second was replaced by the table in the arXiv source",
+  "Variable-star lists that are not in VizieR, and unpublished work on the same public images"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"microlensing event\" OR full:\"microlensing events\" OR full:\"microlensing candidate\" OR full:\"lens candidate\" OR full:\"lens candidates\") AND (full:\"commissioning\" OR full:\"first images\") AND year:2026-2027",
+    "papers": 35
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"Galactic Center\" OR full:\"Galactic Centre\" OR full:\"Galactic bulge\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"transient\" OR abs:\"transients\" OR abs:\"faded\" OR abs:\"dimming\") AND year:2026-2027",
+    "papers": 76
+   },
+   {
+    "query": "(abs:\"Galactic Center\" OR abs:\"Galactic Centre\") AND (abs:\"JWST\" OR abs:\"NIRCam\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"variables\" OR abs:\"microlensing\" OR abs:\"dimming\") AND year:2025-2027",
+    "papers": 13
+   },
+   {
+    "query": "(full:\"10678\") AND (full:\"JWST\" OR full:\"NIRCam\") AND year:2026-2027",
+    "papers": 5
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2611.24110\") OR identifier:\"arXiv:2611.24110\")",
+    "papers": 1
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2612.19240\") OR identifier:\"arXiv:2612.19240\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"13493210000147\" OR full:\"13509592024175\" OR full:\"13534167000196\" OR full:\"13534167018911\" OR full:\"13521880018615\" OR full:\"13534167002884\" OR full:\"13525976020570\" OR full:\"13521880003789\" OR full:\"13521880020259\" OR full:\"13525975001429\" OR full:\"13480924007824\" OR full:\"13521880018899\" OR full:\"13521880023972\" OR full:\"13509592014633\" OR full:\"13485018005036\" OR full:\"13513688010399\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"SPICY 62466\")",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J174651\" AND full:\"283154\") OR (full:\"J174605\" AND full:\"284506\") OR (full:\"J174606\" AND full:\"284506\") OR (full:\"J174544\" AND full:\"285722\") OR (full:\"J174545\" AND full:\"285722\") OR (full:\"J174613\" AND full:\"284431\") OR (full:\"J174614\" AND full:\"284431\") OR (full:\"J174540\" AND full:\"285734\") OR (full:\"J174541\" AND full:\"285734\") OR (full:\"J174553\" AND full:\"285145\") OR (full:\"J174543\" AND full:\"285710\") OR (full:\"J174544\" AND full:\"285710\") OR (full:\"J174541\" AND full:\"285742\") OR (full:\"J174540\" AND full:\"285742\") OR (full:\"J174613\" AND full:\"285316\") OR (full:\"J174614\" AND full:\"285316\"))",
+    "papers": 0
+   },
+   {
+    "query": "((full:J174651* AND full:2831*) OR (full:J174605* AND full:2845*) OR (full:J174544* AND full:2857*) OR (full:J174613* AND full:2844*) OR (full:J174540* AND full:2857*) OR (full:J174553* AND full:2851*) OR (full:J174543* AND full:2857*) OR (full:J174541* AND full:2857*) OR (full:J174613* AND full:2853*)) AND database:astronomy",
+    "papers": 9
+   },
+   {
+    "query": "((full:\"J174552\" AND full:\"284910\") OR (full:\"J174553\" AND full:\"284910\") OR (full:\"J174552\" AND full:\"285214\") OR (full:\"J174553\" AND full:\"285214\") OR (full:\"J174540\" AND full:\"285717\") OR (full:\"J174541\" AND full:\"285717\") OR (full:\"J174549\" AND full:\"285200\") OR (full:\"J174548\" AND full:\"285200\") OR (full:\"J174724\" AND full:\"282641\") OR (full:\"J174723\" AND full:\"282641\") OR (full:\"J174555\" AND full:\"285140\") OR (full:\"J174555\" AND full:\"285134\") OR (full:\"J174556\" AND full:\"285134\") OR (full:\"J174550\" AND full:\"285245\") OR (full:\"J174552\" AND full:\"284904\"))",
+    "papers": 0
+   },
+   {
+    "query": "((full:J174552* AND full:2849*) OR (full:J174552* AND full:2852*) OR (full:J174540* AND full:2857*) OR (full:J174549* AND full:2852*) OR (full:J174724* AND full:2826*) OR (full:J174555* AND full:2851*) OR (full:J174555* AND full:2851*) OR (full:J174550* AND full:2852*) OR (full:J174552* AND full:2849*)) AND database:astronomy",
+    "papers": 7
+   },
+   {
+    "query": "((full:\"J174651\" AND full:\"283202\") OR (full:\"J174552\" AND full:\"284832\") OR (full:\"J174553\" AND full:\"284832\") OR (full:\"J174645\" AND full:\"282858\") OR (full:\"J174646\" AND full:\"282858\") OR (full:\"J174609\" AND full:\"284415\") OR (full:\"J174610\" AND full:\"284415\") OR (full:\"J174549\" AND full:\"285202\") OR (full:\"J174550\" AND full:\"285202\") OR (full:\"J174603\" AND full:\"284527\") OR (full:\"J174604\" AND full:\"284527\") OR (full:\"J174646\" AND full:\"282824\") OR (full:\"J174647\" AND full:\"282824\") OR (full:\"J174603\" AND full:\"284511\") OR (full:\"J174604\" AND full:\"284511\") OR (full:\"J174553\" AND full:\"285136\") OR (full:\"J174552\" AND full:\"285136\"))",
+    "papers": 0
+   },
+   {
+    "query": "((full:J174651* AND full:2832*) OR (full:J174552* AND full:2848*) OR (full:J174645* AND full:2828*) OR (full:J174609* AND full:2844*) OR (full:J174549* AND full:2852*) OR (full:J174603* AND full:2845*) OR (full:J174646* AND full:2828*) OR (full:J174603* AND full:2845*) OR (full:J174553* AND full:2851*)) AND database:astronomy",
+    "papers": 7
+   }
+  ]
+ }
+}

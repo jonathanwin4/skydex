@@ -1,5 +1,5 @@
 """Every refit and clock correction quoted in the entry. Needs numpy only (astropy optional, for the clock-correction sizes).
-Inputs next to this file: tess_sector_times.csv, adams2024_table5_rows.csv, kutluay2026_fig7_wasp121_digitised.csv, kutluay2026_tres1_times.csv, kutluay2026_wasp121_tess_times.csv"""
+Inputs next to this file: tess_sector_times.csv, adams2024_table5_rows.csv, kutluay2026_fig7_wasp121_digitised.csv, kutluay2026_tres1_times.csv, kutluay2026_wasp121_tess_times.csv, independent_checks.csv"""
 import csv, json, os
 import numpy as np
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
@@ -104,4 +104,42 @@ OUT['NIRISS plotted minus printed (s)'] = [round(float((Tk + Pk * 1667 - q) * DA
 OUT['NIRISS printed minus constant period from TESS (s)'] = [round(float((q - T1 - P1 * e_ - np.array([1, e_ / 1000]) @ tess[1][0]) * DAY), 1) for q in pr for e_ in [round((q - T1) / P1)]]
 OUT['figure reading check on TESS points (s)'] = dict(n=len(d), median=round(float(np.median(d)), 2), sd=round(float(np.std(d)), 2))
 print(OUT['NIRISS plotted minus printed (s)'], OUT['NIRISS printed minus constant period from TESS (s)'], OUT['figure reading check on TESS points (s)'])
+
+# 6. The disputed transits as measured by other teams
+q = rd('independent_checks.csv')
+pick = lambda k: (np.array([float(r['bjd_tdb']) for r in q if r['set'] == k]), np.array([(float(r['err_plus_d']) + float(r['err_minus_d'])) / 2 for r in q if r['set'] == k]))
+T9, s9 = pick('2013-14 transits'); w9 = 1 / s9 ** 2; P16 = 1.2749255        # period printed in the 2016 paper, so this test uses no TESS data
+for name, t0 in (('printed 2016 epoch', 2456635.70832), ('database epoch', 2456635.70909)):
+    late = (T9 - t0 - P16 * np.round((T9 - t0) / P16)) * DAY
+    OUT['nine 2013-14 transits minus %s: mean, error (s)' % name] = [round(float((late * w9).sum() / w9.sum()), 1), round(float(w9.sum() ** -.5 * DAY), 1)]
+    print(name, OUT['nine 2013-14 transits minus %s: mean, error (s)' % name])
+E7 = np.array([int(r['epoch']) for r in t]); T7 = np.array([float(r['bjd_tdb']) for r in t]); s7 = np.array([float(r['err_d']) for r in t])
+def with_tess(T, s, label):
+    E = np.r_[E7, np.round((T - T1) / P1)]; fit(E, np.r_[T7, T] - T1 - P1 * E, np.r_[s7, s], P1, label)
+with_tess(T9, s9, 'WASP-121 TESS + nine 2013-14 transits')
+with_tess(np.array([2456635.70832]), np.array([.00011]), 'WASP-121 TESS + printed 2016 epoch')
+with_tess(np.array([2456635.70909]), np.array([.00011]), 'WASP-121 TESS + database epoch')
+printed, second = pick('JWST NIRISS printed')[0], pick('JWST')[0][1]
+OUT['NIRISS second team minus printed (s)'] = [round(float((second - v) * DAY), 1) for v in printed]
+OUT['NIRISS plotted minus second team (s)'] = [round(float((v - second) * DAY) + o_, 1) for v, o_ in zip(printed, OUT['NIRISS plotted minus printed (s)'])]
+print(OUT['NIRISS second team minus printed (s)'], OUT['NIRISS plotted minus second team (s)'])
+
+# 7. Space telescopes only: HST/WFC3 (3 transits), TESS (7 sectors) and JWST (2 transits). No 2013-14 time, no disputed value, no ground-based clock.
+# TESS errors carry the injection-test factor 1.26. 5 s are added in quadrature to the HST and JWST errors, because separate reductions of one HST visit differ by up to 12 s.
+floor = lambda s: np.hypot(s, 5 / DAY); (Th, sh), (Tj, sj), (Tst, sst) = pick('HST WFC3'), pick('JWST'), pick('HST STIS')
+def space(T, s, label): E = np.round((T - T1) / P1); return fit(E, T - T1 - P1 * E, s, P1, label)
+Tsp, ssp = np.r_[T7, Th, Tj], np.r_[s7 * 1.26, floor(sh), floor(sj)]
+sp = space(Tsp, ssp, 'WASP-121 HST + TESS + JWST'); space(np.r_[Tsp, Tst], np.r_[ssp, floor(sst)], 'WASP-121 HST + TESS + JWST, with three HST/STIS transits')
+ok = [r for r in tt if not r['flag']]; Tk7 = np.array([float(r['t_mid']) for r in ok]); sk7 = np.array([float(r['err_d']) for r in ok])
+space(np.r_[Tk7, Th, Tj], np.r_[sk7, floor(sh), floor(sj)], 'WASP-121 HST + JWST + TESS times of Kutluay+2026')
+space(np.r_[Tsp, T9], np.r_[ssp, s9], 'WASP-121 HST + TESS + JWST + nine 2013-14 transits')
+# run the space-only fit back to the 2013 epoch with the period left free to change
+v = np.array([1, e13 / 1000, (e13 / 1000) ** 2]); back = v @ sp[2][0]; eb = np.hypot((v @ sp[2][1] @ v) ** .5, .00011)
+OUT['2013 epoch minus space-only fit with a free period change (s)'] = dict(printed=round(float((2456635.70832 - T1 - P1 * e13 - back) * DAY), 1), database=round(float((2456635.70909 - T1 - P1 * e13 - back) * DAY), 1), error=round(float(eb * DAY), 1))
+line = lambda T: (T - T1 - P1 * np.round((T - T1) / P1) - np.vander(np.round((T - T1) / P1) / 1000, 2, increasing=True) @ tess[1][0]) * DAY
+OUT['minus the constant period from TESS alone (s)'] = {n: [round(float(x), 1) for x in line(pick(n)[0])] for n in ('HST WFC3', 'HST WFC3 other reductions', 'HST STIS', 'JWST')}
+# lateness of the 2016, 2018 and 2019 HST transits if the period grew by 13.9 ms/yr, with the starting epoch and period set by the TESS times
+kq = 13.9 / (2 / 1e6 / P1 * 365.25 * DAY * 1e3); w7 = 1 / s7 ** 2; A7 = np.vander(E7 / 1000, 2, increasing=True); lin = np.linalg.solve((A7 * w7[:, None]).T @ A7, (A7 * w7[:, None]).T @ (kq * (E7 / 1000) ** 2))
+OUT['HST lateness expected for +13.9 ms/yr (s)'] = [round(float((kq * (e / 1000) ** 2 - np.array([1, e / 1000]) @ lin) * DAY), 1) for e in np.round((Th - T1) / P1)]
+for n in ('2013 epoch minus space-only fit with a free period change (s)', 'minus the constant period from TESS alone (s)', 'HST lateness expected for +13.9 ms/yr (s)'): print(n, OUT[n])
 json.dump(OUT, open(D + 'results.json', 'w'), indent=1, default=float)

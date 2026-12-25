@@ -1,0 +1,56 @@
+{
+ "what": "Stars of the Hubble Source Catalog in M83 and NGC 4449 compared with JWST images at 1.5 um (F150W). Part of a wider search in nearby galaxies",
+ "tests": {
+  "like_colour": "red and yellow stars: at least 1 mag fainter at 1.5 um than stars of the same Hubble colour",
+  "limit_for_hot_stars": "all others, most of them blue or without a known colour: F814W minus F150W (AB) below -1.6, fainter at 1.5 um than even a pure hot star could be (about -1.36)"
+ },
+ "galaxies": {
+  "M83": {
+   "stars_compared": 4683,
+   "judged_by_stars_of_like_colour": 2499,
+   "judged_by_the_limit_for_hot_stars": 2184,
+   "bright_limit_F814W_AB": 22.5,
+   "good_bright_hubble_stars_in_jwst_image": 3074,
+   "of_these_compared": 2942,
+   "percent_of_bright_stars_compared": 95.7,
+   "erased_stars_flagged_percent": {
+    "like_colour": 97,
+    "limit_for_hot_stars": 69
+   },
+   "erased_stars_tried_for_the_hot_star_limit": 118
+  },
+  "NGC 4449": {
+   "stars_compared": 3733,
+   "judged_by_stars_of_like_colour": 2653,
+   "judged_by_the_limit_for_hot_stars": 1080,
+   "bright_limit_F814W_AB": 22.5,
+   "good_bright_hubble_stars_in_jwst_image": 2902,
+   "of_these_compared": 2896,
+   "percent_of_bright_stars_compared": 99.8,
+   "erased_stars_flagged_percent": {
+    "like_colour": 97,
+    "limit_for_hot_stars": 93
+   },
+   "erased_stars_tried_for_the_hot_star_limit": 120
+  }
+ },
+ "erased_stars": "the places of steady stars were moved by 1.7 arcsec, so that nothing of the expected brightness lies there; flagged means that the test called the star missing",
+ "our_four_stars": "flagged by the comparison with stars of like colour",
+ "known_objects_flagged_by_the_limit_for_hot_stars": [
+  {
+   "name": "EQ J133654.7-295302.5",
+   "galaxy": "M83",
+   "reference": "doi:10.5281/zenodo.25109287",
+   "rank": 2,
+   "of": 2184,
+   "kind": "control: its name was known to us; rank 1 is a foreground star that moved"
+  },
+  {
+   "name": "J122817.83+440630.8",
+   "galaxy": "NGC 4449",
+   "reference": "Solovyeva et al. 2021, MNRAS 507, 4352 (arXiv:2208.05892)",
+   "kind": "luminous blue variable, flagged without being looked for"
+  }
+ ],
+ "not_complete": "A star without a known colour that faded by 1 to 2 mag can slip through. Not every star flagged by the limit for hot stars has been followed up. The counts give no rate, and nothing follows from them about whether other stars have vanished"
+}

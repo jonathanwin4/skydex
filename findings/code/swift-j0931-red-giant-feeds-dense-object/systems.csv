@@ -1,0 +1,8 @@
+name,companion,bat_flux_1e-12,flux_low,flux_high,distance_kpc,distance_low,distance_high
+RT Cru,white dwarf,85.83,83.24,88.47,2.347,2.185,2.521
+T CrB,white dwarf,58.23,55.88,60.63,0.887,0.858,0.905
+V648 Car,white dwarf,23.54,21.57,25.60,1.261,1.224,1.315
+CH Cyg,white dwarf,17.11,15.66,18.61,0.205,0.201,0.208
+GX 1+4,neutron star,1198.82,1195.95,1201.69,9.033,7.374,11.212
+IGR J16194-2810,neutron star,31.13,28.74,33.60,2.101,1.951,2.230
+4U 1700+24,neutron star,47.47,45.00,50.01,0.542,0.526,0.560

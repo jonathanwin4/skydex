@@ -1,0 +1,113 @@
+{
+ "object": "V2162 Cyg = HD 204722 = Gaia DR4 1970997845483167232",
+ "date": "2026-12-23 (EST)",
+ "question": "Has anyone reported oxygen emission, or any nebula, around V2162 Cyg?",
+ "answer": "The infrared dust cloud and a suspected hot companion are published. The oxygen glow is visible in at least five public photographs, where no caption or comment identifies it. No report that recognises it was found. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "SIMBAD, by position (IDIA mirror, release of 2026-12-23)",
+   "query": "10 arcmin around the star",
+   "result": "54 objects: the star itself (Be star, 67 references), 50 other stars or star candidates, one galaxy (LEDA 2240075, 5.2 arcmin), one X-ray source (1RXS J212941.5+442836, 9.6 arcmin) and one hot subdwarf candidate (Gaia DR3 1970969807936104576, 9.7 arcmin, at the faint outer edge of the glow and about 1,350 pc away). No nebula, H II region or planetary nebula. Control: M 57 found as a planetary nebula"
+  },
+  {
+   "service": "SIMBAD, by name",
+   "query": "HD 204722 and the Gaia DR3 id through the Sesame resolver (CfA copy)",
+   "result": "type 'Be star', spectral type B1.5IV:np (1971ApJS...23..257W), 67 references, no nebula among its names. Control: M 57 returned as a planetary nebula"
+  },
+  {
+   "service": "HASH planetary nebula database, VizieR V/163",
+   "query": "position, 40 arcmin",
+   "result": "two entries, both 36 to 38 arcmin away: IC 5117 and WHI J2125+44 (a galaxy). Control: M 57 found. The VizieR copy may lack the newest entries"
+  },
+  {
+   "service": "Lists of nebulae",
+   "query": "56,116 rows by position: HASH, Sharpless, Lynds, planetary nebula lists, NSNS author's list of uncatalogued objects (three tables)",
+   "result": "nothing nearer than 36 arcmin. Controls: M 57 and Sh 2-174 found"
+  },
+  {
+   "service": "H II region, radio, bow-shock and infrared bubble lists",
+   "query": "WISE H II regions, Paladini, Kobulnicky, E-BOSS II, Bodensteiner, Milky Way Project; arXiv 2607.24544; by position or name",
+   "result": "not listed"
+  },
+  {
+   "service": "Ionised nebulae around hot subdwarfs and white dwarfs",
+   "query": "NASA ADS and arXiv abstract searches for subdwarf, white dwarf, stripped star or Be star together with ionised nebula, Stromgren sphere or [O III]",
+   "result": "several such nebulae (for example PHL 932, KPD 0005+5106, the candidate around BD+28 4211); none is this star"
+  },
+  {
+   "service": "Infrared nebulae around Be stars, stel.asu.cas.cz/~maryeva/Nebulae (arXiv 2611.36509)",
+   "query": "name",
+   "result": "V2162 Cyg listed as a Be star with an infrared nebula (WISE). No oxygen or hydrogen image"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": "V2162 Cyg, V2162 Cygni, HD 204722, HD204722, HIP 106079, MWC 370, BD+43 3941; and all papers naming the Northern Sky Narrowband Survey",
+   "result": "eight papers on the star, none on gas around it; Klement et al. 2024 suspects a hot companion; Uzpen et al. 2008 notes extra infrared light. Nine papers name NSNS, none names this star"
+  },
+  {
+   "service": "arXiv",
+   "query": "star names; NSNS; Be star, subdwarf or white dwarf with nebula",
+   "result": "no paper on this glow. 2612.34184 (2026-12-21) reports a comparable nebula around a Sun-like star near Gamma Aquilae, seen in NSNS"
+  },
+  {
+   "service": "arXiv 2604.20280, ghost planetary nebulae from amateur telescopes",
+   "query": "full text, names and coordinates",
+   "result": "not listed"
+  },
+  {
+   "service": "AstroBin",
+   "query": "2,470 images covering the position by catalogue search; of these, 128 images of the Clamshell Nebula or with an oxygen filter opened: 34 show the star and could be measured there, 44 do not reach it, 48 carry no usable coordinates, 2 failed",
+   "result": "the glow is visible in at least five: qbifkv (2022), bt8hbx (2024), 9res3b (2025), 0765gz and wsnb0p (2026). Captions and comments of the five read: none identifies the glow or the star. A comment under wsnb0p praises 'that lower swirl', probably this cloud"
+  },
+  {
+   "service": "Forums and web",
+   "query": "web searches for the star's names, for oxygen patches near the Clamshell Nebula and for amateur candidates at this position; NSNS author's pages",
+   "result": "nothing on this glow"
+  },
+  {
+   "service": "Zenodo and DataCite",
+   "query": "star names, Gaia id, NSNS, nebula and companion topics; titles of closed records too",
+   "result": "no record on this star or glow"
+  },
+  {
+   "service": "GitHub, without login",
+   "query": "repositories, commits and issues: V2162 Cyg, HD 204722",
+   "result": "nothing"
+  },
+  {
+   "service": "MAST",
+   "query": "position, 1.8 arcmin",
+   "result": "TESS, Pan-STARRS and one APOGEE entry; no Hubble, IUE, FUSE or GALEX observation. Control: 68 Cyg, 242 IUE spectra"
+  },
+  {
+   "service": "CADC (CFHT, Subaru, Gemini, DAO, NOIRLab and others)",
+   "query": "position",
+   "result": "no image through an oxygen filter within 15 arcmin. DAO 1.2 m, McKellar spectrograph: 285 spectra of the star on 235 nights, 2014-10-01 to 2026-12-12, 6290 to 6920 angstrom, principal investigators Koubsky, Yang and Labadie-Bartz; 261 are public. No paper using them for this star was found. Control: M 57, Hubble and CFHT oxygen-filter images found"
+  },
+  {
+   "service": "ESO, Keck and Gemini archives",
+   "query": "position",
+   "result": "0 records on the star or the glow. Controls: M 57 found at ESO and Keck"
+  },
+  {
+   "service": "DESI DR1; SDSS DR17 optical spectra",
+   "query": "position",
+   "result": "no field here"
+  },
+  {
+   "service": "Skydex",
+   "query": "site index of 2026-12-23 and 14 open pull requests",
+   "result": "0 matches"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD's list of the star's 67 references (papers were searched through NASA ADS instead)",
+  "The live HASH site (needs a login)",
+  "Cloudy Nights, Astronomy Forum and other forums beyond web search; private amateur lists",
+  "GitHub code search (needs a login)",
+  "AIP-NP list of nebulae found by machine learning, partly in NSNS (2026sf2a.conf..371D): the paper could not be opened",
+  "Zenodo record 25466880, 117 planetary nebula candidates with ionised helium in SPHEREx spectra, 2026-12-21, closed",
+  "NOIRLab's own archive (query refused; covered in part through CADC), MDW survey, DWB list of hydrogen clouds, LAMOST DR13 (login)",
+  "48 of the 128 AstroBin images, which carry no usable coordinates, and 2 that failed to load"
+ ]
+}

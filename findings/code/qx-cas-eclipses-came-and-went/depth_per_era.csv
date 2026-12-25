@@ -1,0 +1,15 @@
+source,from,to,measurements,main_depth_mag,main_error,main_eclipses_caught,second_depth_mag,second_error,second_eclipses_caught,neighbours_main,neighbours_second,note
+Harvard plates,1899,1912,553,0.03,0.03,12,0.03,0.04,8,-0.03,-0.05,
+Harvard plates,1912,1924,612,0.04,0.04,11,0.01,0.05,12,-0.00,0.02,
+Harvard plates,1924,1930,445,0.13,0.05,8,0.10,0.05,8,-0.09,-0.00,
+Harvard plates,1930,1934,362,0.18,0.03,9,0.21,0.05,9,-0.01,-0.01,
+Harvard plates,1934,1938,518,0.36,0.05,14,0.24,0.03,16,-0.06,0.01,
+Harvard plates,1938,1942,682,0.43,0.06,12,0.28,0.08,4,0.02,-0.02,
+Harvard plates,1942,1948,990,0.55,0.06,10,0.30,0.03,9,-0.05,-0.01,
+Harvard plates,1948,1955,325,0.50,0.06,7,0.30,0.04,9,-0.00,0.02,
+Harvard plates,1965,1980,169,0.16,0.09,5,0.14,0.09,2,-0.05,0.01,weak
+Harvard plates,1980,1993,210,0.05,0.09,1,0.02,0.04,4,0.03,0.02,weak
+"Moffett and Barnes 1983, V",1979,1982,30,0.13,0.03,2,,,,,,at least: no point in the middle of the eclipse
+"TESS, sector 18",2019,2019,1103,0.00,0.01,,0.00,0.01,,,,no eclipse: less than 0.01
+"TESS, sector 85",2024,2024,2044,0.00,0.01,,0.00,0.01,,,,no eclipse: less than 0.01
+"Gaia DR4, G",2014,2020,97,0.03,,,0.03,,,,,whole range of the star: an upper limit

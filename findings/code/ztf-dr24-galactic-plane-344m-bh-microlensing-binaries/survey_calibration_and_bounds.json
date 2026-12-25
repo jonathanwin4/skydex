@@ -1,0 +1,189 @@
+{
+  "survey": {
+    "archive": "ZTF DR24 Enhanced HATS Parquet Collection (IRSA/IPAC public S3)",
+    "footprint": "Galactic plane |b| <= 7.27 deg (northern visibility Dec > -30 deg)",
+    "partitions_total": 3600,
+    "partitions_completed": 3600,
+    "partition_errors": 0,
+    "raw_photometric_rows": 1630193595,
+    "clean_multiband_stars": 343665867,
+    "star_years_total": 2421600000.0,
+    "blue_stars_g_minus_r_lt_0p35": 1683060,
+    "data_volume_streamed_gb": 3713.7
+  },
+  "calibration_gates": {
+    "benchmark_partitions": 40,
+    "benchmark_clean_stars": 4009605,
+    "time_shuffled_null_trials": {
+      "microlensing_and_vanishing": 25000,
+      "microlensing_fps": 0,
+      "vanishing_fps": 0,
+      "ultrashort_periodic": 4000,
+      "ultrashort_fps": 0,
+      "total_trials": 54000,
+      "total_fps": 0,
+      "empirical_fp_rate_pct": 0.0
+    },
+    "synthetic_injection_recovery": {
+      "bh_microlensing_tE_80_200d": {
+        "recovered": 178,
+        "total": 200,
+        "rate_pct": 89.0,
+        "median_abs_dtE_over_tE": 0.14
+      },
+      "ultrashort_dwd_3p5_55min": {
+        "recovered": 63,
+        "total": 64,
+        "rate_pct": 98.44,
+        "exact_P_no_half_alias_pct": 85.71
+      },
+      "vanishing_star_ge_2mag": {
+        "recovered": 53,
+        "total": 100,
+        "rate_pct": 53.0
+      }
+    },
+    "high_pm_veto_validation": {
+      "tested_stars_pm_35_to_1491_mas_yr": 30,
+      "leaked": 0,
+      "leak_rate_pct": 0.0
+    },
+    "blind_real_controls": {
+      "passed": 9,
+      "total": 12,
+      "targets": [
+        {
+          "name": "ZTF19aainwvb_Gaia19bjq",
+          "category": "MICROLENS",
+          "ra_deg": 55.197571,
+          "dec_deg": 57.955833,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF19aabbuqn",
+          "category": "MICROLENS",
+          "ra_deg": 48.694297,
+          "dec_deg": 62.34346,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF18ablrdcc",
+          "category": "MICROLENS",
+          "ra_deg": 271.439137,
+          "dec_deg": -12.014536,
+          "verdict": "MISS"
+        },
+        {
+          "name": "ZTF_J1901+2236",
+          "category": "MICROLENS",
+          "ra_deg": 285.38534,
+          "dec_deg": 22.61499,
+          "verdict": "MISS"
+        },
+        {
+          "name": "ZTF_J0136+6047",
+          "category": "VANISH_REAL",
+          "ra_deg": 24.16525,
+          "dec_deg": 60.79911,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J1348+2334",
+          "category": "HIGHPM_VETO",
+          "ra_deg": 207.005341,
+          "dec_deg": 23.580124,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J1539+5027",
+          "category": "LISA_DWD",
+          "ra_deg": 234.883971,
+          "dec_deg": 50.460756,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J1901+5309",
+          "category": "LISA_DWD",
+          "ra_deg": 285.355925,
+          "dec_deg": 53.158151,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J2130+4420",
+          "category": "LISA_DWD",
+          "ra_deg": 322.7351,
+          "dec_deg": 44.3461,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J2055+4651",
+          "category": "LISA_DWD",
+          "ra_deg": 313.8162,
+          "dec_deg": 46.8518,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J2008+4449_Gandalf",
+          "category": "LISA_DWD",
+          "ra_deg": 302.136627,
+          "dec_deg": 44.827686,
+          "verdict": "PASS"
+        },
+        {
+          "name": "ZTF_J2243+5242",
+          "category": "LISA_DWD",
+          "ra_deg": 340.929043,
+          "dec_deg": 52.70166,
+          "verdict": "MISS"
+        }
+      ]
+    }
+  },
+  "vanishing_star_census": {
+    "blind_rediscovery": {
+      "designation": "ZTF J0136+6047 / ZTF21acewlhn",
+      "prior_skydex": "ztf-dr24-hats-30m-compact-stars-survey",
+      "gaia_dr4_source_id": "509914494660083584",
+      "ra_deg": 24.165247,
+      "dec_deg": 60.799107,
+      "gal_l_deg": 128.42,
+      "gal_b_deg": -1.59,
+      "G_mag": 17.73,
+      "pm_mas_yr": 1.81,
+      "transition_hmjd": 60388.0,
+      "pre_r_mag": 17.6,
+      "post_r_mag": 20.63,
+      "delta_r_mag": 3.024
+    },
+    "additional_new_vanishing_stars": 0,
+    "rejected_top_candidates": {
+      "total_rejected": 11,
+      "faint_2018_2019_outlier_or_ref_change": 8,
+      "single_band_artifacts": 3
+    },
+    "production_high_pm_removed_in_top100": 4,
+    "effective_star_years": 1283448000.0,
+    "empirical_rate_per_star_yr_N1": 7.792e-10,
+    "upper_limit_95cl_N0_additional_per_star_yr": 2.3341e-09,
+    "upper_limit_95cl_N1_inclusive_per_star_yr": 3.6962e-09
+  },
+  "artifact_rejections": {
+    "microlensing_finalists_vetted": 16,
+    "microlensing_verified": 6,
+    "microlensing_rejected": 10,
+    "microlensing_rejection_breakdown": {
+      "2018_commissioning_or_psf_wing_step_near_bright_star": 8,
+      "chromatic_multiband_mismatch": 1,
+      "fp64_fit_non_convergence": 1
+    },
+    "ultrashort_broadband_alias_excluded": 1
+  },
+  "discovery_counts": {
+    "strictly_new_claimed_total": 9,
+    "new_microlensing_candidates": 5,
+    "blind_ogle_microlensing_validation": 1,
+    "new_coherent_ultrashort_binaries_sdb": 2,
+    "new_drifting_ultrashort_pulsators": 2,
+    "prior_skydex_rediscoveries_total": 3
+  }
+}

@@ -1,0 +1,227 @@
+{
+ "object": "BD+29 2346 = Gaia DR4 1464103812327049984",
+ "time_zero": "J2017.5 = BJD 2457936.875",
+ "host_mass_solar": [
+  0.93,
+  0.03
+ ],
+ "mass_unit": "Jupiter masses, 1 solar mass = 1047.5655",
+ "note": "quoted: numbers of the entry and of README.md. verify.py recomputes each one from the tables here. error = half the central 68% range of the draws. The mass takes the orbit of the light centre as the star's orbit, as for a companion that gives no light.",
+ "quoted": {
+  "P": {
+   "value": 2606,
+   "error": 14,
+   "tolerance": 1.5,
+   "unit": "d",
+   "what": "period, joint fit"
+  },
+  "e": {
+   "value": 0.84,
+   "error": 0.015,
+   "tolerance": 0.001,
+   "what": "eccentricity"
+  },
+  "i": {
+   "value": 114.4,
+   "error": 0.8,
+   "tolerance": 0.1,
+   "unit": "deg",
+   "what": "inclination"
+  },
+  "K1": {
+   "value": 1.63,
+   "error": 0.1,
+   "tolerance": 0.01,
+   "unit": "km/s",
+   "what": "velocity amplitude of the star"
+  },
+  "semi_major_axis_au": {
+   "value": 3.7,
+   "tolerance": 0.05,
+   "unit": "au",
+   "what": "size of the relative orbit"
+  },
+  "aphot_over_a1": {
+   "value": 1.04,
+   "error": 0.04,
+   "tolerance": 0.006,
+   "what": "orbit of the light centre over the star's orbit from velocities"
+  },
+  "light_ratio_max95": {
+   "value": 0.003,
+   "tolerance": 0.0006,
+   "what": "companion light over star light in G, 95% limit, only positive values allowed"
+  },
+  "M2": {
+   "value": 68.4,
+   "error": 2.5,
+   "tolerance": 0.15,
+   "what": "companion mass, joint fit"
+  },
+  "M2_low95": {
+   "value": 63.8,
+   "tolerance": 0.25,
+   "what": "95% range"
+  },
+  "M2_high95": {
+   "value": 74.0,
+   "tolerance": 0.25,
+   "what": "95% range"
+  },
+  "P_below_78.5": {
+   "value": 0.9996,
+   "tolerance": 0.0002,
+   "what": "probability of a mass below 78.5, the hydrogen-burning limit of Chabrier et al. 2023 (A&A 671, A119)"
+  },
+  "P_below_73.4": {
+   "value": 0.97,
+   "tolerance": 0.008,
+   "what": "the same for 73.4, cloudy models of Saumon & Marley 2008 (ApJ 689, 1327: 0.070 solar masses)"
+  },
+  "P_below_70.2": {
+   "value": 0.76,
+   "tolerance": 0.012,
+   "what": "the same for 70.2, hybrid-cloud models of Morley et al. 2024 (ApJ 975, 59)"
+  },
+  "M2_gaia_only": {
+   "value": 67.5,
+   "error": 2.7,
+   "tolerance": 0.2,
+   "what": "companion mass from Gaia's positions alone"
+  },
+  "M2_wide": {
+   "value": 65.2,
+   "error": 1.7,
+   "tolerance": 0.2,
+   "what": "companion mass with every observation that Gaia's main astrometric solution used, all velocities"
+  },
+  "M2_gaia_apogee": {
+   "value": 67.7,
+   "error": 2.7,
+   "tolerance": 0.2,
+   "what": "companion mass without SOPHIE and ELODIE"
+  },
+  "P_gaia_apogee": {
+   "value": 2720,
+   "error": 160,
+   "tolerance": 15,
+   "unit": "d",
+   "what": "period without SOPHIE and ELODIE"
+  },
+  "M2_dark_in_fit": {
+   "value": 67.0,
+   "error": 2.0,
+   "tolerance": 0.15,
+   "what": "companion mass when the fit itself assumes no light from the companion"
+  },
+  "M2_at_e_0.864": {
+   "value": 72,
+   "tolerance": 0.5,
+   "what": "companion mass at this eccentricity"
+  },
+  "drop_measured": {
+   "value": 1.67,
+   "error": 0.08,
+   "tolerance": 0.005,
+   "unit": "km/s",
+   "what": "APOGEE, mean of the five visits of 2016 minus the visit of 2019"
+  },
+  "drop_without_plate_correction": {
+   "value": 1.57,
+   "tolerance": 0.005,
+   "unit": "km/s",
+   "what": "the same without the correction for plate offsets"
+  },
+  "drop_predicted": {
+   "value": 1.66,
+   "error": 0.07,
+   "tolerance": 0.01,
+   "unit": "km/s",
+   "what": "the same from Gaia's positions alone"
+  },
+  "chi2_prediction": {
+   "value": 9.0,
+   "tolerance": 0.1,
+   "what": "APOGEE against Gaia's prediction, 15 degrees of freedom"
+  },
+  "chi2_constant": {
+   "value": 1191,
+   "tolerance": 1,
+   "what": "APOGEE against a constant velocity, 15 degrees of freedom"
+  },
+  "chi2_parabola": {
+   "value": 11.8,
+   "tolerance": 0.1,
+   "what": "APOGEE against a parabola, 13 degrees of freedom"
+  },
+  "chance_apogee": {
+   "value": 0.04,
+   "tolerance": 0.003,
+   "what": "share of unrelated companions with a similar velocity drop that match Gaia's prediction, APOGEE"
+  },
+  "chance_all": {
+   "value": 0.001,
+   "tolerance": 0.0006,
+   "what": "the same with SOPHIE and ELODIE"
+  },
+  "next_periastron_bjd": {
+   "value": 2462633.5,
+   "error": 29,
+   "tolerance": 1.5,
+   "unit": "BJD",
+   "what": "next periastron, 2030 May 12"
+  },
+  "next_periastron_error_without_elodie_d": {
+   "value": 200,
+   "tolerance": 25,
+   "unit": "d",
+   "what": "error of that date without the ELODIE spectrum"
+  },
+  "share_P_near_2497": {
+   "value": 0.01,
+   "tolerance": 0.005,
+   "what": "probability of the second period, near 2,497 d"
+  },
+  "next_periastron_second_period_bjd": {
+   "value": 2462416,
+   "tolerance": 6,
+   "unit": "BJD",
+   "what": "next periastron with the second period, October 2029"
+  },
+  "climb_kms": {
+   "value": 3.3,
+   "error": 0.2,
+   "tolerance": 0.06,
+   "unit": "km/s",
+   "what": "velocity climb through periastron"
+  },
+  "climb_at_limit_kms": {
+   "value": 4.0,
+   "tolerance": 0.06,
+   "unit": "km/s",
+   "what": "the climb for a companion of 78.5, from a straight line through the draws"
+  },
+  "census_mass": {
+   "value": 63,
+   "tolerance": 0.3,
+   "what": "mass in the first table of the public census, rebuilt from its velocity amplitude, 1.64 km/s, and Gaia's orbit"
+  }
+ },
+ "host": {
+  "G_mag": 10.058,
+  "parallax_mas_corrected": 11.307,
+  "distance_pc": 88.4,
+  "Teff_K": 5413,
+  "log_g": 4.53,
+  "M_H": -0.04,
+  "Teff_source": "APOGEE DR17",
+  "mass_method": "MIST and PARSEC isochrones at 0.55 to 0.95 Gyr and [Fe/H] -0.05 to +0.10, the age and metallicity of Coma Berenices, two temperature scales; error 0.01 from the data, 0.01 from age and metallicity, 0.025 from the models",
+  "gaia_dr4_mass_solar": 0.882
+ },
+ "inputs": {
+  "visit_scatter_kms": 0.072,
+  "visit_scatter_source": "single visits of quiet G dwarfs on the same plates",
+  "plate_corrections": "apogee_visits.csv",
+  "census": "github.com/CraigVG/gaia-dr4-bd-archival-rv v1.0.0, data/census/original.csv and corrected.csv: amplitude 1.639 +- 0.129 km/s, predicted from Gaia 1.718 +- 0.145"
+ }
+}

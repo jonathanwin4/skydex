@@ -1,0 +1,68 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures, NOIRLab Community Pipeline calibrated images (public;
+! line fetched through the Legacy Surveys DR10/DR11 sky viewer).
+! line The object is DIFFUSE (comet). Each row is one exposure; position of the brightest point or
+! line centroid of the coma on a difference image against other epochs, good to about 1.5 arcsec.
+! line obsTime is the UTC mid-exposure time. logSNR is the detection significance of the diffuse
+! line source.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0004|CCD|W84|2019-02-14T03:24:12.6Z|132.078096|-20.520793|1.50|1.50|Gaia2|20.17|0.12|i|PS1_DR1|90|0.96||DECam exp 823092 CCD N22; diffuse with fan or tail to NW, no stellar nucleus to i 23.5; brightest point of coma; mag within 6 arcsec radius
+DSO0004|CCD|W84|2019-02-24T05:16:59.9Z|131.700380|-20.207329|1.50|1.50|Gaia2|20.28|0.12|r|PS1_DR1|30|0.94||DECam exp 826993 CCD N9; diffuse; brightest point of coma; mag within 6 arcsec radius
+DSO0004|CCD|W84|2020-02-01T07:46:11.1Z|139.017915|-17.734976|1.50|1.50|Gaia2|21.00|0.12|g|PS1_DR1|90|0.95||DECam exp 928641 CCD N4; diffuse; centroid of coma; mag within 6 arcsec radius
+# observatory
+! mpcCode C57
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Refractor
+! aperture 0.105
+! detector CCD
+# comment
+! line Archival data: TESS full-frame images (MAST). STACKED: each row is a shift-and-stack of many
+! line 3-hour bins along the fitted motion (21 arcsec pixels).
+! line obsTime is the mean UTC time of the stack. The geocentric position of the spacecraft (JPL
+! line Horizons) is given in km.
+! line The TESS photocentre of the unresolved coma lies 11.5 +- 1.2 arcsec W and 1.2 +- 1.1 arcsec S of
+! line the condensation measured in the DECam frames (tail side). Please allow for this offset.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|sys|ctr|pos1|pos2|pos3|logSNR|notes|remarks
+DSO0004|CCD|C57|2019-02-04T06:58:45.5Z|132.47588|-20.77573|3.0|3.0|Gaia2|ICRF_KM|399|114993.9|188491.2|77770.3|0.95|K|sector 8 camera 2 CCD 4, shift-stack of 18 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-06T14:29:07.0Z|132.38264|-20.72211|3.0|3.0|Gaia2|ICRF_KM|399|19414.3|348468.5|45632.9|1.19|K|sector 8 camera 2 CCD 4, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-08T21:59:05.4Z|132.28733|-20.66541|3.0|3.0|Gaia2|ICRF_KM|399|-90637.6|375216.6|-6445.4|1.18|K|sector 8 camera 2 CCD 4, shift-stack of 18 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-11T05:29:06.9Z|132.19101|-20.60358|3.0|3.0|Gaia2|ICRF_KM|399|-176549.3|295621.9|-56251.0|1.37|K|sector 8 camera 2 CCD 4, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-13T18:54:51.0Z|132.08665|-20.53148|3.0|3.0|Gaia2|ICRF_KM|399|-180249.3|74262.4|-79211.9|1.21|K|sector 8 camera 2 CCD 4, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-20T13:20:24.9Z|131.83590|-20.32959|3.0|3.0|Gaia2|ICRF_KM|399|-18291.5|369912.4|26190.1|1.00|K|sector 8 camera 2 CCD 4, shift-stack of 18 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-23T23:29:34.8Z|131.70888|-20.21751|3.0|3.0|Gaia2|ICRF_KM|399|-166682.3|306163.1|-50034.2|1.31|K|sector 8 camera 2 CCD 4, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2019-02-26T08:28:47.4Z|131.62144|-20.13390|3.0|3.0|Gaia2|ICRF_KM|399|-191065.7|116681.0|-78973.9|1.26|K|sector 8 camera 2 CCD 4, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-02-11T10:29:06.2Z|144.93612|-14.09326|3.0|3.0|Gaia2|ICRF_KM|399|142756.3|196965.0|-29100.6|1.16|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-02-13T19:29:06.1Z|144.84365|-14.03058|3.0|3.0|Gaia2|ICRF_KM|399|45399.7|354889.9|-11523.7|1.30|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-02-16T04:30:00.2Z|144.74926|-13.96434|3.0|3.0|Gaia2|ICRF_KM|399|-76335.8|376673.3|11859.4|1.27|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-02-18T13:29:05.9Z|144.65202|-13.89651|3.0|3.0|Gaia2|ICRF_KM|399|-175728.0|283880.3|31731.0|1.29|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-02-22T15:13:02.6Z|144.48979|-13.76966|3.0|3.0|Gaia2|ICRF_KM|399|67262.5|-63345.8|-12464.5|1.18|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-02-28T10:29:05.6Z|144.27607|-13.58298|3.0|3.0|Gaia2|ICRF_KM|399|-27385.2|379409.5|2465.7|1.34|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-03-02T19:29:05.5Z|144.18564|-13.50347|3.0|3.0|Gaia2|ICRF_KM|399|-141522.6|324051.3|24806.9|1.32|K|sector 35 camera 1 CCD 1, shift-stack of 19 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2021-03-05T05:58:05.4Z|144.09528|-13.41828|3.0|3.0|Gaia2|ICRF_KM|399|-193799.3|136400.0|36471.5|1.33|K|sector 35 camera 1 CCD 1, shift-stack of 20 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-02-15T15:08:37.5Z|157.11609|-6.72261|3.0|3.0|Gaia2|ICRF_KM|399|198091.5|114955.7|-129566.0|1.23|K|sector 62 camera 1 CCD 3, shift-stack of 31 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-02-19T17:01:44.9Z|156.96740|-6.60824|3.0|3.0|Gaia2|ICRF_KM|399|80333.1|338303.8|-12552.6|1.42|K|sector 62 camera 1 CCD 3, shift-stack of 32 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-02-23T19:06:12.0Z|156.80350|-6.49063|3.0|3.0|Gaia2|ICRF_KM|399|-128762.4|141792.1|112694.5|1.28|K|sector 62 camera 1 CCD 3, shift-stack of 31 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-02-28T16:38:37.0Z|156.61944|-6.33214|3.0|3.0|Gaia2|ICRF_KM|399|205170.5|100445.1|-133899.8|1.28|K|sector 62 camera 1 CCD 3, shift-stack of 32 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-03-04T17:05:26.2Z|156.47199|-6.20514|3.0|3.0|Gaia2|ICRF_KM|399|97213.1|332257.9|-22725.2|1.41|K|sector 62 camera 1 CCD 3, shift-stack of 31 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-03-08T16:37:41.2Z|156.31636|-6.07815|3.0|3.0|Gaia2|ICRF_KM|399|-117331.4|161950.7|108036.8|1.26|K|sector 62 camera 1 CCD 3, shift-stack of 32 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-11-18T06:07:56.1Z|163.65534|-4.00253|3.0|3.0|Gaia2|ICRF_KM|399|181120.8|286423.3|-77346.5|0.88|K|sector 72 camera 4 CCD 2, shift-stack of 95 3-h bins; photocentre of coma
+DSO0004|CCD|C57|2023-11-30T21:56:17.5Z|163.95875|-4.05199|3.3|3.3|Gaia2|ICRF_KM|399|198878.2|262672.9|-102641.3|0.85|K|sector 72 camera 4 CCD 2, shift-stack of 96 3-h bins; photocentre of coma

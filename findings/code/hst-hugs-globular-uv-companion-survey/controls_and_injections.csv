@@ -1,0 +1,13 @@
+kind,label,hugs_id,sep_registered_arcsec,z275_all_cmd,recovered_pct,notes
+47tuc_active_control,W42/V1,R0115851,0.0102,14.31,100.0,"raw_sep=0.1146 arcsec, F606W=20.271, rank=66"
+47tuc_active_control,W30/V2,R0115586,0.0195,13.79,100.0,"raw_sep=0.1066 arcsec, F606W=20.472, rank=69"
+47tuc_active_control,W36/AKO9,R0012197,0.0915,10.72,100.0,"raw_sep=0.1795 arcsec, F606W=16.563, rank=133"
+47tuc_wd_injection,dF275W=0.3-0.6 (All MS),,,,0.4,"n_inj=250, retained_ms=237, post_blend=1, uncrowded_rec=0.6%"
+47tuc_wd_injection,dF275W=0.3-0.6 (K-dwarf MS),,,,0.0,"n_inj=125, retained_ms=125, post_blend=0, uncrowded_rec=0.0%"
+47tuc_wd_injection,dF275W=0.6-1.2 (All MS),,,,10.8,"n_inj=250, retained_ms=223, post_blend=27, uncrowded_rec=14.5%"
+47tuc_wd_injection,dF275W=0.6-1.2 (K-dwarf MS),,,,0.0,"n_inj=125, retained_ms=123, post_blend=0, uncrowded_rec=0.0%"
+47tuc_wd_injection,dF275W=1.2-2.0 (All MS),,,,23.6,"n_inj=250, retained_ms=168, post_blend=59, uncrowded_rec=28.2%"
+47tuc_wd_injection,dF275W=1.2-2.0 (K-dwarf MS),,,,13.6,"n_inj=125, retained_ms=118, post_blend=17, uncrowded_rec=18.3%"
+47tuc_wd_injection,dF275W=2.0-3.0 (All MS),,,,27.6,"n_inj=250, retained_ms=126, post_blend=69, uncrowded_rec=32.7%"
+47tuc_wd_injection,dF275W=2.0-3.0 (K-dwarf MS),,,,41.6,"n_inj=125, retained_ms=106, post_blend=52, uncrowded_rec=52.0%"
+47tuc_wd_injection,dF275W=3.0-4.5 (K-dwarf MS >MSTO+2.2),,,,61.2,"n_inj=250, retained_ms=199, post_blend=153, uncrowded_rec=69.2%"

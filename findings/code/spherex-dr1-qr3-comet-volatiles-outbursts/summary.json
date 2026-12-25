@@ -1,0 +1,93 @@
+{
+  "survey": "NASA SPHEREx DR1 + QR3 (0.75-5.0 um, 6 LVF detectors, 2025W17-2026W47)",
+  "part_a_controls": {
+    "3I_ATLAS_Dec2025_12arcsec_lin_CO2_H2O": 0.2455,
+    "3I_ATLAS_Dec2025_24arcsec_lin_CO2_H2O": 0.2403,
+    "3I_ATLAS_Dec2025_48arcsec_lin_CO2_H2O": 0.2349,
+    "3I_ATLAS_Dec2025_atlas_log_CO2_H2O": 0.2235,
+    "3I_ATLAS_Aug2025_24arcsec_CO2_snr": 49.32,
+    "3I_ATLAS_Aug2025_48arcsec_CO2_H2O": 3.1287,
+    "24_Themis_12arcsec_ice_depth_pct": 17.8,
+    "24_Themis_12arcsec_ice_snr": 21.39,
+    "65_Cybele_12arcsec_ice_depth_pct": 8.22,
+    "65_Cybele_12arcsec_ice_snr": 6.11
+  },
+  "part_a_comet_atlas": {
+    "n_comets": 44,
+    "total_fits_read": 7841,
+    "primary_24arcsec_n_valid": {
+      "H2O": 35,
+      "CO2": 38,
+      "CO": 32
+    },
+    "primary_24arcsec_detections_3sig": {
+      "H2O": 17,
+      "CO2": 26,
+      "CO": 5,
+      "both_H2O_CO2": 11
+    },
+    "vetted_12_and_24_detections": {
+      "H2O": 17,
+      "CO2": 21,
+      "CO": 4
+    },
+    "null_5arcmin_24arcsec_n_valid": {
+      "H2O": 36,
+      "CO2": 38,
+      "CO": 32
+    },
+    "null_5arcmin_24arcsec_fp_3sig": {
+      "H2O": 4,
+      "CO2": 1,
+      "CO": 0
+    },
+    "null_5arcmin_vetted_fp": {
+      "H2O": 3,
+      "CO2": 0,
+      "CO": 0
+    },
+    "injections_total": 1259,
+    "real_pixel_nulls_per_species": 1000
+  },
+  "part_b_outburst_evolution": {
+    "n_unique_fits": 19670,
+    "total_phot_pts": 103381,
+    "summary_counts": {
+      "controls_ok": 8,
+      "outbursts_ok": 179,
+      "outbursts_clean_unblended": 145,
+      "sig_continuum_changers": 79,
+      "sig_color_slope_changers": 29,
+      "sig_molecular_line_changers": 12
+    },
+    "null_floor": {
+      "n_clean_nulls": 35,
+      "n_total_nulls_ok": 60,
+      "dmag_median": 0.0049,
+      "dmag_p95": 0.0324,
+      "dmag_p99": 0.0799,
+      "z_cont_p95": 2.92,
+      "z_cont_p99": 4.38,
+      "z_color_p95": 1.7,
+      "z_color_p99": 2.5,
+      "max_z_feat_p95": 1.69,
+      "max_z_feat_p99": 2.38,
+      "null_fp_strict_cont": 0,
+      "null_fp_strict_feat": 0
+    },
+    "splices_agb_mira_count": 77,
+    "splices_oagb_count": 67,
+    "splices_cagb_count": 10,
+    "non_agb_feature_changers": [
+      "J184650.97+021647.6",
+      "J184946.18+052053.4",
+      "J185013.17-011835.4"
+    ]
+  },
+  "caveats": {
+    "continuum_mode_3I_ATLAS": "Part A control gate used linear sideband continuum (CO2/H2O = 0.240 at 24\" and 0.235 at 48\"), whereas the uniform 44-comet atlas used log-linear continuum (CO2/H2O = 0.224 at 24\"); both agree within 4% of arXiv:2601.06759 (0.23).",
+    "splices_agb_fraction": "77 of 179 high-amplitude NEOWISE variables from IRSA SPLICES are classified as pulsating OAGB (67) or CAGB (10) Miras rather than YSOs, dominating 9 of 12 molecular-feature changers; 3 unblended non-AGB (U/N) sources show genuine CO 4.65 um or H2O 2.7 um evolution.",
+    "inter_band_time_gaps": "Sequential LVF scanning creates 1-33 day gaps between H2O (D4) and CO2 (D5), recorded explicitly per comet.",
+    "low_galactic_latitude": "Low-|b| fields (<10 deg) and 34/179 blended outburst sources (including Gaia 17bpi) are flagged via dual-aperture crowding checks."
+  }
+}

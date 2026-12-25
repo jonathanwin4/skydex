@@ -1,0 +1,111 @@
+{
+ "objects": [
+  "PG 0046+078",
+  "WDJ0809+1924",
+  "PG 1629+081",
+  "TON 353",
+  "HS 0615+6535"
+ ],
+ "also_searched": [
+  "PG 0834+501 (not counted in the entry)"
+ ],
+ "date": "2026-12-23 (EST)",
+ "question": "Has anyone reported oxygen light, or any nebula, at one of these stars?",
+ "answer": "No earlier report of oxygen light at any of them was found. Three of the five stars, and PG 0834+501, are listed as 'new candidate' in HASH, and the hydrogen filament at HS 0615+6535 is visible in a public photograph. What could not be reached is listed at the end.",
+ "per_star": {
+  "PG 0046+078": "HASH 22310, status 'new candidate', 600 arcsec, comment 'questionable diameter'. Three hydrogen-light searches saw no nebula: Werner et al. 1997 (90 minutes, 20 arcmin field), Rauch 1999 (1 hour, about 13 arcmin field), Frew 2008 thesis Table 2.4 ('no'). Kohoutek 2001 table 6 lists it as a possible post-planetary nebula with 'no nebulosity'. Hubble COS spectra exist (programme 17112)",
+  "WDJ0809+1924": "Not in HASH within 30 arcmin or in any nebula list. No search for a nebula at this star was found. The Monogem Ring (centre 15.8 degrees away, radius 12) has short oxygen filaments to its east (arXiv:2608.26666)",
+  "PG 1629+081": "Not in HASH within 30 arcmin or in any nebula list. The star lies inside the field of the oxygen filaments of the North Polar Spur (arXiv:2607.19529), which lists no single clouds",
+  "TON 353": "HASH 22364, status 'new candidate', 60 arcsec, 'questionable diameter'. Not in the list of oxygen lines found in SDSS spectra (Yuan and Liu 2013). No published nebula search of the star was found",
+  "HS 0615+6535": "HASH 22349, status 'new candidate', 600 arcsec, 'questionable diameter', and 18038 as a white dwarf without a size. Werner et al. 1997 searched in hydrogen light and saw nothing; Kohoutek 2001 repeats 'no nebulosity'. AstroBin u0u6b0 (Nick Fritz, 2026-06-09, 28 hours) shows the hydrogen filament at the star; its text mentions neither the star nor oxygen light",
+  "PG 0834+501 (not counted)": "HASH 22361 (spelled PG 0834+5001), status 'new candidate', 60 arcsec, 'questionable diameter'. Not in Yuan and Liu 2013. No published nebula search of the star was found"
+ },
+ "searches": [
+  {
+   "service": "SIMBAD (South African mirror)",
+   "query": "the five stars and PG 0834+501 by name; positions, 45 arcmin; papers per star",
+   "result": "white dwarfs and one hot subdwarf, 13 to 35 papers each; no nebula at any star. The only non-stellar gas entry is a 21 cm hydrogen source 41 arcmin from PG 0046+078. Control: EGB 6 returned as a planetary nebula"
+  },
+  {
+   "service": "HASH planetary nebula database, VizieR V/163",
+   "query": "positions, 30 arcmin",
+   "result": "five rows at four of the six names, see per_star. All four 'new candidate' rows cite Table 2.4 of Frew's 2008 thesis, a list of stars searched for hydrogen light; it prints only PG 0046+078 of the four. Control: EGB 6 found"
+  },
+  {
+   "service": "planetarynebulae.net, version of 2026-12-16",
+   "query": "positions; professional, amateur and unpublished candidates",
+   "result": "nearest entry 6 degrees from any of the stars. Control: Zie 1 (JAM 2) found"
+  },
+  {
+   "service": "NSNS author's lists of uncatalogued objects, version of 2026-12-19",
+   "query": "357 positions",
+   "result": "nearest 3.4 degrees (K1c, from WDJ0809+1924)"
+  },
+  {
+   "service": "Nebula catalogues in VizieR",
+   "query": "15 lists by position: planetary nebulae, H II regions, supernova remnants, reflection nebulae, WHAM point sources",
+   "result": "nothing at any star"
+  },
+  {
+   "service": "Papers on nebulae around hot white dwarfs and subdwarfs",
+   "query": "Reynolds 1987, Kwitter 1989, Werner 1997, Napiwotzki 1999, Rauch 1999, Kohoutek 2001, Frew 2008, arXiv 2604.20280, 2607.12850, 2612.34184 read for the names and positions",
+   "result": "no oxygen light reported at any of the stars"
+  },
+  {
+   "service": "NASA ADS",
+   "query": "star names in full text; papers naming the Northern Sky Narrowband Survey; abstracts on white dwarf or subdwarf with nebula, ionised gas or [O III]; planetary nebula candidates from amateur or narrow-band pictures",
+   "result": "10 papers name the survey, none names one of the stars; no paper on gas around them"
+  },
+  {
+   "service": "arXiv, website search",
+   "query": "Northern Sky Narrowband Survey; nebula with hot white dwarf",
+   "result": "2607.19529 and 2612.34184 use the survey; neither concerns these stars. Its programming interface refused most queries"
+  },
+  {
+   "service": "AstroBin",
+   "query": "all public pictures covering each position (89 to 1,437 per star)",
+   "result": "one with an oxygen filter and a field narrower than 5 degrees: u0u6b0 at HS 0615+6535. dx8j5p near PG 0834+501 has a wrong sky position and shows another nebula"
+  },
+  {
+   "service": "Zenodo and DataCite, open and closed records",
+   "query": "star names; Northern Sky Narrowband Survey; planetary nebula candidates",
+   "result": "no record names one of the stars. Closed record 25466880 holds 117 planetary nebula candidates from SPHEREx spectra; its description says 116 were already catalogued"
+  },
+  {
+   "service": "GitHub, without login",
+   "query": "star names in repositories and issues; the survey name",
+   "result": "nothing on these stars"
+  },
+  {
+   "service": "MAST",
+   "query": "positions, 9 arcmin",
+   "result": "ultraviolet spectra of the stars: Hubble COS and IUE for PG 0046+078, Hubble STIS, FUSE and IUE for HS 0615+6535, FUSE for PG 0834+501, IUE for TON 353 and PG 1629+081; none for WDJ0809+1924. No picture through an oxygen filter"
+  },
+  {
+   "service": "CADC (CFHT, Subaru, Gemini, DAO, NOIRLab and others)",
+   "query": "positions",
+   "result": "broad-band pictures only, none through an oxygen filter"
+  },
+  {
+   "service": "ESO archive",
+   "query": "positions, 6 arcmin",
+   "result": "spectra of PG 0046+078 and PG 1629+081; no picture through an oxygen filter"
+  },
+  {
+   "service": "Skydex",
+   "query": "site index and 16 open pull requests, star names and survey name",
+   "result": "0 matches"
+  }
+ ],
+ "other_groups": "Three groups are known to search the same survey: the OPR list (numbered to at least 135; numbers 1, 2, 17, 52 and 135 found in public), the authors of JAM 1 to 4 (arXiv:2604.20280), and the AIP-NP project, which trains a program on it (2026sf2a.conf..371D, no positions given).",
+ "not_reached": [
+  "The live HASH site (needs a login)",
+  "Unpublished candidates of the groups above",
+  "AstroBin forum topic 222061: a round shell 20 to 30 arcmin wide with a very blue star near its centre, position withheld",
+  "Private amateur lists; Cloudy Nights and other forums beyond web search",
+  "Files of the closed Zenodo record 25466880",
+  "The DWB list of hydrogen clouds and SNRcat",
+  "2,745 of 3,524 recent papers on supernova remnants (779 were searched by name)",
+  "GitHub code search (needs a login)"
+ ]
+}

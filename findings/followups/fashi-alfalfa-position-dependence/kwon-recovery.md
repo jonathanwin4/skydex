@@ -14,12 +14,14 @@ evidence:
   - label: Optical check
     value: Rematching controls without nearby velocity-matched DESI or SDSS spectra gives 56 versus 116.
 images:
-  figure: findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/recovery.png
-  figure_caption: Each comparison uses the same number of dark galaxy candidates and controls. The signal-to-noise cuts use ALFALFA values for both members of each pair.
+  figure: findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/radio-pairs.webp
+  figure_caption: "Each optical field shows one candidate. The highlighted row counts all pairs with the same pattern of FASHI DR2 matches."
 reproduce:
   command: python3 findings/followups/fashi-alfalfa-position-dependence/code/kwon-recovery/audit.py
   data_inputs: Kwon et al. Table 1, ALFALFA α.100, FASHI DR1 and DR2, DESI DR1 and SDSS DR18.
   files:
+    - path: findings/followups/fashi-alfalfa-position-dependence/code/kwon-recovery/presentation.py
+      label: "Recreate the four radio position examples and match counts"
     - path: findings/followups/fashi-alfalfa-position-dependence/code/kwon-recovery/README.md
       label: Methods, sources, checks and limitations
     - path: findings/followups/fashi-alfalfa-position-dependence/code/kwon-recovery/audit.py
@@ -53,10 +55,18 @@ Arecibo and FAST sources had to be each other's closest neighbor within 3 arcmin
 
 After checking 410,355 DESI and 499,038 SDSS galaxy redshifts, we selected new controls without a spectrum within 3 arcmin and 300 km/s. The comparison remained 56 versus 116. Eight 15-arcmin shifts gave 8 candidate and 12 control associations in 1,136 trials per group. The analysis is exploratory. Resampling 17 sky regions tests spatial sensitivity alone.
 
+Each field illustrates one outcome for a pair. We chose the candidate with the highest ALFALFA signal-to-noise ratio in that group. Brackets mark its radio position. They do not identify an optical counterpart. The comparison counts include every pair, regardless of which field is visible. The optical images come from the [DESI Legacy Imaging Surveys DR10](https://www.legacysurvey.org/dr10/). They combine g, r and z with north up and east left. See the [survey acknowledgments](https://www.legacysurvey.org/acknowledgment/).
+
+![Candidate and control match counts under the original cuts and the sensitivity checks.](findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/recovery.png)
+
 ## Implications
 
 Of the [five Skydex starless candidates](https://skydex.org/alfalfa-lsdr10-hi-udgs-and-dark-halos) from this sample, only AGC 219134 matched. Its two coordinates repeat exactly, while its reported line widths differ by 111.47 km/s. A resolved gas map would help test the association.
 
 Missing entries cannot establish that the clouds are spurious. [Wolk reports an Apertif detection of AGC 311353](https://skydex.org/hi-dark-apertif-fashi-wallaby-census), which lacks a DR2 match here. We could not retrieve that cube for a fresh reduction. Uneven coverage, radio interference and optical guidance in FAST source extraction could all affect recovery. The gap measures catalog selection and cannot establish a false detection rate.
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
+
+## Corrections
+
+2026-12-24 — Added four optical fields alongside pair outcomes and kept the original sensitivity plot. Updated the AI acknowledgment. The science results are unchanged.

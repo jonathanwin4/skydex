@@ -1,0 +1,21 @@
+{
+  "alpha_e_calibrated_newton": 0.85,
+  "alpha_e_newton": 0.85,
+  "beta_a_opik": 1.6,
+  "cmd_dmg_max": 0.75,
+  "dchi2_acc7_sc_max": 12.0,
+  "dchi2_jerk9_sc_max": 18.0,
+  "dchi2_scan_sc_max": 15.0,
+  "mg_max": 12.0,
+  "mg_min": 3.0,
+  "ruwe_dr3_max": 1.25,
+  "ruwe_dr4_max": 1.2,
+  "rv_ab_kms_floor": 2.5,
+  "rv_ab_sigma_max": 3.5,
+  "rv_chi2_red_jk1_max": 3.0,
+  "rv_dchi2_lin_max": 12.0,
+  "s5_max": 1.35,
+  "sig_vtilde_max": 0.12,
+  "v_tilde_max": 2.5,
+  "z_plx_max": 2.5
+}

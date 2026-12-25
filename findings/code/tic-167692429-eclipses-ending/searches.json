@@ -1,0 +1,116 @@
+{
+ "object": "TIC 167692429 = TYC 8899-18-1 = 2MASS J06505184-6325519 = Gaia DR3 and DR4 5286334086804980608",
+ "date": "2026-12-23",
+ "question": "The triple, its changing eclipses and the forecast are known since 2020. Has anyone reported the fading after 2021, or the late depths?",
+ "answer": "No report found. SIMBAD could not be reached; ASAS-SN was not asked.",
+ "searches": [
+  {
+   "service": "arXiv:2002.06902 (Borkovits et al. 2020)",
+   "query": "read",
+   "result": "discovery of the triple; forecast in Figure 11"
+  },
+  {
+   "service": "arXiv:2201.01243 (Borkovits 2022, review)",
+   "query": "all passages on the star",
+   "result": "Figure 5 shows the TESS eclipses of 2018 to 2021; cycle of about 70 years; table calls the depths decreasing; no later data"
+  },
+  {
+   "service": "arXiv:2610.31200 (October 2026)",
+   "query": "all passages on the star",
+   "result": "named as one of very few triples with very clear changes of depth and a known outer period; no new data, no word on an end"
+  },
+  {
+   "service": "arXiv, full texts",
+   "query": "star's number and the reference of 2020 in 2006.10449, 2009.03378, 2110.03543, 2303.14275, 2311.07232, 2403.12041, 2410.01711, 2502.09480, 2504.12239, 2510.04565, 2604.04004, 2605.20080, 2609.25332, 2611.41608, 2612.08371",
+   "result": "cited or mentioned in passing, no late data (control: each paper's own title star or word found). 2611.41608, on eclipses that switched off, treats another star, TIC 79317673"
+  },
+  {
+   "service": "arXiv:2503.20900 (2025)",
+   "query": "passages on the star",
+   "result": "one of 152 eclipsing binaries whose eclipses are timed with TESS (sector 80 at the latest); the timing wave is put down to a third star; nothing on depths"
+  },
+  {
+   "service": "Papers citing the discovery",
+   "query": "Semantic Scholar (22 papers) and OpenCitations (38), all titles",
+   "result": "none on the later eclipses of this star; not every full text could be read"
+  },
+  {
+   "service": "arXiv listing service",
+   "query": "TIC 167692429; 167692429; TYC, 2MASS, Gaia and WDS numbers; eclipse depth variations in triples since 2024; precession and eclipses in triples since 2025; all Borkovits papers since 2025",
+   "result": "only the discovery paper (control: it is found by the star's number)"
+  },
+  {
+   "service": "Web search",
+   "query": "TIC, TYC, 2MASS, Gaia and USNO-B1.0 numbers with eclipses, disappearing, 2025, 2026",
+   "result": "the discovery paper, the Multiple Star Catalogue (system 06509-6326), nothing on the late eclipses"
+  },
+  {
+   "service": "VizieR (Harvard mirror)",
+   "query": "position, 10 arcsec: B/vsx, B/gcvs, II/366, J/ApJS/258/16, J/ApJS/235/6, J/MNRAS/493/5005, J/AJ/170/331",
+   "result": "in the TESS catalogue of eclipsing binaries (10.26285 d, depths 0.196 and 0.127 of the light) and the Multiple Star Catalogue; not in VSX, GCVS or the ASAS-SN catalogue"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, vari_eclipsing_binary and all tables of non-single stars",
+   "result": "two orbits, 10.2635 d (velocities) and 329.1 d (image on the sky); not variable; no eclipsing-binary row"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases TIC 167692429, TICs 167692429 and 220397947, TYC 8899-18-1, the 2MASS, Gaia, UCAC4, GSC, USNO-B1.0 and WDS numbers",
+   "result": "0 records"
+  },
+  {
+   "service": "Skydex",
+   "query": "position against every table of the main branch (copy of 2026-12-23, 10:42 UT); names and the arXiv number in all files",
+   "result": "nothing (control CSS J120035.3+035530 found both ways)"
+  },
+  {
+   "service": "ATLAS at the Small Bodies Node (PDS)",
+   "query": "all exposures of the position, 2,777 from December 2021 to 13 November 2026",
+   "result": "last main eclipse near its middle with usable images: 20 January 2026"
+  },
+  {
+   "service": "MAST",
+   "query": "TESS sectors of the position",
+   "result": "1 to 4, 6 to 13, 27 to 34, 36 to 39, 61 to 68, 87 to 90, 93 to 98; nothing after 5 January 2026"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (Strasbourg, Harvard and South African servers)",
+  "ASAS-SN photometry"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"TIC 167692429\" OR full:\"TIC167692429\" OR full:\"167692429\") AND database:astronomy",
+    "papers": 15
+   },
+   {
+    "query": "(full:\"TYC 8899-18-1\" OR full:\"2MASS J06505184-6325519\" OR full:\"5286334086804980608\" OR full:\"MSC 06509-6326\" OR full:\"UCAC4 133-009414\" OR full:\"AllWISE J065051.84-632551.8\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J065051\" OR full:\"J065052\" OR full:\"J06505184\" OR full:\"J065051.84\") AND database:astronomy",
+    "papers": 5
+   },
+   {
+    "query": "((full:\"J0650-6325\" OR full:\"J0651-6326\") OR (full:J065051* AND full:6325*) OR (full:J065052* AND full:6325*) OR (full:\"06 50 51\" AND full:\"63 25 52\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2002.06902\") OR identifier:\"arXiv:2002.06902\")",
+    "papers": 48
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2610.31200\") OR identifier:\"arXiv:2610.31200\")",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"triple\" OR abs:\"triples\") AND (abs:\"eclipse depth\" OR abs:\"eclipse depths\" OR abs:\"disappearing eclipses\" OR abs:\"disappearance of the eclipses\" OR abs:\"eclipses disappeared\" OR abs:\"eclipse depth variations\") AND year:2022-2027",
+    "papers": 12
+   }
+  ]
+ }
+}

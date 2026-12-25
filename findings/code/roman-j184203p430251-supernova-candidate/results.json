@@ -1,0 +1,59 @@
+{
+ "ra_deg": 280.514174,
+ "dec_deg": 43.047614,
+ "roman": [
+  {
+   "exposure": "r0108701001001001016_0001_wfi18_f146_cal.asdf",
+   "start": "2026-10-09T13:23:11.275",
+   "detector_xy": [
+    2112.5,
+    2388.7
+   ],
+   "flux_njy_0p275as": 11095,
+   "error": 265,
+   "offset_west_as": 0.004,
+   "offset_north_as": 0.04
+  },
+  {
+   "exposure": "r0108701001001001016_0002_wfi18_f146_cal.asdf",
+   "start": "2026-10-09T13:25:15.623",
+   "detector_xy": [
+    3629.1,
+    810.4
+   ],
+   "flux_njy_0p275as": 11496,
+   "error": 282,
+   "offset_west_as": 0.004,
+   "offset_north_as": 0.033
+  }
+ ],
+ "legacy": {
+  "g": {
+   "flux_njy": 134,
+   "control_mean": -453,
+   "control_sd": 789,
+   "n_control": 91,
+   "flux_with_fake_source_njy": 14432
+  },
+  "r": {
+   "flux_njy": -648,
+   "control_mean": -613,
+   "control_sd": 1546,
+   "n_control": 91,
+   "flux_with_fake_source_njy": 13650
+  },
+  "z": {
+   "flux_njy": -602,
+   "control_mean": 111,
+   "control_sd": 1997,
+   "n_control": 91,
+   "flux_with_fake_source_njy": 13696
+  }
+ },
+ "roman_total_njy": 14298,
+ "roman_ab_mag": 21.01,
+ "nucleus_offset_as": {
+  "west": 3.7,
+  "north": 1.2
+ }
+}

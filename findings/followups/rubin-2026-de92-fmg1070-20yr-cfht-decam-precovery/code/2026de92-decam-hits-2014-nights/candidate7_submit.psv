@@ -1,0 +1,37 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Exposures of 2014 March 1-5 UT are from the High Cadence Transient Survey (HiTS, program
+! line 2014A-0608, 160-174 s g). Exposures of 2014 February 18 UT are from program 2014A-0620
+! line (160 s i).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. Magnitudes
+! line use Pan-STARRS1 stars on the same CCD. remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0007|CCD|W84|2014-02-18T02:35:57.7Z|161.387611|+1.632499|0.14|0.14|Gaia3|22.61|0.22|i|PS1_DR1|160|0.70||DECam exp 286019 CCD N27; i 160s; S/N 5.0
+DSO0007|CCD|W84|2014-02-18T04:06:39.1Z|161.386752|+1.632886|0.15|0.15|Gaia3|22.80|0.23|i|PS1_DR1|160|0.67||DECam exp 286051 CCD S25; i 160s; S/N 4.7
+DSO0007|CCD|W84|2014-03-01T01:34:50.2Z|161.236852|+1.706686|0.16|0.16|Gaia3|24.10|0.22|g|PS1_DR1|174|0.70||DECam exp 288945 CCD N15; g 174s; S/N 5.0
+DSO0007|CCD|W84|2014-03-01T04:05:58.6Z|161.235384|+1.707510|0.09|0.09|Gaia3|23.95|0.13|g|PS1_DR1|174|0.92||DECam exp 288986 CCD N15; g 174s; S/N 8.2
+DSO0007|CCD|W84|2014-03-01T06:23:06.9Z|161.234016|+1.708169|0.12|0.12|Gaia3|24.13|0.17|g|PS1_DR1|174|0.80||DECam exp 289026 CCD N15; g 174s; S/N 6.3
+DSO0007|CCD|W84|2014-03-01T08:35:59.4Z|161.232748|+1.708829|0.17|0.17|Gaia3|23.78|0.20|g|PS1_DR1|160|0.74||DECam exp 289066 CCD N15; g 160s; S/N 5.5
+DSO0007|CCD|W84|2014-03-02T01:29:12.5Z|161.223036|+1.713655|0.17|0.17|Gaia3|23.72|0.21|g|PS1_DR1|160|0.72||DECam exp 289171 CCD N15; g 160s; S/N 5.2
+DSO0007|CCD|W84|2014-03-03T03:26:39.0Z|161.208066|+1.721365|0.10|0.10|Gaia3|24.11|0.16|g|PS1_DR1|160|0.82||DECam exp 289419 CCD N15; g 160s; S/N 6.6
+DSO0007|CCD|W84|2014-03-03T05:38:02.5Z|161.206799|+1.722000|0.07|0.07|Gaia3|23.68|0.11|g|PS1_DR1|160|0.99||DECam exp 289460 CCD N15; g 160s; S/N 9.8
+DSO0007|CCD|W84|2014-03-03T08:19:39.6Z|161.205262|+1.722747|0.16|0.16|Gaia3|23.71|0.20|g|PS1_DR1|160|0.74||DECam exp 289504 CCD N15; g 160s; S/N 5.4
+DSO0007|CCD|W84|2014-03-05T01:13:01.2Z|161.181678|+1.734922|0.18|0.18|Gaia3|23.76|0.21|g|PS1_DR1|160|0.71||DECam exp 289793 CCD N15; g 160s; S/N 5.1
+DSO0007|CCD|W84|2014-03-05T03:43:40.0Z|161.180207|+1.735596|0.14|0.14|Gaia3|24.00|0.19|g|PS1_DR1|160|0.75||DECam exp 289839 CCD N15; g 160s; S/N 5.6
+DSO0007|CCD|W84|2014-03-05T08:17:40.3Z|161.177602|+1.737059|0.17|0.17|Gaia3|23.94|0.22|g|PS1_DR1|160|0.69||DECam exp 289924 CCD N15; g 160s; S/N 4.9

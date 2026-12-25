@@ -1,0 +1,188 @@
+{
+ "star": "LSPM J1604+4009 = Gaia DR4 1380153247688639744 (same number in DR3)",
+ "date": "2026-12-22 (EST)",
+ "names_used": [
+  "Gaia DR4/DR3/DR2 1380153247688639744",
+  "LSPM J1604+4009",
+  "G 180-25",
+  "NLTT 41903",
+  "PM J16042+4009",
+  "2MASS J16041654+4009193",
+  "APOGEE 2M16041654+4009193",
+  "TIC 24088781",
+  "UCAC4 651-055717",
+  "UCAC2 45832513",
+  "AllWISE J160416.46+400914.0",
+  "USNO-B1.0 1301-00256141",
+  "position 241.0689 +40.1552 (J2000)"
+ ],
+ "found": [
+  {
+   "service": "Gaia DR4, nss_two_body_orbit, nss_masses",
+   "result": "Astrometric orbit of 34.176 +- 0.007 d (OrbitalAlternative and Orbital), and separately a velocity orbit from Gaia's spectrometer (SB1, 34.218 +- 0.044 d, 9.3 +- 1.2 km/s). Companion 75.3 Jupiter masses (64.3 to 88.5) for a 0.232 solar mass host, light ratio 0.003 (-0.028 to 0.038)."
+  },
+  {
+   "service": "Gaia DR4, nss_orbital_alternative_validation_criteria_k1_a0 (described in arXiv 2612.06171)",
+   "result": "Assessed (74.5 Jupiter masses if dark), no candidate number: probability of a dark companion 0.61, bright-companion score 0.31, where less than 0.1 was needed. The paper finds that no star of this colour range (M1.5 to M5.5) meets both conditions, because brightness and colour cannot tell dark from bright companions there. Controls Gaia-4 and Gaia-ASOI-00780 returned."
+  },
+  {
+   "service": "OpenOrbit v2.4 (arXiv 2612.30798)",
+   "result": "34.174 +- 0.005 d, e 0.198, no flags. Control Gaia BH1 returned."
+  },
+  {
+   "service": "APOGEE binary catalogue of DR16 (arXiv 2002.00014) and the DR17 table made with the same method",
+   "result": "Listed as a binary in 2020, without a period; DR17: 4 visits, no unique period."
+  },
+  {
+   "service": "Double-line catalogue of APOGEE DR19 (arXiv 2608.10866)",
+   "result": "Listed as a two-spectrum binary; why this does not apply here is in the entry and in README.md."
+  },
+  {
+   "service": "gams-triage.org catalogue of all DR4 orbits",
+   "result": "Listed, with a red colour excess of 0.085 to 0.099. 16% of 306 M dwarfs of similar brightness in the same list have as much. Control Gaia BH1 returned."
+  },
+  {
+   "service": "Forecast of likely hosts of substellar companions made before DR4 (GitHub, dr4cast, 2026-11-28)",
+   "result": "Rank 153, without an orbit or a mass."
+  },
+  {
+   "service": "Robo-AO M dwarf survey (arXiv 2001.05988)",
+   "result": "Observed on 2016-03-18, no companion within 4 arcsec."
+  },
+  {
+   "service": "SIMBAD's reference list, read through ADS",
+   "result": "17 references: surveys, proper motion and parallax lists, and a 2018 search for resolved pairs among nearby dwarfs (doi 10.1134/S1063773718010024). Its table could not be read, so it may name the star as a candidate pair. Such pairs, mostly 1.5 to 2.5 arcsec apart and less than 1.5 mag different, are not seen here by Gaia (nearest source 8.2 arcsec away, 6.8 mag fainter) or Robo-AO."
+  },
+  {
+   "service": "StarFlow masses of APOGEE stars, used by arXiv 2612.33854 (12,228 Gaia DR4 orbits of evolved stars against APOGEE velocities)",
+   "result": "This star has a training density of 1.4, where the paper needs more than 3e9, so the selection leaves it out. It is not in the paper's text or printed table; the full table is announced for the journal and was not available."
+  },
+  {
+   "service": "NOIRLab archive by position",
+   "result": "One pointed spectrum: WIYN 3.5 m, Bench Spectrograph, 2017-05-04 07:12 UT, 450 s, object LSPMJ1604+4009, grating 600@10.1 (5000 to 7900 A, R about 1,700), programme 17A-0380, raw data only. The programme belongs to a survey of red dwarfs (doi 10.1093/pasj/psaa112, arXiv 2011.14521); the star is not in the rows printed there. Otherwise only an imaging survey field of 2016-03-19 (Mosaic-3, Kitt Peak 4 m)."
+  },
+  {
+   "service": "MAST by position and by TIC number",
+   "result": "Two-minute TESS light curves of this star in sectors 24 (2020, programme G022198) and 51 (2022, programme G04214); full-frame images in sectors 24, 51 and 78. Otherwise SDSS (APOGEE included), Pan-STARRS and GALEX data. Control HD 209458 returned."
+  }
+ ],
+ "no_hit": [
+  {
+   "service": "Gaia DR3 orbit, acceleration, non-linear and binary mass tables",
+   "control": "Gaia-4 returned"
+  },
+  {
+   "service": "APOGEE double-lined stars of DR17 (J/AJ/162/184) and the APOGEE binary list of Seeburger et al. 2026",
+   "control": "31,313 and 60,695 rows read; other stars of our list found"
+  },
+  {
+   "service": "APOGEE brown dwarf and binary lists J/AJ/151/85 and J/AJ/156/18",
+   "control": "each table's own row returned"
+  },
+  {
+   "service": "Brown dwarf lists J/A+A/652/A127, J/ApJS/262/21 and J/A+A/680/A16",
+   "control": "own rows returned"
+  },
+  {
+   "service": "SB9 (VizieR copy), WDS, J/A+A/623/A72, J/A+A/657/A7",
+   "control": "own rows returned"
+  },
+  {
+   "service": "Wide binaries in Gaia EDR3 (J/MNRAS/506/2269), by Gaia id as either star",
+   "control": "a pair from the table returned"
+  },
+  {
+   "service": "exoplanet.eu, NASA Exoplanet Archive, TESS objects of interest",
+   "control": "HD 209458 b and Gaia-4 b returned"
+  },
+  {
+   "service": "Uppsala DR4 close pairs (arXiv 2612.32202)",
+   "control": "353,837 rows read; lists only stars it fitted"
+  },
+  {
+   "service": "Public census of Gaia DR4 brown dwarf candidates against archival velocities (github.com/CraigVG/gaia-dr4-bd-archival-rv, v1.0.0, Zenodo 24885218), original and corrected table",
+   "control": "425 rows read in each; another star of our list found in both"
+  },
+  {
+   "service": "NASA ADS full text, all names",
+   "control": "Gaia BH1 returned 19 papers"
+  },
+  {
+   "service": "Text and tables of 76 arXiv papers on Gaia DR4 orbits, APOGEE binaries and brown dwarfs",
+   "control": "stars known to be in six of them found"
+  },
+  {
+   "service": "Zenodo titles and descriptions, DataCite, GitHub code (UCAC4 number not answered), theses in ADS, web search",
+   "control": "Gaia BH1 returned on GitHub"
+  },
+  {
+   "service": "Skydex main branch (entries and data files) and pull requests by title and text",
+   "control": "Gaia BH1 returned"
+  },
+  {
+   "service": "LAMOST, RAVE, SOPHIE and HARPS velocity tables at VizieR",
+   "control": "rows of other stars or of the tables themselves returned"
+  },
+  {
+   "service": "Keck archive (KOA) by position: HIRES, NIRSPEC, KPF, NIRC2, OSIRIS, NIRES, ESI, LRIS, DEIMOS, MOSFIRE, KCWI, guider",
+   "control": "HD 209458 returned by eight of the twelve, HIRES, NIRSPEC, KPF and NIRC2 included"
+  },
+  {
+   "service": "ESO archive by position, raw and reduced",
+   "control": "HD 209458 returned"
+  },
+  {
+   "service": "Gemini archive by position",
+   "control": "HD 209458 returned (IGRINS-2)"
+  },
+  {
+   "service": "CADC (CFHT, Subaru, HST and others) by position; only TESS data of this star",
+   "control": "HD 209458 returned (SPIRou, ESPaDOnS, HST)"
+  },
+  {
+   "service": "TNG archive by position, HARPS-N and GIANO included",
+   "control": "51 Peg and HD 189733 returned"
+  },
+  {
+   "service": "NEID archive by position",
+   "control": "51 Peg returned"
+  },
+  {
+   "service": "IRTF archive, by the star's names only",
+   "control": "HD 209458 returned"
+  },
+  {
+   "service": "Subaru archive SMOKA by position (2 and 10 arcmin), all instruments; only wide images of the field (Hyper Suprime-Cam and small telescopes)",
+   "control": "HD 209458 (HDS, IRCS) and Ross 508 (IRD) returned"
+  },
+  {
+   "service": "HST and JWST, at MAST and in ESA's own archives, by position",
+   "control": "HD 209458 returned by all of them"
+  }
+ ],
+ "could_not_be_opened": [
+  {
+   "service": "Zenodo 25451894, embargoed to 2027-07-01",
+   "note": "Companion masses from Gaia DR4 astrometry and velocities for 14 unnamed systems, described as dark compact and stellar-mass companions. This star cannot be excluded."
+  },
+  {
+   "service": "Zenodo 24319325",
+   "note": "Unresolved binaries within 100 pc from Gaia and SPHEREx spectra, 143,523 stars; it could hold this star, but not an orbit."
+  },
+  {
+   "service": "Zenodo 25335268 and other closed records",
+   "note": "Contents unclear from the public description."
+  },
+  {
+   "service": "Full tables of the red dwarf survey with the WIYN spectrum (doi 10.1093/pasj/psaa112), journal's online edition",
+   "note": "They may list this star with a temperature, radius and spectral type; the paper's text gives no orbits."
+  }
+ ],
+ "not_checked": [
+  "DACE and the SBX binary catalogue (no answer)",
+  "SOPHIE and ELODIE archives and the Calar Alto archive with CARMENES (not reachable)",
+  "The APOGEE binary table of MNRAS 476, 528",
+  "Files inside Zenodo records and tables that papers keep outside their arXiv source",
+  "SIMBAD's own pages (offline; names and reference list came through other services)"
+ ]
+}

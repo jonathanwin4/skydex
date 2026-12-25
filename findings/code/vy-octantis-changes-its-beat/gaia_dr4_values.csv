@@ -1,0 +1,11 @@
+table,column,value,meaning
+gaiadr4.vari_rrlyrae,best_classification,RRc,only the fast beat (first overtone)
+gaiadr4.vari_rrlyrae,p1_o,0.3418787356,period of the fast beat in days
+gaiadr4.vari_rrlyrae,p1_o_error,0.0000011,its error in days
+gaiadr4.vari_rrlyrae,pf,empty,no period of the slow beat is listed
+gaiadr4.vari_rrlyrae,num_harmonics_for_p2_g,0,no second period was fitted
+gaiadr4.vari_rrlyrae,peak_to_peak_g,0.360,whole range in G (mag)
+gaiadr4.vari_rrlyrae,peak_to_peak_bp,0.439,whole range in BP (mag)
+gaiadr4.vari_rrlyrae,peak_to_peak_rp,0.264,whole range in RP (mag)
+gaiadr4.vari_rrlyrae,num_clean_epochs_g,103,visits used
+gaiadr4.vari_rrlyrae,int_average_g,14.298,average G magnitude

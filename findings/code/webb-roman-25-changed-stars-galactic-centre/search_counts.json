@@ -1,0 +1,26 @@
+{
+ "webb_pairs_compared": 74284,
+ "note_pairs": "star and visit pairs, magnitude 13 to 17.5 in the pipeline's 50% aperture (about Ks 12.1 to 16.6)",
+ "different_stars_about": 53000,
+ "area_arcmin2_about": 83,
+ "changed_by_more_than_0.6_mag": 241,
+ "changed_by_1_mag_or_more": 63,
+ "after_checks_on_neighbours_and_blends": 61,
+ "of_these": {
+  "described_separately": 1,
+  "listed_as_variable_before": 13,
+  "others": 47
+ },
+ "others_confirmed_by_roman": 38,
+ "set_aside_after_a_second_look": 10,
+ "reasons_set_aside": {
+  "not cleanly separated in Webb's images": 3,
+  "change just under 1.0 mag, or 0.8 to 0.9 mag in our second measurement": 4,
+  "rest on one image of programme 9257": 2,
+  "4.8 micron light did not change, not explained": 1
+ },
+ "left": 28,
+ "minus_described_separately": 1,
+ "minus_roman_cannot_separate": 2,
+ "in_this_entry": 25
+}

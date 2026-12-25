@@ -1,0 +1,118 @@
+{
+ "object": "V0654 Cas = SVS 2511 = TIC 417585921 = Gaia DR3 and DR4 429386885825012608",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary appeared or changed?",
+ "answer": "No report found. The star is a known eclipsing binary, and Gaia DR4 lists a 566-day orbit for it. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "V* V654 Cas: identifiers and references; position, 180 arcsec",
+   "result": "eclipsing binary, spectral type B3, 20 papers; read by title, none about a change. Control: V907 Sco found, 56 papers"
+  },
+  {
+   "service": "1985PZ.....22..248B (discovery note, page scan)",
+   "query": "read",
+   "result": "comparison star b of the Cepheid CG Cas (Parenago and Kukarkin 1940) found to be an eclipsing variable; 389 estimates on Moscow plates, JD 2438642 to 2444570; minimum at JD 2442337.328, period 4.94208 d; light curve in arbitrary steps"
+  },
+  {
+   "service": "arXiv:0911.2079 (2010NewA...15..150Z)",
+   "query": "read, tables 1 and 2",
+   "result": "INTEGRAL-OMC, November 2002 to October 2008, 585 points, V = 10.85, main minimum 11.86, second 10.91; tilt 79.7 degrees, third light 17.24%, 4.9420724 d; no remark on a change. The value 0.5 in table 1 is the colour B-V"
+  },
+  {
+   "service": "arXiv:0805.1084 (2008MNRAS.388..444T)",
+   "query": "passages on the star",
+   "result": "star 6 of the field of Berkeley 58: V = 10.95, B-V = 0.50, B3-5 V, velocity -13.3 +- 3.5 km/s in July 1984; no remark on a change"
+  },
+  {
+   "service": "Lists of eclipse times",
+   "query": "IBVS 5802, 5941, 5984; OEJV 94",
+   "result": "HJD 2454193.5126, 2455058.3900, 2455473.5356, 2454712.4468; no depths. IBVS 5761 and 5809: no row of this star found in the extracted text"
+  },
+  {
+   "service": "VizieR, South African mirror",
+   "query": "position, 5 to 60 arcsec: B/gcvs, B/vsx, II/366, J/A+A/548/A79, J/ApJS/249/18 (tables 2 and 3), J/AJ/170/331, J/ApJS/235/6, J/A+A/670/A75, J/ApJS/258/16, J/MNRAS/517/2190, J/A+A/682/A164, J/AJ/156/241, J/A+A/652/A120, I/358/veb, I/355, I/239",
+   "result": "GCVS: EA, V = 10.87 to 11.09, 9.884258 d; VSX: EA/SD, 11.1 mag, amplitude 0.5 (photographic), 4.9420724 d; II/366: EA, amplitude 1.35 mag, 4.9420 d; J/A+A/548/A79: V = 10.79 to 11.62, 4.942089 +- 0.00032 d; J/ApJS/258/16: EA, 4.94196 d, depth 0.85 in TESS; J/MNRAS/517/2190: 4.9421 d, tilt 84.5 degrees; I/358/veb (Gaia DR3): 9.884 d; I/239: Tycho-1 entry with epoch photometry. Not in the others, in particular not in the ZTF catalogue of periodic variables (star too bright) nor among the seven binaries with changing eclipse depth"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, vari_eclipsing_binary and nine non-single-star tables",
+   "result": "eclipsing binary, 4.94217 d, depths 1.53 and 0.10 mag; nss_two_body_orbit: EclipsingBinary (4.94217 d) and Orbital (566 d, significance 22.5). Not in the tables of accelerations, multiple orbits, multiplicity, velocity trends or variability-induced motion"
+  },
+  {
+   "service": "APPLAUSE DR4",
+   "query": "all plates with this star",
+   "result": "Hamburg, Calar Alto, Bamberg and Tautenburg plates; only those near mid-eclipse with a sharp image are used"
+  },
+  {
+   "service": "arXiv",
+   "query": "V654 Cas, V0654 Cas",
+   "result": "0 papers by name (the search covers titles and abstracts only, so this is a weak test)"
+  },
+  {
+   "service": "Crossref",
+   "query": "changing eclipses by title",
+   "result": "HS Hydrae papers found, none on this star"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases \"V654 Cas\", \"V0654 Cas\", TIC number, Gaia number",
+   "result": "0 records (weak test)"
+  },
+  {
+   "service": "Zenodo record 24842129 (4 December 2026, 33 variable-star results)",
+   "query": "README.md and objects.csv searched for the names, Gaia number and TIC number; list of the 33 stars read",
+   "result": "this star is not among them. V491 Sco is: eclipses on Harvard plates of 1890-1954, none in ASAS-3 (2001-2009) or TESS (2019-2025); cited in the introduction"
+  },
+  {
+   "service": "Skydex",
+   "query": "names, Gaia number and cluster in the main branch; names, TIC and Gaia number in pull requests of all states",
+   "result": "nothing on this star (control: V507 Mon found). Similar objects: v1032-mon, hd-319866-eclipses-on-and-off, an-puppis-fading-eclipses, v507-mon-fading-eclipses"
+  }
+ ],
+ "not_reached": [
+  "1993PZ.....23...80B, photoelectric observations of this star: probably gives a depth for about 1990; the scan is closed",
+  "Tycho-1 epoch photometry, 1990 to 1993",
+  "Live VSX page; Krakow O-C atlas; VarAstro",
+  "ASAS-SN light curves: not requested; the catalogue values are used",
+  "Zenodo record 25401404 (124 multiple-star candidates, closed)"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"V0654 Cas\" OR full:\"V654 Cas\" OR full:\"V654 Cassiopeiae\" OR full:\"SVS 2511\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"TIC 417585921\" OR full:\"TIC417585921\" OR full:\"417585921\" OR full:\"429386885825012608\" OR full:\"TYC 4014-2993-1\" OR full:\"GSC 04014-02993\" OR full:\"2MASS J00002063+6059431\" OR full:\"AllWISE J000020.64+605943.1\" OR full:\"J00002063+6059431\" OR full:\"J000020.64+605943.1\" OR full:\"1509-0000283\" OR full:\"GSC 4014-2993\" OR full:\"UCAC4 755-000114\" OR full:\"Berkeley 58 6\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J000020\" OR full:\"J000021\" OR full:\"J00002063\" OR full:\"J000020.64\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J0000+6059\" OR full:\"J0000+6100\") OR (full:J000020* AND full:6059*) OR (full:J000021* AND full:6059*) OR (full:\"00 00 20\" AND full:\"60 59 43\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "author:\"Berdnikov\" AND year:1992-1994 AND (abs:\"eclipsing\" OR abs:\"photoelectric\" OR abs:\"variable stars\" OR abs:\"Cepheids\" OR abs:\"variables\")",
+    "papers": 42
+   },
+   {
+    "query": "(full:\"V0654 Cas\" OR full:\"V654 Cas\") AND (full:\"eclipse depth\" OR full:\"amplitude\" OR full:\"inclination\" OR full:\"third body\" OR full:\"triple\")",
+    "papers": 2
+   },
+   {
+    "query": "(citations(bibcode:\"2025AJ....170..331B\") OR bibcode:\"2025AJ....170..331B\")",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"eclipse depth variations\" OR abs:\"changing eclipse depths\" OR abs:\"eclipse depth changes\" OR abs:\"variable eclipse depth\" OR abs:\"inclination variations\" OR abs:\"eclipses disappeared\" OR abs:\"disappearing eclipses\") AND year:2023-2027",
+    "papers": 64
+   }
+  ]
+ }
+}

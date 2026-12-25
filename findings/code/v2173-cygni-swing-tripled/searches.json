@@ -1,0 +1,141 @@
+{
+ "object": "V2173 Cyg = HD 208727 = HR 8377 = HIP 108348 = TIC 371066950 = Gaia DR3 and DR4 1976448708737194112",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the brightness swing of this known close pair grows?",
+ "answer": "No report found. Two papers print a swing larger than that of Hipparcos beside the Hipparcos value, without a remark on a change. SIMBAD could not be searched.",
+ "searches": [
+  {
+   "service": "A&A 388, L37 (2002), The MAIA candidate star HD 208727",
+   "query": "read in full (archived copy)",
+   "result": "amplitude 21.8 mmag in Hipparcos, 30 mmag in Stroemgren b on 2000 October 8 (70 points in 6.3 hours, plus 5 earlier points). Period 7.6 h, explained as rotation. The two amplitudes stand in two figure captions; no remark on a change"
+  },
+  {
+   "service": "A&A 463, 243 (2007), Mercator telescope, variable O-B stars",
+   "query": "all passages on HD 208727 (HAL copy) and tables 2a, 2b, 3a, 3b (VizieR J/A+A/463/243)",
+   "result": "ellipsoidal variable, orbit 0.6313 d; amplitude 34.5 to 35.1 mmag in seven Geneva colours (290 measurements in 1162 days from May 2001), 21.4 mmag in Hipparcos; no eclipses seen; no remark on a change"
+  },
+  {
+   "service": "arXiv:astro-ph/0511209 (2005), Mercator data, variable B stars",
+   "query": "read",
+   "result": "HD 208727 listed as ellipsoidal variable"
+  },
+  {
+   "service": "arXiv:1606.06426 (2016), hot gamma Doradus and Maia stars",
+   "query": "text search",
+   "result": "HD 208727 mentioned once, as a rotational variable after the 2002 paper"
+  },
+  {
+   "service": "VSX (VizieR copy B/vsx) and GCVS 5.1",
+   "query": "V2173 Cyg",
+   "result": "SPB, 0.315679 d, Hp 6.47 to 6.51 (VSX); LPB, Hp 6.47 to 6.51 (GCVS): pulsating star, half the orbital period"
+  },
+  {
+   "service": "VizieR (Harvard mirror), all catalogues, 5 arcsec",
+   "query": "329.25927 +48.66857",
+   "result": "175 tables with an entry. Period and class: J/ApJS/258/16 (TESS eclipsing binaries, 0.6312793 d, sector 16), J/AJ/167/192 (contact binary candidates from TESS, 0.63146 d, range 0.149 mag, sectors 16 and 57 together), J/ApJS/276/57 (EW, 0.631157 d), J/ApJS/268/4, J/MNRAS/522/29, J/MNRAS/414/2602 (SPB:). None lists a change"
+  },
+  {
+   "service": "VizieR J/A+A/657/A7 and J/ApJS/254/42",
+   "query": "HIP 108348",
+   "result": "motion on the sky in Gaia and in Hipparcos differs from the average between them (6.5 standard errors; chi-square 48)"
+  },
+  {
+   "service": "VizieR B/wds",
+   "query": "3 arcmin",
+   "result": "no entry returned"
+  },
+  {
+   "service": "VizieR J/ApJS/249/18 (ZTF) and II/366 (ASAS-SN)",
+   "query": "10 arcsec, with control fields",
+   "result": "not listed (the star is far too bright for both)"
+  },
+  {
+   "service": "arXiv API",
+   "query": "exact phrases V2173 Cyg, HD 208727, HIP 108348, HR 8377, TIC 371066950, BD+47 3618, Gaia number",
+   "result": "0 (titles and abstracts only); control HS Hydrae: 1"
+  },
+  {
+   "service": "Zenodo",
+   "query": "the same exact phrases",
+   "result": "0; control \"contact binary\": 37"
+  },
+  {
+   "service": "Zenodo 25292580, 25451082, 25013090",
+   "query": "tables compared by position and number (25013090: list of its four stars)",
+   "result": "not listed"
+  },
+  {
+   "service": "Web search, arXiv and Zenodo (exact names)",
+   "query": "third star or timing variations of V2173 Cyg / HD 208727",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Skydex, main branch of 2026-12-23",
+   "query": "by position, all 14,390 text files, control TIC 333716609 found",
+   "result": "nothing at this position"
+  },
+  {
+   "service": "Skydex issues and pull requests",
+   "query": "V2173 Cygni, HD 208727, TIC 371066950; control TIC 333716609 found",
+   "result": "0"
+  }
+ ],
+ "light_curves_tried": [
+  {
+   "service": "DASCH DR7 (Harvard plates)",
+   "result": "6,870 rows. The star is overexposed (listed 1.6 mag too faint, scatter 0.3 mag), so the size of a swing cannot be read from them; no wave found in any period of years"
+  },
+  {
+   "service": "MASCARA (J/A+A/617/A32, file d360536.dat, 2015-2017)",
+   "result": "exists, but the server that holds the file was down"
+  },
+  {
+   "service": "KWS",
+   "result": "server under maintenance"
+  },
+  {
+   "service": "ASAS-3, NSVS, SuperWASP, ASAS-SN",
+   "result": "not tried: too far north for ASAS-3, too bright for the others"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (all mirrors timed out)",
+  "AAVSO web pages",
+  "MASCARA light curve",
+  "KWS"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"V2173 Cyg\" OR full:\"V2173 Cygni\" OR full:\"HD 208727\" OR full:\"HR 8377\" OR full:\"HIP 108348\") AND database:astronomy",
+    "papers": 9
+   },
+   {
+    "query": "(full:\"J215702\" OR full:\"J21570221\" OR full:\"J215702.21\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J2157+4840\") OR (full:J215702* AND full:4840*) OR (full:\"21 57 02\" AND full:\"48 40 06\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"V2173 Cyg\" OR full:\"HD 208727\" OR full:\"HR 8377\") AND (full:\"third body\" OR full:\"tertiary\" OR full:\"triple\" OR full:\"times of minimum\" OR full:\"O-C\" OR full:\"amplitude change\" OR full:\"ellipsoidal\")",
+    "papers": 3
+   },
+   {
+    "query": "(citations(bibcode:\"2002A&A...388L..37K\") OR bibcode:\"2002A&A...388L..37K\")",
+    "papers": 7
+   },
+   {
+    "query": "(citations(bibcode:\"2007A&A...463..243D\") OR bibcode:\"2007A&A...463..243D\")",
+    "papers": 64
+   },
+   {
+    "query": "(full:\"BD+47 3618\" OR full:\"TYC 3609-2650-1\" OR full:\"TIC 371066950\" OR full:\"TIC371066950\" OR full:\"371066950\" OR full:\"1976448708737194112\" OR full:\"2MASS J21570221+4840069\" OR full:\"AllWISE J215702.21+484006.8\" OR full:\"J21570221+4840069\" OR full:\"J215702.21+484006.8\" OR full:\"1386-0431867\" OR full:\"GSC 03609-02650\" OR full:\"GSC 3609-2650\" OR full:\"UCAC4 694-103572\")",
+    "papers": 0
+   }
+  ]
+ }
+}

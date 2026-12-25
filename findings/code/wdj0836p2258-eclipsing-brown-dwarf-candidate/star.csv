@@ -1,0 +1,2 @@
+name,gaia_dr3,ztf_object,ra_deg,dec_deg,G,period_h,period_err_h,mid_eclipse_bjd_tdb,mid_eclipse_err_min,width_min,width_low95_min,width_high95_min,wd_mass_used_msun,faint_mag,parallax_mas,parallax_err_mas,wd_mass_err_msun,inclination_deg,parallax_bias_mas,wd_radius_rsun,wd_radius_err_rsun
+WDJ083605.04+225818.10,666075283592407040,ZTF18aaffgry,129.020956,22.971542,19.29,1.11073983,0.00000006,2459229.38733,0.1,1.44,1.19,1.75,0.50,0.2,2.885,0.239,0.06,77.0,-0.044,0.0149,0.0012

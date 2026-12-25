@@ -1,0 +1,10 @@
+survey,band,lam_um,exptime_s,flux_nJy,err_nJy,snr,limit_2sig_AB,limit_3sig_AB,notes
+CFHT MegaPipe (CADC),CFHT_u,0.37,1600,-34.0,89.6,-0.38,25.77,25.33,"r=1.0"" forced phot, ac=1.30, ZP=30.0"
+CFHT MegaPipe (CADC),CFHT_g,0.48,5043,-103.7,61.4,-1.69,26.18,25.74,"r=1.0"" forced phot, ac=1.34, ZP=30.0"
+CFHT MegaPipe (CADC),CFHT_r,0.63,3106,-42.6,84.9,-0.5,25.82,25.38,"r=1.0"" forced phot, ac=1.12, ZP=30.0"
+CFHT MegaPipe (CADC),CFHT_i,0.77,1221,-6.1,375.7,-0.02,24.21,23.77,"r=1.0"" forced phot, ac=1.15, ZP=30.0"
+CFHT MegaPipe (CADC),CFHT_i2,0.77,400,-165.1,326.4,-0.51,24.36,23.92,"r=1.0"" forced phot, ac=1.14, ZP=30.0"
+unWISE neo11,W1,3.35,,-104.6,7442.8,-0.01,20.97,20.53,"PSF-deblended vs 19 LS DR10 neighbors within 35"""
+unWISE neo11,W2,4.6,,7030.7,8804.8,0.8,20.79,20.35,"PSF-deblended vs 19 LS DR10 neighbors within 35"""
+WSA UHSDR3 (UKIRT),UHS_J,1.25,,,,,,20.84,"Covered; blank at target (nearest=12.3""); 5sig=20.29 AB"
+WSA UHSDR3 (UKIRT),UHS_K,2.2,,,,,,20.7,"Covered; blank at target (nearest=12.3""); 5sig=20.15 AB"

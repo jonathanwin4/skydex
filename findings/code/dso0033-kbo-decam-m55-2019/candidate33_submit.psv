@@ -1,0 +1,35 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2019B-1003 (g and r, 600 s each; field
+! line NGC6809 of that program at RA 295.00, Dec -30.96), NOIRLab Community Pipeline calibrated
+! line images (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use the CCD zero points of the Legacy Surveys DR11 image table minus 0.2 mag,
+! line the mean offset to the Pan-STARRS1 scale found in other fields (the field lies south of
+! line the Pan-STARRS1 limit); they are uncertain by about 0.1 mag.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0033|CCD|W84|2019-08-05T23:28:36.9Z|295.049387|-30.730716|0.09|0.09|Gaia3|23.86|0.12|g||600|0.97||DECam exp 883394 CCD S11; g 600s; S/N 9.4
+DSO0033|CCD|W84|2019-08-05T23:39:05.8Z|295.049217|-30.730741|0.05|0.05|Gaia3|23.19|0.06|r||600|1.27||DECam exp 883395 CCD S11; r 600s; S/N 18.4
+DSO0033|CCD|W84|2019-08-05T23:49:34.8Z|295.049032|-30.730763|0.08|0.08|Gaia3|24.05|0.11|g||600|0.98||DECam exp 883396 CCD S11; g 600s; S/N 9.6
+DSO0033|CCD|W84|2019-08-06T00:00:04.8Z|295.048879|-30.730813|0.05|0.05|Gaia3|23.32|0.06|r||600|1.28||DECam exp 883397 CCD S11; r 600s; S/N 19.0
+DSO0033|CCD|W84|2019-08-06T00:10:34.4Z|295.048714|-30.730838|0.07|0.07|Gaia3|24.07|0.10|g||600|1.03||DECam exp 883398 CCD S11; g 600s; S/N 10.7
+DSO0033|CCD|W84|2019-08-06T00:21:04.2Z|295.048516|-30.730848|0.05|0.05|Gaia3|23.38|0.06|r||600|1.26||DECam exp 883399 CCD S11; r 600s; S/N 18.3
+DSO0033|CCD|W84|2019-08-06T00:31:34.1Z|295.048343|-30.730889|0.05|0.05|Gaia3|23.76|0.07|g||600|1.17||DECam exp 883400 CCD S11; g 600s; S/N 14.6
+DSO0033|CCD|W84|2019-08-06T00:42:02.1Z|295.048204|-30.730930|0.04|0.04|Gaia3|23.37|0.06|r||600|1.28||DECam exp 883401 CCD S11; r 600s; S/N 19.1
+DSO0033|CCD|W84|2019-08-06T23:37:29.3Z|295.026664|-30.734718|0.09|0.09|Gaia3|23.81|0.12|g||600|0.96||DECam exp 883602 CCD S11; g 600s; S/N 9.0
+DSO0033|CCD|W84|2019-08-06T23:47:58.8Z|295.026463|-30.734743|0.10|0.10|Gaia3|23.44|0.07|r||600|1.20||DECam exp 883603 CCD S11; r 600s; S/N 15.9

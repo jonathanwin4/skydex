@@ -1,0 +1,13 @@
+mass_msun,sign,V_eff_6sigma_kpc3,V_eff_5sigma_kpc3,n_surviving_clean,n_ul95_kpc3,f_DM_ul95
+100.0,positive_IMBH,0.0,0.0,0,,
+1000.0,positive_IMBH,1.2e-05,5.6e-05,0,242407.762,24.24078
+3000.0,positive_IMBH,0.000559,0.000778,0,5362.821,1.60885
+10000.0,positive_IMBH,0.005333,0.007062,0,561.681,0.56168
+30000.0,positive_IMBH,0.026906,0.035339,0,111.341,0.33402
+100000.0,positive_IMBH,0.143532,0.190226,0,20.871,0.20871
+-100.0,negative_repulsive_WH,0.0,0.0,0,,
+-1000.0,negative_repulsive_WH,1.2e-05,3.1e-05,0,242407.762,24.24078
+-3000.0,negative_repulsive_WH,0.000608,0.000703,0,4928.032,1.47841
+-10000.0,negative_repulsive_WH,0.005461,0.007105,0,548.579,0.54858
+-30000.0,negative_repulsive_WH,0.02957,0.035887,0,101.307,0.30392
+-100000.0,negative_repulsive_WH,0.1481,0.213725,0,20.228,0.20228

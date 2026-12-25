@@ -1,0 +1,10 @@
+model,injected_truth,n_events,n_trials,det_eff_lnB_gt_3,median_max_lnB,median_map,median_ul90,empirical_90_coverage
+constant_R0,0.0,58,200,0.065,0.03,0.08,0.201,1.0
+constant_R0,0.1,58,200,0.08,0.144,0.12,0.2136,1.0
+constant_R0,0.2,58,200,0.32,1.493,0.2,0.2828,0.88
+constant_R0,0.4,58,200,1.0,23.292,0.4,0.4817,0.955
+constant_R0,0.7,58,200,1.0,181.199,0.7,0.78,1.0
+boltzmann_gammaB,0.5,58,200,0.125,0.477,0.4,0.807,0.995
+boltzmann_gammaB,1.0,58,200,0.71,6.035,1.0,1.343,0.855
+boltzmann_gammaB,2.0,58,200,1.0,44.863,2.0,2.42,0.975
+boltzmann_gammaB,5.0,58,200,1.0,242.087,5.0,6.7,0.985

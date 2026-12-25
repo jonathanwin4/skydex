@@ -1,0 +1,108 @@
+{
+ "star": "J1332-3541 = Gaia DR4 6164642052589392512 (same number in DR3) = TIC 1055163801",
+ "date": "2026-12-23 (EST)",
+ "names_used": [
+  "J1332-3541",
+  "J1332",
+  "6164642052589392512",
+  "1055163801",
+  "position 203.2415 -35.6863"
+ ],
+ "found": [
+  {
+   "service": "Gaia DR4 (ESA archive): gaia_source, vari_classifier_feature, spurious_signal, vari_classifier_result",
+   "result": "Flagged VARIABLE. vari_classifier_feature: 1.1411448 per day (21.03 h), first-harmonic amplitude 0.0943 +- 0.0054 mag in G. spurious_signal: the same frequency, log false-alarm probability -21.4. The classifier names no clear class. No row in vari_summary."
+  },
+  {
+   "service": "El-Badry et al. 2023, arXiv 2306.03914",
+   "result": "Discovery of the star and its speed; 'strong candidate' for a supernova survivor. No period, spin or light curve."
+  },
+  {
+   "service": "Werner et al. 2024, arXiv 2311.13388",
+   "result": "Spectrum: temperature, mass, radius, hydrogen and helium. Slightly broad helium lines, put down to a possible He II line problem. No spin."
+  },
+  {
+   "service": "El-Badry et al. 2026, arXiv 2606.11293",
+   "result": "Survey for more such stars; lists this one. No period or spin for it."
+  },
+  {
+   "service": "Wong & Bildsten 2025, arXiv 2508.12529; Bhat et al. 2026, arXiv 2510.12197; Glanz et al. 2025, arXiv 2410.17306; Shen 2025, arXiv 2502.04451",
+   "result": "Models of survivors that discuss this star or its kind. Expected spins, no measured spin of this star."
+  },
+  {
+   "service": "Skydex main branch (all files, commit ee44dbe8)",
+   "result": "The star is named in gaia-dr4-hypervelocity-wd-d6-frontier-null, gaia-dr4-j0839-4758-hypervelocity-star, gaia-dr4-three-halo-hypervelocity-candidates, elg-59-j221208 and elg-60-j041232, always as a known fast star or a control. No period."
+  },
+  {
+   "service": "MAST",
+   "result": "TESS full-frame images (sectors 11, 37, 64, 102) and images made from them, Hubble spectra (programme 17441) and GALEX images. No TESS light curve of this star listed."
+  },
+  {
+   "service": "GitHub code search, star name and Gaia number",
+   "result": "Lists of fast stars (hvs-catalog, desi-gaia-hvs, a DESI and Gaia DR4 census), Skydex tables, a copy of SIMBAD and the reduction pipeline merlin, which lists a Magellan spectrum of the star. No period; the name together with 'period' returns nothing."
+  }
+ ],
+ "no_hit": [
+  {
+   "service": "NASA ADS full text",
+   "result": "J1332-3541: 6 papers; Gaia number: 2; TIC number: 0. None gives a period, spin or light curve",
+   "control": "LP 398-9 with 'rotation period' returned 3, among them its rotation paper"
+  },
+  {
+   "service": "NASA ADS, wider searches (hypervelocity white dwarf with TESS, rotation, spin, variability; white dwarfs with rotation or spots in Gaia DR4), to January 2027",
+   "result": "No paper or conference abstract on this star's light; the nearest are LP 40-365 with TESS (arXiv 2611.33301) and spins of massive white dwarfs in Gaia DR4 (arXiv 2612.07689), neither of which names it"
+  },
+  {
+   "service": "arXiv, all fields and abstracts",
+   "result": "2 papers name the star (2508.12529, 2311.13388); none of the newest on hypervelocity white dwarfs is about its light",
+   "control": "LP 398-9 returned its rotation paper"
+  },
+  {
+   "service": "SIMBAD (mirror simbad.idia.ac.za)",
+   "result": "Gaia DR3 6164642052589392512, type high-velocity star, 9 papers, no title on a period, spin or variability",
+   "control": "EGB 6 returned with 103 papers"
+  },
+  {
+   "service": "TESS guest investigator target lists, cycles 1 to 9, all 379 read",
+   "result": "The star is in none, by TIC number or position",
+   "control": "LP 40-365 found in G04137"
+  },
+  {
+   "service": "ADS, TESS proposals (bibstem tess.prop) on hypervelocity white dwarfs or supernova survivors",
+   "result": "0; no control for this one"
+  },
+  {
+   "service": "Zenodo and DataCite",
+   "result": "Zenodo 0 for the name and the Gaia number; DataCite 2, both known papers",
+   "control": "LP 40-365 returned 1 and 17"
+  },
+  {
+   "service": "Skydex pull requests, open and closed",
+   "result": "None for the name, the Gaia number or LP 398-9; none of the 12 open ones is on this star"
+  },
+  {
+   "service": "AAVSO VSX",
+   "result": "No entry",
+   "control": "HP Lib returned; a repeat later the same day gave no answer for the control either"
+  },
+  {
+   "service": "ESO, Gemini and Keck archives",
+   "result": "ESO and Gemini nothing within 0.6 and 1 arcmin; Keck one LRIS spectrum of 20 April 2023 (the published one)",
+   "control": "GD 71 returned in all three"
+  },
+  {
+   "service": "Web search, two searches",
+   "result": "Nothing on a period or spin of this star"
+  }
+ ],
+ "could_not_be_reached": [
+  "OpenAlex and Semantic Scholar (rate limits on every try)"
+ ],
+ "not_checked": [
+  "Transient Name Server",
+  "Target lists of TESS programmes that are not yet published",
+  "Conference programmes and theses beyond ADS and DataCite",
+  "Magellan and SOAR observing logs",
+  "Files inside Zenodo records"
+ ]
+}

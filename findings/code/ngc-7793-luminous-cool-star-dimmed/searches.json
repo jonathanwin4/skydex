@@ -1,0 +1,153 @@
+{
+ "object": "J235754.10-323606.2 (RA 359.475445, Dec -32.601739)",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported that this star fades, or listed it as variable, massive star, cluster, radio or X-ray source?",
+ "answer": "No report of the fading found. Gaia DR4 flags the star as variable; a Spitzer catalogue lists it as an infrared source.",
+ "searches": [
+  {
+   "service": "SIMBAD",
+   "query": "position, 10 arcsec; three copies (idia.ac.za, cfa.harvard.edu, CDS), several tries",
+   "result": "no answer from any copy, so no statement"
+  },
+  {
+   "service": "Transient Name Server",
+   "query": "",
+   "result": "not asked"
+  },
+  {
+   "service": "VizieR J/ApJS/219/42, Spitzer point sources in seven galaxies (Khan et al. 2015, arXiv:1504.01744)",
+   "query": "position, 10 arcsec",
+   "result": "one source at 0.45 arcsec: [3.6] 15.78, [4.5] 15.69, [8.0] 12.29 mag (blend with neighbours)"
+  },
+  {
+   "service": "VizieR II/343 (VIKING DR2)",
+   "query": "position, 5 arcsec",
+   "result": "VIKING J235754.10-323606.14 at 0.13 arcsec, J 16.99, H 16.44, Ks 16.10 (Vega)"
+  },
+  {
+   "service": "VizieR II/350 (VST ATLAS)",
+   "query": "position, 5 arcsec",
+   "result": "VST-ATLAS J235754.10-323606.02 at 0.24 arcsec, i 18.92"
+  },
+  {
+   "service": "Gaia DR4 and DR3 (ESA archive)",
+   "query": "position, 3 arcsec",
+   "result": "2313979399554487040 at 0.0 arcsec, G 20.14; DR4 flags it as variable, G from 19.5 to 20.7 over 1,851 days; the automatic classifier prefers a galaxy nucleus (0.79) and gives a long-period variable 0.00002. The table of galaxy candidates of DR3 (VizieR I/356) lists it with an automatic redshift of 0.32"
+  },
+  {
+   "service": "Hubble Source Catalog v3",
+   "query": "position",
+   "result": "MatchID 51347328, F814W 19.26 (AB) in 2001 and in 2014; no variability stated"
+  },
+  {
+   "service": "VizieR J/A+A/630/A92 (Hubble Catalog of Variables)",
+   "query": "position, 20 arcsec",
+   "result": "nothing returned (table not confirmed to be in the copy)"
+  },
+  {
+   "service": "VizieR J/A+A/686/A77, dusty massive stars (Bonanos et al. 2024, arXiv:2312.04626)",
+   "query": "table 7, 15 arcmin",
+   "result": "40 entries, nearest NGC7793-84 at 36.7 arcsec; our star is not listed"
+  },
+  {
+   "service": "VizieR J/AJ/140/1475, Cepheids of NGC 7793",
+   "query": "position, 10 arcmin",
+   "result": "17 stars, nearest cep008 at 23 arcsec"
+  },
+  {
+   "service": "VizieR J/ApJ/839/88, SPIRITS (Spitzer transients)",
+   "query": "position, 15 arcmin",
+   "result": "the galaxy is on its list; no transient of ours in the tables of the copy"
+  },
+  {
+   "service": "arXiv:2202.11040, infrared transients and variables of the SPIRITS survey with Hubble images",
+   "query": "full text and tables for NGC 7793",
+   "result": "four sources in this galaxy (14th, 14bbc, 15wt, 17fe), all more than 1.5 arcmin from our star"
+  },
+  {
+   "service": "arXiv:1901.07179 (VizieR J/ApJ/877/110), 417 long-period infrared variables from Spitzer",
+   "query": "list of galaxies",
+   "result": "20 galaxies, NGC 7793 is not among them"
+  },
+  {
+   "service": "ESO archive, MUSE cubes of NGC 7793",
+   "query": "centres of all public fields within 3 arcmin of the galaxy's centre",
+   "result": "22 cubes; the nearest centre is 50 arcsec from our star, outside the field of 1 by 1 arcmin"
+  },
+  {
+   "service": "VizieR J/A+A/587/A121; J/ApJ/799/187; J/AJ/140/416; J/MNRAS/405/2737 (Wolf-Rayet stars)",
+   "query": "position",
+   "result": "nothing returned (tables not in the copies or no entry), so no statement"
+  },
+  {
+   "service": "VizieR B/vsx (Variable Star Index)",
+   "query": "position, 10 arcmin",
+   "result": "three entries, nearest SN 2008bk at 182 arcsec"
+  },
+  {
+   "service": "VizieR II/246 (2MASS), II/328 (AllWISE), II/365 (CatWISE), II/363 (unWISE)",
+   "query": "position, 10 arcsec",
+   "result": "2MASS 23575419-3236026 is another star, 3.8 arcsec away; the WISE sources lie 2.6 to 2.9 arcsec away and blend several stars"
+  },
+  {
+   "service": "VizieR IX/69 (4XMM-DR13), IX/57 (Chandra Source Catalog 2)",
+   "query": "position, 60 arcsec",
+   "result": "nearest X-ray sources at 9.6 and 31 arcsec"
+  },
+  {
+   "service": "arXiv",
+   "query": "NGC 7793 with JWST, supergiant, variable, massive stars, transient (26 papers); red supergiants with NGC 7793, NGC 253 or NGC 300 (16); failed supernova in titles (49); disappearing or vanishing star with JWST (6)",
+   "result": "no paper reports this star. Full text of 2001.10113, 2104.03318, 2312.04626, 2402.18794, 2604.05019, 2606.10710, 2610.30276 searched for the position: no hit"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases, newest first: \"NGC 7793\", \"NGC7793\", with JWST, supergiant, variable; \"disappearing star\"; \"failed supernova\" with JWST; \"red supergiant\" with dimming; J235754; 359.4754; jw10046; jw02130",
+   "result": "nothing on this star. Record 19499010 treats star clusters and nebulae, 25240276 a dwarf galaxy"
+  },
+  {
+   "service": "Skydex",
+   "query": "every position in the text files of the main branch, 4 arcsec",
+   "result": "nothing within 4 arcsec (control found); pull requests searched for \"NGC 7793\" and J235754: none on this star"
+  },
+  {
+   "service": "ESO archive (ObsCore)",
+   "query": "position",
+   "result": "VISTA, HAWK-I (2008, 2011) and VST images and ALMA data; no public spectrum of the place"
+  },
+  {
+   "service": "MAST",
+   "query": "position, all Hubble and Webb images",
+   "result": "images named in the README; no infrared image of the star between January 2018 and October 2023"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J235754.10-323606.2\" OR full:\"2313979399554487040\" OR full:\"VIKING J235754.10-323606.14\" OR full:\"TIC 2051773670\" OR full:\"TIC2051773670\" OR full:\"2051773670\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J235754\" OR full:\"J235754.10\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J2357-3236\" OR full:\"J2358-3236\") OR (full:J235754* AND full:3236*) OR (full:\"23 57 54\" AND full:\"32 36 06\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"NGC 7793\") AND (full:\"SPIRITS\") AND (full:\"Spitzer\") AND (abs:\"variable\" OR abs:\"variables\" OR abs:\"transients\" OR abs:\"infrared\")",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"NGC 7793\") AND (abs:\"red supergiant\" OR abs:\"red supergiants\" OR abs:\"failed supernova\" OR abs:\"evolved stars\" OR abs:\"dusty\" OR abs:\"cool supergiants\") AND year:2005-2027",
+    "papers": 159
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2202.11040\") OR identifier:\"arXiv:2202.11040\")",
+    "papers": 4
+   }
+  ]
+ }
+}

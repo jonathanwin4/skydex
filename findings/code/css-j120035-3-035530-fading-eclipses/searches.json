@@ -1,0 +1,42 @@
+{
+ "object": "CSS_J120035.3+035530 = TIC 376786966 = Gaia DR3 and DR4 3893236881430097024",
+ "date": "2026-12-22 and 2026-12-23 (UTC)",
+ "question": "Has anyone reported that the eclipses of this known binary change, or that it has a third star?",
+ "answer": "No report found. The star is a known eclipsing binary. What could not be reached is listed at the end.",
+ "searches": [
+  {"service": "SIMBAD, through the Sesame resolver and the CfA copy", "query": "Gaia DR3 3893236881430097024; name", "result": "CRTS J120035.3+035530, type EB* (eclipsing binary), nothing else"},
+  {"service": "VSX, live page and VizieR copy B/vsx", "query": "position", "result": "CSS_J120035.3+035530, type EA, period 3.17246 d, amplitude 0.44; no remark on the depth"},
+  {"service": "Catalina catalogues, J/ApJS/213/9 and J/ApJS/238/4", "query": "position", "result": "listed, period 3.17246 d, detached; the column for long-term variation is empty"},
+  {"service": "Catalina period changes, J/MNRAS/503/2979", "query": "position", "result": "not listed. Control: table returns rows"},
+  {"service": "Gaia DR3 eclipsing binaries, I/358/veb", "query": "source id", "result": "listed with a wrong period (0.626 d)"},
+  {"service": "Gaia DR4", "query": "non-single-star tables", "result": "solution with changing acceleration (JerkColour, goodness of fit 7.4); no orbit"},
+  {"service": "OpenOrbit catalogue, arXiv:2612.30798", "query": "source id, among 4,141,690 orbits", "result": "not listed. Control: Gaia BH1 found"},
+  {"service": "ATLAS variable stars, J/AJ/156/241", "query": "position", "result": "listed as a faintly variable star, without the eclipse period"},
+  {"service": "VizieR, lists of variable stars and eclipsing binaries", "query": "position, 6 arcsec: ZTF J/ApJS/249/18; ASAS-SN J/MNRAS/517/2190, J/MNRAS/519/5271, II/366; WISE J/ApJS/237/28; TESS J/ApJS/258/16, J/ApJS/279/50; Kepler J/AJ/151/68", "result": "not listed. Control: every table returns rows"},
+  {"service": "VizieR, triple and multiple stars, changing inclination or depth", "query": "position, 6 arcsec: Multiple Star Catalog J/ApJS/235/6; Gaia J/A+A/670/A75, J/A+A/692/A247; Kepler J/MNRAS/448/946, J/MNRAS/455/4136; OGLE J/MNRAS/485/2562; Magellanic Clouds J/A+A/609/A46; KELT and TESS J/AJ/170/331; doubly eclipsing J/A+A/664/A96, J/A+A/682/A164, J/ApJS/259/66", "result": "not listed. Control: every table returns rows. J/MNRAS/509/246 (OGLE bulge), J/A+A/685/A43 (TESS northern field) and J/A+A/695/A209 (Kepler field) returned no rows at all; they cover other parts of the sky"},
+  {"service": "TESS eclipsing binary catalogue, tessebs.villanova.edu", "query": "TIC number", "result": "not in the catalogue. Control: TIC 91961 found"},
+  {"service": "ExoFOP-TESS", "query": "TIC number", "result": "no planet candidate"},
+  {"service": "Zenodo 25292580, 'Changing eclipse depths in Gaia DR4 eclipsing binaries: a systematic search with ZTF, ATLAS and TESS'", "query": "all 206 files and the manuscript", "result": "not listed among 7,170 Gaia ids. The search uses ZTF from 2018 on, when these eclipses were already about 10% deep, with few ZTF points in eclipse; its absence there is no evidence against the change"},
+  {"service": "Zenodo, other open records on triples, eclipse timing and changing eclipses", "query": "ids, TIC number, name, position in every file of 25013090, 25184090, 25456074, 25456684, 25408167, 25307447, 25244484, 24972171, 24946743, 24817706, 25488115, 25327250, 25548630, 25503098, 24842129, 25149163, 25417358, 25445862, 25320279, 24440416, 25451082, 25226268, 25333072, 25294672, 25283447, 24923266, 23271306, 25405999, 25430212, 25402338, 25432760, 25174899; 25384688 without its three largest files", "result": "not listed. Control: each list returns Gaia or TIC ids"},
+  {"service": "Zenodo search", "query": "Gaia id, TIC number, EPIC number, name; eclipsing with triple, inclination, precession, depth, vanishing, fading", "result": "no record on this star"},
+  {"service": "NASA ADS full text", "query": "Gaia id, TIC number, EPIC number, name in several spellings", "result": "0 papers on this star. Control: HS Hya and Gaia BH1 found"},
+  {"service": "NASA ADS abstracts and theses", "query": "changing eclipse depth or inclination, disappearing eclipses, compact triples, Catalina binaries; doctoral and master's theses with the same words", "result": "no list with this star; no thesis on the subject that covers it"},
+  {"service": "arXiv", "query": "name, TIC number; changing or disappearing eclipses since November 2026", "result": "arXiv:2611.41608 treats another star (Gaia DR3 3430035374498386432); arXiv:2612.32025 and its table do not contain this one"},
+  {"service": "GitHub code search", "query": "Gaia id, name", "result": "0 files. Control: two other Gaia ids found (21 and 448 files)"},
+  {"service": "Skydex", "query": "Gaia id, TIC number, position in entries and pull requests", "result": "nothing on this star. Similar object: tic-333716609"},
+  {"service": "Web search", "query": "names of the star; lists of binaries with changing eclipses", "result": "nothing on this star"},
+  {"service": "MAST", "query": "position", "result": "survey data only: TESS sectors 46 and 72 with public QLP and TARS light curves, Pan-STARRS, SDSS. The star falls just outside the K2 Campaign 1 detectors"},
+  {"service": "Keck Observatory Archive", "query": "position, 0.02 deg, 11 instruments", "result": "nothing. Control: HD 209458 found in HIRES, NIRC2, LRIS, KPF, NIRSPEC, KCWI, OSIRIS"},
+  {"service": "Gemini Observatory Archive", "query": "position, 0.01 deg", "result": "nothing. Control: HD 209458 found"},
+  {"service": "NOIRLab Astro Data Archive and CADC", "query": "position", "result": "survey images only (DECam, OMM); one SOAR/OSIRIS frame of 2006 November 27 points 155 arcsec away"},
+  {"service": "LAMOST DR11 (V/162) and GALAH DR3 (J/MNRAS/506/150)", "query": "position", "result": "two LAMOST spectra and one GALAH spectrum, all listed in velocities.csv"}
+ ],
+ "not_reached": [
+  "Zenodo 25401404, '124 New Candidate Multiple-Star Systems' among known eclipsing binaries observed by TESS and Kepler: closed until 2030-12-17. Its public description names 13 compact triples in which the pair is perturbed or eclipsed by a third star, found mostly from eclipse timing. It names two of its stars, neither this one. This star has two TESS sectors with shallow eclipses, so it is an unlikely member, but it cannot be excluded",
+  "Zenodo 15007293 (restricted): eclipsing white dwarfs, not this kind of star",
+  "ESO Science Archive: the public query service failed for the control star too, and the web form refuses scripts",
+  "SIMBAD's own pages at CDS, DESI and SDSS spectra: no usable answer",
+  "ATLAS forced photometry: needs an account; not used",
+  "Harvard photographic plates (DASCH): too few points near eclipse to say anything about earlier decades"
+ ]
+}

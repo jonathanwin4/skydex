@@ -1,0 +1,7 @@
+star,counted,excess_within_6_arcmin_R,field_scatter_R,times_scatter,peak_R,peak_error,centre_east_arcmin,east_error,centre_north_arcmin,north_error,width_at_half_brightness_arcmin
+PG 0046+078,yes,0.38,0.053,7.3,0.50,0.03,+0.2,0.4,+1.8,0.3,13.6
+WDJ0809+1924,yes,0.30,0.057,5.3,0.37,0.02,-0.0,0.5,+1.0,0.4,15.8
+PG 1629+081,yes,0.55,0.102,5.5,0.64,0.04,-0.6,0.6,-0.6,0.5,19.4
+TON 353,yes,0.36,0.062,5.8,0.57,0.04,+2.9,0.5,-3.4,0.5,14.8
+HS 0615+6535,yes,0.25,0.063,4.0,0.30,0.04,-0.3,0.8,-0.3,0.8,16.6
+PG 0834+501,no,0.27,0.054,5.1,0.40,0.03,-3.0,0.5,+2.2,0.6,16.1

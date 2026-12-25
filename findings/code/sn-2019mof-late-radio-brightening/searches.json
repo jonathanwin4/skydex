@@ -1,0 +1,115 @@
+{
+ "object": "SN 2019mof",
+ "date": "2026-12-22 (EST)",
+ "position_searched": [
+  1.5210787,
+  -28.0142974
+ ],
+ "searches": [
+  {
+   "service": "Skydex",
+   "query": "main branch at commit 9dbd539a (2026-12-22 23:33 UTC): entries and code files for 2019mof, ATLAS19rhi and J000605; 244,318 positions; code and issue search on GitHub for 2019mof at 19:23 EST; one open pull request at that time (2176, a Gaia binary)",
+   "result": "0 matches; nearest listed position 39 arcmin away"
+  },
+  {
+   "service": "NASA ADS, full text",
+   "query": "\"2019mof\"; \"SN2019mof\"; \"ATLAS19rhi\"; \"2019mof\" with VLASS, ASKAP or RACS; \"TGS200Z067\"; J000605.0-280050 forms",
+   "result": "2019mof: 3 records, the discovery report 2019TNSTR1407, the classification report 2019TNSCR1441 and 2019TNSAN..62. All other forms add nothing. Control \"SN 2014C\" with VLASS: 15 records"
+  },
+  {
+   "service": "arXiv, all fields",
+   "query": "\"2019mof\", \"SN 2019mof\", \"ATLAS19rhi\"",
+   "result": "0. Control \"SN 2014C\": 24"
+  },
+  {
+   "service": "Zenodo",
+   "query": "\"2019mof\", \"ATLAS19rhi\"",
+   "result": "0. Control \"SN 2014C\": 3"
+  },
+  {
+   "service": "Published lists of VLASS and RACS variables and transients",
+   "query": "positions from arXiv:2011.08872, 2202.04019, 2203.01461, 2208.08308, 2303.06523, 2308.13595, 2310.03791, 2310.03795, 2406.08371, 2407.01039, 2407.12097, 2410.06210, 2412.07702, 2501.04208, 2504.08424, 2504.08426, 2506.04522, 2506.12729, 2507.15928, 2508.00976, 2510.01773, 2602.22739, 2607.04328, 2612.10806",
+   "result": "0 within 30 arcsec; nearest 3.7 degrees away"
+  },
+  {
+   "service": "Published radio measurements of supernovae and tidal disruption events",
+   "query": "compilation of 6,432 measurements of 793 events from papers, plus telegrams and abstracts, 1,048 events in all, by name and position",
+   "result": "0"
+  },
+  {
+   "service": "NED",
+   "query": "cone, 1 arcmin",
+   "result": "lists SN 2019mof and the host (z = 0.0272); no radio source at the position. The nearest radio source is NVSS J000604-280141, 52 arcsec away"
+  },
+  {
+   "service": "VizieR",
+   "query": "NVSS, SUMSS, TGSS ADR1, RACS-low DR1, 2dFGRS, GALEX, Gaia DR3, Pan-STARRS1",
+   "result": "no radio source at the position in NVSS, TGSS or RACS-low DR1; SUMSS does not cover it"
+  },
+  {
+   "service": "RACS component catalogues",
+   "query": "4 arcsec",
+   "result": "detected in the 1655 MHz catalogue (2022-01, 2.6 mJy/beam) and in the second 888 MHz catalogue (2022-05, 1.0 mJy/beam); absent from the first 888 MHz and the 1367 MHz catalogues. The catalogues do not name the supernova"
+  },
+  {
+   "service": "HEASARC",
+   "query": "Swift, XMM-Newton, Chandra, 0.3 degrees; ROSAT 2RXS, 3 arcmin",
+   "result": "one Chandra observation covers the position (ObsID 21545, 2018-09-24); 11 Swift pointings 6 to 17 arcmin away, all before the explosion; no XMM-Newton observation"
+  },
+  {
+   "service": "WISeREP and ESO archive",
+   "query": "2019mof",
+   "result": "one spectrum, 2019-08-06 (ePESSTO+)"
+  },
+  {
+   "service": "GMRT schedules and public scan lists",
+   "query": "cycles 36 to 51 (2019-04 to 2027-03), by target name and by rise and set times",
+   "result": "project 50_074, Probing Late-Time Physics of Radio-bright Type Ic-BL Supernovae with the uGMRT, targets SN 2021bmf, SN 2016coi and SN 2019mof. SN 2019mof has named scans in band 5 (about 1460 MHz) on 2026-09-04 UT; a band 4 block on 2026-09-03 fits its rise and set times. No flux is public. The project continues as 51_061. Director's time is not in these schedules. Controls SN 2014C, SN 2016coi and SN 2021bmf found. Sources: gmrt.ncra.tifr.res.in/gtac/sch/c50webfiles/gtac_50_proposals.pdf (title and hours) and gtac_50_schedule.html (blocks); scans SN2019MOF_20260905_032257, _035239 and _042200 (Indian time) under 50_074 in outfiles/obs_per_scan_data_status.txt of https://github.com/jyotirmoydas5392/spotlight_pulsar_search_pipeline"
+  },
+  {
+   "service": "GitHub code search",
+   "query": "2019mof",
+   "result": "classification lists and the GMRT scan names only. The search for ATLAS19rhi was refused (rate limit)"
+  },
+  {
+   "service": "Web search",
+   "query": "name and alias with radio, VLASS, ASKAP, RACS, VLA",
+   "result": "no page names it as a radio source. Controls SN 2016coi and SN 2017hyh found"
+  },
+  {
+   "service": "ATCA archive (ATOA)",
+   "query": "0.6 degrees, since 2019-08",
+   "result": "no project aimed at it. Two projects aimed at neighbours cover the position: C3482 (2.3 arcmin away, 2022-04-18 to 2022-09-25, 2.1 to 9 GHz) and C3365 (8.9 arcmin away, 2020-09-16 to 2020-09-28, 2.1 GHz). Not used here"
+  },
+  {
+   "service": "ALMA, HST and JWST archives",
+   "query": "position",
+   "result": "none. Controls found"
+  },
+  {
+   "service": "OTTER database, copy of 2026-12-22",
+   "query": "name",
+   "result": "listed, without radio data"
+  },
+  {
+   "service": "NRAO archive (VLA, VLBA, GBT)",
+   "query": "position",
+   "result": "not checked: the archive could not be reached, so VLA observations are not excluded"
+  },
+  {
+   "service": "SIMBAD",
+   "query": "name and position on the CfA mirror and at CDS",
+   "result": "no answer (time-outs, service page)"
+  },
+  {
+   "service": "2dFGRS spectrum server",
+   "query": "TGS200Z067",
+   "result": "server gone; catalogue values used"
+  },
+  {
+   "service": "TNS",
+   "query": "none",
+   "result": "not queried; its reports were found through ADS"
+  }
+ ]
+}

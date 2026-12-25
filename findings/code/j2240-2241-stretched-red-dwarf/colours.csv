@@ -1,0 +1,15 @@
+band,survey,mag,mag_err,note
+NUV,GALEX,23.00,0.30,"our measurement at the star's position in three images of 2003, 2008 and 2009 added up (6 arcsec circle, 3.6 sigma); AB"
+u,SDSS,21.690,0.150,"28 Sep 2004, PSF magnitude; AB"
+u,SDSS,21.892,0.186,"second scan, PSF magnitude; AB"
+g,SDSS,20.411,0.019,"mean of two scans; AB"
+r,SDSS,19.042,0.012,"mean of two scans; AB"
+i,SDSS,17.603,0.012,"mean of two scans; AB"
+z,SDSS,16.738,0.014,"mean of two scans; AB"
+G,Gaia DR4,18.326,0.003,"parallax 4.022 +- 0.107 mas"
+J,2MASS,15.326,0.052,Vega
+H,2MASS,14.822,0.057,Vega
+Ks,2MASS,14.640,0.121,Vega
+W1,AllWISE,14.255,0.028,Vega
+W2,AllWISE,13.759,0.034,Vega
+W3,AllWISE,11.559,0.188,Vega

@@ -1,0 +1,28 @@
+{
+ "objects": "WR 48-8, WR 123-3, WR 124-2",
+ "date": "2026-12-23",
+ "question": "Has anyone reported these periods?",
+ "answer": "Gaia DR4 lists the shorter periods in a public table without comment. No other report found.",
+ "searches": [
+  {"service": "Gaia DR4", "query": "source ids in vari_classifier_feature, vari_classifier_result, vari_summary, vari_short_timescale", "result": "vari_classifier_feature gives ls_frequency 0.6081003, 0.2440953 and 0.8331620 per day (1.64446, 4.09676 and 1.20025 d). Class WR for all three. None is in the eclipsing-binary or rotation tables. vari_short_timescale gives WR 48-8 an unrelated frequency of 13.39 per day"},
+  {"service": "Gaia DR3", "query": "source ids in the variability tables", "result": "only WR 123-3: classed as a long-period variable, no period"},
+  {"service": "SIMBAD, South African mirror", "query": "positions, names, reference lists", "result": "WR 124-2: 4 papers, WR 123-3: 3, WR 48-8: 9; none on a period by title"},
+  {"service": "NASA ADS full text", "query": "WR 48-8, WR48-8, WR 123-3, WR123-3, WR 124-2, WR124-2, 2MASS and Gaia numbers, D1-5 with Danks, MDM7, 1671-5", "result": "WR 48-8: 2023MNRAS.521.4473C and 2019ApJS..244...28T (X-rays, suspected binary, no period); WR 124-2: 2018ApJ...869L..11T (no period). Control: other names return papers"},
+  {"service": "NASA ADS abstracts", "query": "Wolf-Rayet with TESS, ZTF, ASAS-SN, OGLE, VVV, period, photometric, X-ray, Gaia DR4", "result": "2026AAS...24729002W announces a TESS search for short periods in 212 Galactic Wolf-Rayet stars brighter than V = 16, no star list; 2022ApJ...925...79L treats 50 brighter stars"},
+  {"service": "Papers read for the names", "query": "arXiv 0905.1967, 1105.5134, 1106.2196, 1109.0314, 1206.6104, 1708.03582, 1906.11595, 1907.13126, 1912.10125, 2302.04008, 2612.37682", "result": "no period for any of the three. 1206.6104 lists variable candidates in Danks 1, WR 48-8 not among them. 1906.11595 gives 3.6 and 4.5 micron magnitudes of WR 124-2"},
+  {"service": "Galactic Wolf-Rayet Catalogue (Crowther)", "query": "rows of the three stars", "result": "no binary status, no period. Control: CQ Cep, SB2, 1.64 d"},
+  {"service": "VSX, live page", "query": "positions, 3 arcmin", "result": "WR 123-3 only, as Gaia DR3 4309176976263877888, type L, no period; V1384 Cen (6.4 d, subject of 2025SASS...44..108B on Danks 1) is another star, 16 arcmin from WR 48-8"},
+  {"service": "VizieR, CfA mirror", "query": "all catalogues within 2 arcsec of WR 123-3 and WR 124-2; for WR 48-8 VSX, Gaia DR3 variables, ZTF, ASAS-SN and ATLAS variable lists and J/A+A/545/A54", "result": "no period"},
+  {"service": "VizieR, South African and Harvard mirrors", "query": "positions in the ZTF catalogue of periodic variables (J/ApJS/249/18, tables 2 and 3) and the ASAS-SN catalogue of variable stars (II/366)", "result": "none of the three stars. Controls: ZTFJ192028.37+135018.9 found with 0.2369818 d; other variables found around all three positions, the nearest to WR 48-8 being ASASSN-V J131219.91-624119.4, 67 arcsec away, 2.4688 d"},
+  {"service": "arXiv", "query": "names; Wolf-Rayet with TESS, periodic, Gaia DR4, newest first", "result": "no paper by name; arXiv:2612.37682 treats orbits of hundreds of days and does not name the three"},
+  {"service": "Zenodo", "query": "names", "result": "no record"},
+  {"service": "Skydex", "query": "names and Gaia numbers in the main branch (code search) and in the 19 open pull requests", "result": "nothing. Control: V507 Mon found"}
+ ],
+ "not_reached": [
+  "Zhekov 2017 (MmSAI 88, 852): abstract only; its result for WR 48-8 is taken from arXiv:2302.04008",
+  "VizieR search of all catalogues at once for WR 48-8 (service error)",
+  "Zenodo search for Danks 1 (no valid answer)",
+  "Star list of the TESS search announced in 2026AAS...24729002W",
+  "SIMBAD's main site and its copy at CfA: no answer"
+ ]
+}

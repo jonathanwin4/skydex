@@ -1,0 +1,162 @@
+[
+ {
+  "survey": "Catalina",
+  "first": 2006,
+  "last": 2008,
+  "points_within_1h": 17,
+  "eclipses": 5,
+  "light_lost_percent": 48.7,
+  "low_95": 48.1,
+  "high_95": 49.1
+ },
+ {
+  "survey": "Catalina",
+  "first": 2011,
+  "last": 2011,
+  "points_within_1h": 6,
+  "eclipses": 2,
+  "light_lost_percent": 40.0,
+  "low_95": 37.1,
+  "high_95": 42.9
+ },
+ {
+  "survey": "Catalina",
+  "first": 2013,
+  "last": 2014,
+  "points_within_1h": 4,
+  "eclipses": 2,
+  "light_lost_percent": 27.0,
+  "low_95": 22.0,
+  "high_95": 32.1
+ },
+ {
+  "survey": "Pan-STARRS",
+  "first": 2010,
+  "last": 2010,
+  "points_within_1h": 1,
+  "eclipses": 1,
+  "light_lost_percent": 45.5,
+  "low_95": 42.9,
+  "high_95": 47.3
+ },
+ {
+  "survey": "Pan-STARRS",
+  "first": 2011,
+  "last": 2011,
+  "points_within_1h": 3,
+  "eclipses": 1,
+  "light_lost_percent": 38.9,
+  "low_95": 37.3,
+  "high_95": 40.5
+ },
+ {
+  "survey": "Pan-STARRS",
+  "first": 2012,
+  "last": 2012,
+  "points_within_1h": 1,
+  "eclipses": 1,
+  "light_lost_percent": 28.6,
+  "low_95": 20.5,
+  "high_95": 36.2
+ },
+ {
+  "survey": "Gaia",
+  "first": 2014,
+  "last": 2014,
+  "points_within_1h": 3,
+  "eclipses": 1,
+  "light_lost_percent": 22.8,
+  "low_95": 21.9,
+  "high_95": 23.8
+ },
+ {
+  "survey": "Gaia",
+  "first": 2015,
+  "last": 2015,
+  "points_within_1h": 4,
+  "eclipses": 2,
+  "light_lost_percent": 20.8,
+  "low_95": 19.2,
+  "high_95": 22.3
+ },
+ {
+  "survey": "Gaia",
+  "first": 2019,
+  "last": 2019,
+  "points_within_1h": 3,
+  "eclipses": 1,
+  "light_lost_percent": 8.9,
+  "low_95": 7.4,
+  "high_95": 10.4
+ },
+ {
+  "survey": "ASAS-SN",
+  "first": 2013,
+  "last": 2014,
+  "points_within_1h": 4,
+  "eclipses": 2,
+  "light_lost_percent": 24.7,
+  "low_95": 20.9,
+  "high_95": 28.6
+ },
+ {
+  "survey": "ASAS-SN",
+  "first": 2015,
+  "last": 2016,
+  "points_within_1h": 24,
+  "eclipses": 9,
+  "light_lost_percent": 18.0,
+  "low_95": 15.9,
+  "high_95": 20.2
+ },
+ {
+  "survey": "ASAS-SN",
+  "first": 2018,
+  "last": 2019,
+  "points_within_1h": 56,
+  "eclipses": 18,
+  "light_lost_percent": 9.1,
+  "low_95": 7.6,
+  "high_95": 10.5
+ },
+ {
+  "survey": "ASAS-SN",
+  "first": 2021,
+  "last": 2023,
+  "points_within_1h": 58,
+  "eclipses": 17,
+  "light_lost_percent": 3.2,
+  "low_95": 0.0,
+  "high_95": 5.2
+ },
+ {
+  "survey": "ASAS-SN",
+  "first": 2024,
+  "last": 2026,
+  "points_within_1h": 54,
+  "eclipses": 14,
+  "light_lost_percent": 0.5,
+  "low_95": 0.0,
+  "high_95": 4.3
+ },
+ {
+  "survey": "ZTF",
+  "first": 2018,
+  "last": 2019,
+  "points_within_1h": 3,
+  "eclipses": 3,
+  "light_lost_percent": 11.2,
+  "low_95": 7.6,
+  "high_95": 14.7
+ },
+ {
+  "survey": "ZTF",
+  "first": 2021,
+  "last": 2023,
+  "points_within_1h": 9,
+  "eclipses": 6,
+  "light_lost_percent": 0.0,
+  "low_95": 0.0,
+  "high_95": 2.8
+ }
+]

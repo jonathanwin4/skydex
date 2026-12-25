@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-23",
+ "position": [38.71528, -52.550359],
+ "searches": [
+  {"where": "SIMBAD (IDIA mirror)", "what": "3 arcmin around the position", "result": "nothing within 2.6 arcmin; control: FSC 10214+4724 was found", "checked": true},
+  {"where": "NED (table service)", "what": "15 arcsec around the position", "result": "only WISEA J023451.69-523301.6, no redshift, no type", "checked": true},
+  {"where": "VizieR, all catalogues (CfA mirror)", "what": "5 arcsec around the position", "result": "photometry catalogues; two lists of WISE active-nucleus candidates (J/ApJS/221/12, J/ApJS/234/23); DES quasar candidates with redshift 2.30 from colours at the south-east image (J/ApJS/264/9); an eROSITA X-ray source (J/A+A/712/A171); a RACS-low3 radio source (J/other/PASA/43.89). No lens table and no spectrum", "checked": true},
+  {"where": "Euclid DR1 lens catalogue (arXiv:2611.15883, doi:10.5281/zenodo.19654904)", "what": "the entry itself", "result": "graded B (probable), score 2.03; 4 of 5 inspectors of the automatic model chose 'multi galaxy lens'; lens redshift from colours 1.05 (0.10 to 1.43), flagged unreliable; not among the lensed active nuclei the paper highlights", "checked": true},
+  {"where": "Euclid DR1 spectroscopic redshift catalogue (IRSA)", "what": "objects within 3.5 arcsec", "result": "2.3641 (south-east image) and 2.3664 (ring centre), both classed as galaxies", "checked": true},
+  {"where": "Euclid DR1 papers on lensed arcs (arXiv:2611.15891) and lensed quasars (arXiv:2611.39459)", "what": "name and position in the text", "result": "not mentioned", "checked": true},
+  {"where": "NASA ADS", "what": "full text for the catalogue names; abstracts on lensed type 2, obscured and narrow-line quasars; Euclid papers on lensed quasars", "result": "names: 0 papers. Known lensed hidden quasars include FSC 10214+4724, MG 2016+112 and SMM J0939+8315 (arXiv:1601.04172)", "checked": true},
+  {"where": "arXiv", "what": "lensed and Euclid with quasar, AGN or obscured (63 papers); lensed with type 2 or obscured quasar (24 papers)", "result": "none on this object", "checked": true},
+  {"where": "Zenodo", "what": "the catalogue name", "result": "0 records", "checked": true},
+  {"where": "Skydex", "what": "names in the published entries and code; open pull requests on lenses, quasars and Euclid", "result": "no entry. Open pull request 3105 (audit of Gaia lens candidates with Euclid) doesn't name it: neither the name nor the position is in its text, summary or table of 48 systems", "checked": true},
+  {"where": "ALMA archive, MAST", "what": "observations at the position", "result": "not reached", "checked": false},
+  {"where": "Euclid papers announced as in preparation", "what": "lensed active nuclei", "result": "can't be checked", "checked": false}
+ ]
+}

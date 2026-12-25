@@ -1,0 +1,66 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single exposures (visits) of the Hyper Suprime-Cam Subaru Strategic Program
+! line (HSC-SSP), Wide layer, Public Data Release 3 (proposal o19426 and earlier SSP runs).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time from the image header
+! line (DATE-AVG, which is TAI, minus 37 s; it equals the mean of MJD-STR and MJD-END).
+! line Positions: HSC pipeline single-visit source catalogue (calibrated on Pan-STARRS1 DR1);
+! line rows marked 'warp' in remarks were measured by me on the single-visit resampled image.
+! line Checked against Gaia DR3 on 17 CCDs: mean offset 0.010 arcsec, CCD-to-CCD rms 0.013.
+! line Magnitudes: PSF flux with the per-CCD zero point of the image header (Pan-STARRS1 scale).
+! line remarks give the visit number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0034|CCD|T09|2019-11-28T13:31:27.1Z|165.969989|+3.261580|0.08|0.08|PS1_DR1|24.86|0.10|g|PS1_DR1|150|1.05||HSC visit 193824 CCD 59; g 150s; S/N 11.1
+DSO0034|CCD|T09|2019-11-29T13:38:04.1Z|165.977125|+3.259445|0.08|0.08|PS1_DR1|23.93|0.09|i|PS1_DR1|200|1.09||HSC visit 194316 CCD 59; i 200s; S/N 12.4
+DSO0034|CCD|T09|2019-12-04T13:08:04.8Z|166.006576|+3.251241|0.06|0.06|PS1_DR1|23.83|0.06|i|PS1_DR1|200|1.28||HSC visit 195914 CCD 31; i 200s; S/N 18.9
+DSO0034|CCD|T09|2019-12-04T15:38:37.0Z|166.007069|+3.251132|0.06|0.06|PS1_DR1|23.71|0.05|i|PS1_DR1|200|1.30||HSC visit 196006 CCD 90; i 200s; S/N 20.2
+DSO0034|CCD|T09|2020-01-01T12:14:50.2Z|165.986583|+3.283652|0.06|0.06|PS1_DR1|23.75|0.05|i|PS1_DR1|200|1.35||HSC visit 201050 CCD 13; i 200s; S/N 22.3
+DSO0034|CCD|T09|2020-01-02T13:16:02.5Z|165.979859|+3.287447|0.05|0.05|PS1_DR1|24.06|0.05|r|PS1_DR1|150|1.47||HSC visit 201692 CCD 59; r 150s; S/N 29.8
+DSO0034|CCD|T09|2020-01-02T13:28:14.1Z|165.979793|+3.287476|0.05|0.05|PS1_DR1|24.11|0.05|r|PS1_DR1|150|1.45||HSC visit 201700 CCD 97; r 150s; S/N 28.0
+DSO0034|CCD|T09|2020-01-02T13:46:29.5Z|165.979700|+3.287515|0.06|0.06|PS1_DR1|24.03|0.05|r|PS1_DR1|150|1.35||HSC visit 201712 CCD 15; r 150s; S/N 22.5
+DSO0034|CCD|T09|2020-01-03T11:18:04.0Z|165.973617|+3.290943|0.07|0.07|PS1_DR1|24.58|0.07|g|PS1_DR1|150|1.21||HSC visit 202308 CCD 97; g 150s; S/N 16.3
+DSO0034|CCD|T09|2020-01-03T11:36:09.4Z|165.973531|+3.290995|0.07|0.07|PS1_DR1|24.76|0.08|g|PS1_DR1|150|1.15||HSC visit 202320 CCD 15; g 150s; S/N 14.1
+DSO0034|CCD|T09|2020-01-03T12:06:21.4Z|165.973375|+3.291081|0.06|0.06|PS1_DR1|24.69|0.05|g|PS1_DR1|150|1.30||HSC visit 202340 CCD 56; g 150s; S/N 20.1
+DSO0034|CCD|T09|2020-01-19T10:30:53.5Z|165.816945|+3.373384|0.08|0.08|PS1_DR1|23.57|0.10|z|PS1_DR1|200|1.05||HSC visit 203066 CCD 68; z 200s; S/N 11.2
+DSO0034|CCD|T09|2020-01-20T10:53:55.8Z|165.804143|+3.379902|0.05|0.05|PS1_DR1|23.95|0.05|r|PS1_DR1|150|1.39||HSC visit 203546 CCD 65; r 150s; S/N 24.3
+DSO0034|CCD|T09|2020-01-26T09:29:20.4Z|165.723021|+3.421104|0.06|0.06|PS1_DR1|23.63|0.05|i|PS1_DR1|200|1.30||HSC visit 205528 CCD 17; i 200s; S/N 20.1
+DSO0034|CCD|T09|2020-01-28T09:40:26.3Z|165.693394|+3.436055|0.09|0.09|PS1_DR1|22.71|0.11|Y|PS1_DR1|200|1.00||HSC visit 206138 CCD 21; Y 200s; S/N 10.1
+DSO0034|CCD|T09|2020-01-30T11:09:11.0Z|165.661836|+3.452018|0.06|0.06|PS1_DR1|23.58|0.05|z|PS1_DR1|200|1.32||HSC visit 207172 CCD 66; z 200s; S/N 20.7
+DSO0034|CCD|T09|2020-01-30T12:23:15.2Z|165.661029|+3.452417|0.06|0.06|PS1_DR1|23.43|0.05|z|PS1_DR1|200|1.36||HSC visit 207210 CCD 24; z 200s; S/N 23.0
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures; positions and magnitudes are the single-exposure
+! line measurements of the NOIRLab Source Catalog DR2 (Nidever et al. 2021), read through the
+! line Astro Data Lab. Each row is one exposure.
+! line These rows were measured by the catalogue pipeline, not by the submitter, who selected
+! line them and verified each detection on the calibrated image.
+! line Catalogue photometry is tied to Pan-STARRS1 in r and to Gaia DR2 in VR.
+! line obsTime is the UTC mid-exposure time (catalogue start time plus half the exposure time).
+! line remarks give the exposure name, CCD number and catalogue measurement id.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0034|CCD|W84|2017-03-25T02:12:11.6Z|160.254500|+3.525817|0.19|0.19|Gaia2|23.40|0.13|VR|Gaia2|550|0.97||DECam c4d_170325_021736 CCD 34; VR 550s; NSC DR2 c4d.633556.34.2562
+DSO0034|CCD|W84|2017-03-25T04:25:25.8Z|160.252871|+3.526677|0.15|0.15|Gaia2|23.88|0.13|VR|Gaia2|530|0.96||DECam c4d_170325_043040 CCD 34; VR 530s; NSC DR2 c4d.633570.34.2508
+DSO0034|CCD|W84|2017-03-26T02:18:09.0Z|160.237032|+3.535787|0.24|0.24|Gaia2|23.73|0.16|VR|Gaia2|600|0.84||DECam c4d_170326_022359 CCD 34; VR 600s; NSC DR2 c4d.633754.34.1816

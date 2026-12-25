@@ -1,0 +1,101 @@
+dgb_name,light,decam_detections_5sigma,decam_nights,camera_chips,distinct_camera_places,widest_separation_px
+DGB01-001,9-4,16,11,5,15,different chip
+DGB01-002,10-13,5,5,2,5,different chip
+DGB01-003,13-38,3,2,2,3,different chip
+DGB01-004,12-6,9,9,4,9,different chip
+DGB01-005,10-2,12,10,4,11,different chip
+DGB01-006,14-5,10,8,4,10,different chip
+DGB01-007,12-29,3,3,3,3,different chip
+DGB01-008,9-8,6,5,2,6,different chip
+DGB01-009,14-2,6,5,4,6,different chip
+DGB01-010,12-25,4,3,3,4,different chip
+DGB01-011,9-5,3,3,2,3,different chip
+DGB01-012,14-13,4,3,3,4,different chip
+DGB01-013,13-39,3,2,2,3,different chip
+DGB01-014,13-4,3,2,2,3,different chip
+DGB01-015,11-15,3,3,2,3,different chip
+DGB01-016,12-9,6,4,3,5,different chip
+DGB01-017,14-41,7,5,4,7,different chip
+DGB01-018,13-25,5,3,3,5,different chip
+DGB01-019,12-5,6,6,3,6,different chip
+DGB01-020,11-4,2,2,1,2,20.0
+DGB01-021,10-4,4,4,3,4,different chip
+DGB01-022,13-18,4,3,2,4,different chip
+DGB01-023,9-15,2,2,2,2,different chip
+DGB01-024,9-17,7,6,4,7,different chip
+DGB01-025,9-13,11,8,3,11,different chip
+DGB01-026,12-1,13,8,4,12,different chip
+DGB01-027,12-15,3,2,2,3,different chip
+DGB01-028,12-4,6,6,2,5,different chip
+DGB01-029,7-4,4,4,3,4,different chip
+DGB01-030,14-40,7,5,3,6,different chip
+DGB01-031,12-23,4,4,2,4,different chip
+DGB01-032,10-6,3,2,1,2,76.3
+DGB01-033,13-15,5,3,2,5,different chip
+DGB01-034,11-14,4,3,1,4,62.2
+DGB01-035,12-2,7,4,2,7,different chip
+DGB01-036,14-4,6,4,2,6,different chip
+DGB01-037,14-39,4,3,3,4,different chip
+DGB01-038,9-2,3,1,1,3,one DECam night
+DGB01-039,12-24,4,2,2,4,different chip
+DGB01-040,13-33,6,3,2,5,different chip
+DGB01-041,14-3,5,3,1,5,65.5
+DGB01-042,13-9,5,4,2,5,different chip
+DGB01-043,13-22,5,2,2,4,different chip
+DGB01-044,13-5,6,4,2,6,different chip
+DGB01-045,9-9,6,2,2,6,different chip
+DGB01-046,14-1,4,4,2,4,different chip
+DGB01-047,9-21,4,3,2,3,different chip
+DGB01-048,14-36,6,4,3,6,different chip
+DGB01-049,13-10,6,3,2,6,different chip
+DGB01-050,10-7,6,3,3,6,different chip
+DGB01-051,13-7,7,3,2,7,different chip
+DGB01-052,13-14,6,4,2,6,different chip
+DGB01-053,14-27,7,4,1,7,58.5
+DGB01-054,9-12,4,3,2,4,different chip
+DGB01-055,9-18,7,3,2,7,different chip
+DGB01-056,13-30,4,3,1,4,67.4
+DGB01-057,7-1,6,3,2,6,different chip
+DGB01-058,13-40,6,5,2,6,different chip
+DGB01-059,10-8,3,2,1,2,22.5
+DGB01-060,9-22,7,3,3,7,different chip
+DGB01-061,10-21,2,2,2,2,different chip
+DGB01-062,11-13,5,3,2,4,different chip
+DGB01-063,10-19,3,2,1,3,44.0
+DGB01-064,10-3,5,3,2,3,different chip
+DGB01-065,12-13,6,5,2,6,different chip
+DGB01-066,10-23,6,3,3,5,different chip
+DGB01-067,10-10,4,3,1,4,24.5
+DGB01-068,13-11,3,1,1,3,one DECam night
+DGB01-069,13-34,3,1,1,3,one DECam night
+DGB01-070,9-20,2,2,2,2,different chip
+DGB01-071,14-32,7,5,3,7,different chip
+DGB01-072,11-7,7,3,2,7,different chip
+DGB01-073,14-6,8,3,3,6,different chip
+DGB01-074,13-16,4,3,1,4,41.8
+DGB01-075,13-6,8,5,2,7,different chip
+DGB01-076,14-21,4,2,1,4,59.1
+DGB01-077,9-27,3,3,2,3,different chip
+DGB01-078,13-35,6,3,2,6,different chip
+DGB01-079,11-3,3,3,2,3,different chip
+DGB01-080,12-10,4,4,1,4,2431.8
+DGB01-081,14-9,5,4,2,5,different chip
+DGB01-082,14-42,3,3,2,3,different chip
+DGB01-083,10-12,3,2,1,3,14.3
+DGB01-084,11-11,2,2,1,2,21.4
+DGB01-085,10-1,8,5,2,8,different chip
+DGB01-086,14-28,5,4,2,5,different chip
+DGB01-087,7-2,4,3,1,4,48.3
+DGB01-088,10-18,2,2,1,2,143.4
+DGB01-089,9-26,6,3,2,5,different chip
+DGB01-090,8-A,4,2,1,3,37.6
+DGB01-091,10-11,5,4,2,5,different chip
+DGB01-092,14-22,3,3,2,3,different chip
+DGB01-093,11-2,5,3,2,5,different chip
+DGB01-094,5-1,4,3,1,3,48.3
+DGB01-095,12-3,5,3,2,5,different chip
+DGB01-096,12-18,5,3,2,5,different chip
+DGB01-097,14-30,3,2,3,3,different chip
+DGB01-098,11-6,3,3,1,3,37.6
+DGB01-099,9-1,2,2,1,2,26.0
+DGB01-100,14-37,18,2,3,18,different chip

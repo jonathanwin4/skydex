@@ -1,0 +1,314 @@
+{
+  "provenance": {
+    "target_sample": "Magnitude-selected FGK stars (V <= 11.0, N = 16,655; 705 bright V <= 8.5) in the PLATO LOPS2 field from Boettner (2024, Zenodo 10.5281/zenodo.11428968, LOPS2_targets.csv; no 50 ppm/hr PLATO noise cut applied)",
+    "deduplication": "Drops GaiaSourceEnvironment target self-entries and spatially merges GaiaSource + GaiaSourceEnvironment companions within 0.25 arcsec before computing transit dilution; removes DR3-known companions",
+    "gaia_dr4_tables": [
+      "GaiaSource",
+      "Source_environment/GaiaSourceEnvironment",
+      "Non-single_stars/NssTwoBodyOrbit",
+      "Non-single_stars/NssAccelerationAstro",
+      "Non-single_stars/NssResolvedPair",
+      "Spectroscopy/RvsEpochParametersDouble",
+      "Spectroscopy/RvsTwoBodyOrbit",
+      "Cross_match/Dr3Neighbourhood"
+    ]
+  },
+  "numbers": {
+    "rows": {
+      "all": 16650,
+      "pct": 100.0,
+      "bright": 704,
+      "unique": 16649
+    },
+    "ruwe_high": {
+      "all": 1922,
+      "pct": 11.54,
+      "bright": 80,
+      "unique": 1921
+    },
+    "ruwe_null": {
+      "all": 4020,
+      "pct": 24.14,
+      "bright": 175,
+      "unique": 4020
+    },
+    "nss_or_rvs": {
+      "all": 5974,
+      "pct": 35.88,
+      "bright": 280,
+      "unique": 5973
+    },
+    "neighbour_lt4": {
+      "all": 4074,
+      "pct": 24.47,
+      "bright": 213,
+      "unique": 4073
+    },
+    "new_lt4": {
+      "all": 2311,
+      "pct": 13.88,
+      "bright": 178,
+      "unique": 2310
+    },
+    "new_strict_lt4": {
+      "all": 2013,
+      "pct": 12.09,
+      "bright": 166,
+      "unique": 2012
+    },
+    "candidate": {
+      "all": 7338,
+      "pct": 44.07,
+      "bright": 376,
+      "unique": 7337
+    },
+    "new_dG_le5": {
+      "all": 835,
+      "pct": 5.02,
+      "bright": 39,
+      "unique": 835
+    },
+    "nss_or_new_dG_le5": {
+      "all": 6380,
+      "pct": 38.32,
+      "bright": 287,
+      "unique": 6379
+    },
+    "new_dG_gt8": {
+      "all": 1056,
+      "pct": 6.34,
+      "bright": 84,
+      "unique": 1056
+    },
+    "new_radius5": {
+      "all": 284,
+      "pct": 1.71,
+      "bright": 18,
+      "unique": 284
+    },
+    "new_radius10": {
+      "all": 143,
+      "pct": 0.86,
+      "bright": 12,
+      "unique": 143
+    },
+    "new_radius5_strict": {
+      "all": 173,
+      "pct": 1.04,
+      "bright": 9,
+      "unique": 173
+    },
+    "new_radius5_env_phot": {
+      "all": 262,
+      "pct": 1.57,
+      "bright": 18,
+      "unique": 262
+    },
+    "new_snr10_inverse_D": {
+      "all": 268,
+      "pct": 1.61,
+      "bright": 17,
+      "unique": 268
+    },
+    "new_snr10_photon": {
+      "all": 121,
+      "pct": 0.73,
+      "bright": 11,
+      "unique": 121
+    },
+    "all_radius5": {
+      "all": 801,
+      "pct": 4.81,
+      "bright": 34,
+      "unique": 801
+    },
+    "two_body": {
+      "all": 3476,
+      "pct": 20.88,
+      "bright": 166,
+      "unique": 3476
+    },
+    "acceleration": {
+      "all": 1372,
+      "pct": 8.24,
+      "bright": 48,
+      "unique": 1372
+    },
+    "resolved_pair": {
+      "all": 1414,
+      "pct": 8.49,
+      "bright": 62,
+      "unique": 1414
+    },
+    "rvs_orbit": {
+      "all": 1555,
+      "pct": 9.34,
+      "bright": 64,
+      "unique": 1555
+    },
+    "double_epochs": {
+      "all": 542,
+      "pct": 3.26,
+      "bright": 73,
+      "unique": 541
+    },
+    "ruwe_state": {
+      "NSS or RVS": {
+        "null": 3796,
+        "high": 795,
+        "low": 1383
+      },
+      "new bright": {
+        "null": 332,
+        "low": 213,
+        "high": 290
+      },
+      "new faint": {
+        "low": 1000,
+        "null": 319,
+        "high": 157
+      },
+      "either": {
+        "null": 3951,
+        "high": 947,
+        "low": 1482
+      },
+      "radius5": {
+        "null": 135,
+        "high": 120,
+        "low": 29
+      }
+    },
+    "null_with_nss": 3796,
+    "neither_flag_all_null": 52,
+    "shift": {
+      "east": {
+        "n_any_lt4": 2148,
+        "n_any_lt1p5": 406,
+        "n_dr4_new_lt4": 169,
+        "n_dr4_new_lt1p5": 33,
+        "radius5": 0
+      },
+      "north": {
+        "n_any_lt4": 2117,
+        "n_any_lt1p5": 347,
+        "n_dr4_new_lt4": 185,
+        "n_dr4_new_lt1p5": 31,
+        "radius5": 0
+      }
+    },
+    "radius5_detail": {
+      "sep_le_1p5": 272,
+      "fainter": 279,
+      "cpm": {
+        "1": 202,
+        "0": 48,
+        "": 34
+      },
+      "env_only": 24,
+      "max_factor": 1.635
+    },
+    "first_published_radius5_sources": {
+      "n": 600,
+      "kept": 280,
+      "no_new_neighbour": 206
+    },
+    "neighbour_status": {
+      "new_strict": 2238,
+      "known": 2142,
+      "new": 385,
+      "not_testable": 101
+    },
+    "in_both_tables": 795,
+    "new_lt1p5_rows": 1097,
+    "cameras_new": {
+      "counts": {
+        "6": [
+          6817,
+          1085
+        ],
+        "12": [
+          6133,
+          786
+        ],
+        "18": [
+          1379,
+          183
+        ],
+        "24": [
+          2321,
+          257
+        ]
+      },
+      "chi2_3dof": 45.18,
+      "p": 8.463985620358825e-10
+    },
+    "cameras_nss": {
+      "counts": [
+        [
+          6817,
+          2485
+        ],
+        [
+          6133,
+          2173
+        ],
+        [
+          1379,
+          486
+        ],
+        [
+          2321,
+          830
+        ]
+      ],
+      "chi2": 1.77,
+      "p": 0.6220785487905384
+    },
+    "cameras_radius5": {
+      "counts": [
+        [
+          6817,
+          116
+        ],
+        [
+          6133,
+          109
+        ],
+        [
+          1379,
+          28
+        ],
+        [
+          2321,
+          31
+        ]
+      ],
+      "chi2": 2.95,
+      "p": 0.399183564273914
+    },
+    "cameras_new_dG_le5": {
+      "counts": [
+        [
+          6817,
+          358
+        ],
+        [
+          6133,
+          296
+        ],
+        [
+          1379,
+          80
+        ],
+        [
+          2321,
+          101
+        ]
+      ],
+      "chi2": 5.19,
+      "p": 0.15815928151963493
+    }
+  },
+  "nss_periods_d_count": 5037
+}

@@ -1,0 +1,13 @@
+check,what_was_measured,result
+ATLAS at the ZTF period and phase,"87 exposures within 1 minute of predicted mid-eclipse, 86 nights","mean loss 91 +- 6%; 74 of 87 below half the normal light, 128 of 988 elsewhere"
+ATLAS at wrong phases,the same test at 32 other orbital phases,no detection at any of them; the most dip-like has a chance probability of 0.59
+ATLAS comparison stars,3 nearby stars on the same exposures,"no eclipse: 5 +- 4%, -1 +- 2%, 1 +- 4%"
+"Repeated eclipses, ATLAS","nights with an exposure faint by at least twice the scatter and twice the exposure's own error, compared with exposures from the same stretch of time, within 0.8 minutes of predicted mid-eclipse",40
+"Repeated eclipses, ZTF light curve","nights with a usable exposure that recorded nothing, within 1.1 minutes of the middle of the ZTF eclipse","33; on 2 more nights the star was recorded, faint by the rule used for ATLAS"
+"ZTF images, predicted eclipses",our photometry on 24 usable ZTF images within 0.8 minutes of predicted mid-eclipse,faint in 24 of 24; mean light 5.6 +- 3.3% of normal
+"ZTF images, control time",28 usable ZTF images a quarter of an orbit away,faint in 0 of 28; mean light 100.7 +- 2.5%
+"ZTF images, field star","another star on the same images at the eclipse times, Gaia DR3 1178961345862379136",faint in 1 of 24; mean light 100.3 +- 0.8%
+Other Gaia sources,"every Gaia source within 10 arcminutes, 58 of them without a measured motion","nearest 15.4 arcsec away; none can have come within 3.7 arcsec of the star. Of the 58, 55 would have to move faster than any known star, and Pan-STARRS shows 2 where Gaia does. The last one, 58 arcsec away, would have to move 4.9 arcsec a year, and images from 2010 and 2017 show nothing near the star that could cause half the loss"
+Faint neighbour,"the only source within 8 arcsec in Pan-STARRS stacked images, Legacy Surveys DR10 or Gaia, 6.4 arcsec away",could cause a dip of at most 8% in either ATLAS filter; ATLAS loses 91%
+Survey pictures,"Pan-STARRS and Legacy Surveys, each looked at twice","one point-like star, nothing else within 4 arcsec. A second star closer than 0.8 arcsec would not be seen"
+Period,"half, double and daily aliases of 1.381418 h",none fits

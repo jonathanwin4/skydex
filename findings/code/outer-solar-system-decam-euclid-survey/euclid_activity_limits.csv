@@ -1,0 +1,9 @@
+feature,surface_brightness_mag_arcsec2,recovered,injected,active_fraction_limit_95_percent
+coma,25,339,340,0.11
+coma,26,323,340,0.11
+coma,27,208,340,0.16
+coma,28,2,340,
+tail,25,321,340,0.11
+tail,26,234,340,0.14
+tail,27,25,340,1.3
+tail,28,1,340,

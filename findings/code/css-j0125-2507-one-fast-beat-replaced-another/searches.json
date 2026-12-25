@@ -1,0 +1,139 @@
+{
+ "object": "CSS J012514.3+250723 = TIC 18122429 = Gaia DR3/DR4 293760232445040512 = 2MASS J01251444+2507234 = USNO-B1.0 1151-0018782; 21.309999 +25.123301 deg (J2000)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported several beats of this star, or that one fast beat replaced another?",
+ "answer": "No report found. Catalogues list one beat only: the slow one, or 0.3343 days (ZTF catalogue of 2020).",
+ "searches": [
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx (VizieR copy, 2026-10-18), within 3 arcsec",
+   "result": "CSS_J012514.3+250723: RRAB/BL, 0.458159 d, swing 0.96 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/213/9 (Catalina periodic variables, arXiv:1405.4290)",
+   "result": "class 7 (slow beat that waxes and wanes), 0.458159 d, 0.96 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/153/204 (Pan-STARRS RR Lyrae stars)",
+   "result": "0.4581698 d, class ab with score 0.36, swing 0.96 mag in g"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/249/18 (ZTF periodic variables), tables 2 and 3",
+   "result": "table 3 (suspected): ZTFJ012514.39+250724.0, 0.33433 d in g, 0.33422 d in r, 0.49 and 0.32 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/156/241 (ATLAS variable stars)",
+   "result": "J021.3100+25.1233: class dubious, no period adopted"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "II/366 (ASAS-SN variable stars), I/358/vrrlyr (Gaia DR3 RR Lyrae table), J/ApJ/781/22, J/ApJS/259/11, J/ApJ/763/32, J/AJ/146/21, V/156, V/162, V/164 (LAMOST)",
+   "result": "not listed"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "default set of large catalogues, within 3 arcsec",
+   "result": "sky surveys only; SDSS spectroscopic list: a star, spectrum of 2015"
+  },
+  {
+   "service": "SDSS SkyServer, DR18",
+   "query": "SpecObjAll and sppParams at the position",
+   "result": "one spectrum: eBOSS plate 7684, MJD 57286, fibre 746, class STAR, F0V; no metal content listed"
+  },
+  {
+   "service": "Skydex, pull requests",
+   "query": "J012514; RR Lyrae, all states",
+   "result": "0 for the star; none of the RR Lyrae entries is about a change of beat of this star"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "gaia_source and vari_rrlyrae, by source number",
+   "result": "marked VARIABLE, G 17.51; no row in the RR Lyrae table"
+  },
+  {
+   "service": "Gaia DR3 (VizieR I/355)",
+   "query": "all sources brighter than G 20.5 within 75 arcsec",
+   "result": "one neighbour, 58 arcsec away, G 16.52, not marked as variable"
+  },
+  {
+   "service": "Peremennye Zvezdy, lists of two-beat and beat-changing RR Lyrae stars, 2012 to 2026",
+   "query": "468 positions",
+   "result": "nearest entry 6 degrees away"
+  },
+  {
+   "service": "arXiv, exact phrases",
+   "query": "J012514.3+250723; USNO-B1.0 1151-0018782; J01251444+2507234; 293760232445040512; ZTFJ012514.39+250724.0; 18122429; control USNO-B1.0 1171-0309158",
+   "result": "0 each; the control finds arXiv:1605.01577"
+  },
+  {
+   "service": "arXiv",
+   "query": "RR Lyrae with mode switching, mode change, anomalous, period ratio, triple-mode, double-mode and ZTF, double-mode and Blazhko, overtone period, period jump, two first-overtone, disappearance of a mode",
+   "result": "no paper on this star; no star with a change from an anomalous to a usual ratio in the titles and abstracts"
+  },
+  {
+   "service": "arXiv, read in full text",
+   "query": "1608.00576, 2001.00025, 1411.2447, 1504.06215, 1605.01577, 1403.6476, 1411.2908, 2510.07705",
+   "result": "ratios of usual and anomalous stars; five stars with three beats; OGLE-BLG-RRLYR-10728 changed its ratio from 0.7435 to 0.7377; star not named. The list of 969 two-beat stars in 2510.07705 was searched as J/ApJS/281/38: star not in it, 5 of its stars within 2 degrees"
+  },
+  {
+   "service": "Zenodo, exact phrases",
+   "query": "ten spellings of the names above, and 'mode switching RR Lyrae', 'double-mode RR Lyrae' with ZTF",
+   "result": "0 each"
+  },
+  {
+   "service": "Web search",
+   "query": "anomalous two-beat star that became a usual one",
+   "result": "class descriptions only"
+  },
+  {
+   "service": "Skydex, main branch",
+   "query": "all positions in 14,390 text files (copy of 2026-12-23); control TIC 272824008",
+   "result": "star not found; control found"
+  }
+ ],
+ "not_searched": [
+  "SIMBAD (no answer, control RR Lyr neither)"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"CSS J012514.3+250723\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 18122429\" OR full:\"TIC18122429\" OR full:\"18122429\" OR full:\"293760232445040512\" OR full:\"2MASS J01251444+2507234\" OR full:\"AllWISE J012514.38+250723.8\" OR full:\"SDSS J012514.39+250723.8\" OR full:\"1151-0018782\" OR full:\"GSC2.3 NBKB004138\" OR full:\"ZTFJ012514.39+250724.0\" OR full:\"ATO J021.3100+25.1233\" OR full:\"J012514.39+250723.8\" OR full:\"J012514.38+250723.8\" OR full:\"J01251444+2507234\" OR full:\"NBKB004138\")",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"J012514\" OR full:\"J012514.3\" OR full:\"J01251444\" OR full:\"J012514.38\" OR full:\"J012514.39\" OR full:\"ZTFJ012514.39\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J0125+2507\") OR (full:J012514* AND full:2507*) OR (full:\"01 25 14\" AND full:\"25 07 23\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"RR Lyrae\") AND (abs:\"anomalous RRd\" OR abs:\"triple-mode\" OR abs:\"three modes\" OR abs:\"mode change\" OR abs:\"mode switching\" OR abs:\"changed its pulsation mode\" OR abs:\"two overtones\" OR abs:\"additional mode\") AND year:2014-2027",
+    "papers": 55
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1608.00576\") OR identifier:\"arXiv:1608.00576\")",
+    "papers": 53
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1411.2447\") OR identifier:\"arXiv:1411.2447\")",
+    "papers": 53
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2510.07705\") OR identifier:\"arXiv:2510.07705\")",
+    "papers": 3
+   }
+  ]
+ }
+}

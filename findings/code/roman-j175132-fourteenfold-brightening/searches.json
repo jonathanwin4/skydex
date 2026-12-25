@@ -1,0 +1,137 @@
+{
+ "object": "J175132.11-280420.2, RA 267.88377, Dec -28.07228",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported this star or its brightening, and does another telescope show it?",
+ "answer": "No report found. What was not reached or not searched is listed at the end.",
+ "searches": [
+  {
+   "service": "Zenodo 25547245 (Mutch 2026)",
+   "query": "positions of the twelve lens candidates from Roman programme 1054",
+   "result": "not among them; nearest 41.5 arcmin away"
+  },
+  {
+   "service": "Zenodo 25146629 (Cao et al. 2026)",
+   "query": "positions in the candidate tables",
+   "result": "nearest published candidate 45 arcmin away, nearest flagged one 41.6"
+  },
+  {
+   "service": "Zenodo 25166318 (Mathur 2026) and 24845646 (Tetik 2026)",
+   "query": "positions in the code archives",
+   "result": "the first repeats positions of Cao et al., nearest 41.6 arcmin; no position in degrees found in the second"
+  },
+  {
+   "service": "Zenodo",
+   "query": "\"Roman Space Telescope\" AND commissioning; \"Galactic Center\" AND Roman; \"Roman\" AND microlensing AND candidates; \"Roman\" AND \"Galactic bulge\" AND transient; \"Roman\" AND outburst AND bulge; \"programme 1054\" OR \"program 1054\"; \"J175132\"; \"267.8837\" OR \"267.8838\"",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "arXiv",
+   "query": "Roman Space Telescope and commissioning; Roman, microlensing, Galactic bulge, candidate; Early GBTDS",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Skydex, staged clone of the main branch and open pull requests",
+   "query": "position and name",
+   "result": "nearest of 634 listed positions in this region 11.8 arcmin away; no open pull request names this star"
+  },
+  {
+   "service": "OGLE Early Warning System",
+   "query": "2026 event list, by position",
+   "result": "928 events; nearest 24 arcmin away. Optical (I band)"
+  },
+  {
+   "service": "KMTNet",
+   "query": "2026 event list, by position",
+   "result": "2,248 events; nearest KMT-2026-BLG-1183, 4.7 arcmin away. Optical (I band)"
+  },
+  {
+   "service": "VSX, B/vsx/vsx",
+   "query": "position, 5 arcsec",
+   "result": "none. Control: 1,156 within 10 arcmin, nearest 9.2 arcsec"
+  },
+  {
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 3 arcsec",
+   "result": "none. Control: 153 within 5 arcmin, nearest 32 arcsec"
+  },
+  {
+   "service": "4XMM-DR13, IX/69",
+   "query": "position, 5 arcsec",
+   "result": "none. Control: 97 within 15 arcmin, nearest 36 arcsec"
+  },
+  {
+   "service": "Swift 2SXPS, IX/58",
+   "query": "position, 6 arcsec",
+   "result": "none. Control: 4 within 15 arcmin, nearest 330 arcsec"
+  },
+  {
+   "service": "VVV DR2, II/348; 2MASS, II/246",
+   "query": "position, 1.5 and 3 arcsec",
+   "result": "only the bright neighbour 1.03 arcsec away (Ks 13.05)"
+  },
+  {
+   "service": "Gaia DR3, I/355",
+   "query": "position, 2 arcsec",
+   "result": "two other stars, nearest 0.75 arcsec away"
+  },
+  {
+   "service": "Star catalogue made from the Roman commissioning images (arXiv:2612.19240, doi:10.5281/zenodo.24993197)",
+   "query": "its files of image outlines, all eight filters, by position",
+   "result": "none of its images covers this place; the nearest ends 18 arcmin away (1.8 micron). Control: the centre of its first outline is found in every filter"
+  },
+  {
+   "service": "MAST",
+   "query": "all Roman images at the position; Webb within 3 arcmin",
+   "result": "18 Roman exposures of programme 1054 (exposures.csv); no Webb image"
+  }
+ ],
+ "not_covered": [
+  "SIMBAD: the copies at IDIA and CfA did not answer, neither for this star nor for a control position",
+  "Chandra: the lists on the VizieR mirror (IX/57, IX/70) returned nothing here or within 15 arcmin, so they test nothing",
+  "MOA and PRIME alert pages: no answer. PRIME observes this region in the infrared, so an alert there is not excluded",
+  "GCN circulars: not searched. Astronomer's Telegrams: not searched, the site does not permit automated access of this kind",
+  "Transient Name Server: not queried"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J175132.11-280420.2\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J175132\" OR full:\"J175132.11\") AND database:astronomy",
+    "papers": 5
+   },
+   {
+    "query": "((full:\"J1751-2804\" OR full:\"J1752-2804\") OR (full:J175132* AND full:2804*) OR (full:\"17 51 32\" AND full:\"28 04 20\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"microlensing event\" OR full:\"microlensing events\" OR full:\"microlensing candidate\" OR full:\"lens candidate\" OR full:\"lens candidates\") AND (full:\"commissioning\" OR full:\"first images\") AND year:2026-2027",
+    "papers": 35
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"Galactic Center\" OR full:\"Galactic Centre\" OR full:\"Galactic bulge\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"transient\" OR abs:\"transients\" OR abs:\"faded\" OR abs:\"dimming\") AND year:2026-2027",
+    "papers": 76
+   },
+   {
+    "query": "(abs:\"Galactic Center\" OR abs:\"Galactic Centre\") AND (abs:\"JWST\" OR abs:\"NIRCam\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"variables\" OR abs:\"microlensing\" OR abs:\"dimming\") AND year:2025-2027",
+    "papers": 13
+   },
+   {
+    "query": "(full:\"10678\") AND (full:\"JWST\" OR full:\"NIRCam\") AND year:2026-2027",
+    "papers": 5
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2611.24110\") OR identifier:\"arXiv:2611.24110\")",
+    "papers": 1
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2612.19240\") OR identifier:\"arXiv:2612.19240\")",
+    "papers": 1
+   }
+  ]
+ }
+}

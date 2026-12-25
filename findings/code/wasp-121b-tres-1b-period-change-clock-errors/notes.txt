@@ -1,0 +1,29 @@
+Notes on data left out and on smaller disagreements. Numbers come from analyze.py (results.json).
+
+1. Error treatment in the fit to Hubble, TESS and JWST only
+   TESS errors are multiplied by 1.26, the scatter found in the injection tests (tess_transit_times.py --inject).
+   5 s are added in quadrature to the Hubble and JWST errors, because separate reductions of one Hubble visit differ by up to 12 s.
+   Result: -0.3 +- 1.9 ms/yr, 12 points, chi2 = 5.6 for a constant period.
+
+2. Hubble transit of 4 February 2019
+   It comes 15 s (Edwards et al. 2023), 13 s (Ma et al. 2025) and 15 s (Mikal-Evans et al. 2022) before the constant period from TESS alone, about 2 sigma after the 5 s are added.
+
+3. HST/STIS transits of October and November 2016 (Evans et al. 2018)
+   Their errors are 53, 53 and 20 s. After conversion from JD_UTC they fall 28 s early, 57 s late and 44 s late.
+   Adding them changes the rate to +0.6 +- 1.8 ms/yr.
+
+4. Nine transits from 2013-14 re-fitted by Maciejewski (2022)
+   They are used only as a check on the 2016 epoch, because the re-fit relies on the time stamps in the original files.
+   Adding them to the space telescopes gives +1.3 +- 1.4 ms/yr. With TESS alone they give +0.8 +- 1.4.
+
+5. Spitzer transits of January 2018 (Morello et al. 2023, arXiv:2307.00669)
+   Left out. They are published only as epochs carried back to 2013 with the 2016 period, with errors of 26 s.
+
+6. Second epoch in Delrez et al. (2016)
+   An appendix fit gives 2456635.7077 in BJD with no time scale stated. If it is in UTC, it agrees with the main epoch to 14 s.
+
+7. If the database epoch 2456635.70909 were right
+   TESS plus that epoch would give +5.6 +- 1.1 ms/yr, still well below both published rates.
+
+8. Sources
+   Most papers were read in their arXiv versions. The published version of Delrez et al. (2016) prints the same epoch.

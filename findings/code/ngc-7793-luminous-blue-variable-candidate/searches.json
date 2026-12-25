@@ -1,0 +1,147 @@
+{
+ "object": "J235748.28-323538.6 (RA 359.451186, Dec -32.594082), Gaia DR3 and DR4 2313979674432419712",
+ "date": "2026-12-23",
+ "question": "Has anyone reported this star as a luminous blue variable candidate, shown that its brightness swings, or published a spectrum of it?",
+ "answer": "Very probably one of about 100 photometric candidates of Wofford et al. 2020, who did not print its position. No report of the swings or of a spectrum found.",
+ "searches": [
+  {
+   "service": "arXiv:2001.10113, Wofford et al. 2020, MNRAS 493, 2410 (text, tables, figures)",
+   "query": "candidates in Hubble's field NGC 7793 W",
+   "result": "about 100 photometric candidates, 36 of them in the MUSE fields and with printed positions; our star is not among the 36 and lies outside those fields. The brightest unnamed point of the colour-magnitude figure (read at -9.02, 0.435, 0.522) equals the star's entry in the public LEGUS catalogue (-9.021, 0.433, 0.521 with the paper's distance modulus of 27.68); the nearest other star of the field is 0.2 mag off. F547M minus F657N 0.72 in the figure, 0.737 measured by us. The paper says that all its candidates are in that catalogue. Only the authors' table would prove the match. Nothing about changes of brightness of this star"
+  },
+  {
+   "service": "LEGUS star catalogue (VizieR J/ApJS/235/23 and MAST), Sabbi et al. 2018",
+   "query": "position, 2.5 arcsec",
+   "result": "listed in both fields: F555W 18.659 and F814W 18.138 in the west field (images of 2003), 18.819 and 18.244 in the east field (images of 2014)"
+  },
+  {
+   "service": "Papers that cite Wofford et al. 2020",
+   "query": "Semantic Scholar (7 titles), OpenAlex (count of 15, 11 titles seen)",
+   "result": "none reports swings or a spectrum of this star"
+  },
+  {
+   "service": "Davoust, Sharina & Donzelli 2026, A&A 709, A249 (abstract and Zenodo 19499010)",
+   "query": "emission-line objects of NGC 7793",
+   "result": "none of its five emission-line objects has our star's spectrum"
+  },
+  {
+   "service": "arXiv",
+   "query": "\"NGC 7793\" with \"luminous blue variable\" and with \"S Doradus\" (abstracts); titles of papers on luminous blue variable candidates",
+   "result": "two papers (2001.10113 and 2312.04626) and none; no title on this star. Further queries were refused by the service (too many requests) and do not count"
+  },
+  {
+   "service": "Gaia DR4 and DR3",
+   "query": "position",
+   "result": "variable in DR4, with a public light curve of 87 measurements; automatic class active galaxy (0.987). DR3 (VizieR I/356) lists a quasar candidate at redshift 4.39 with probability 0.9996; most likely H alpha at 656.8 nm was taken for Lyman alpha"
+  },
+  {
+   "service": "Gaia Science Alerts, full list of 27,076 alerts",
+   "query": "position",
+   "result": "nearest alert 2,476 arcsec away"
+  },
+  {
+   "service": "VizieR (Harvard copy), all catalogues",
+   "query": "position, 5 arcsec",
+   "result": "only large surveys: VIKING, VST ATLAS, XMM-OM and Swift ultraviolet sources, Gaia; no VSX entry, no 4XMM-DR13 or Chandra (CSC 2.1) source"
+  },
+  {
+   "service": "arXiv:2312.04626 (VizieR J/A+A/686/A77), dusty massive stars",
+   "query": "40 entries in this galaxy",
+   "result": "not listed"
+  },
+  {
+   "service": "arXiv:2307.03320, B[e] supergiants and luminous blue variables",
+   "query": "NGC 7793",
+   "result": "one B[e] supergiant candidate, 116 arcsec away"
+  },
+  {
+   "service": "arXiv:1004.1549, Wolf-Rayet stars of NGC 7793 (Bibby & Crowther 2010)",
+   "query": "printed positions",
+   "result": "nearest 18.2 arcsec away"
+  },
+  {
+   "service": "VizieR J/A+A/529/A25, star clusters (Silva-Villa & Larsen 2011)",
+   "query": "position",
+   "result": "nearest 2.0 arcsec away and 4 mag fainter"
+  },
+  {
+   "service": "arXiv:2202.11040, infrared transients of the SPIRITS survey",
+   "query": "NGC 7793",
+   "result": "nearest source 5.2 arcsec away, the red neighbour, not our star"
+  },
+  {
+   "service": "arXiv:2403.17053, supernova remnants",
+   "query": "NGC 7793",
+   "result": "nearest 4.6 arcsec away"
+  },
+  {
+   "service": "VizieR J/A+A/630/A92 (Hubble Catalog of Variables), J/AJ/140/1475 (Cepheids), J/AJ/127/2674 (globular clusters)",
+   "query": "position, 8 arcsec",
+   "result": "nothing"
+  },
+  {
+   "service": "Hubble Source Catalog v3",
+   "query": "position",
+   "result": "MatchID 89778447"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: NGC 7793, luminous blue variable, S Doradus, J235748, 359.4511",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Skydex",
+   "query": "position, all 14,390 text files, V507 Mon found as control",
+   "result": "nothing"
+  },
+  {
+   "service": "SIMBAD, NED",
+   "query": "position",
+   "result": "no answer, so no statement"
+  },
+  {
+   "service": "Transient Name Server",
+   "query": "",
+   "result": "not asked"
+  },
+  {
+   "service": "VizieR journal tables as a whole",
+   "query": "",
+   "result": "only the tables named here were opened"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J235748.28-323538.6\" OR full:\"2313979674432419712\" OR full:\"VIKING J235748.28-323538.59\" OR full:\"89778447\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J235748\" OR full:\"J235748.28\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J2357-3235\" OR full:\"J2358-3236\") OR (full:J235748* AND full:3235*) OR (full:\"23 57 48\" AND full:\"32 35 38\")) AND database:astronomy",
+    "papers": 7
+   },
+   {
+    "query": "(full:\"NGC 7793\") AND (abs:\"luminous blue variable\" OR abs:\"luminous blue variables\" OR abs:\"LBV\" OR abs:\"LBVs\" OR abs:\"emission-line stars\" OR abs:\"H alpha emitters\")",
+    "papers": 63
+   },
+   {
+    "query": "(abs:\"NGC 7793\") AND (abs:\"massive stars\" OR abs:\"supergiant\" OR abs:\"supergiants\" OR abs:\"variable\" OR abs:\"variables\" OR abs:\"Wolf-Rayet\" OR abs:\"spectroscopy of stars\") AND year:2005-2027",
+    "papers": 57
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2001.10113\") OR identifier:\"arXiv:2001.10113\")",
+    "papers": 15
+   },
+   {
+    "query": "author:\"Davoust\" AND year:2026",
+    "papers": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single exposures (visits) of the Hyper Suprime-Cam Subaru Strategic Program
+! line (HSC-SSP), Wide layer, Public Data Release 3 (proposal o19426 and earlier SSP runs).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time from the image header
+! line (DATE-AVG, which is TAI, minus 37 s; it equals the mean of MJD-STR and MJD-END).
+! line Positions: HSC pipeline single-visit source catalogue (calibrated on Pan-STARRS1 DR1);
+! line rows marked 'warp' in remarks were measured by me on the single-visit resampled image.
+! line Checked against Gaia DR3 on 17 CCDs: mean offset 0.010 arcsec, CCD-to-CCD rms 0.013.
+! line Magnitudes: PSF flux with the per-CCD zero point of the image header (Pan-STARRS1 scale).
+! line remarks give the visit number and CCD.
+! line The rows of code W84 in the second block of this file are the same object in 2014.
+! line The isolated tracklet Gqxj1J3 (W84, 2017 March 25 and 26) is the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0068|CCD|T09|2019-12-04T13:21:39.0Z|170.065039|+2.204575|0.05|0.05|PS1_DR1|23.71|0.06|i|PS1_DR1|200|1.23||HSC visit 195924 CCD 55; i 200s; S/N 16.8
+DSO0068|CCD|T09|2019-12-04T14:13:20.4Z|170.065252|+2.204504|0.05|0.05|PS1_DR1|23.82|0.05|i|PS1_DR1|200|1.37||HSC visit 195962 CCD 41; i 200s; S/N 23.5
+DSO0068|CCD|T09|2020-01-02T13:54:32.9Z|170.085761|+2.218357|0.05|0.05|PS1_DR1|23.96|0.05|r|PS1_DR1|150|1.49||HSC visit 201720 CCD 55; r 150s; S/N 30.6
+DSO0068|CCD|T09|2020-01-02T14:33:36.7Z|170.085634|+2.218429|0.05|0.05|PS1_DR1|23.99|0.05|r|PS1_DR1|150|1.47||HSC visit 201756 CCD 17; r 150s; S/N 29.8
+DSO0068|CCD|T09|2020-01-03T13:10:50.6Z|170.081109|+2.221160|0.05|0.05|PS1_DR1|24.52|0.05|g|PS1_DR1|150|1.34||HSC visit 202392 CCD 17; g 150s; S/N 21.8
+DSO0068|CCD|T09|2020-01-03T13:44:18.1Z|170.080959|+2.221230|0.05|0.05|PS1_DR1|24.47|0.07|g|PS1_DR1|150|1.22||HSC visit 202414 CCD 66; g 150s; S/N 16.5
+DSO0068|CCD|T09|2020-01-03T14:33:29.0Z|170.080801|+2.221323|0.07|0.07|PS1_DR1|24.54|0.09|g|PS1_DR1|150|1.10||HSC visit 202446 CCD 15; g 150s; S/N 12.5
+DSO0068|CCD|T09|2020-01-03T14:42:59.8Z|170.080772|+2.221367|0.08|0.08|PS1_DR1|24.70|0.10|g|PS1_DR1|150|1.03||HSC visit 202452 CCD 96; g 150s; S/N 10.6
+DSO0068|CCD|T09|2020-01-20T11:48:44.7Z|169.947704|+2.293227|0.05|0.05|PS1_DR1|24.06|0.05|r|PS1_DR1|150|1.42||HSC visit 203586 CCD 75; r 150s; S/N 26.5
+DSO0068|CCD|T09|2020-01-22T11:58:37.7Z|169.925845|+2.304531|0.05|0.05|PS1_DR1|23.71|0.05|i|PS1_DR1|200|1.49||HSC visit 204342 CCD 59; i 200s; S/N 31.0
+DSO0068|CCD|T09|2020-01-30T12:38:43.7Z|169.827040|+2.354924|0.05|0.05|PS1_DR1|23.57|0.05|z|PS1_DR1|200|1.33||HSC visit 207218 CCD 67; z 200s; S/N 21.5
+DSO0068|CCD|T09|2020-01-30T13:57:20.1Z|169.826290|+2.355293|0.05|0.05|PS1_DR1|23.47|0.05|z|PS1_DR1|200|1.30||HSC visit 207258 CCD 26; z 200s; S/N 20.1
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2014A-0608 (HiTS; 160 s, g; field at
+! line RA 161.6, Dec +2.1), NOIRLab Community Pipeline calibrated images (public; fetched
+! line through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0068|CCD|W84|2014-03-03T03:26:39.0Z|161.432641|+2.387704|0.10|0.10|Gaia3|24.20|0.16|g|PS1_DR1|160|0.82||DECam exp 289419 CCD S10; g 160s; S/N 6.7
+DSO0068|CCD|W84|2014-03-03T05:38:02.5Z|161.430959|+2.388572|0.10|0.10|Gaia3|24.21|0.16|g|PS1_DR1|160|0.82||DECam exp 289460 CCD S10; g 160s; S/N 6.6

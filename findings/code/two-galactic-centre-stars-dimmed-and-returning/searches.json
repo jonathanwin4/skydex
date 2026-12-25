@@ -1,0 +1,373 @@
+{
+ "objects": {
+  "1": "VIRAC2 13513688002714, RA 266.47359, Dec -28.76572",
+  "2": "VIRAC2 13521881026985, RA 266.57235, Dec -28.83002"
+ },
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported that one of these stars has dimmed, or listed it as variable?",
+ "answer": "No report found. What was not covered is listed at the end.",
+ "searches": [
+  {
+   "star": "1",
+   "service": "SIMBAD (mirror simbad.idia.ac.za)",
+   "query": "position, 5 arcsec",
+   "result": "not listed. The only object is VVV J174553.96-284556.75 (NV139 of arXiv:1811.01897), 4 arcsec east, a different star"
+  },
+  {
+   "star": "1",
+   "service": "VSX, live, and B/vsx/vsx",
+   "query": "position, 5 arcsec",
+   "result": "no object. Controls: 34 rows within 5 arcmin (VizieR), more within 3 arcmin live"
+  },
+  {
+   "star": "1",
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: more than 500 rows within 5 arcmin"
+  },
+  {
+   "star": "1",
+   "service": "VIRAC2, II/387",
+   "query": "position, 1 arcsec",
+   "result": "the source itself: H 16.95, Ks 14.34 (mean of all nights, close neighbour included)"
+  },
+  {
+   "star": "1",
+   "service": "GALACTICNUCLEUS, J/A+A/653/A133",
+   "query": "position, 0.5 arcsec",
+   "result": "H 17.23, Ks 14.64; the star 0.44 arcsec west: H 17.60, Ks 15.42; no remark on variability"
+  },
+  {
+   "star": "1",
+   "service": "Variable stars around the Galactic Centre in VISTA data, J/MNRAS/482/5567 (arXiv:1811.01897), 353 stars",
+   "query": "position, 10 arcsec",
+   "result": "not listed. NV139 (class 'Dipper', mean Ks 14.34, amplitude 1.6) lies 4.0 arcsec east; it is VIRAC2 13513688011215, a different star"
+  },
+  {
+   "star": "1",
+   "service": "Galactic Centre variables, J/MNRAS/399/1709 (Matsunaga et al. 2009) and J/MNRAS/321/77",
+   "query": "position, 3 and 4 arcsec",
+   "result": "not listed. Controls: 452 rows within 10 arcmin and 418 within 20 arcmin"
+  },
+  {
+   "star": "1",
+   "service": "Miras in the nuclear disc, J/MNRAS/517/257",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: 473 rows within 20 arcmin"
+  },
+  {
+   "star": "1",
+   "service": "Most variable VVV sources, arXiv:2401.14471 (Lucas et al. 2024), ancillary tables of 222 and 105 stars",
+   "query": "position",
+   "result": "not listed; nearest stars 2.1 and 1.2 arcmin away"
+  },
+  {
+   "star": "1",
+   "service": "Hubble motions, J/ApJ/939/68 and J/MNRAS/500/3213; nuclear disc motions, J/A+A/662/A11",
+   "query": "position, 1 arcsec",
+   "result": "not listed. Controls: 1,000 rows within 10 arcmin, 393 within 2 arcmin, 57 within 30 arcsec"
+  },
+  {
+   "star": "1",
+   "service": "Hubble Paschen-alpha survey, J/MNRAS/417/114",
+   "query": "position, 1 arcsec",
+   "result": "three faint sources 0.6 to 1.0 arcsec away in the star list; no remark on variability"
+  },
+  {
+   "star": "1",
+   "service": "Spectroscopy, J/A+A/649/A83",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: 137 rows within 10 arcmin"
+  },
+  {
+   "star": "1",
+   "service": "SPICY, J/ApJS/254/33, and Spitzer Galactic Centre catalogue, II/295",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Controls: 105 rows within 5 arcmin, 795 within 1 arcmin"
+  },
+  {
+   "star": "1",
+   "service": "Gaia DR3, I/355",
+   "query": "position, 1.5 arcsec",
+   "result": "no source (too red). Control: 707 within 1 arcmin"
+  },
+  {
+   "star": "1",
+   "service": "arXiv",
+   "query": "2611.24110 (multi-epoch JWST imaging of the Galactic Centre, by the team of programme 10678)",
+   "result": "reports 37 high-amplitude variables without names or positions, so an overlap cannot be checked"
+  },
+  {
+   "star": "1",
+   "service": "arXiv",
+   "query": "source number; dipping giants; Galactic Center, JWST and variable; Galactic Centre and dimming; Roman, Galactic Center and variable; nuclear stellar disc and dips",
+   "result": "nothing on this star"
+  },
+  {
+   "star": "1",
+   "service": "Zenodo 25547245 (Mutch 2026)",
+   "query": "positions of the twelve lens candidates from Roman programme 1054",
+   "result": "not among them"
+  },
+  {
+   "star": "1",
+   "service": "Zenodo 25146629 and 25378307",
+   "query": "positions in the data files",
+   "result": "25146629: nothing within 10 arcsec; 25378307: ten eclipsing pairs near Sgr A*, no position in its data file near the star"
+  },
+  {
+   "star": "1",
+   "service": "Zenodo",
+   "query": "\"Roman Space Telescope\" AND commissioning; \"Galactic Center\" AND Roman; \"Galactic Center\" AND JWST AND variable; VIRAC2; \"dipping giant\"; source number; position name",
+   "result": "nothing else on this star"
+  },
+  {
+   "star": "1",
+   "service": "Skydex, main branch of 23 December 2026 10:19 UTC: code search and tables of the entries on variables near the Galactic Centre; titles of 11 open pull requests",
+   "query": "source number, position name, position within 10 arcsec",
+   "result": "nothing on this star"
+  },
+  {
+   "star": "1",
+   "service": "MAST",
+   "query": "all JWST, Hubble and Roman images at the position",
+   "result": "JWST programme 10678 and Roman programme 1054, all public. Roman's sky cells of 16 and 30 September cover the position, but the star falls between detectors in the images opened (F213 on both dates, six F146 images)"
+  },
+  {
+   "star": "2",
+   "service": "SIMBAD (IDIA copy)",
+   "query": "position, 5 arcsec",
+   "result": "no object. Control: many stars of the Quintuplet field within 30 arcsec"
+  },
+  {
+   "star": "2",
+   "service": "VSX, live",
+   "query": "position, 5 arcsec",
+   "result": "no object. Control: 31 variables within 3 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 3 arcsec",
+   "result": "433634 at 1.5 arcsec (class LPV, period 656 days), which is the bright star to the south, not this one"
+  },
+  {
+   "star": "2",
+   "service": "VIRAC2, II/387",
+   "query": "position, 1 arcsec",
+   "result": "the source itself: H 16.02, Ks 13.29 (mean of all nights, close neighbour included)"
+  },
+  {
+   "star": "2",
+   "service": "GALACTICNUCLEUS, J/A+A/653/A133",
+   "query": "position, 1 arcsec",
+   "result": "H 16.35, Ks 13.52; the star 0.37 arcsec south: H 17.63, Ks 15.14; no remark on variability"
+  },
+  {
+   "star": "2",
+   "service": "Hubble motions near the Quintuplet cluster, J/ApJ/939/68",
+   "query": "position, 1 arcsec",
+   "result": "Q0003641 at 0.04 arcsec, four epochs, membership probability 0.00"
+  },
+  {
+   "star": "2",
+   "service": "Hubble Paschen-alpha survey, J/MNRAS/417/114",
+   "query": "position, 1 arcsec",
+   "result": "in the star list (14.4 and 14.3 mag at 1.87 and 1.90 micron), not in the list of Paschen-alpha sources. Control: 26 of those within 1 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "Proper motions in the nuclear disc, J/A+A/662/A11",
+   "query": "position, 1 arcsec",
+   "result": "the star, H 16.41; no remark on variability"
+  },
+  {
+   "star": "2",
+   "service": "SPICY, J/ApJS/254/33",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: 94 rows within 5 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "Spitzer Galactic Centre catalogue, II/295",
+   "query": "position, 3 arcsec",
+   "result": "no source. Control: 45 within 30 arcsec"
+  },
+  {
+   "star": "2",
+   "service": "Galactic Centre variables, J/MNRAS/399/1709 and J/MNRAS/321/77",
+   "query": "position, 3 and 4 arcsec",
+   "result": "not listed. Controls: 447 and 122 rows within 10 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "Variable stars around the Quintuplet cluster in VISTA data, arXiv:1607.01795 (MNRAS 462, 1180), table of 33 stars",
+   "query": "position",
+   "result": "not listed; nearest star (VC32) 8.6 arcsec away"
+  },
+  {
+   "star": "2",
+   "service": "Long-term variability near the Galactic Centre in VISTA data, J/MNRAS/482/5567 (arXiv:1811.01897), 353 stars",
+   "query": "position, 60 arcsec",
+   "result": "not listed; nearest star (NV339) 36 arcsec away"
+  },
+  {
+   "star": "2",
+   "service": "Miras in the nuclear disc, J/MNRAS/517/257",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: more than 500 rows within 20 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "Quintuplet cluster lists, J/A+A/618/A2, J/A+A/494/1137, J/A+A/540/A57",
+   "query": "position, 2 to 3 arcsec",
+   "result": "not listed. Controls: 172, 161 and more than 500 rows within 1 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "Spectroscopy, J/A+A/649/A83",
+   "query": "position, 3 arcsec",
+   "result": "not listed. Control: 58 rows within 5 arcmin"
+  },
+  {
+   "star": "2",
+   "service": "Most variable VVV sources, arXiv:2401.14471, ancillary tables of 222 and 105 stars",
+   "query": "position",
+   "result": "not listed; nearest stars 5.0 and 7.4 arcmin away"
+  },
+  {
+   "star": "2",
+   "service": "NASA ADS",
+   "query": "source number and position name in full text; dipping giants; dimming, dipping or fading stars near the Galactic Centre 2024-2026; Quintuplet with JWST; NIRCam Galactic Centre 2025-2026; Roman and the Galactic Centre 2026; programme 2045",
+   "result": "no paper on this star; no paper on variables from programme 2045"
+  },
+  {
+   "star": "2",
+   "service": "arXiv",
+   "query": "2611.24110 (proposal for multi-epoch JWST imaging of the Galactic Centre, 18 November 2026)",
+   "result": "by the team of programme 10678; reports 37 high-amplitude variables, confirmed by eye, without names or positions, so an overlap cannot be checked"
+  },
+  {
+   "star": "2",
+   "service": "arXiv",
+   "query": "source number; Quintuplet and JWST; NIRCam variables in the Galactic Centre; dimming stars in the Galactic Centre; Roman and dimming",
+   "result": "nothing on this star"
+  },
+  {
+   "star": "2",
+   "service": "Zenodo",
+   "query": "source number; Quintuplet JWST variable; Roman Galactic Centre variable stars",
+   "result": "nothing on this star"
+  },
+  {
+   "star": "2",
+   "service": "Skydex, main branch of 23 December 2026 09:37 UTC, and titles of the open pull requests",
+   "query": "source number, position name, Quintuplet",
+   "result": "nothing on this star"
+  },
+  {
+   "star": "2",
+   "service": "MAST",
+   "query": "all JWST, Hubble and Roman images at the position",
+   "result": "JWST programmes 2045 and 10678 and Roman programme 1054 are public; no image between August 2024 and September 2026"
+  },
+  {
+   "star": "both",
+   "service": "arXiv (titles and abstracts) and Zenodo",
+   "query": "other names: UGPS J174553.67-284556.3 and GLIMPSE G000.1770+00.0376 (star 1), GLIMPSE G000.1667-00.0699 (star 2); source numbers",
+   "result": "nothing on either star. These surveys do not separate the stars from their neighbours"
+  },
+  {
+   "star": "both",
+   "service": "Zenodo 25547245 and 25378307",
+   "query": "positions of the twelve lens candidates and of the ten eclipsing pairs from the Roman images",
+   "result": "neither star is among them"
+  },
+  {
+   "star": "both",
+   "service": "Skydex, main branch of 23 December 2026, 10:42 UTC: every position in 14,390 text files (3,885,650 positions)",
+   "query": "both positions",
+   "result": "no match. Control: SSTGC 560197, a star of vvv-virac2-six-gc-great-dimmers-and-wc9d, was found"
+  }
+ ],
+ "not_covered": [
+  {
+   "star": "1",
+   "item": "Not in VizieR, or no rows in this region, so they test nothing: J/MNRAS/528/1789 (checked through arXiv instead), J/MNRAS/462/1180, J/MNRAS/465/3011, J/ApJ/682/1053"
+  },
+  {
+   "star": "2",
+   "item": "Not in VizieR, or no rows near the Quintuplet cluster, so they test nothing: J/MNRAS/528/1789 (checked through arXiv instead), J/A+A/660/A35, J/MNRAS/308/127, J/ApJ/525/750, J/AJ/133/61, J/ApJ/682/1053, J/ApJ/764/155, J/ApJ/733/L33, J/A+A/549/A57, J/ApJS/235/26"
+  },
+  {
+   "star": "2",
+   "item": "Spitzer and 2MASS do not separate the star from its neighbours"
+  },
+  {
+   "star": "both",
+   "item": "The star catalogue made from the Roman commissioning images (arXiv:2612.19240, doi:10.5281/zenodo.24993197); its paper does not discuss variable stars"
+  },
+  {
+   "star": "both",
+   "item": "The second data release of GALACTICNUCLEUS (arXiv:2510.11966), with a second epoch about seven years after the first"
+  },
+  {
+   "star": "both",
+   "item": "Images by other observatories between 2019 and 2026 were not searched one by one"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"microlensing event\" OR full:\"microlensing events\" OR full:\"microlensing candidate\" OR full:\"lens candidate\" OR full:\"lens candidates\") AND (full:\"commissioning\" OR full:\"first images\") AND year:2026-2027",
+    "papers": 35
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"Galactic Center\" OR full:\"Galactic Centre\" OR full:\"Galactic bulge\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"transient\" OR abs:\"transients\" OR abs:\"faded\" OR abs:\"dimming\") AND year:2026-2027",
+    "papers": 76
+   },
+   {
+    "query": "(abs:\"Galactic Center\" OR abs:\"Galactic Centre\") AND (abs:\"JWST\" OR abs:\"NIRCam\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"variables\" OR abs:\"microlensing\" OR abs:\"dimming\") AND year:2025-2027",
+    "papers": 13
+   },
+   {
+    "query": "(full:\"10678\") AND (full:\"JWST\" OR full:\"NIRCam\") AND year:2026-2027",
+    "papers": 5
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2611.24110\") OR identifier:\"arXiv:2611.24110\")",
+    "papers": 1
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2612.19240\") OR identifier:\"arXiv:2612.19240\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"13513688002714\" OR full:\"UGPS J174553.67-284556.3\" OR full:\"G000.1770+00.0376\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J174553\" OR full:\"J174554\" OR full:\"J174553.67\") AND database:astronomy",
+    "papers": 21
+   },
+   {
+    "query": "((full:\"J1745-2845\" OR full:\"J1746-2846\") OR (full:J174553* AND full:2845*) OR (full:J174554* AND full:2845*) OR (full:\"17 45 53\" AND full:\"28 45 56\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"13521881026985\" OR full:\"G000.1667-00.0699\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J174617\") AND database:astronomy",
+    "papers": 6
+   },
+   {
+    "query": "((full:\"J1746-2849\" OR full:\"J1746-2850\") OR (full:J174617* AND full:2849*) OR (full:\"17 46 17\" AND full:\"28 49 48\")) AND database:astronomy",
+    "papers": 46
+   }
+  ]
+ }
+}

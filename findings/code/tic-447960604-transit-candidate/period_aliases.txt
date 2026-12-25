@@ -1,0 +1,31 @@
+=== 282901810
+S6: tc 1487.3203+-0.0045 depth 10.59+-0.85 ppt T14 5.82 h chi2 0.87
+S33: tc 2207.8925+-0.0022 depth 9.41+-0.58 ppt T14 4.93 h chi2 0.92
+S87: tc 3672.2694+-0.0020 depth 9.05+-0.59 ppt T14 4.50 h chi2 1.11
+  P 23.24410 +- 0.00004  T0 1487.3240; O-C min [-5.2  1.9 -0.5]
+  S111 epoch 125 BTJD 4392.8370; E126 (Jan 10) BJD 2461416.0811
+  P/2: 3 other epochs, mean depth -0.35 +- 0.41 ppt
+  P/3: 6 other epochs, mean depth -0.20 +- 0.28 ppt
+  P/4: 8 other epochs, mean depth -0.14 +- 0.23 ppt
+  P/5: 12 other epochs, mean depth -0.02 +- 0.18 ppt
+=== 447960604
+S8: tc 1522.8628+-0.0042 depth 14.12+-0.85 ppt T14 7.76 h chi2 0.98
+S36: tc 2286.0583+-0.0034 depth 11.73+-0.65 ppt T14 7.48 h chi2 1.06
+S110: tc 4357.7696+-0.0021 depth 11.08+-0.60 ppt T14 6.89 h chi2 1.20
+  P from S8-S110 /26 = 109.03487; S36 O-C -70 min
+  set-B dip S9 1566.27: depth 8.2 +- 0.6 ppt ; last cadence 1568.45
+  set-B dip S89 3746.733: depth 9.8 +- 0.9 ppt ; last cadence 3746.95
+  set-B dip S110 4369.663: depth 10.2 +- 1.7 ppt ; last cadence 4370.67
+  aliases of the 109-d transits (which n divides both 763.19 and 2071.71 d):
+  P/2 = 54.52 d: 1 epochs, mean 0.6+-0.6 ppt; strongest veto S62 2994.83: 0.6+-0.6
+  P/3 = 36.34 d: 2 epochs, mean -0.3+-0.5 ppt; strongest veto S62 3013.01: 0.2+-0.6
+  P/4 = 27.26 d: 4 epochs, mean 0.4+-0.3 ppt; strongest veto S9 1550.12: 0.3+-0.6
+  P/5 = 21.81 d: 4 epochs, mean 0.4+-0.3 ppt; strongest veto S35 2264.3: 0.2+-0.6
+  P/6 = 18.17 d: 6 epochs, mean -0.3+-0.3 ppt; strongest veto S36 2304.28: -1.3+-0.6
+  P/7 = 15.58 d: 6 epochs, mean 0.1+-0.3 ppt; strongest veto S36 2301.68: -0.9+-0.6
+  P/8 = 13.63 d: 10 epochs, mean 0.7+-0.2 ppt; strongest veto S9 1550.12: 0.3+-0.6
+  P/9 = 12.11 d: 10 epochs, mean -0.1+-0.2 ppt; strongest veto S9 1547.09: -2.2+-0.6
+  P/10 = 10.90 d: 10 epochs, mean 0.1+-0.2 ppt; strongest veto S36 2297.01: -1.0+-0.5
+  P/11 = 9.91 d: 14 epochs, mean -0.2+-0.2 ppt; strongest veto S110 4367.68: -0.8+-0.5
+  P/12 = 9.09 d: 15 epochs, mean -0.0+-0.2 ppt; strongest veto S110 4366.86: 0.7+-0.5
+  P/13 = 8.39 d: 17 epochs, mean 0.1+-0.2 ppt; strongest veto S110 4366.16: -0.1+-0.6

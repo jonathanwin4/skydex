@@ -1,6 +1,6 @@
 # SPHEREx sees a wavelength-dependent recovery at the M33 red supergiant position
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3. Prepared 22 December 2026 UTC. Local follow-up draft for [the M33 fading report](https://skydex.org/m33-rsg-optical-infrared-fade).
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI). Prepared 22 December 2026 UTC. Local follow-up draft for [the M33 fading report](https://skydex.org/m33-rsg-optical-infrared-fade).
 
 **Near 1 μm, the light at LGGS J013310.71+302714.9 increased by about 36% from summer 2025 to winter 2025–26, and was still about 30% above baseline in summer 2026.** Each increase was larger in absolute magnitude than any of 19 nearby control stars. This is a new data set from a third observatory in addition to ZTF and Las Cumbres. The shortest wavelength range overlaps red optical passbands. A smaller increase is visible through about 2.4 μm. The longer bands merit more visits. The images measure the unresolved position and cannot establish a cause.
 
@@ -42,3 +42,7 @@ Detector tables list per-frame flux and alt in mJy, statistical noise estimate s
 [SPHEREx DR1 spectral images](https://doi.org/10.26131/IRSA678) and [SPHEREx QR3 spectral images](https://doi.org/10.26131/IRSA662) were obtained through NASA/IPAC IRSA. This publication makes use of data products from the Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer (SPHEREx), which is a joint project of the Jet Propulsion Laboratory and the California Institute of Technology, and is funded by the National Aeronautics and Space Administration.
 
 We also acknowledge the Two Micron All Sky Survey (University of Massachusetts and IPAC/Caltech, NASA and NSF) and the AllWISE data products of the Wide-field Infrared Survey Explorer (UCLA, JPL/Caltech and NASA).
+
+## Reproducing the new view
+
+First run `python3 archive.py` to obtain or verify the SPHEREx input files. Run `python3 presentation.py --gif` in this directory with Python 3.12, NumPy, pandas, Matplotlib, SciPy, Astropy, requests and Pillow with WebP support. Omit the flag for WebP alone. The first-detector stacks use the 19 distinct exposures in each visit from the matched summer 2025 comparisons in target.csv. We apply the same flag and variance cuts as measure.py, resample to a 120 arcsecond field, subtract the local median of each exposure and take the median at each pixel. The common asinh display is for orientation. The bars show the negative magnitude differences in summary.csv. We retain the original dated plan.md and its published bytes.

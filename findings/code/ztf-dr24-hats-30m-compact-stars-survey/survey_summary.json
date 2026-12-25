@@ -1,0 +1,131 @@
+{
+  "survey_id": "ztf-dr24-hats-30m-compact-stars-survey",
+  "archive": {
+    "name": "ZTF DR24 Enhanced HATS Parquet Collection",
+    "s3_prefix": "s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/",
+    "total_archive_light_curves": 5400000000,
+    "total_archive_tb": 8.4,
+    "baseline_years": "2018-2026",
+    "bands": ["g", "r", "i"],
+    "magnitude_range_g": "14.0-20.8"
+  },
+  "production_sweep": {
+    "targeted_northern_gaia_compact": {
+      "sky_cut": "Dec > -30 deg",
+      "partitions_scanned": 12364,
+      "partitions_total": 12364,
+      "extract_errors": 0,
+      "catalog_targets": 287319,
+      "catalog_breakdown": {
+        "gentile_fusillo_2021_wd": 247946,
+        "culpan_2022_sdb": 36241,
+        "gaia_dr4_compact": 59969,
+        "gaia_dr4_nss_highfm_varicc": 6281,
+        "embedded_controls": 16
+      },
+      "clean_stars_swept": 267309,
+      "match_rate_pct": 93.04,
+      "gpu_hours_l4": 0.39,
+      "raw_triggers": {
+        "ch1_dwd": 2870,
+        "ch2a_bls": 675,
+        "ch2b_debris": 1399,
+        "ch3_slb": 1200,
+        "ch4_vanish": 2
+      }
+    },
+    "broad_hats_wave1": {
+      "partitions": 160,
+      "regions": "Galactic Plane + High-Cadence North",
+      "raw_rows": 105003758,
+      "clean_stars_swept": 19978592,
+      "pass2_blue_lisa_stars": 125890,
+      "gb_read": 232.3,
+      "gpu_hours_l4": 5.12,
+      "sustained_fleet_lc_per_s": 15010,
+      "raw_triggers": {
+        "ch1_dwd": 19196,
+        "ch2a_bls": 11519,
+        "ch2b_debris": 741,
+        "ch3_slb": 10447,
+        "ch4_vanish": 19
+      }
+    },
+    "broad_hats_wave2": {
+      "partitions": 160,
+      "regions": "High-Cadence North + Mid-Latitude Halo",
+      "raw_rows": 82279154,
+      "clean_stars_swept": 9995251,
+      "pass2_blue_lisa_stars": 188826,
+      "gb_read": 112.19,
+      "gpu_hours_l4": 2.73,
+      "sustained_fleet_lc_per_s": 10742,
+      "raw_triggers": {
+        "ch1_dwd": 19480,
+        "ch2a_bls": 4072,
+        "ch2b_debris": 597,
+        "ch3_slb": 2363,
+        "ch4_vanish": 2
+      }
+    },
+    "totals": {
+      "broad_partitions": 320,
+      "broad_raw_rows": 187282912,
+      "broad_clean_stars": 29973843,
+      "broad_gb_read": 344.49,
+      "total_clean_stars_swept": 30241152,
+      "total_gpu_hours_l4": 8.24,
+      "raw_triggers": {
+        "ch1_dwd": 41546,
+        "ch2a_bls": 16266,
+        "ch2b_debris": 2737,
+        "ch3_slb": 14010,
+        "ch4_vanish": 23
+      }
+    }
+  },
+  "calibrated_time_shuffled_null": {
+    "n_real_ztf_stars": 14939,
+    "gate_max_fp_rate": 0.001,
+    "channels": [
+      {"stat": "coh_h1_sde", "label": "H=1 Coherent NUFFT", "threshold": 21.0, "p99": 15.50, "p999": 17.82, "max": 20.28, "n_fp": 0, "fp_rate": 0.000000},
+      {"stat": "coh_h2_sde", "label": "H=2 Toeplitz-Cholesky", "threshold": 18.0, "p99": 12.14, "p999": 13.63, "max": 22.85, "n_fp": 3, "fp_rate": 0.000201},
+      {"stat": "sub_h1_sde", "label": "4-Chunk H=1 Chirp", "threshold": 13.5, "p99": 9.86, "p999": 11.39, "max": 14.71, "n_fp": 1, "fp_rate": 0.000067},
+      {"stat": "sub_h2_sde", "label": "4-Chunk H=2 Chirp", "threshold": 11.0, "p99": 8.19, "p999": 9.48, "max": 10.42, "n_fp": 0, "fp_rate": 0.000000},
+      {"stat": "bls_snr", "label": "Dip-Pair cBLS (LOO)", "threshold": 14.0, "p99": 6.32, "p999": 10.23, "max": 29.37, "n_fp": 7, "fp_rate": 0.000469},
+      {"stat": "slb_snr", "label": "Symmetric Positive Pulse", "threshold": 10.5, "p99": 6.56, "p999": 8.33, "max": 15.66, "n_fp": 3, "fp_rate": 0.000201},
+      {"stat": "van_step", "label": "Permanent Step Drop (mag)", "threshold": 1.5, "p99": 0.00, "p999": 0.00, "max": 0.00, "n_fp": 0, "fp_rate": 0.000000}
+    ]
+  },
+  "synthetic_injections": [
+    {"signal_class": "Constant-P LISA DWDs (P=5.5-85 min, amp=0.08-0.45 mag)", "recovered": 118, "tested": 118, "rate": 1.0000},
+    {"signal_class": "Chirping LISA DWDs (P=5.8-12 min, Pdot=-2.4e-11 s/s)", "recovered": 62, "tested": 64, "rate": 0.9688},
+    {"signal_class": "Permanent Vanishing Stars (+1.8 to +3.5 mag drop)", "recovered": 54, "tested": 64, "rate": 0.8438},
+    {"signal_class": "Narrow WD Transiting Planets (P=0.25-8 d, dur=6-15 min, >=3 in-transit)", "recovered": 70, "tested": 101, "rate": 0.6931},
+    {"signal_class": "Self-Lensing Positive Pulses (tE=1-6 d, amp=0.10-0.35 mag, >=5 in-pulse)", "recovered": 56, "tested": 106, "rate": 0.5283}
+  ],
+  "vetting_and_discoveries": {
+    "xmatch_catalogs": ["Gaia DR3", "Gaia DR3 Variability", "AAVSO VSX", "Chen+2020 ZTF", "Burdge+2020", "SIMBAD", "arXiv/OpenAlex"],
+    "known_variables_recovered_in_shortlist": {
+      "vsx": 46,
+      "gaia_dr3_variability": 24,
+      "chen_2020_ztf": 5,
+      "landmark_blind_rediscoveries": ["ZTF J2008+4449 (Gandalf)", "ZTF J1924+3104"]
+    },
+    "tier1_unpublished_discoveries_count": 12,
+    "tier1_breakdown": {
+      "ultra_compact_coherent_wds": 6,
+      "zz_ceti_pulsators": 2,
+      "deeply_eclipsing_isolated_wds": 2,
+      "galactic_plane_microlensing_2024": 1,
+      "permanent_multi_band_fading_event": 1
+    },
+    "rejected_artifact_categories": [
+      {"category": "High-proper-motion ZTF aperture walk-offs", "examples": ["Gaia DR3 1251824057289839744 (PM=1490.9 mas/yr)", "Gaia DR3 2017484922214792576 (PM=405.2 mas/yr)", "Gaia DR3 4239394993339665664 (PM=96.1 mas/yr)"]},
+      {"category": "Single-bin harmonic spikes failing FP64 GLS", "examples": ["Gaia DR3 898348313253395968 (GLS=0.0084, g-r=0.137)"]},
+      {"category": "Saturated i-only stars, single-night glitches, and overlapping ZTF field zero-point offsets", "examples": ["Gaia DR3 1691946570339907840 (G=11.55, i-only)", "Gaia DR3 1746652152905545856 (2 glitch epochs)", "RA=70.9809 Dec=+77.1012 (0.4m field offset)"]},
+      {"category": "Dwarf novae / CV outbursts (asymmetric rapid rise)", "examples": ["4 broad-field outbursts with flare tr/td = 0.03-0.28"]},
+      {"category": "Random 3-point cBLS noise alignments", "examples": ["4 unresolved low-significance dip alignments"]}
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "CTRL_M31_2014_DS1": {
+    "n_clean_ep": 25,
+    "mag_early": 13.131044,
+    "mag_peak": 12.833665,
+    "mag_late": 14.371248,
+    "dmag_peak": -0.297378,
+    "dmag_late": 1.240204,
+    "snr_dflux_peak": 16.994499,
+    "snr_dflux_late": -30.675425
+  },
+  "CTRL_WOH_G64": {
+    "n_clean_ep": 5,
+    "mag_early": 8.046968,
+    "mag_peak": 7.691512,
+    "mag_late": 8.149599,
+    "dmag_peak": -0.355457,
+    "dmag_late": 0.102631,
+    "snr_dflux_peak": 42.350762,
+    "snr_dflux_late": -4.625019
+  },
+  "GAIA_FADE_01": {
+    "n_clean_ep": 17,
+    "mag_early": 9.762167,
+    "mag_peak": 9.239413,
+    "mag_late": 9.757152,
+    "dmag_peak": -0.522754,
+    "dmag_late": -0.005015,
+    "snr_dflux_peak": 609.672711,
+    "snr_dflux_late": 1.380349
+  },
+  "GAIA_FADE_02": {
+    "n_clean_ep": 17,
+    "mag_early": 8.575953,
+    "mag_peak": 8.194395,
+    "mag_late": 8.634012,
+    "dmag_peak": -0.381559,
+    "dmag_late": 0.058059,
+    "snr_dflux_peak": 567.387274,
+    "snr_dflux_late": -208.008987
+  },
+  "GAIA_FADE_07": {
+    "n_clean_ep": 23,
+    "mag_early": 8.879974,
+    "mag_peak": 8.408477,
+    "mag_late": 8.662227,
+    "dmag_peak": -0.471497,
+    "dmag_late": -0.217747,
+    "snr_dflux_peak": 924.489672,
+    "snr_dflux_late": 379.436365
+  },
+  "GAIA_FADE_09": {
+    "n_clean_ep": 9,
+    "mag_early": 8.815553,
+    "mag_peak": 8.717053,
+    "mag_late": 9.10336,
+    "dmag_peak": -0.0985,
+    "dmag_late": 0.287807,
+    "snr_dflux_peak": 175.416059,
+    "snr_dflux_late": -423.863207
+  },
+  "GAIA_FADE_10": {
+    "n_clean_ep": 15,
+    "mag_early": 9.970372,
+    "mag_peak": 9.948769,
+    "mag_late": 9.95629,
+    "dmag_peak": -0.021603,
+    "dmag_late": -0.014082,
+    "snr_dflux_peak": 31.583571,
+    "snr_dflux_late": 18.688548
+  }
+}

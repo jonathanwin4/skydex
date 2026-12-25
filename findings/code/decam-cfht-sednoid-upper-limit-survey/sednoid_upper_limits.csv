@@ -1,0 +1,9 @@
+survey,band_eq,mag_val,a_eff_short_deg2,a_eff_long_deg2,a_eff_c1_deg2,a_eff_total_deg2,ul95_deg2,notes
+DECam W84 (Campaigns 1+2),VR_eq <= 24.0,24.0,21.38,5.36,0.0,26.74,0.1122,Unlocked by v8 soft-Huber (<0.140 deg^-2 strictly 70-300 AU)
+DECam W84 (Campaigns 1+2),VR_eq <= 24.5,24.5,15.43,3.19,0.0,18.63,0.161,Short-baseline r/g tiles
+DECam W84 (Campaigns 1+2),VR_eq <= 24.8,24.8,8.7,2.18,0.0,10.88,0.2757,r_50% knee of 6-night 2017B-0253 tiles
+DECam W84 (Campaigns 1+2),VR_eq <= 25.0,25.0,4.63,1.53,5.29,11.45,0.262,Combined Campaign 1 (S01+S05) + Campaign 2 calibrated
+DECam W84 (Campaigns 1+2),VR_eq <= 25.5,25.5,0.51,0.36,5.0,5.87,0.5111,Dominated by deep VR fields S01 + S05
+DECam W84 (Campaigns 1+2),VR_eq <= 26.0,26.0,0.04,0.05,3.62,3.72,0.8065,Deep VR S01 + S05 tail
+DECam W84 (Campaigns 1+2),VR_eq <= 26.5,26.5,0.0,0.01,2.06,2.07,1.4493,Injection-weighted (<1.14 deg^-2 at S01 2.64 deg^2 geometric VR_50%=26.65)
+CFHT MegaCam 568 (Ultra-Deep),r/gri <= 25.9,25.9,7.02,0.0,0.0,7.02,0.4274,7 ultra-deep injection-verified Maunakea fields (flat m_50%=25.91-26.02 AB across 70-300 AU)

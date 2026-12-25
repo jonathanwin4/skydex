@@ -1,0 +1,27 @@
+telescope,filter,date,year,light,mag_fainter,error,source
+Hubble,F814W,2001-07-06,2001.509,visible,-0.23,0.14,2003 value minus 0.075 +- 0.13 (against 13 field stars)
+Hubble,F555W,2003-12-10,2003.939,visible,-0.16,0.04,hubble_webb_stars.csv
+Hubble,F153M,2011-05-09,2011.35,infrared,0,0.05,reference for infrared light
+Hubble,F555W,2014-01-18,2014.047,visible,0,0.03,reference for visible light
+Hubble,F547M,2014-12-07,2014.931,visible,0,0.03,hubble_webb_stars.csv
+Hubble,F547M,2015-01-09,2015.022,visible,0,0.03,hubble_webb_stars.csv
+DECam,i,2017-01-21,2017.055,visible,0.558,0.1,decam.csv
+DECam,g,2017-06-03,2017.419,visible,0.682,0.1,decam.csv
+DECam,r,2017-06-04,2017.422,visible,0.674,0.1,decam.csv
+Hubble,F160W,2018-01-15,2018.038,infrared,1.33,0.1,hubble_webb_stars.csv
+DECam,i,2021-08-18,2021.627,visible,0.846,0.1,decam.csv
+DECam,r,2022-10-10,2022.772,visible,0.295,0.1,decam.csv
+DECam,i,2022-10-10,2022.772,visible,0.389,0.1,decam.csv
+DECam,g,2022-10-17,2022.791,visible,0.331,0.1,decam.csv
+DECam,r,2022-10-17,2022.791,visible,0.307,0.1,decam.csv
+DECam,i,2022-10-17,2022.791,visible,0.374,0.1,decam.csv
+Webb,F200W,2023-10-20,2023.799,infrared,0.01,0.12,hubble_webb_stars.csv
+Euclid,VIS,2023-12-08,2023.934,visible,0,0.05,euclid_2023.csv
+Euclid,H,2023-12-08,2023.934,infrared,0.02,0.1,euclid_2023.csv
+DECam,i,2025-11-14,2025.868,visible,1.191,0.11,decam.csv
+DECam,r,2025-11-18,2025.879,visible,1.062,0.12,decam.csv
+DECam,i,2025-11-18,2025.879,visible,1.237,0.14,decam.csv
+DECam,i,2025-11-20,2025.884,visible,1.215,0.11,decam.csv
+DECam,i,2025-12-05,2025.925,visible,1.164,0.16,decam.csv
+DECam,i,2025-12-31,2025.997,visible,1.247,0.14,decam.csv
+Webb,F150W,2026-11-04,2026.841,infrared,1.5,0.1,hubble_webb_stars.csv

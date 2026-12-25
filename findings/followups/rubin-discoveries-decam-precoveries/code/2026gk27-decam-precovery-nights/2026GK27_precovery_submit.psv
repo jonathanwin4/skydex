@@ -1,0 +1,44 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Exposures of 2018 June 12 to 15 UT are from DECam program 2018A-0276 (225 s r, 250 s z,
+! line 260 s g; field of the galaxy cluster Abell 3571).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. Magnitudes
+! line use the CCD zero points of the Legacy Surveys DR11 image table shifted by offsets to
+! line Pan-STARRS1 measured in other fields (the object is south of the Pan-STARRS1 limit).
+! line remarks give the exposure number and CCD.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+2026 GK27|CCD|W84|2018-06-12T22:53:48.3Z|207.269731|-31.871907|0.11|0.11|Gaia3|22.44|0.16|z||250|0.84||DECam exp 752444 CCD S31; z 250s; S/N 6.9
+2026 GK27|CCD|W84|2018-06-12T22:58:28.2Z|207.269645|-31.871866|0.09|0.09|Gaia3|22.23|0.13|z||250|0.91||DECam exp 752445 CCD S31; z 250s; S/N 8.1
+2026 GK27|CCD|W84|2018-06-12T23:03:08.3Z|207.269582|-31.871819|0.09|0.09|Gaia3|22.39|0.14|z||250|0.88||DECam exp 752446 CCD S31; z 250s; S/N 7.7
+2026 GK27|CCD|W84|2018-06-12T23:21:44.0Z|207.269492|-31.871681|0.07|0.07|Gaia3|22.30|0.11|z||250|1.01||DECam exp 752450 CCD S31; z 250s; S/N 10.2
+2026 GK27|CCD|W84|2018-06-12T23:31:00.9Z|207.269410|-31.871620|0.07|0.07|Gaia3|22.32|0.10|z||250|1.02||DECam exp 752452 CCD S31; z 250s; S/N 10.5
+2026 GK27|CCD|W84|2018-06-12T23:35:39.8Z|207.269392|-31.871583|0.07|0.07|Gaia3|22.39|0.11|z||250|1.01||DECam exp 752453 CCD S31; z 250s; S/N 10.2
+2026 GK27|CCD|W84|2018-06-12T23:54:15.3Z|207.269212|-31.871481|0.10|0.10|Gaia3|22.43|0.14|z||250|0.90||DECam exp 752457 CCD S31; z 250s; S/N 8.0
+2026 GK27|CCD|W84|2018-06-13T03:22:23.8Z|207.267602|-31.870093|0.07|0.07|Gaia3|23.56|0.09|g||260|1.06||DECam exp 752494 CCD S31; g 260s; S/N 11.5
+2026 GK27|CCD|W84|2018-06-14T02:00:28.3Z|207.257607|-31.861195|0.04|0.04|Gaia3|22.79|0.05|r||225|1.33||DECam exp 752745 CCD S31; r 225s; S/N 21.3
+2026 GK27|CCD|W84|2018-06-14T02:04:42.8Z|207.257572|-31.861179|0.05|0.05|Gaia3|22.84|0.05|r||225|1.30||DECam exp 752746 CCD S31; r 225s; S/N 20.0
+2026 GK27|CCD|W84|2018-06-14T02:21:37.1Z|207.257478|-31.861056|0.05|0.05|Gaia3|22.84|0.06|r||225|1.29||DECam exp 752750 CCD S31; r 225s; S/N 19.6
+2026 GK27|CCD|W84|2018-06-14T02:30:04.5Z|207.257386|-31.861013|0.05|0.05|Gaia3|22.79|0.05|r||225|1.30||DECam exp 752752 CCD S31; r 225s; S/N 20.1
+2026 GK27|CCD|W84|2018-06-14T02:34:18.3Z|207.257377|-31.860981|0.05|0.05|Gaia3|22.86|0.06|r||225|1.29||DECam exp 752753 CCD S31; r 225s; S/N 19.3
+2026 GK27|CCD|W84|2018-06-14T23:48:32.2Z|207.248266|-31.852634|0.05|0.05|Gaia3|22.97|0.07|r||225|1.21||DECam exp 752977 CCD S31; r 225s; S/N 16.2
+2026 GK27|CCD|W84|2018-06-14T23:52:47.7Z|207.248263|-31.852611|0.04|0.04|Gaia3|22.83|0.06|r||225|1.29||DECam exp 752978 CCD S31; r 225s; S/N 19.6
+2026 GK27|CCD|W84|2018-06-15T00:09:41.6Z|207.248145|-31.852506|0.05|0.05|Gaia3|22.87|0.06|r||225|1.26||DECam exp 752982 CCD S31; r 225s; S/N 18.3
+2026 GK27|CCD|W84|2018-06-15T00:18:11.1Z|207.248063|-31.852437|0.05|0.05|Gaia3|22.83|0.06|r||225|1.27||DECam exp 752984 CCD S31; r 225s; S/N 18.4
+2026 GK27|CCD|W84|2018-06-15T00:22:26.0Z|207.248043|-31.852408|0.05|0.05|Gaia3|22.86|0.06|r||225|1.27||DECam exp 752985 CCD S31; r 225s; S/N 18.5
+2026 GK27|CCD|W84|2018-06-15T00:39:18.3Z|207.247914|-31.852304|0.04|0.04|Gaia3|22.83|0.05|r||225|1.33||DECam exp 752989 CCD S31; r 225s; S/N 21.4

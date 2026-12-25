@@ -1,0 +1,17 @@
+gaia_dr4_source_id,population,n_exp,rvspecfit_drv_kms,ccf_dv_kms,ccf_corr,has_emission_lines,kill_class,reason
+3094687557843531776,A1_WD,2,365.2,39.4,0.640,true,EMISSION_LINE_BLOWUP,Emission-line/CV rvspecfit velocity blowup refuted by cframe CCF (+39.4 km/s)
+3958162012257966336,A1_WD,10,1328.5,22.9,0.968,true,EMISSION_LINE_BLOWUP,Extreme 1328.5 km/s rvspecfit blowup refuted by cframe CCF (+22.9 km/s)
+712969420156202240,A1_WD,25,1078.5,-226.9,0.806,true,EMISSION_LINE_BLOWUP,Emission-line/CV rvspecfit velocity blowup across 25 exposures
+3762364413261335936,A1_WD,3,382.7,-115.3,0.665,true,EMISSION_LINE_BLOWUP,Emission-line/CV rvspecfit velocity blowup; opposite-sign CCF
+794958245595862272,A1_WD,3,119.0,17.7,0.677,true,EMISSION_LINE_BLOWUP,Emission-line rvspecfit artifact refuted by cframe CCF (+17.7 km/s)
+3652672391630956032,A1_WD,4,354.9,216.7,0.747,true,EMISSION_LINE_BLOWUP,Emission-line/CV Balmer core contamination
+1071066510346365440,A1_WD,6,521.0,17.0,0.669,true,EMISSION_LINE_BLOWUP,Emission-line rvspecfit blowup refuted by cframe CCF (+17.0 km/s)
+1621878538298121984,A1_WD,2,841.0,-141.7,0.801,true,EMISSION_LINE_BLOWUP,Emission-line/CV rvspecfit blowup; opposite-sign CCF
+3204352783173513728,A2_sdB_ELM,2,801.4,-492.4,0.567,true,EMISSION_LINE_BLOWUP,Emission-line/CV velocity blowup; opposite-sign low-r CCF
+429428976503723392,B1_TrueGiant,2,421.0,-52.2,0.855,true,EMISSION_LINE_BLOWUP,Apparent f(M)=6.45 Msun BH impostor killed by H-alpha emission and CCF=-52.2 km/s
+2856538355788369792,A1_WD,8,215.3,291.6,0.571,true,EMISSION_LINE_BLOWUP,Emission-line contamination and low-correlation CCF (r=0.571)
+3796806374483585664,B1_TrueGiant,4,84.6,23.7,0.830,true,EMISSION_LINE_BLOWUP,Apparent f(M)=0.67 Msun subgiant+NS impostor killed by chromospheric emission and CCF=+23.7 km/s
+2772646924259316352,A1_WD,3,169.7,-5.3,0.919,false,TEMPLATE_FLIP,Broad-line rvspecfit template flip refuted by cframe CCF (-5.3 km/s at r=0.919)
+419576115365468160,B2_HighRUWE,9,69.2,182.5,0.624,false,TEMPLATE_FLIP,Inconsistent low-r CCF vs rvspecfit across 9 exposures
+3915026861134449664,A1_WD,4,100.7,45.4,0.953,false,TEMPLATE_FLIP,Broad-line rvspecfit overestimate refuted by cframe CCF (+45.4 km/s)
+1490684952605683456,A1_WD,2,136.3,-84.7,0.941,false,TEMPLATE_FLIP,Broad-line rvspecfit template flip; opposite-sign cframe CCF (-84.7 km/s)

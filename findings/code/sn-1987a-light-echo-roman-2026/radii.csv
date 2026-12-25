@@ -1,0 +1,10 @@
+profile,arc,telescope,date,pa_from_deg,pa_to_deg,radius_1_arcsec,radius_2_arcsec,radius_2_scatter_arcsec,radius_2_signal_to_noise,hubble_minus_roman_east_arcsec,hubble_minus_roman_north_arcsec
+patch_2001,"inner ring, towards the patch",Hubble,2001-02-15,92,95,157.3,156.43,0.64,6.4,0.359,0.327
+patch_2021,"inner ring, towards the patch",Hubble,2021-01-07,92,95,246.9,247.34,0.36,4.4,-0.016,-0.009
+patch_2021,"inner ring, towards the patch",Roman,2026-12-15,92,95,266.2,266.49,1.27,6.7,,
+inner_2021,"inner ring, farther south",Hubble,2021-01-07,98,101,257.3,257.77,0.3,7.8,-0.016,-0.009
+inner_2021,"inner ring, farther south",Roman,2026-12-15,98,101,278.0,278.43,0.22,6.4,,
+outer_east,"outer ring, east",Hubble,2014-08-16,87,91,313.6,314.47,0.6,10.3,-0.029,-0.009
+outer_east,"outer ring, east",Roman,2026-12-15,87,91,382.1,383.24,1.33,11.8,,
+outer_west,"outer ring, west",Hubble,2010-01-31,261,265,297.0,296.93,0.28,13.1,-0.038,-0.032
+outer_west,"outer ring, west",Roman,2026-12-15,261,265,386.0,385.83,0.57,7.9,,

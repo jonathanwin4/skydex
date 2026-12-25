@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-23",
+ "positions": {"drop": [159.4247, -58.7557], "sibling": [159.5539, -58.5098]},
+ "searches": [
+  {"where": "SIMBAD", "what": "cones of 90 arcsec (drop) and 60 arcsec (sibling)", "result": "nothing within 20 arcsec of the drop; nearest is a Chandra X-ray source at 21.7 arcsec; gas clump [DVG2015] 37 at 45 arcsec. Sibling: gas clump [DVG2015] 47 at 19 arcsec, otherwise nothing within 45 arcsec. Control: HD 92207 found", "checked": true},
+  {"where": "VizieR, single catalogues, 5 arcsec", "what": "globulettes in Carina (J/A+A/565/A107), Chandra sources of Gum 31 (J/A+A/564/A120), Herschel sources (J/A+A/549/A67), VPHAS+ (II/341), 2MASS, AllWISE, Gaia DR3, dark clouds (VII/244A)", "result": "one Gaia DR3 star 4.8 arcsec west of the drop, nothing else; every catalogue answered a wider control search", "checked": true},
+  {"where": "Globulettes in the Carina Nebula (J/A+A/565/A107)", "what": "all 288 positions", "result": "all lie south of declination -59.33, outside this field", "checked": true},
+  {"where": "arXiv:1506.08160 (870 micron clumps in Gum 31)", "what": "full text and clump table", "result": "no small dark drop described; the drop lies 45 arcsec from the centre of clump 37 (64 x 60 arcsec), the sibling 19 arcsec from the centre of clump 47 (90 x 81 arcsec)", "checked": true},
+  {"where": "arXiv:2210.01101 (JWST jets in NGC 3324)", "what": "full text", "result": "no globule or dark drop mentioned; its JWST images do not cover either place", "checked": true},
+  {"where": "arXiv:2612.34154 (Roman images of Orion and NGC 3324, 21 December 2026)", "what": "full text", "result": "discs, jets and proplyds; for NGC 3324 the source of MHO 1635, 10 arcmin away; no dark drop mentioned", "checked": true},
+  {"where": "arXiv:1302.0007 (young stars in Gum 31), arXiv:1502.03798 (Carina pillars, globules and jets)", "what": "full text", "result": "small pillars at the edges of the bubble; NGC 3324 only for jets", "checked": true},
+  {"where": "arXiv:astro-ph/0602545 (Hubble search for small clouds in eight nebulae, 2006)", "what": "full text", "result": "two Hubble fields in NGC 3324 (10 36 51 -58 40 44 and 10 37 19 -58 36 11), smooth and without small fragments; neither covers the drop or the sibling", "checked": true},
+  {"where": "NASA ADS", "what": "abstracts with NGC 3324, Gum 31, Cosmic Cliffs (128); full text NGC 3324 or Gum 31 with globulette, proplyd or cometary globule (21); globulette (17)", "result": "no title points to a globule here", "checked": true},
+  {"where": "arXiv, Zenodo", "what": "Gum 31, NGC 3324, Cosmic Cliffs, globulette", "result": "nothing on this object. Zenodo's free-text search returns mostly unrelated records", "checked": true},
+  {"where": "Skydex", "what": "published entries and open pull requests, by position, name and topic", "result": "no entry within 5 arcmin of either place; roman-1059-carina uses the same Roman programme but another place, 0.7 degrees away", "checked": true},
+  {"where": "NASA, Roman picture of the Carina Nebula Complex, 7 December 2026", "what": "picture, captions and five close-ups", "result": "the drop is in the full picture, but not in a close-up or caption", "checked": true},
+  {"where": "ESO picture eso1207a (2012)", "what": "both places, lined up on a bright star", "result": "drop: at most a smudge without a shape; sibling not seen", "checked": true},
+  {"where": "Hubble and JWST images at MAST", "what": "both places", "result": "not covered", "checked": true},
+  {"where": "Amateur picture galleries", "what": "web search by name of the nebula", "result": "many pictures of the whole nebula; galleries can't be searched by position and were not opened one by one", "checked": false},
+  {"where": "VizieR, all catalogues at once; SPICY, Spitzer dark clouds, Gum 31 young-star and VISTA Carina tables in VizieR; social media", "what": "", "result": "no usable answer or not searched", "checked": false}
+ ]
+}

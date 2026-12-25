@@ -50,3 +50,11 @@ The [Villanova entry](https://tessebs.villanova.edu/178938417), [SPOC trigger re
 `checks.csv` records the original requests and their status. The first ExoFOP response was a help page. A later structured lookup returned TIC 178938417 and its alternative identifiers. Some earlier DOI searches used DataCite. Later arXiv and Zenodo searches succeeded. Direct SIMBAD queries failed. We found no earlier measurement of the 2020–26 change in eclipse spacing in the sources reviewed.
 
 Data from NASA TESS, SPOC and MAST, ESA Gaia and DPAC, ASAS, NEOWISE, NASA/IPAC IRSA, AAVSO VSX and CDS VizieR. Follow the archive acknowledgements when reusing the observations.
+
+## Reproducing the new view
+
+Run `python3 presentation.py --gif` in this directory with Python 3.12, NumPy, pandas, Matplotlib, SciPy, Astropy, requests and Pillow with WebP support. Omit the flag for WebP alone. The script checks the Legacy Surveys FITS downloads by SHA-256, applies a mild Gaussian smoothing and a colour-preserving asinh stretch, and locates the target with the FITS world coordinate system. The sky view does not enter the timing analysis.
+
+The display groups the 17 complete pairs from results/pairs.csv into the four intervals in the published table. It subtracts the sector 32 median and converts days to minutes. In each group the upper curve uses the median fitted depth, full width at half maximum and shape exponent of the matched A eclipses from results/raw.csv. It follows the profile in second.py, centred at the median gap relative to sector 32. Thus each curve illustrates a group of fits. The full individual timings are plotted below.
+
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).

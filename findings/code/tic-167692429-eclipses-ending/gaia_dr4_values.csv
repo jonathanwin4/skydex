@@ -1,0 +1,16 @@
+table,solution,quantity,value,error
+gaia_source,,source_id,5286334086804980608,
+gaia_source,,phot_g_mean_mag,10.860874,
+gaia_source,,bp_rp,0.64842796,
+gaia_source,,parallax_mas,1.6513710743533547,0.010587503
+gaia_source,,phot_variable_flag,NON_VARIABLE,
+nss_two_body_orbit,SB2,period,10.263494362053653,0.0012275374
+nss_two_body_orbit,SB2,eccentricity,0.14806624003208077,0.020357365
+nss_two_body_orbit,SB2,semi_amplitude_primary,65.0459673579234,1.5278933
+nss_two_body_orbit,SB2,semi_amplitude_secondary,71.83993648484112,1.6997104
+nss_two_body_orbit,SB2,significance,42.572323,
+nss_two_body_orbit,Orbital,period,329.09402891313385,1.0649667
+nss_two_body_orbit,Orbital,eccentricity,0.5883012744899713,0.043019578
+nss_two_body_orbit,Orbital,inclination,88.08196523457649,1.5120053
+nss_two_body_orbit,Orbital,semi_major_axis,0.47428631336378807,0.0117235705
+nss_two_body_orbit,Orbital,significance,40.45579,

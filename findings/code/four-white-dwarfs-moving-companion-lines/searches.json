@@ -1,0 +1,187 @@
+{
+ "object": "GALEX J083531.7+315503, LB 567, SDSS J154119.84+120914.6, Ton 57",
+ "date": "2026-12-23",
+ "question": "Has anyone reported a moving emission line or an orbit for any of these white dwarfs? Were the periods and companions known?",
+ "answer": "All four periods were known, and so were hydrogen emission lines in two stars (one speed in one of them) and a candidate red dwarf partner in one. We found no earlier report of a moving line or an orbit, with the gaps listed at the end.",
+ "searches": [
+  {
+   "service": "arXiv 2407.13525 (Li & Zhang 2024, white dwarfs with Balmer emission in SDSS and LAMOST), full text",
+   "query": "all four",
+   "result": "J1541+1209: 0.1140253 d, H alpha and calcium emission, one emission speed of -183.0 +- 1.3 km/s from the summed SDSS spectrum, companion of about 0.080 suns from the infrared light. LB 567 (as SDSS J1006): close pair with hydrogen emission (type DA/Me, Fig. 2), 0.1055909 d, half of the 0.2118 d known before; such halved periods are left to be confirmed by velocities. Others not listed. No velocity curve"
+  },
+  {
+   "service": "arXiv 2609.04314 (Swan et al. 2026, DESI DR1 white dwarfs), full text and public tables",
+   "query": "all four",
+   "result": "J0835+3155: 0.184333083 d, reflection effect, white dwarf with red dwarf. LB 567, J1541+1209 and Ton 57 classed partly as white dwarf with main-sequence star. Velocities of the white dwarf's lines per exposure in the tables; no orbit and no speed of a companion"
+  },
+  {
+   "service": "VizieR J/MNRAS/477/4641 (Ren et al. 2018)",
+   "query": "5 arcsec",
+   "result": "J0835+3155: white dwarf with red dwarf; one H alpha speed of -146.29 +- 12.48 km/s from the summed SDSS spectrum of 2003; its LAMOST spectra of 2016 gave no speed; flagged as a candidate"
+  },
+  {
+   "service": "VizieR J/ApJS/249/18 (Chen et al. 2020)",
+   "query": "5 arcsec",
+   "result": "Ton 57: 0.0943518 d, listed as a pulsating star. LB 567: suspected, 0.1055900 d in r. J1541+1209: suspected, 0.11403 d in r"
+  },
+  {
+   "service": "VSX (VizieR copy B/vsx)",
+   "query": "5 arcsec",
+   "result": "LB 567 0.21118 d; J1541+1209 0.1140259 d; Ton 57 0.0943518 d"
+  },
+  {
+   "service": "VizieR J/A+A/712/A243 (Jestin et al. 2026)",
+   "query": "5 arcsec",
+   "result": "LB 567 9.4704915 per day; Ton 57 10.5985896 per day, white dwarf with main-sequence star; J1541+1209 not periodic"
+  },
+  {
+   "service": "VizieR J/AJ/156/241 (Heinze et al. 2018, ATLAS)",
+   "query": "5 arcsec",
+   "result": "LB 567 and Ton 57 listed as variable"
+  },
+  {
+   "service": "VizieR, white dwarfs with red dwarfs and close pairs: J/MNRAS/402/620, J/MNRAS/433/3398, J/MNRAS/458/3808, J/A+A/496/191, J/A+A/570/A107, J/AJ/131/1674, J/AJ/134/741, J/AJ/144/93; velocities: J/ApJ/889/49, J/ApJ/933/94, J/A+A/661/A113; infrared: J/A+A/688/A168",
+   "query": "5 arcsec",
+   "result": "No velocity curve and no orbit for any of the four"
+  },
+  {
+   "service": "Zenodo 10.5281/zenodo.23784474 (measurements of white dwarfs)",
+   "query": "tables",
+   "result": "Period of J0835+3155 (4.42399 h); no speeds"
+  },
+  {
+   "service": "Zenodo 10.5281/zenodo.25173388 and 10.5281/zenodo.24720702",
+   "query": "tables",
+   "result": "Some of the stars appear in comparison samples; no speeds"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: 12 or more names per star (LB 567, J1541+1209, Ton 57), 2 names of J0835+3155",
+   "result": "Nothing"
+  },
+  {
+   "service": "Web search",
+   "query": "names of each star with emission line, irradiated companion, radial velocity",
+   "result": "Only arXiv 2407.13525 for J1541+1209"
+  },
+  {
+   "service": "Skydex main (3.9 million positions, state of 2026-12-23 10:42 UTC) and the changes and open pull requests after it, by name",
+   "query": "all four by position, with BSO 29 as a control",
+   "result": "LB 567, J1541+1209 and Ton 57: rows in the data of white-dwarf-periodic-candidates-gaia-dr4-ztf-tess. J0835+3155: none. BSO 29 found, as it should be"
+  }
+ ],
+ "not_reached": [
+  "arXiv search by exact names (no answer on 23 December)",
+  "SIMBAD paper lists"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"GALEX J083531.7+315503\" OR full:\"WD 0832+320\" OR full:\"SDSS J083531.68+315503.3\" OR full:\"WDJ083531.69+315503.31\" OR full:\"TIC 801471883\" OR full:\"TIC801471883\" OR full:\"801471883\" OR full:\"709815329316284928\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J083531\" OR full:\"J083532\" OR full:\"J083531.7\" OR full:\"J083531.68\" OR full:\"WDJ083531.69\" OR full:\"WDJ083531\" OR full:\"SDSSJ083531\") AND database:astronomy",
+    "papers": 8
+   },
+   {
+    "query": "((full:\"J0835+3155\" OR full:\"J0836+3155\") OR (full:J083531* AND full:3155*) OR (full:WDJ083531* AND full:3155*) OR (full:SDSSJ083531* AND full:3155*) OR (full:J083532* AND full:3155*) OR (full:WDJ083532* AND full:3155*) OR (full:SDSSJ083532* AND full:3155*) OR (full:\"08 35 31\" AND full:\"31 55 03\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"J100645\" OR full:\"J100646\" OR full:\"J100645.6\" OR full:\"J100645.76\" OR full:\"WDJ100645.76\" OR full:\"J10064572\" OR full:\"WDJ100645\" OR full:\"SDSSJ100645\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J1006+0032\" OR full:\"J1007+0032\") OR (full:J100645* AND full:0032*) OR (full:WDJ100645* AND full:0032*) OR (full:SDSSJ100645* AND full:0032*) OR (full:J100646* AND full:0032*) OR (full:WDJ100646* AND full:0032*) OR (full:SDSSJ100646* AND full:0032*) OR (full:\"10 06 45\" AND full:\"00 32 04\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"SDSS J154119.84+120914.6\" OR full:\"WDJ154119.84+120914.79\" OR full:\"TIC 1100582330\" OR full:\"TIC1100582330\" OR full:\"1100582330\" OR full:\"1190316479183748992\" OR full:\"SDSS J1541+1209\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J154119\" OR full:\"J154120\" OR full:\"J154119.84\" OR full:\"WDJ154119.84\" OR full:\"J1541\" OR full:\"WDJ154119\" OR full:\"SDSSJ154119\") AND database:astronomy",
+    "papers": 73
+   },
+   {
+    "query": "((full:\"J1541+1209\") OR (full:J154119* AND full:1209*) OR (full:WDJ154119* AND full:1209*) OR (full:SDSSJ154119* AND full:1209*) OR (full:J154120* AND full:1209*) OR (full:WDJ154120* AND full:1209*) OR (full:SDSSJ154120* AND full:1209*) OR (full:\"15 41 19\" AND full:\"12 09 14\")) AND database:astronomy",
+    "papers": 5
+   },
+   {
+    "query": "(full:\"Ton 57\" OR full:\"WD 1105+321\" OR full:\"CSO 74\" OR full:\"GALEX J110834.0+315352\" OR full:\"SDSS J110834.01+315352.4\" OR full:\"WDJ110834.03+315352.43\" OR full:\"TIC 900086743\" OR full:\"TIC900086743\" OR full:\"900086743\" OR full:\"757803896562843392\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "(full:\"J110834\" OR full:\"J110833\" OR full:\"J110834.0\" OR full:\"J110834.01\" OR full:\"WDJ110834.03\" OR full:\"WDJ110834\" OR full:\"SDSSJ110834\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J1108+3153\" OR full:\"J1109+3154\") OR (full:J110834* AND full:3153*) OR (full:WDJ110834* AND full:3153*) OR (full:SDSSJ110834* AND full:3153*) OR (full:J110833* AND full:3153*) OR (full:WDJ110833* AND full:3153*) OR (full:SDSSJ110833* AND full:3153*) OR (full:\"11 08 34\" AND full:\"31 53 52\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"LB 567\" OR full:\"PG 1004+008\" OR full:\"J1006+0032\" OR full:\"J1541+1209\" OR full:\"J154119.84\" OR full:\"J154119\" OR full:\"Ton 57\" OR full:\"WD 1105+321\" OR full:\"J1108+3153\" OR full:\"WD 0832+320\" OR full:\"J0835+3155\") AND (author:\"Kruckow\" OR author:\"Zorotovic\" OR author:\"Parsons, S\" OR author:\"Rebassa-Mansergas\" OR author:\"Schreiber, M\" OR author:\"Schaffenroth\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2407.13525\") OR identifier:\"arXiv:2407.13525\")",
+    "papers": 6
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2609.04314\") OR identifier:\"arXiv:2609.04314\")",
+    "papers": 9
+   },
+   {
+    "query": "(citations(bibcode:\"2018MNRAS.477.4641R\") OR bibcode:\"2018MNRAS.477.4641R\")",
+    "papers": 53
+   },
+   {
+    "query": "(full:\"LB 567\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"PG 1004+008\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"SDSS J100645.76+003204.5\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"WDJ100645.76+003204.48\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"2MASS J10064572+0032050\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 344927121\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC344927121\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"344927121\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"3834895969825628800\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"FBS 1004+007\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"WD 1004+008\") AND database:astronomy",
+    "papers": 0
+   }
+  ]
+ }
+}

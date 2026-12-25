@@ -1,0 +1,19 @@
+telescope,catalogue,source,east_arcsec,north_arcsec,distance_arcsec,quantity,value,error,unit
+WISE,AllWISE (II/328),WISEA J023451.69-523301.6,0.25,-0.31,0.40,W1,14.415,0.027,Vega mag
+WISE,AllWISE (II/328),WISEA J023451.69-523301.6,0.25,-0.31,0.40,W2,13.381,0.028,Vega mag
+WISE,AllWISE (II/328),WISEA J023451.69-523301.6,0.25,-0.31,0.40,W3,9.834,0.041,Vega mag
+WISE,AllWISE (II/328),WISEA J023451.69-523301.6,0.25,-0.31,0.40,W4,7.327,0.129,Vega mag
+DECam,Legacy Surveys DR10,10000 68430 7243 (at the SE image),1.69,-1.21,2.08,g,3.455,0.019,nanomaggies
+DECam,Legacy Surveys DR10,10000 68430 7243 (at the SE image),1.69,-1.21,2.08,r,2.756,0.025,nanomaggies
+DECam,Legacy Surveys DR10,10000 68430 7243 (at the SE image),1.69,-1.21,2.08,i,3.636,0.041,nanomaggies
+DECam,Legacy Surveys DR10,10000 68430 7243 (at the SE image),1.69,-1.21,2.08,z,5.979,0.067,nanomaggies
+DECam,Legacy Surveys DR10,"10000 68430 7222 (ring, NW image and lens galaxy 1 blended)",-0.34,0.30,0.45,g,1.247,0.022,nanomaggies
+DECam,Legacy Surveys DR10,"10000 68430 7222 (ring, NW image and lens galaxy 1 blended)",-0.34,0.30,0.45,r,1.751,0.035,nanomaggies
+DECam,Legacy Surveys DR10,"10000 68430 7222 (ring, NW image and lens galaxy 1 blended)",-0.34,0.30,0.45,i,3.618,0.057,nanomaggies
+DECam,Legacy Surveys DR10,"10000 68430 7222 (ring, NW image and lens galaxy 1 blended)",-0.34,0.30,0.45,z,7.776,0.098,nanomaggies
+DECam,DES DR2 quasar candidates (J/ApJS/264/9),1296727785 (at the SE image),1.47,-1.15,1.87,redshift from colours,2.30,,
+eROSITA,DR2 (J/A+A/712/A171),3eRASS J023451.4-523303,-2.07,-1.92,2.83,flux 0.2-2.3 keV,1.76e-14,0.64e-14,erg/s/cm2
+eROSITA,DR2 (J/A+A/712/A171),3eRASS J023451.4-523303,-2.07,-1.92,2.83,position error,4.3,,arcsec
+ASKAP,RACS-low3 (J/other/PASA/43.89),RACS-LOW3 J023451-52330,1.60,0.72,1.75,peak flux 944 MHz,0.92,0.17,mJy per beam
+Euclid,DR1 spectroscopic redshift catalogue,-387160416525506942 (SE image),1.67,-1.21,2.06,redshift,2.3641,0.0002,
+Euclid,DR1 spectroscopic redshift catalogue,-387152453525503481 (ring centre),-0.08,0.04,0.09,redshift,2.3664,0.0006,

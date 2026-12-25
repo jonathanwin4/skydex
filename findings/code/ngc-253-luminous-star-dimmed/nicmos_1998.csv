@@ -1,0 +1,5 @@
+frame,date,filter,field_fit_radius_px,star_1998_over_star_2011_F160W_counts,scatter_at_empty_places,flux_within_1p4_arcsec_uJy,offset_from_place_arcsec
+n4bv31030,1998-08-12,F160W,6,4.57,0.054,430,0.12
+n4bv31060,1998-08-12,F160W,6,4.533,0.05,422,0.21
+n4bv330g0,1998-09-10,F187N,,,,,0.09
+n4bv330j0,1998-09-10,F190N,,,,,0.13

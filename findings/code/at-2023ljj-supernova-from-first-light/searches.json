@@ -1,0 +1,115 @@
+{
+ "object": "AT 2023ljj = ASASSN-23eu, host galaxy ESO 025-G017 = PGC 64220",
+ "date": "2026-12-23",
+ "question": "Has anyone published a type, a spectrum, a TESS light curve or a date of first light for this supernova?",
+ "answer": "Not found. The supernova itself, its host and its place among transients in the TESS field were known. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "MIT list of transients observed by TESS",
+   "url": "https://tess.mit.edu/public/tesstransients/lc_bulk/count_transients.txt",
+   "query": "count_transients.txt, pages and light-curve bundles of sectors 66 and 67, by name; light_curves/lc_2023ljj_cleaned",
+   "result": "named in the list (sector 66, camera 3, CCD 1, unclassified); no light curve file for it in the bundles of sectors 66 and 67, and none at its own address (control: 2022sfe is there)"
+  },
+  {
+   "service": "ASAS-SN transient page",
+   "query": "name",
+   "result": "ASASSN-23eu = AT 2023ljj, 2023-06-22.05, supernova candidate, posted to TNS"
+  },
+  {
+   "service": "Latest Supernovae list (Rochester)",
+   "query": "name, 2023 list",
+   "result": "discovered 2023-06-22.05, type unknown, host ESO 25-G17, z = 0.018596"
+  },
+  {
+   "service": "BLAST",
+   "query": "2023ljj",
+   "result": "classification: none; host redshift 0.018596"
+  },
+  {
+   "service": "WISeREP",
+   "query": "2023ljj, ASASSN-23eu",
+   "result": "no results. Control: SN 2023bee is found"
+  },
+  {
+   "service": "ESO archive",
+   "query": "raw data within about 5 arcmin, May 2023 to June 2024",
+   "result": "one spectrum, of the other supernova 2023vfh (3 November 2023). None of AT 2023ljj"
+  },
+  {
+   "service": "Las Cumbres Observatory archive",
+   "query": "spectra covering the position and target name, 10 June to 1 November 2023",
+   "result": "none. Control: spectra of SN 2023ixf are found"
+  },
+  {
+   "service": "arXiv",
+   "query": "titles and abstracts: 2023ljj, ASASSN-23eu, ESO 025-G017",
+   "result": "0. Control: SN 2023ixf, 97 papers"
+  },
+  {
+   "service": "Papers read for the name",
+   "query": "arXiv:2307.11815 (307 Type Ia supernovae with TESS), arXiv:2602.00223 (ASAS-SN Type Ia supernovae 2014 to 2024)",
+   "result": "not named. The first ends with sector 50; the published table of the second holds only supernovae with a spectroscopic type"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases 2023ljj, AT 2023ljj, ASASSN-23eu",
+   "result": "0. Control: SN 2023ixf, 16 records"
+  },
+  {
+   "service": "Crossref",
+   "query": "2023ljj",
+   "result": "0"
+  },
+  {
+   "service": "Web search",
+   "query": "2023ljj, ASASSN-23eu, spectrum, TESS",
+   "result": "only BLAST"
+  },
+  {
+   "service": "Skydex",
+   "query": "position within all text files of the main branch, and names",
+   "result": "none. Control: Fairall 0867 is found by position"
+  },
+  {
+   "service": "Host galaxy",
+   "query": "6dF Galaxy Survey VII/259, GLADE+ VII/291, HyperLeda VII/237",
+   "result": "cz = 5575 +/- 45 km/s, quality 4; 90.4 Mpc; type Sbc"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (all mirrors silent)",
+  "TNS itself (not asked; its entry is quoted by the lists above)",
+  "OpenAlex and Semantic Scholar (rate limits)",
+  "not checked: SALT archive, ATel, AstroNotes, ASAS-SN photometry"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"AT 2023ljj\" OR full:\"AT2023ljj\" OR full:\"SN 2023ljj\" OR full:\"2023ljj\" OR full:\"ASASSN-23eu\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J201115\" OR full:\"J201116\") AND database:astronomy",
+    "papers": 6
+   },
+   {
+    "query": "((full:\"J2011-8057\") OR (full:J201115* AND full:8057*) OR (full:J201116* AND full:8057*) OR (full:\"20 11 15\" AND full:\"80 57 25\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"ESO 025-017\" OR full:\"ESO 25-17\" OR full:\"ESO 025-G017\" OR full:\"ESO 025-G 017\" OR full:\"ESO 25-G17\")",
+    "papers": 0
+   },
+   {
+    "query": "(abs:\"TESS\") AND (abs:\"Type Ia\" OR abs:\"supernova\" OR abs:\"supernovae\") AND (abs:\"early light curve\" OR abs:\"early light curves\" OR abs:\"first light\" OR abs:\"rise time\" OR abs:\"early-time\" OR abs:\"rising light curves\") AND year:2023-2027",
+    "papers": 26
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2307.11815\") OR identifier:\"arXiv:2307.11815\")",
+    "papers": 45
+   }
+  ]
+ }
+}

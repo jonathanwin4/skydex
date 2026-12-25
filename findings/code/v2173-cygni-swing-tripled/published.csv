@@ -1,0 +1,11 @@
+telescope,years,passband,amplitude_mag,error_mag,frequency_per_day,phase_of_sine,source
+Hipparcos,1989-1993,Hp,0.0214,0.0011,3.16778,0.431,"De Cat et al. 2007, A&A 463, 243, table 3b (HD 208727)"
+Hipparcos,1989-1993,Hp,0.0218,,3.16779,,"Kallinger et al. 2002, A&A 388, L37"
+Wolfgang-Amadeus (APT),2000-10-08,Stroemgren b,0.030,,,,"Kallinger et al. 2002, A&A 388, L37; 70 points in 6.3 hours"
+Mercator,2001-2004,Geneva U,0.0347,0.0006,3.16780,0.480,"De Cat et al. 2007, table 2b"
+Mercator,2001-2004,Geneva B1,0.0351,0.0005,3.16780,0.482,"De Cat et al. 2007, table 2b"
+Mercator,2001-2004,Geneva B,0.0350,0.0006,3.16780,0.483,"De Cat et al. 2007, table 2b"
+Mercator,2001-2004,Geneva B2,0.0351,0.0006,3.16780,0.485,"De Cat et al. 2007, table 2b"
+Mercator,2001-2004,Geneva V1,0.0347,0.0006,3.16780,0.483,"De Cat et al. 2007, table 2b"
+Mercator,2001-2004,Geneva V,0.0346,0.0006,3.16780,0.483,"De Cat et al. 2007, table 2b"
+Mercator,2001-2004,Geneva G,0.0345,0.0006,3.16780,0.483,"De Cat et al. 2007, table 2b"

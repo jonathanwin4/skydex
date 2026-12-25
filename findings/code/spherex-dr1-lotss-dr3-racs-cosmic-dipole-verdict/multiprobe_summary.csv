@@ -1,0 +1,30 @@
+group,probe,mask_or_cut,n_objects_or_sources,beta_over_beta_cmb,beta_err_over_beta_cmb,tension_1d_sigma,tension_2d_sigma,notes
+Control,SPHEREx 100-ch Synth Earth Orbital,"v_earth=29.8 km/s, zodi-marg",3648,+0.085,0.044,+0.09,,"Recovers v_earth (+0.09 sigma from truth), chi2_r=1.051"
+Control,SPHEREx 100-ch Synth CMB Kinematic,"1.00x beta_CMB, zodi-marg",3648,+1.093,0.044,,,"Recovers 1.00x CMB, chi2_r=1.085"
+Control,SPHEREx 100-ch Synth Seasonal Zodi Trap,"0.002 MJy/sr zodi dipole, zodi-marg",3648,-0.054,0.044,-1.23,,Clean null (chi2_r=1.014 vs 6.5e11 unmarginalized)
+SPHEREx-QSO,SPHEREx x Gaia QSO Clean-94 (Primary 3D),"|b|>40 deg, |beta_ecl|>20 deg, CG+const",567494,-0.992,2.721,-0.73,,24-wedge ecl-lon jackknife; 1.71 sigma below 3.67x; chi2_r=1.005
+SPHEREx-QSO,SPHEREx x Gaia QSO Clean-94 (3D + ext),"|b|>40 deg, |beta_ecl|>20 deg, CG+const+ext",567494,-5.122,4.688,-1.31,,24-wedge ecl-lon jackknife; 1.88 sigma below 3.67x; chi2_r=0.935
+SPHEREx-QSO,SPHEREx x Gaia QSO Clean-94 (3D + ext),"|b|>30 deg, |beta_ecl|>20 deg, CG+const+ext",739955,-3.637,4.409,-1.05,,24-wedge ecl-lon jackknife; 1.66 sigma below 3.67x; chi2_r=0.277
+SPHEREx-QSO,SPHEREx x Gaia QSO Clean-94 (EclRing 2D),"|b|>30 deg, |beta_ecl|>20 deg, 5-deg ecl-ring",739955,-1.302,4.979,-0.46,,24-wedge ecl-lon jackknife; 1.00 sigma below 3.67x; chi2_r=0.612
+SPHEREx-QSO,SPHEREx x Gaia QSO-Star Diff Clean-94,"|b|>30 deg, |beta_ecl|>20 deg, CG+const",739955,-2.100,3.610,-0.86,,24-wedge ecl-lon jackknife; 1.60 sigma below 3.67x; chi2_r=1.193
+SPHEREx-QSO,SPHEREx x Gaia QSO-Star Diff Clean-94 (+ext),"|b|>30 deg, |beta_ecl|>20 deg, CG+const+ext",739955,-5.372,3.078,-2.07,,24-wedge ecl-lon jackknife; 2.94 sigma below 3.67x; chi2_r=1.140
+SPHEREx-QSO,SPHEREx x Gaia Halo Star Null Clean-94,"|b|>30 deg, |beta_ecl|>20 deg, CG+const+ext",106339,-1.180,1.110,-1.96,,24-wedge ecl-lon jackknife; 4.37 sigma below 3.67x; chi2_r=1.849
+SPHEREx-Diffuse,SPHEREx Clean-94 Diffuse EBL (physEBL scale),"|b|>30 deg, |beta_ecl|>20 deg, 5-deg ecl-ring",175504,-12.485,9.077,,,Foreground-limited by 4-16% KEL98 zodi residual; 95% UL < +5.7x beta_CMB
+SPHEREx-Diffuse,SPHEREx Clean-94 Diffuse EBL (obsMono scale),"|b|>30 deg, |beta_ecl|>20 deg, 5-deg ecl-ring",175504,+0.227,0.972,,,Relative to observed monopole (3-6x above physical EBL)
+Radio-North,LoTSS DR3 5-deg Dec-Ring (S_ge_5mJy),"|b|>=30 deg, DEC>=10 deg, RMS<=0.20 mJy",718436,+3.232,0.760,+2.94,3.12,"RA=189.7 deg (DeltaRA=21.8 deg), Fano=1.89"
+Radio-North,LoTSS DR3 5-deg Dec-Ring (S_ge_10mJy),"|b|>=30 deg, DEC>=10 deg, RMS<=0.20 mJy",439361,+4.701,0.902,+4.10,3.76,"RA=150.6 deg (DeltaRA=17.3 deg), Fano=1.53"
+Radio-North,LoTSS DR3 5-deg Dec-Ring (S_ge_15mJy),"|b|>=30 deg, DEC>=10 deg, RMS<=0.20 mJy",333585,+3.986,0.981,+3.04,2.60,"RA=155.3 deg (DeltaRA=12.6 deg), Fano=1.39"
+Radio-North,LoTSS DR3 5-deg Dec-Ring (S_ge_20mJy),"|b|>=30 deg, DEC>=10 deg, RMS<=0.20 mJy",273587,+3.305,1.058,+2.18,1.78,"RA=147.7 deg (DeltaRA=20.3 deg), Fano=1.34"
+Radio-North,LoTSS DR3 5-deg Dec-Ring (S_ge_30mJy),"|b|>=30 deg, DEC>=10 deg, RMS<=0.20 mJy",205361,+2.999,1.173,+1.70,1.21,"RA=154.7 deg (DeltaRA=13.2 deg), Fano=1.27"
+Radio-North,LoTSS DR3 5-deg Dec-Ring (S_ge_50mJy),"|b|>=30 deg, DEC>=10 deg, RMS<=0.20 mJy",140550,+1.866,1.348,+0.64,0.00,"RA=193.0 deg (DeltaRA=25.1 deg), Fano=1.21"
+Radio-North,"LoTSS DR3 New Sky Only (DR3 \ DR2, 20 mJy)","|b|>=30 deg, DEC>=10 deg, disjoint from DR2",130802,+4.838,1.462,+2.63,2.30,RA=175.1 deg (DeltaRA=7.2 deg)
+Radio-South,ASKAP RACS-low2 5-deg Dec-Ring (S_ge_10mJy),"|b|>=30 deg, DEC<=30 deg, sigma<=0.35 mJy",468518,+2.188,0.821,+1.45,1.49,"RA=191.1 deg (DeltaRA=23.2 deg), Fano=2.49"
+Radio-South,ASKAP RACS-low2 5-deg Dec-Ring (S_ge_15mJy),"|b|>=30 deg, DEC<=30 deg, sigma<=0.35 mJy",324173,+2.385,0.936,+1.48,1.69,"RA=197.0 deg (DeltaRA=29.0 deg), Fano=2.40"
+Radio-South,ASKAP RACS-low2 5-deg Dec-Ring (S_ge_20mJy),"|b|>=30 deg, DEC<=30 deg, sigma<=0.35 mJy",245500,+2.473,1.031,+1.43,1.59,"RA=196.9 deg (DeltaRA=28.9 deg), Fano=2.31"
+Radio-South,ASKAP RACS-low2 5-deg Dec-Ring (S_ge_50mJy),"|b|>=30 deg, DEC<=30 deg, sigma<=0.35 mJy",92386,+2.499,1.448,+1.03,0.83,"RA=188.9 deg (DeltaRA=20.9 deg), Fano=2.05"
+Radio-Joint,Joint DR3 (10 mJy) + RACS (10 mJy) Disjoint,"5-deg dec-ring NB MLE, DEC split +15 deg",780029,+3.313,0.679,+3.41,2.97,RA=159.5 deg (DeltaRA=8.46 deg)
+Radio-Joint,Joint DR3 (15 mJy) + RACS (15 mJy) Disjoint,"5-deg dec-ring NB MLE, DEC split +15 deg",565011,+3.033,0.758,+2.68,2.27,RA=168.3 deg (DeltaRA=0.35 deg)
+Radio-Joint,Joint DR3 (20 mJy) + RACS (15 mJy) Disjoint,"5-deg dec-ring NB MLE, DEC split +15 deg",511936,+2.539,0.784,+1.96,1.49,RA=166.6 deg (DeltaRA=1.38 deg)
+Radio-Joint,Joint DR3 (30 mJy) + RACS (20 mJy) Disjoint,"5-deg dec-ring NB MLE, DEC split +15 deg",385580,+2.609,0.867,+1.86,1.53,RA=177.5 deg (DeltaRA=9.54 deg)
+Radio-Joint,Joint DR3 (50 mJy) + RACS (30 mJy) Disjoint,"5-deg dec-ring NB MLE, DEC split +15 deg",258463,+1.753,1.005,+0.75,0.84,RA=200.6 deg (DeltaRA=32.67 deg)
+Radio-Joint,Joint DR3 (15 mJy) + RACS (15 mJy) 12-RA Jackknife,"5-deg dec-ring, 12-RA spatial jackknife",565011,+3.033,1.484,+1.37,0.87,1.96x error inflation from correlated 10-30 deg mosaic/LSS variance; RA=168.3 deg (DeltaRA=0.35 deg)

@@ -1,0 +1,36 @@
+test,sample,result,outcome
+P1: median residual below 0.005 dex and below 0.012 in six colour bins,"SDSS, 58,396","0.0000; bins +0.0085, -0.0005, -0.0015, +0.0012, +0.0027, +0.0059",pass
+P2: rms below every rival by more than 3 sigma,"SDSS, 58,396","0.0368 against 0.0412 (Stasinska & Sodre 2001 form, 36 sigma) and 0.0480 or more for the others; the law only ties with PySR's own cubic (1.5 sigma)","pass against all published relations, tie with our own cubic"
+"P2, galaxies with GALEX ultraviolet","SDSS, 22,730","0.0361 against 0.0427 for Koyama+ 2015 refitted (23 sigma), 0.0640 as published",pass
+"P3: within 3% of boosted trees with the same two inputs","SDSS, 58,396","0.0368 against 0.0367",pass
+P4: median residual below 0.02 dex with SDSS constants,"DESI first set, 320,288, z < 0.3",+0.0032,pass
+"P5: after one offset per formula, rms below every rival by more than 3 sigma","DESI first set, 320,288, z < 0.3","0.0673 against 0.0661 to 0.0666 for the mass relations",fail
+P6: within 5% of boosted trees with the same two inputs,"DESI first set, 320,288, z < 0.3","0.0673 against 0.0672",pass
+P7: constants refitted on unseen SDSS agree within 3 sigma,"SDSS, 58,396","1.445, 0.143, 0.109, 0.090 against 1.451, 0.143, 0.114, 0.091",pass
+P7: slope k refitted on DESI within 10%,"DESI first set, z < 0.3","1.298, 10.5% lower",fail
+"Amendment after P5 failed: law limited to z < 0.2, tested on DESI files nobody had opened",DESI,"4.7 million rows, 566,350 galaxies after the cuts",new sealed set
+P4': median residual below 0.03 dex,"DESI, 566,350, z < 0.2",-0.0134,pass
+"P5': after one offset per formula, rms below every rival by more than 3 sigma","DESI, 566,350, z < 0.2","0.0605 against 0.0640 (Stasinska & Sodre 2001 form, 116 sigma), 0.0643 or more for the mass relations (58 sigma or more)",pass
+P5n: the same in the northern imaging,"DESI, 201,240","0.0623 against 0.0657 or more (30 sigma or more)",pass
+P5s: the same in the southern imaging,"DESI, 365,110","0.0596 against 0.0630 or more (48 sigma or more)",pass
+P6': within 5% of boosted trees with the same two inputs,"DESI, 566,350","0.0605 against 0.0605",pass
+"Slope k refitted on DESI, z < 0.2, with an offset","DESI, 566,350","1.68, 16% higher than in SDSS: Halpha/Hbeta is 7% below the law for the bluest galaxies and 12% above it at colour +0.05",limit
+Which input causes the steeper slope?,"19,252 galaxies in both surveys","k = 1.39 with SDSS data; 1.43 with DESI colour, 1.36 with DESI [N II], 1.63 with DESI Halpha/Hbeta: the two line measurements differ",explained
+Trees with eight inputs,"SDSS; DESI","10% and 3.5% lower rms than the law (0.0333; 0.0584 with an offset)",the law is not the last word
+Shuffle: colour and nitrogen together,"SDSS, z < 0.2, 57,293","0.0773, the same as no formula (0.0772); real data 0.0366",pass
+Shuffle: only among galaxies of equal mass,"SDSS, z < 0.2","0.0611; the mass relation alone gives 0.0511",pass
+"Shuffle: colour only, nitrogen only","SDSS, z < 0.2","0.0735; 0.0394",both inputs matter
+PySR on shuffled training data,training,"loss falls 0.1%, against 69% on the real data",pass
+PySR offered six or seven inputs,training,"best equations up to complexity 14 use only colour and [N II] width",supports the choice of inputs
+Mock with the law true,"SDSS, z < 0.2","constants returned as 1.449, 0.144, 0.117, 0.092",pass
+"Mock without a link between dust and colour, Hbeta light left in the g band","SDSS, z < 0.2","slope of log Halpha/Hbeta with colour 0.005, against 0.943 in the real data",pass: Hbeta light in the band is not the cause
+Emission lines taken out of the imaging bands,"SDSS, z < 0.2","0.0368, constants 1.365, 0.182, 0.163, 0.084",pass; constants shift
+Colour from the spectrum instead of imaging,"SDSS, z < 0.2","0.0349, constants 1.223, 0.195, 0.154, 0.063",pass; k depends on how the colour is measured
+Halpha signal-to-noise above 15 or 60 instead of 30,"SDSS, 160,228; 866","0.0411 and 0.0411, best published form 0.0447 and 0.0445",pass
+"Bins of redshift (below 0.2), mass and tilt","SDSS","medians within 0.007, 0.015 and 0.006 dex",pass
+"Bins of mass","DESI","-0.035 dex below 10^9.5 Suns, +0.042 at 10^10.7 and +0.08 at 10^11.1",limit
+Composite or active nuclei by the BPT diagram,"SDSS, 4,096","0.059, median -0.017, no better than the Stasinska & Sodre 2001 form",limit
+Beyond redshift 0.2,"SDSS; DESI first set","+0.025 and +0.021 dex at z = 0.22, +0.038 and +0.056 at 0.27: strong lines move between the imaging bands",limit
+Zero-dust ratio left free,training,"Halpha/Hbeta 2.96 +- 0.03 against 2.86 assumed",slightly higher; expected for cool metal-rich gas
+[N II] scale left free,training,8.3 A against the 10 A of the law,consistent form
+"JWST galaxies at z = 0.7 to 7.5 (exploratory, no pass rule)","1,758","law too low by 0.025 dex on average, by 0.10 at 10^10 to 10^10.5 Suns and 0.29 above; the mass relation does better there",not valid for massive distant galaxies

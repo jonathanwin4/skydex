@@ -1,0 +1,33 @@
+series,date,year,telescope,filter,wavelength_um,flux_uJy,flux_error_uJy,AB_mag,mag_fainter_than_2018,mag_error,note
+visible,2001-04-19,2001.3,Hubble WFPC2,F814W,0.8,71.8,6.0,19.26,,,"Hubble Source Catalog, aperture; the same catalogue gives 19.26 in 2014"
+visible,2014-01-18,2014.05,Hubble WFC3,F438W,0.433,2.6,0.2,22.86,,,star image fitted
+visible,2014-01-18,2014.05,Hubble WFC3,F555W,0.531,13.0,0.7,21.12,,,star image fitted
+visible,2014-01-18,2014.05,Hubble WFC3,F814W,0.803,89.5,4.0,19.02,,,star image fitted
+visible,2023-12-08,2023.94,Euclid VIS,VIS,0.715,,,,,,"0.8 +- 0.1 mag fainter than in F814W in January 2014, against 39 isolated neighbours of the same colour (F555W-F814W within 0.3 mag)"
+near_infrared_1p5um,2018-01-15,2018.04,Hubble WFC3,F160W,1.537,328.0,15.0,17.61,0,0.05,aperture 0.385 arcsec and tabulated light outside it
+near_infrared_1p5um,2023-12-08,2023.94,Euclid NISP,H,1.77,155.0,12.0,18.42,0.95,0.1,single-visit stack; against F160W and field stars of like colour
+near_infrared_1p5um,2026-11-04,2026.84,Webb NIRCam,F150W,1.501,45.5,2.5,19.75,2.19,0.1,"against F160W and 192 field stars of like colour, same sharpness"
+near_infrared_other,2018-01-15,2018.04,Hubble WFC3,F110W,1.153,272.0,12.0,17.81,,,as F160W
+near_infrared_other,2023-12-08,2023.94,Euclid NISP,Y,1.06,104.0,8.0,18.86,1.14,0.1,against F110W and field stars of like colour
+near_infrared_other,2010-10-10,2010.77,VISTA (VIKING),H,1.65,269.0,8.0,17.83,,,"catalogue II/343, aperture 2 arcsec wide, Vega 16.44; may hold faint neighbours"
+near_infrared_other,2010-10-10,2010.77,VISTA (VIKING),Ks,2.15,243.0,8.0,17.94,,,"catalogue II/343, Vega 16.10"
+near_infrared_other,2023-10-20,2023.8,Webb NIRCam,F200W,1.99,162.0,8.0,18.38,,,aperture and measured light outside it
+near_infrared_other,2026-11-03,2026.84,Webb NIRCam,F187N,1.874,57.5,4.0,19.5,,,"as F200W; 1.1 to 1.2 mag fainter than in F200W of 2023, against field stars of like colour"
+near_infrared_other,2026-11-04,2026.84,Webb NIRCam,F300M,2.996,79.0,4.0,19.16,,,as F200W
+near_infrared_other,2026-11-03,2026.84,Webb NIRCam,F335M,3.365,81.0,4.0,19.13,,,as F200W
+near_infrared_other,2023-10-20,2023.8,Webb NIRCam,F444W,4.4,119.0,8.0,18.71,,,as F200W
+infrared_3p6um,,2004.44,Spitzer IRAC,3.6,3.55,91.5,12.0,19.0,0.68,0.14,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2011.58,Spitzer IRAC,3.6,3.55,114.4,6.1,18.75,0.44,0.06,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2012.05,Spitzer IRAC,3.6,3.55,107.2,8.8,18.82,0.51,0.09,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2014.63,Spitzer IRAC,3.6,3.55,133.6,11.8,18.59,0.27,0.1,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2015.65,Spitzer IRAC,3.6,3.55,131.4,12.9,18.6,0.29,0.11,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2016.7,Spitzer IRAC,3.6,3.55,141.5,3.8,18.52,0.21,0.03,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2018.15,Spitzer IRAC,3.6,3.55,171.4,7.2,18.31,-0.0,0.05,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2018.72,Spitzer IRAC,3.6,3.55,164.9,11.9,18.36,0.04,0.08,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,,2019.83,Spitzer IRAC,3.6,3.55,160.7,8.2,18.38,0.07,0.06,"star alone, neighbours removed with Webb image; on the scale of Webb F360M"
+infrared_3p6um,2026-11-03,2026.84,Webb NIRCam,F360M,3.62,84.3,4.0,19.09,0.77,0.05,same scale as the Spitzer rows
+warm_dust,2026-11-08,2026.85,Webb MIRI,F770W,7.64,80.0,15.0,19.14,,,small aperture with a rough correction; the ratio of the two 10 micron dates is 0.97 +- 0.05
+warm_dust,2023-07-17,2023.54,Webb MIRI,F1000W,9.95,175.0,20.0,18.29,,,small aperture with a rough correction; the ratio of the two 10 micron dates is 0.97 +- 0.05
+warm_dust,2026-11-08,2026.85,Webb MIRI,F1000W,9.95,170.0,20.0,18.32,,,small aperture with a rough correction; the ratio of the two 10 micron dates is 0.97 +- 0.05
+warm_dust,2026-11-08,2026.85,Webb MIRI,F1130W,11.31,165.0,20.0,18.36,,,small aperture with a rough correction; the ratio of the two 10 micron dates is 0.97 +- 0.05
+warm_dust,2023-07-17,2023.54,Webb MIRI,F2100W,20.8,190.0,40.0,18.2,,,blended with a gas cloud 0.5 arcsec away; unchanged in 2026 within about 5%

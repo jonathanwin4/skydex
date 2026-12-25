@@ -1,0 +1,8 @@
+entry_type,label,n_templates_or_masses,metric_a,metric_b,h1_delta_snr_fp64,l1_delta_snr_fp64,status
+gpu_benchmark,BruteForce_CUDA_Baseline,32768,149.34 ms/seg,0.219M tpl/s (1.00x),,,REF
+gpu_benchmark,SMMF_3Factor_Production,1048576,156.30 ms/seg,6.709M tpl/s (30.57x),,,PASS
+gpu_benchmark,SMMF_3Factor_Stress,2097152,271.14 ms/seg,7.735M tpl/s (35.25x),,,PASS
+spinning_td_injection,SpinPBH_0.14+0.12_chi+0.75,0.14+0.12 M_sun chi=+0.75,H1_rw=13.052 (chi2=1.435),L1_rw=8.877 (chi2=1.433),0.04104,0.00886,PASS
+spinning_td_injection,SpinPBH_0.35+0.25_chi-0.80,0.35+0.25 M_sun chi=-0.80,H1_rw=11.715 (chi2=1.039),L1_rw=11.059 (chi2=1.201),0.00705,0.01359,PASS
+spinning_td_injection,AsymPBH_0.85+0.22_chi+0.65,0.85+0.22 M_sun chi=+0.65,H1_rw=10.155 (chi2=2.174),L1_rw=10.096 (chi2=1.778),0.01822,0.00866,PASS
+spinning_td_injection,NS_PBH_1.35+0.45_chi-0.55,1.35+0.45 M_sun chi=-0.55,H1_rw=10.228 (chi2=1.568),L1_rw=10.878 (chi2=1.481),0.00705,0.00677,PASS

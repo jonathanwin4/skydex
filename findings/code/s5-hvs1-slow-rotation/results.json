@@ -1,0 +1,91 @@
+{
+ "star": "S5-HVS1 = Gaia DR4 6513109241989477504 (same number in DR3) = TIC 161355564 = HE 2251-5127",
+ "quoted": {
+  "v_sin_i_kms": 37.5,
+  "v_sin_i_quoted": "38 +- 6",
+  "chi2_1sigma": [
+   33.75,
+   41.75
+  ],
+  "chi2_3sigma": [
+   25.75,
+   52.5
+  ],
+  "upper_limit_kms": "about 60 (3 sigma: 52.5 with model stars; without them 56 with the hydrogen lines fitted alongside, 66.5 with a quartic background)",
+  "planted_60_kms": "1 of 60 came back at 37.5 or lower",
+  "each_line": {
+   "8527": 39.0,
+   "8571": 39.5,
+   "8692": 32.75
+  },
+  "each_exposure": [
+   34.0,
+   41.5,
+   31.75
+  ],
+  "no_star_model": {
+   "value": 42.5,
+   "1sigma": [
+    37,
+    48
+   ],
+   "3sigma": [
+    27,
+    66.5
+   ]
+  },
+  "radial_velocity_kms": 1016,
+  "instrument_blur_sigma_kms": 11,
+  "planted_and_median_recovered": {
+   "0": 4,
+   "40": 39,
+   "72": 68,
+   "120": 116,
+   "200": 190
+  },
+  "control_stars_kms": {
+   "AC Gru": 15,
+   "fibre 207": 25
+  },
+  "gaia_wave_percent": [
+   0.38,
+   0.05
+  ],
+  "gaia_wave_without_scan_angle_terms": [
+   0.41,
+   0.05
+  ],
+  "tess_wave_percent": [
+   0.21,
+   0.035
+  ],
+  "gaia_peak_after_tess_hours": [
+   1.5,
+   1.1
+  ],
+  "equator_speed_one_turn_per_cycle": 72.6,
+  "equator_speed_one_turn_per_two_cycles": 36,
+  "tilt_from_pole_on_deg": 31,
+  "chance_of_such_a_tilt": 0.15,
+  "ordinary_stars_below_40_kms": 0.09,
+  "ordinary_stars_below_60_kms": 0.155
+ },
+ "not_recomputed_by_verify": {
+  "each line and exposure alone, other temperatures, gravities and backgrounds": "listed in fit_results.csv",
+  "control stars": "listed in fit_results.csv",
+  "second TESS analysis": "0.190 +- 0.036 % with other code",
+  "held-back TESS sectors 102 to 104": "test fixed before looking: 0.127 +- 0.048 % at the predicted time (2.6 sigma); chance 0.0026 against other frequencies (needed below 0.01, passed) and 0.011 against other places in the pictures (needed below 0.01, missed). tess_points.csv comes from the later second analysis, which gives 0.16 +- 0.05 % for the same sectors",
+  "fits that ran to high speeds": "straight-line background with log g 4.0: 270 km/s, chi2 per pixel 1.24 against 1.04; no star model with stiffer backgrounds: 50 and 130 km/s, 1.09 and 1.16 against 1.06; one background over 8480 to 8757 angstrom with log g 4.23: at the 300 km/s edge of the search, 1.21 against 1.13 for log g 4.5 (41 km/s); hydrogen lines only: at the same edge, 1.17; with log g 4.5 a better fit, 1.13, that allows any speed from 0 to 300 km/s"
+ },
+ "taken_from_others": {
+  "radial velocity 1017.0 +- 2.7 km/s, temperature 9630 +- 110 K, log g 4.23, metallicity +0.29, mass 2.35 Msun": "arXiv:1907.11725",
+  "predicted V sin i of 30 to 40 km/s; about 33 km/s near an ejection speed of 1,800 km/s (its Figure 2, read off)": "arXiv:0711.1164",
+  "ejection speed of about 1,800 km/s": "arXiv:1907.11725",
+  "rotation statistics of normal stars of 2.20 to 2.60 Msun": "arXiv:1201.2052, table of the velocity distributions",
+  "frequency 0.7354024 per day, 4.4 +- 0.5 mmag": "Gaia DR4 vari_classifier_feature"
+ },
+ "assumed": {
+  "radius_suns": 1.95,
+  "limb_darkening": 0.3
+ }
+}

@@ -1,0 +1,181 @@
+{
+  "survey_span_sectors": "S1-S110",
+  "cubes_indexed": 1760,
+  "cubes_expected": 1760,
+  "cubes_barycentric_verified_lt_2s": 1760,
+  "barycentric_reference_keywords": [
+    "BTC_PIX1",
+    "BTC_PIX2",
+    "BARYCORR",
+    "BJDREFI",
+    "BJDREFF"
+  ],
+  "s1_s19_old_release_sectors_corrected": [],
+  "targets_refitted_for_common_mode_offset": 0,
+  "preflight_cube_spotchecks": [
+    {
+      "sector": 1,
+      "cam": 1,
+      "ccd": 1,
+      "ok": true,
+      "n_t": 1282,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 1800.0,
+      "bary_ref_resid_s": 0.8246151414570022,
+      "data_rel": 42,
+      "bjdref_in_header": true,
+      "n_good": 1094
+    },
+    {
+      "sector": 14,
+      "cam": 2,
+      "ccd": 3,
+      "ok": true,
+      "n_t": 1241,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 1800.0,
+      "bary_ref_resid_s": 0.9983450833080951,
+      "data_rel": 30,
+      "bjdref_in_header": true,
+      "n_good": 1237
+    },
+    {
+      "sector": 20,
+      "cam": 1,
+      "ccd": 2,
+      "ok": true,
+      "n_t": 1188,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 1800.0,
+      "bary_ref_resid_s": 0.9634136352284486,
+      "data_rel": 27,
+      "bjdref_in_header": true,
+      "n_good": 1101
+    },
+    {
+      "sector": 27,
+      "cam": 1,
+      "ccd": 1,
+      "ok": true,
+      "n_t": 3360,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 600.0,
+      "bary_ref_resid_s": 0.902723703085826,
+      "data_rel": 38,
+      "bjdref_in_header": true,
+      "n_good": 2898
+    },
+    {
+      "sector": 45,
+      "cam": 3,
+      "ccd": 2,
+      "ok": true,
+      "n_t": 3450,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 600.0,
+      "bary_ref_resid_s": 1.0261996998835912,
+      "data_rel": 65,
+      "bjdref_in_header": true,
+      "n_good": 3191
+    },
+    {
+      "sector": 56,
+      "cam": 1,
+      "ccd": 1,
+      "ok": true,
+      "n_t": 11775,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 200.0,
+      "bary_ref_resid_s": 0.4593121368479842,
+      "data_rel": 80,
+      "bjdref_in_header": true,
+      "n_good": 10704
+    },
+    {
+      "sector": 109,
+      "cam": 4,
+      "ccd": 4,
+      "ok": true,
+      "n_t": 11270,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 200.0,
+      "bary_ref_resid_s": 0.17699994205716507,
+      "data_rel": 147,
+      "bjdref_in_header": true,
+      "n_good": 11173
+    },
+    {
+      "sector": 110,
+      "cam": 4,
+      "ccd": 4,
+      "ok": true,
+      "n_t": 10602,
+      "n_col": 2136,
+      "n_row": 2078,
+      "exp_s": 200.0,
+      "bary_ref_resid_s": 0.4960451202656486,
+      "data_rel": 148,
+      "bjdref_in_header": true,
+      "n_good": 9114
+    }
+  ],
+  "ffi_minus_spoc_cross_cadence": [
+    {
+      "product": "FFI1800",
+      "n_overlaps": 45,
+      "median_s": 0.343,
+      "mean_s": -0.763,
+      "mean_err_s": 1.0,
+      "prior_sigma_s": 9.22,
+      "within_2sigma": true
+    },
+    {
+      "product": "FFI600",
+      "n_overlaps": 222,
+      "median_s": -0.546,
+      "mean_s": -0.069,
+      "mean_err_s": 0.5,
+      "prior_sigma_s": 3.61,
+      "within_2sigma": true
+    },
+    {
+      "product": "FFI200",
+      "n_overlaps": 509,
+      "median_s": 0.26,
+      "mean_s": 0.106,
+      "mean_err_s": 0.3,
+      "prior_sigma_s": 2.24,
+      "within_2sigma": true
+    }
+  ],
+  "catalog_assembly": {
+    "raw_rows_queried": 3744,
+    "merged_unique": 2863,
+    "tic_matched_targets": 743,
+    "never_observed_by_tess": 15,
+    "observed_by_tess": 728,
+    "star_sectors_observed": 4035,
+    "sources": {
+      "J/A+A/630/A80": 163,
+      "J/ApJ/950/141": 29,
+      "J/MNRAS/524/4867": 324,
+      "B/cb": 2008,
+      "VSX": 1060,
+      "gaiadr4": 130
+    }
+  },
+  "synthetic_null_summary": {
+    "n_simulated": 1000,
+    "n_modelled": 996,
+    "surviving_candidates": 0,
+    "candidate_rate_95_upper": 0.0030032445383636613,
+    "median_timing_sigma_s": 0.6037420239962574
+  }
+}

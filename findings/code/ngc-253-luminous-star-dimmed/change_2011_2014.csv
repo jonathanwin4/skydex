@@ -1,0 +1,9 @@
+method,filter_2011,filter_2014,fainter_mag,scatter_mag
+"image matched, fit radius 0.26 arcsec",F128N,F128N,0.75,0.27
+"image matched, fit radius 0.45 arcsec",F128N,F128N,1.07,0.32
+aperture 0.15 arcsec against 144 field stars,F128N,F128N,1.18,0.23
+aperture 0.20 arcsec against 163 field stars,F128N,F128N,1.23,0.24
+aperture 0.26 arcsec against 150 field stars,F128N,F128N,1.28,0.22
+"image matched, fit radius 0.26 arcsec",F128N,F130N,0.82,0.1
+"image matched, fit radius 0.45 arcsec",F128N,F130N,1.22,0.13
+aperture 0.20 arcsec against 163 field stars,F128N,F130N,1.47,0.14

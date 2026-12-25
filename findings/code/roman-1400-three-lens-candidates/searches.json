@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-23",
+ "positions": {
+  "J022010.8-173235": [
+   35.04515,
+   -17.54299
+  ],
+  "J022723.0-205813": [
+   36.84598,
+   -20.97049
+  ],
+  "J022151.0-223340": [
+   35.46263,
+   -22.56111
+  ]
+ },
+ "searches": [
+  {
+   "where": "SIMBAD (IDIA mirror)",
+   "what": "60 arcsec around each position",
+   "result": "no entry of any kind at the three; control: the lensed quasar HE 1104-1805 was found",
+   "checked": true
+  },
+  {
+   "where": "NED",
+   "what": "30 arcsec around each position",
+   "result": "only WISE and 2MASS galaxies, none marked as a lens; control: HE 1104-1805 was found. NED rarely labels lenses",
+   "checked": true
+  },
+  {
+   "where": "VizieR, all catalogues",
+   "what": "15 arcsec around each position",
+   "result": "147, 217 and 260 tables, no lens table; control found its lens list",
+   "checked": true
+  },
+  {
+   "where": "known-lens compilation of 154,636 rows from 158 sources, LaStBeRu, COOL-LAMPS VII (arXiv:2401.08575), Repp & Ebeling 2018 (arXiv:1706.01263)",
+   "what": "nearest entry",
+   "result": "no match. Nearest entries are 693, 147 and 1,118 arcsec away; the one at 147 arcsec is a cluster and quasar pairing, a different object",
+   "checked": true
+  },
+  {
+   "where": "Lines et al. (arXiv:2612.29317, Zenodo 25235257)",
+   "what": "positions of all 579 probable and possible Roman candidates",
+   "result": "nearest is 20 degrees away",
+   "checked": true
+  },
+  {
+   "where": "Nagam & Kelly (arXiv:2612.33956)",
+   "what": "field list of the 728 Roman candidates",
+   "result": "fields of programmes 1020, 1049, 1083 and 1095; none is near these positions and programme 1400 is not used",
+   "checked": true
+  },
+  {
+   "where": "arXiv",
+   "what": "Roman papers from 15 to 22 December 2026, titles and abstracts",
+   "result": "five on strong lenses, none on programme 1400",
+   "checked": true
+  },
+  {
+   "where": "NASA ADS",
+   "what": "full text for the three names; 'program 1400' with Roman",
+   "result": "0; control: HE 1104-1805 gave 12 papers in 2026",
+   "checked": true
+  },
+  {
+   "where": "Zenodo",
+   "what": "the three names; Roman lens candidates",
+   "result": "six Roman lens records in December 2026, none on programme 1400",
+   "checked": true
+  },
+  {
+   "where": "Skydex",
+   "what": "published entries and open pull requests: positions, names, programme 1400",
+   "result": "no entry or open pull request at the three positions, under the names or on programme 1400; nearest entry 0.43 degrees away; last looked at 01:58 EST on 23 December 2026",
+   "checked": true
+  },
+  {
+   "where": "ESA/Hubble, ESA/Webb, ESO and NASA picture pages, Wikimedia Commons",
+   "what": "names and, where given, positions",
+   "result": "none; many pictures carry no position",
+   "checked": true
+  },
+  {
+   "where": "Bluesky and web search",
+   "what": "names, programme 1400, Roman lens candidates",
+   "result": "mosaics of programme 1400 posted 22 and 23 December, not covering these positions; no lens mentioned",
+   "checked": true
+  },
+  {
+   "where": "X, Discord, Reddit, SLED (needs a CAPTCHA), Euclid DR1 faint-lens list and KiDS list behind logins, HubbleSite picture archive, NOIRLab pictures by position",
+   "what": "",
+   "result": "not reached",
+   "checked": false
+  }
+ ],
+ "note": "An approved Roman archive programme (19045) plans to look for all strong lenses in this survey."
+}

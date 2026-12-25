@@ -1,0 +1,347 @@
+{
+ "nsns_2_to_3_arcmin_R": {
+  "value": 5.28,
+  "tolerance": 0.0051,
+  "note": "NSNS 5007 brightness above the background, ring 2 to 3 arcmin, as published"
+ },
+ "nsns_2_to_3_arcmin_error_R": {
+  "value": 0.67,
+  "tolerance": 0.0051,
+  "note": "scatter of eight 45-degree sectors, with the background error; the survey scale itself is good to 30%"
+ },
+ "nsns_half_brightness_radius_arcmin": {
+  "value": 3.3,
+  "tolerance": 0.0051,
+  "note": "radius where the ring brightness is half that of the 1.3 to 2 arcmin ring"
+ },
+ "nsns_half_brightness_radius_pc": {
+  "value": 0.73,
+  "tolerance": 0.0051,
+  "note": "the same at 758.6 pc"
+ },
+ "centre_95pc_radius_arcmin": {
+  "value": 0.69,
+  "tolerance": 0.0051,
+  "note": "95% of 400 resampled centres lie this close to the star"
+ },
+ "resamples_nearer_the_blue_star": {
+  "value": 0,
+  "tolerance": 0.51,
+  "note": "of 400"
+ },
+ "blue_star_separation_arcmin": {
+  "value": 2.44,
+  "tolerance": 0.0051,
+  "note": "Gaia DR4 1970974274701893760 from V2162 Cyg"
+ },
+ "control_stars": {
+  "value": 70,
+  "tolerance": 0.51,
+  "note": "B stars of similar brightness in the same survey"
+ },
+ "control_median_R": {
+  "value": 0.1,
+  "tolerance": 0.0051,
+  "note": "their median 5007 excess, 2 to 3 arcmin"
+ },
+ "controls_brighter": {
+  "value": 2,
+  "tolerance": 0.51,
+  "note": "controls brighter than V2162 Cyg (HD 48691 and HD 190001, both inside wider glowing regions)"
+ },
+ "lamost_test_5arcmin_sigma": {
+  "value": 4.4,
+  "tolerance": 0.051000000000000004,
+  "note": "both plates, simple continuum"
+ },
+ "lamost_test_5arcmin_best_random_sigma": {
+  "value": 2.1,
+  "tolerance": 0.051000000000000004,
+  "note": "best of 20 random positions"
+ },
+ "lamost_test_9arcmin_sigma": {
+  "value": 5.5,
+  "tolerance": 0.051000000000000004,
+  "note": "both plates, simple continuum"
+ },
+ "lamost_test_9arcmin_best_random_sigma": {
+  "value": 4.2,
+  "tolerance": 0.051000000000000004,
+  "note": "best of 20; it lies in Sh2-119, where NSNS also shows oxygen"
+ },
+ "lamost_second_method_5arcmin_sigma": {
+  "value": 3.6,
+  "tolerance": 0.051000000000000004,
+  "note": "starlight removed with 12 principal components"
+ },
+ "lamost_second_method_5arcmin_best_random_sigma": {
+  "value": 2.5,
+  "tolerance": 0.051000000000000004,
+  "note": "best of 20 other random positions"
+ },
+ "lamost_second_method_9arcmin_sigma": {
+  "value": 5.8,
+  "tolerance": 0.051000000000000004,
+  "note": "starlight removed with 12 principal components"
+ },
+ "lamost_second_method_9arcmin_best_random_sigma": {
+  "value": 3.5,
+  "tolerance": 0.051000000000000004,
+  "note": "best of 20 other random positions, again in Sh2-119"
+ },
+ "lamost_random_share_percent": {
+  "value": 0.3,
+  "tolerance": 0.15,
+  "note": "share of 3,000 random positions on the 90-minute plate at least as strong inside 5 arcmin (starlight removed with look-alike stars, no outer ring subtracted)"
+ },
+ "lamost_long_plate_excess": {
+  "value": 246,
+  "tolerance": 0.51,
+  "note": "90-minute plate, inside 5 arcmin minus 14 to 35 arcmin, LAMOST units"
+ },
+ "lamost_long_plate_error": {
+  "value": 33,
+  "tolerance": 0.51,
+  "note": "its error"
+ },
+ "lamost_short_plate_excess": {
+  "value": 54,
+  "tolerance": 0.51,
+  "note": "30-minute plate"
+ },
+ "lamost_short_plate_error": {
+  "value": 44,
+  "tolerance": 0.51,
+  "note": "its error"
+ },
+ "short_to_long_response_spectrograph_16": {
+  "value": 0.56,
+  "tolerance": 0.0051,
+  "note": "nitrogen line per NSNS hydrogen rayleigh, 30-minute over 90-minute plate"
+ },
+ "short_to_long_response_both": {
+  "value": 0.68,
+  "tolerance": 0.0051,
+  "note": "the same with both spectrographs"
+ },
+ "lamost_units_per_rayleigh_5007": {
+  "value": 47,
+  "tolerance": 0.51,
+  "note": "from the hydrogen line on the 90-minute plate, spectrograph 16"
+ },
+ "lamost_ring_1.25_R": {
+  "value": 4.15,
+  "tolerance": 0.0051,
+  "note": "LAMOST 1.25 to 4 arcmin on the NSNS scale"
+ },
+ "lamost_ring_4_R": {
+  "value": 3.22,
+  "tolerance": 0.0051,
+  "note": "LAMOST 4 to 7 arcmin on the NSNS scale"
+ },
+ "sdssv_5007_R": {
+  "value": 7.0,
+  "tolerance": 0.051000000000000004,
+  "note": "one SDSS-V fibre 4.4 arcmin from the star"
+ },
+ "sdssv_sigma": {
+  "value": 5.1,
+  "tolerance": 0.051000000000000004,
+  "note": "its significance"
+ },
+ "sdssv_far_spectra": {
+  "value": 176,
+  "tolerance": 0.51,
+  "note": "SDSS-V spectra beyond 14 arcmin"
+ },
+ "sdssv_far_above_4_sigma": {
+  "value": 0,
+  "tolerance": 0.51,
+  "note": "of those, above 4 sigma"
+ },
+ "sdssv_star_fibres_over_nsns_halpha": {
+  "value": 2.9,
+  "tolerance": 0.051,
+  "note": "hydrogen line of the surrounding nebula in star fibres, MJD 60532, SDSS-V over NSNS"
+ },
+ "sdssv_star_fibres_over_nsns_halpha_error": {
+  "value": 0.5,
+  "tolerance": 0.051,
+  "note": "its error"
+ },
+ "sdssv_star_over_sky_fibres_nitrogen": {
+  "value": 2.4,
+  "tolerance": 0.051,
+  "note": "nitrogen line 6585, star fibres over sky fibres, the same night"
+ },
+ "sdssv_5007_rescaled_low_R": {
+  "value": 2.4,
+  "tolerance": 0.051,
+  "note": "the fibre near the star divided by the hydrogen factor"
+ },
+ "sdssv_5007_rescaled_high_R": {
+  "value": 2.9,
+  "tolerance": 0.051,
+  "note": "the same divided by the nitrogen factor"
+ },
+ "star_best_temperature_K": {
+  "value": 19000,
+  "tolerance": 0.51,
+  "note": "lowest chi-square on the grid of 15,000 to 35,000 K"
+ },
+ "star_chi2_17000K": {
+  "value": 30.8,
+  "tolerance": 0.051,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_18000K": {
+  "value": 25.4,
+  "tolerance": 0.051,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_19000K": {
+  "value": 23.2,
+  "tolerance": 0.051,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_20000K": {
+  "value": 23.4,
+  "tolerance": 0.051,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_21000K": {
+  "value": 25.3,
+  "tolerance": 0.051,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_22000K": {
+  "value": 28.6,
+  "tolerance": 0.051000000000000004,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_25000K": {
+  "value": 44.5,
+  "tolerance": 0.051000000000000004,
+  "note": "12 bands, log g 3.5"
+ },
+ "star_chi2_32500K": {
+  "value": 90.7,
+  "tolerance": 0.051000000000000004,
+  "note": "12 bands, log g 4.75"
+ },
+ "star_25000K_above_best_sigma": {
+  "value": 2.9,
+  "tolerance": 0.051,
+  "note": "distance of 25,000 K from the best model, errors widened until that model fits"
+ },
+ "log_5007_photons_per_s": {
+  "value": 44.39,
+  "tolerance": 0.0051,
+  "note": "NSNS as published, inside 12 arcmin, no dust correction"
+ },
+ "luminosity_5007_1e32_erg_s": {
+  "value": 9.8,
+  "tolerance": 0.051000000000000004,
+  "note": "the same as a power"
+ },
+ "log_photons_needed_gas_15000K": {
+  "value": 41.32,
+  "tolerance": 0.0051,
+  "note": "above 35.1 eV, lower limit"
+ },
+ "log_photons_needed_gas_10000K": {
+  "value": 41.77,
+  "tolerance": 0.0051,
+  "note": "above 35.1 eV, lower limit"
+ },
+ "shortfall_star_25000K_gas_15000K": {
+  "value": 44,
+  "tolerance": 0.51,
+  "note": "needed over emitted"
+ },
+ "shortfall_star_22000K_gas_15000K": {
+  "value": 2192,
+  "tolerance": 0.51,
+  "note": "needed over emitted"
+ },
+ "shortfall_star_19000K_gas_15000K": {
+  "value": 5.0,
+  "tolerance": 0.051,
+  "note": "needed over emitted, as a logarithm"
+ },
+ "log_photons_star_28000K": {
+  "value": 41.55,
+  "tolerance": 0.0051,
+  "note": "model star, log g 3.5"
+ },
+ "log_photons_star_32500K": {
+  "value": 43.05,
+  "tolerance": 0.0051,
+  "note": "model star, log g 4.75"
+ },
+ "spinning_star_equator_km_s": {
+  "value": 541,
+  "tolerance": 1.01,
+  "note": "equatorial speed of a model star at 90% of the orbital speed there"
+ },
+ "shortfall_spinning_star_25000K_gas_15000K": {
+  "value": 8,
+  "tolerance": 0.51,
+  "note": "needed over emitted, hot poles included, mean 25,000 K"
+ },
+ "spinning_star_near_break_up_km_s": {
+  "value": 580,
+  "tolerance": 1.01,
+  "note": "the same at 98% of the orbital speed"
+ },
+ "shortfall_star_near_break_up_25000K_gas_15000K": {
+  "value": 5,
+  "tolerance": 0.51,
+  "note": "needed over emitted, hot poles included, mean 25,000 K"
+ },
+ "shortfall_spinning_star_22000K_gas_15000K": {
+  "value": 475,
+  "tolerance": 5,
+  "note": "the same, mean 22,000 K"
+ },
+ "sulphur_ratio_core": {
+  "value": 0.23,
+  "tolerance": 0.0051,
+  "note": "[S II]/H-alpha"
+ },
+ "sulphur_ratio_plateau": {
+  "value": 0.23,
+  "tolerance": 0.0051,
+  "note": "[S II]/H-alpha"
+ },
+ "sulphur_ratio_rim": {
+  "value": 0.42,
+  "tolerance": 0.0051,
+  "note": "[S II]/H-alpha, whole eastern rim"
+ },
+ "sulphur_ratio_rim_bright": {
+  "value": 0.54,
+  "tolerance": 0.0051,
+  "note": "[S II]/H-alpha, sulphur-bright part of the rim"
+ },
+ "lamost_short_plate_expected_low": {
+  "value": 137,
+  "tolerance": 0.51,
+  "note": "30-minute plate, from the 90-minute plate and the spectrograph 16 response"
+ },
+ "lamost_short_plate_expected_high": {
+  "value": 166,
+  "tolerance": 0.51,
+  "note": "the same with the response of both spectrographs"
+ },
+ "lamost_short_plate_shortfall_sigma_low": {
+  "value": 1.7,
+  "tolerance": 0.051,
+  "note": "expected minus seen, in errors"
+ },
+ "lamost_short_plate_shortfall_sigma_high": {
+  "value": 2.3,
+  "tolerance": 0.051,
+  "note": "expected minus seen, in errors"
+ }
+}

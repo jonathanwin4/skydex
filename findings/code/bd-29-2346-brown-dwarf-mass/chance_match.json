@@ -1,0 +1,22 @@
+{
+ "APOGEE": {
+  "chi2_measured": 9.01,
+  "degrees_of_freedom": 15,
+  "simulated": 10000000,
+  "match": 7606,
+  "share_match": 0.0007606,
+  "drop_like_ours": 177072,
+  "drop_like_ours_and_match": 7245,
+  "share_of_those": 0.040915559772296016
+ },
+ "APOGEE, SOPHIE, ELODIE": {
+  "chi2_measured": 11.18,
+  "degrees_of_freedom": 18,
+  "simulated": 10000000,
+  "match": 206,
+  "share_match": 2.06e-05,
+  "drop_like_ours": 177072,
+  "drop_like_ours_and_match": 199,
+  "share_of_those": 0.0011238366314267642
+ }
+}

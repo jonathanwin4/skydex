@@ -1,0 +1,6 @@
+name,euclid_id,euclid_grade,desi_targetid,ra_deg,dec_deg,z_lens,z_source,lines,second_instrument,einstein_radius_arcsec_euclid_team,sigma_needed_km_s,sigma_measured_km_s,verdict
+J142045.410+424113.28,EUCL-DR1-L013516,A,39633127328450465,215.189211,42.687022,0.3064,1.1497,[O II] 6.9 sigma; H-gamma 3.2,Euclid NISP H-alpha about 6 sigma,,,181+-20,confirmed
+J005105.299+063006.76,EUCL-DR1-L014688,A,39627941755227801,12.772082,6.501878,0.5221,0.9927,[O II] 8.2 sigma; H-beta 5.8; H-gamma 2.5,SDSS/BOSS [O II] 8.3 sigma,0.77,258,216+-22,confirmed
+J102130.097+685152.84,EUCL-DR1-L003470,B,39633478819512475,155.375406,68.864679,0.1842,0.3461,H-alpha 11.6 sigma; [O III] 9.5; [O II] 7.6; H-beta 5.3; [S II] 3.5,,0.88,262,237+-13,confirmed
+J171550.883+564021.84,EUCL-DR1-L001495,A,39633346430501515,258.962016,56.672735,0.2904,0.7528,H-beta 6.0 sigma; [O II] 5.4; [O III] 3.1,,0.84,228,200+-22,confirmed
+J124205.889+713502.63,EUCL-DR1-L020810,B,39633501770745286,190.524541,71.584066,0.2263,0.9153,[O III] 5.7 sigma; [O II] 4.0; H-gamma 2.2,,1.01,223,221+-25,probable

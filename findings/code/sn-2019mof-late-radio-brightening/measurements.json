@@ -1,0 +1,50 @@
+{
+ "object": "SN 2019mof",
+ "discovery": {"mjd": 58699.58, "source": "ATLAS discovery report 2019TNSTR1407", "type": "Ic-BL", "type_source": "ePESSTO+ reports 2019TNSCR1441 and 2019TNSAN..62"},
+ "cosmology": {"H0": 70.0, "Om": 0.3, "flat": true, "z": 0.0272, "z_source": "2dFGRS TGS200Z067, quality 5"},
+ "positions_icrs": {
+  "note": "Offsets are arcsec east and north of the supernova position measured here. All optical positions are tied to Gaia DR3 stars.",
+  "supernova_decam": {"ra": 1.5210787, "dec": -28.0142974, "err_arcsec": 0.02, "how": "DECam i image of 2019-08-11 (90 s) minus the mean of two DECam i images of 2020-10-12 (180 s each), 77 to 87 Gaia stars per image, 7 to 9 mas scatter per star"},
+  "supernova_reported": {"ra": 1.5210625, "dec": -28.0142417, "how": "ATLAS position in the discovery report"},
+  "host_photocentre": {"off_e": 0.03, "off_n": 0.757, "err_e": 0.03, "err_n": 0.03, "how": "flux centroid within 3 arcsec, DECam i of 2020-10-12 without the supernova; the griz images of Legacy Surveys DR10 agree within 0.03 arcsec"},
+  "host_brightest_part": {"off_e": 0.00, "off_n": 0.52, "err_e": 0.03, "err_n": 0.09, "how": "smoothed peak of the same image; the error is the scatter over griz and the DECam i image"},
+  "host_catalogue": {"ra": 1.5210904, "dec": -28.0140919, "how": "Legacy Surveys DR10, exponential disc, half-light radius 2.14 arcsec"},
+  "quasar_52_arcsec_away": {"ra": 1.51659563, "dec": -28.02815939, "how": "Gaia DR3 2333481810958830336, G = 20.87, a radio source of 15 to 20 mJy in the same images"},
+  "vlass_common_error_arcsec": 0.05
+ },
+ "radio_flux_scale": {
+  "vlass_scale_error": 0.08, "vlass_scale_source": "Kimball et al. 2026, arXiv:2606.27414, section 3.2: peak intensities about 8% low, integrated flux densities accurate within 3%, for epochs after 1.1",
+  "askap_scale_error": 0.06, "askap_scale_source": "scatter of the 24 field-source pairs at 1367 MHz in field_flux_pairs.csv"
+ },
+ "host_spectrum": {
+  "source": "ePESSTO+ EFOSC2 spectrum of 2019-08-06, ESO archive ADP.2023-08-16T08:22:18.880, 900 s, 1.0 arcsec slit on the supernova",
+  "resolution_fwhm_angstrom": 17.5,
+  "unit": "1e-16 erg/s/cm2",
+  "Hbeta": [9.5, 1.4], "OIII5007": [36.6, 1.6], "Halpha": [33.7, 1.6], "NII6583": [1.3, 1.4], "SII6716_6731": [9.0, 1.6], "OII3727": [33.2, 2.9],
+  "diagnostic_curves": "Kewley et al. 2006, arXiv:astro-ph/0605681, equations 1 and 2", "widths": "all lines at the instrumental width (17 to 18 angstrom); no broad Balmer component seen",
+  "2dfgrs": {"observed": "1999-10-08", "z_em": 0.0272, "quality": 5, "eta": 14.52, "note": "catalogue values only; the 2dFGRS spectrum server did not answer"}
+ },
+ "infrared": {
+  "catwise2020": {"name": "J000605.04-280050.5", "w1": [16.843, 0.047], "w2": [16.664, 0.122], "cc_flags": "0000"},
+  "allwise": {"name": "J000605.06-280050.2", "w1": [16.621, 0.082], "w2_limit": 16.677, "w3_limit": 12.699, "w4_limit": 8.983, "cc_flags": "0000"},
+  "light_curve": "wise_light_curve.csv: unWISE forced photometry from Legacy Surveys DR10, 16 visits per band, 2010 to 2020",
+  "field_comparison": {"n": 189, "median_reduced_chi2_w1": 2.08, "fraction_at_least_as_variable_w1": 0.24, "median_reduced_chi2_w2": 1.79, "fraction_at_least_as_variable_w2": 0.16, "sample": "Legacy Surveys DR10 sources with W1 flux 10 to 30 nMgy in a 0.18 by 0.17 degree box"},
+  "neowise_single_exposures": "43 detections 2014-06 to 2024-06, all near the single-exposure limit; the only one brighter than W1 = 15.3 has qual_frame 0"
+ },
+ "xray_before_explosion": {"obsid": 21545, "instrument": "Chandra ACIS-I", "date": "2018-09-24", "exposure_ks": 32.15, "fraction_of_time_on_a_chip": 0.187, "counts_0p5_7keV_r2p5arcsec": 0, "expected_background": 0.16, "counts_limit_95": 3.0, "flux_per_count_rate": 2.48e-11, "conversion": "WebPIMMS, photon index 1.8, NH 1.5e20 cm-2, unabsorbed 0.5-7 keV"},
+ "star_formation": {
+  "fuv_mag_ab": [20.059, 0.185], "fuv_source": "GALEX J000605.0-280050 (AIS)", "dust": "not corrected", "fuv_wavelength_angstrom": 1528,
+  "relations": "Murphy et al. 2011, arXiv:1105.4877: SFR = 4.42e-44 L_FUV (eq. 3), SFR = 5.37e-42 L_Halpha (eq. 2), SFR = 6.35e-29 L_1.4GHz (eq. 17)"
+ },
+ "older_radio_surveys": {
+  "NVSS": {"freq_mhz": 1400, "flux_mjy": 0.6, "limit_3sigma_mjy": 3.9, "note": "joint fit with the neighbouring sources; 45 arcsec beam, 21 mJy quasar 52 arcsec away"},
+  "TGSS": {"freq_mhz": 150, "flux_mjy": 1.6, "limit_3sigma_mjy": 12.0, "note": "local rms 3.9 mJy/beam"},
+  "SUMSS": "does not cover declinations north of -30"
+ },
+ "published_3ghz_luminosities": {
+  "source": "Stroh et al. 2021, ApJ 923 L24, arXiv:2106.09737, table of supernovae detected in VLASS epoch 1, with later detections of the same objects; erg/s/Hz. All values are from epoch 1 except SN 2012ap, which is from epoch 2.1 (MJD 59078, August 2020; its epoch 1 value is 8.9e27)",
+  "PTF11qcj (Ic-BL)": 1.12e29, "SN 2017iuk (Ic-BL, GRB 171205A)": 1.39e29, "SN 2012ap (Ic-BL)": 1.0e28, "SN 2014C (Ib)": 7.91e27, "SN 2012au (Ib)": 3.0e27, "SN 2003bg (Ic pec/BL)": 2.83e27, "SN 2016coi (Ic-BL)": 4.7e26
+ },
+ "synchrotron_self_absorption": {"relation": "R = 8.8e15 cm (F/Jy)^(9/19) (D/Mpc)^(18/19) (nu/5 GHz)^-1, Chevalier 1998, ApJ 499, 810, as given in arXiv:1612.06059 (equipartition, p = 3, filling factor 0.5)", "peak_ghz_range": [1.4, 3.0]},
+ "chance_alignment": {"vlass_sources_above_3p5mjy_per_deg2": 16.6, "radius_arcsec": 0.3, "positions_searched": 12123, "note": "mean of four VLASS images around the field"}
+}

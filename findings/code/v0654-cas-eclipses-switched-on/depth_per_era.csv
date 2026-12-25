@@ -1,0 +1,28 @@
+source,year_from,year_to,points,main_eclipse_mag,error_mag,points_in_main_eclipse,second_eclipse_mag,second_error_mag,points_in_second_eclipse,note
+"Harvard, sharp plates",1889,1912,65,-0.04,0.12,7,-0.05,0.11,4,
+"Harvard, sharp plates",1889,1926,137,-0.01,0.05,13,-0.03,0.06,9,
+"Harvard, coarse plates",1889,1926,517,0.09,0.04,37,-0.07,0.04,31,lower limit (neighbours)
+"Harvard, sharp plates",1912,1926,72,0.03,0.07,6,-0.03,0.07,5,
+"Harvard, sharp plates",1926,1934,125,0.13,0.12,1,-0.08,0.06,11,
+"Harvard, coarse plates",1926,1934,316,0.01,0.05,21,0.02,0.05,19,lower limit (neighbours)
+"Harvard, coarse plates",1934,1940,619,0.20,0.05,33,-0.01,0.03,55,lower limit (neighbours)
+"Harvard, sharp plates",1934,1956,88,0.24,0.08,6,0.02,0.08,7,
+"Harvard, coarse plates",1934,1956,1765,0.18,0.03,96,0.03,0.03,119,lower limit (neighbours)
+"Harvard, coarse plates",1940,1945,532,0.12,0.06,33,0.03,0.07,35,lower limit (neighbours)
+"Harvard, coarse plates",1945,1956,614,0.21,0.04,30,0.09,0.06,29,lower limit (neighbours)
+"Harvard, coarse plates",1965,1980,157,0.57,0.29,11,0.33,0.27,10,lower limit (neighbours)
+"Harvard, coarse plates",1965,1993,388,0.65,0.10,26,0.06,0.10,29,lower limit (neighbours)
+"Harvard, coarse plates",1980,1993,231,0.73,0.11,15,-0.03,0.09,19,lower limit (neighbours)
+Calar Alto Schmidt plate,1983.94,1983.94,1,0.67,0.10,1,,,,1.7 hours from the middle
+Calar Alto Schmidt plate,1983.94,1983.94,1,0.60,0.10,1,,,,2.3 hours from the middle
+"INTEGRAL (published), V",2002,2008,585,1.01,,,0.06,,,about 1.4 without 17% of added light
+"Gaia, G",2014,2017,2,1.60,0.01,2,0.10,0.01,,second eclipse from the table of Gaia DR4
+"TESS, neighbours included",2019.81,2019.81,,1.08,0.01,,0.13,0.01,,lower limit
+"TESS, neighbours included",2019.87,2019.87,,0.88,0.01,,0.11,0.01,,lower limit
+"TESS, neighbours included",2020.33,2020.33,,0.84,0.01,,0.11,0.01,,lower limit
+"TESS, neighbours included",2022.79,2022.79,,1.03,0.01,,0.13,0.01,,lower limit
+"TESS, neighbours included",2022.87,2022.87,,1.00,0.01,,0.12,0.01,,lower limit
+"TESS, neighbours included",2024.26,2024.26,,1.24,0.01,,0.14,0.01,,lower limit
+"TESS, neighbours included",2024.36,2024.36,,1.09,0.01,,0.13,0.01,,lower limit
+"TESS, neighbours included",2024.79,2024.79,,1.11,0.01,,0.13,0.01,,lower limit
+"TESS, neighbours included",2024.85,2024.85,,1.15,0.01,,0.14,0.01,,lower limit

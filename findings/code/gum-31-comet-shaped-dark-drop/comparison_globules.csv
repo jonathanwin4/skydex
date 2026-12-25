@@ -1,0 +1,6 @@
+group,mean_radius_au,mass_jupiter,note,source
+this drop,3050,at least 2.1 (F062) or 5.6 (F087),shadow mass is a lower limit; distance 2.3 kpc,this work
+sibling,1570,at least 0.2,F062 only; distance 2.3 kpc,this work
+globulettes in the Carina Nebula (288),mostly below 1000,mostly below 1; 4% above 10; largest about 130,distance 2.9 kpc; radii are 20% smaller at 2.3 kpc,Grenman & Gahm 2014 A&A 565 A107
+globulettes in other nebulae,most common near 2500; below 10000,mostly below 13,as summarised in the 2014 paper,Gahm et al. 2007 AJ 133 1795; De Marco et al. 2006 AJ 131 2580
+Tadpole (HH 900) in Carina,3000,about 2000 (1.9 solar masses),holds a young star with a jet; mass from dust emission,Reiter et al. 2020 MNRAS 496 394

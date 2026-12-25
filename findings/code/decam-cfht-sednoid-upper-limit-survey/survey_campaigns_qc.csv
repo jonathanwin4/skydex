@@ -1,0 +1,6 @@
+campaign,fields_qc_pass,fields_excluded,ccds_qc_pass,area_qc_pass_deg2,exposures,data_gb,neg_ctrl_fps,sednoids_ge70au,excluded_notes
+DECam W84 Campaign 1 (Clean Non-M83),8,1,478,21.37,556,316.8,1,0,S07 (M83 spiral galaxy) self-flagged 28 neg-FPs; excluded from clean area
+DECam W84 Campaign 2 (Short 5-7d),9,0,539,24.09,223,131.8,0,0,93.4% (113/121) 70-300 AU bright/mid synthetic recovery; 9/9 PS1/SkyMapper AB cal
+DECam W84 Campaign 2 (Long 39-60d),10,3,598,26.73,580,346.2,0,0,"W10 (0/59 wide-dithered overlap), W07 & W22 (aborted early on shallow/slow host); 47.1% (33/70) long-base recovery"
+CFHT 568 Ultra-Deep (4-9d),7,0,280,7.02,615,234.0,0,0,Injection-verified flat m_50%=25.91-26.02 AB (70-300 AU); C02 high-halo strict-PSF vetted; 0 verified Sednoids after ghost-swarm rejection
+CFHT 568 Sidereal Nulls (32-41d) & Failed QC,3,2,112,2.82,282,107.6,3,0,"C03/C06/C09 clean nulls (0 fwd, 0/0/3 neg-FP, single-chip crossing loss); C10 (0/12 inj) & C12 (5,982 neg-FP) failed QC and excluded"

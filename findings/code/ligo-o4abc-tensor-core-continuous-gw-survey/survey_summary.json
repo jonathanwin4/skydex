@@ -1,0 +1,621 @@
+{
+  "hardware_production": "4x NVIDIA GeForce RTX 4090",
+  "dataset_1800s": {
+    "T_sft": 1800,
+    "low_hz": 19.5,
+    "high_hz": 600.5,
+    "base_bin": 35100,
+    "width_bins": 1045800,
+    "inv_blk_size": 128,
+    "n_inv_blks": 8171,
+    "epoch": 1408000000.0,
+    "nrow": 16611,
+    "n_H1": 7906,
+    "n_L1": 8705,
+    "n_O4a": 3324,
+    "n_O4b": 4413,
+    "n_O4c": 8874,
+    "hours_H1": 3953.0,
+    "hours_L1": 4352.5,
+    "hours_total": 8305.5,
+    "gps_min": 1368550028.0,
+    "gps_max": 1447512716.0,
+    "n_http_errors": 231,
+    "n_dq_rejected": 4606,
+    "n_glitch_rejected": 257,
+    "total_glitch_hits_gated": 78562,
+    "build_seconds": 7746.7
+  },
+  "dataset_300s": {
+    "T_sft": 300,
+    "low_hz": 19.5,
+    "high_hz": 600.5,
+    "base_bin": 5850,
+    "width_bins": 174300,
+    "inv_blk_size": 64,
+    "n_inv_blks": 2724,
+    "epoch": 1408000000.0,
+    "nrow": 107138,
+    "n_H1": 52248,
+    "n_L1": 54890,
+    "n_O4a": 21043,
+    "n_O4b": 28678,
+    "n_O4c": 57417,
+    "hours_H1": 4354.0,
+    "hours_L1": 4574.17,
+    "hours_total": 8928.17,
+    "gps_min": 1368548378.0,
+    "gps_max": 1447513466.0,
+    "n_http_errors": 231,
+    "n_dq_rejected": 4606,
+    "n_glitch_rejected": 257,
+    "total_glitch_hits_gated": 78562,
+    "build_seconds": 7746.84
+  },
+  "veto_1800s": {
+    "T_sft": 1800,
+    "width_bins": 1045800,
+    "H1": {
+      "pre_masked": 47169,
+      "med5_O4a": 354,
+      "med5_O4b": 2728,
+      "med5_O4c": 2756,
+      "med5_all": 3048,
+      "hot20": 424,
+      "post_masked": 54445
+    },
+    "L1": {
+      "pre_masked": 47169,
+      "med5_O4a": 349,
+      "med5_O4b": 1983,
+      "med5_O4c": 2194,
+      "med5_all": 2462,
+      "hot20": 375,
+      "post_masked": 51189
+    },
+    "seconds": 869.59
+  },
+  "veto_300s": {
+    "T_sft": 300,
+    "width_bins": 174300,
+    "H1": {
+      "pre_masked": 7867,
+      "med5_O4a": 874,
+      "med5_O4b": 1741,
+      "med5_O4c": 1669,
+      "med5_all": 2091,
+      "hot20": 157,
+      "post_masked": 12092
+    },
+    "L1": {
+      "pre_masked": 7867,
+      "med5_O4a": 260,
+      "med5_O4b": 811,
+      "med5_O4c": 986,
+      "med5_all": 1164,
+      "hot20": 158,
+      "post_masked": 9728
+    },
+    "seconds": 742.34
+  },
+  "grand_total_templates_evaluated": 1131058252800,
+  "total_sweep_wall_seconds": 2389.25,
+  "sco_x1_sweep": {
+    "total_evals": 531532800,
+    "wall_seconds": 205.66,
+    "gpu_seconds": 118.12,
+    "n_raw_clusters": 1488,
+    "n_survivors": 0,
+    "best_iso": {
+      "f_lo": 360,
+      "f_hi": 380,
+      "f_mid": 370.0,
+      "masked": false,
+      "z_loudest": 10.924,
+      "h95": 2.4164034324958247e-25,
+      "holdout_eff": 0.955,
+      "med_asd": 3.405346567145812e-24,
+      "vf_H1": 1.0,
+      "vf_L1": 0.984,
+      "h0_TB_10km": 4.376632170186296e-26,
+      "h0_TB_35km": 5.986280453074193e-26,
+      "h95_jet_44deg": 1.3188600636204827e-25,
+      "holdout_eff_jet": 0.965,
+      "ratio_iso_TB10": 5.521,
+      "ratio_jet_TB10": 3.013,
+      "ratio_jet_TB35": 2.203
+    },
+    "best_jet_44deg": {
+      "f_lo": 400,
+      "f_hi": 420,
+      "f_mid": 410.0,
+      "masked": false,
+      "z_loudest": 10.95,
+      "h95": 2.443956387254328e-25,
+      "holdout_eff": 0.955,
+      "med_asd": 3.465147553742781e-24,
+      "vf_H1": 0.996,
+      "vf_L1": 0.968,
+      "h0_TB_10km": 4.1576601025596097e-26,
+      "h0_TB_35km": 5.686774312911842e-26,
+      "h95_jet_44deg": 1.3020283837496038e-25,
+      "holdout_eff_jet": 0.9025,
+      "ratio_iso_TB10": 5.878,
+      "ratio_jet_TB10": 3.132,
+      "ratio_jet_TB35": 2.29
+    },
+    "best_tb_ratio": {
+      "f_lo": 140,
+      "f_hi": 160,
+      "f_mid": 150.0,
+      "masked": false,
+      "z_loudest": 11.602,
+      "h95": 2.6972903066044694e-25,
+      "holdout_eff": 0.9125,
+      "med_asd": 3.966108566719099e-24,
+      "vf_H1": 0.958,
+      "vf_L1": 1.0,
+      "h0_TB_10km": 6.87377450248433e-26,
+      "h0_TB_35km": 9.401827785155226e-26,
+      "h95_jet_44deg": 1.5674390363203624e-25,
+      "holdout_eff_jet": 0.9175,
+      "ratio_iso_TB10": 3.924,
+      "ratio_jet_TB10": 2.28,
+      "ratio_jet_TB35": 1.667
+    },
+    "pedestal_note": "Uniform Z~9.8-10.8 common-mode pedestal across on/orth1/orth2 from 64-bin (0.21 Hz) median PSD on 107,138 300-s SFTs makes quoted Sco X-1 h_0^95% limits conservative by ~15%."
+  },
+  "snr55_sweep": {
+    "group": "snr55",
+    "n_targets": 55,
+    "total_evals": 970168320000,
+    "wall_seconds": 1487.35,
+    "gpu_seconds": 3476.4,
+    "avg_gemm_tflops": 104.24
+  },
+  "bh50_sweep": {
+    "group": "bh50",
+    "n_targets": 50,
+    "total_evals": 160358400000,
+    "wall_seconds": 582.85,
+    "gpu_seconds": 643.97,
+    "avg_gemm_tflops": 102.74
+  },
+  "isolated_vetting_funnel": {
+    "n_raw_clusters": 8988,
+    "n_stage1_orth": 1998,
+    "n_stage2_unique": 30,
+    "n_stage3_ep": 13,
+    "n_stage4_survivors": 11
+  },
+  "matched_trial_null_sky_audit": {
+    "evals_per_sky": 376842240000,
+    "uniq_by_sky": {
+      "on": {
+        "n_ge_7p0": 25,
+        "n_ge_7p5": 14,
+        "n_ge_8p0": 5,
+        "max_z": 8.937,
+        "top5": [
+          [
+            "NGC5204X1",
+            263,
+            8.93682765961
+          ],
+          [
+            "LMCX1",
+            559,
+            8.93229293823
+          ],
+          [
+            "NGC5907X1",
+            483,
+            8.7090511322
+          ],
+          [
+            "Vela",
+            483,
+            8.6104850769
+          ],
+          [
+            "LMCX1",
+            539,
+            8.00513267517
+          ]
+        ]
+      },
+      "orth1": {
+        "n_ge_7p0": 26,
+        "n_ge_7p5": 23,
+        "n_ge_8p0": 13,
+        "max_z": 14.773,
+        "top5": [
+          [
+            "V404Cyg",
+            29,
+            14.7726230621
+          ],
+          [
+            "NGC7793P13",
+            38,
+            10.9650144577
+          ],
+          [
+            "HLX1",
+            38,
+            10.5849351883
+          ],
+          [
+            "W51C",
+            48,
+            9.68209266663
+          ],
+          [
+            "NGC7793P13",
+            56,
+            8.98885631561
+          ]
+        ]
+      },
+      "orth2": {
+        "n_ge_7p0": 22,
+        "n_ge_7p5": 17,
+        "n_ge_8p0": 13,
+        "max_z": 13.829,
+        "top5": [
+          [
+            "G5.4-1.2",
+            29,
+            13.8286056519
+          ],
+          [
+            "MAXIJ1820",
+            55,
+            10.6211023331
+          ],
+          [
+            "G21.5-0.9",
+            126,
+            10.2572393417
+          ],
+          [
+            "M33X7",
+            40,
+            9.85958480835
+          ],
+          [
+            "GW190412",
+            263,
+            9.14862442017
+          ]
+        ]
+      }
+    },
+    "lee_table": {
+      "Z>=7.0": {
+        "total_bands": {
+          "on": 5772,
+          "orth1": 4191,
+          "orth2": 4345
+        },
+        "sky_dominant_bands": {
+          "on": 1564,
+          "orth1": 178,
+          "orth2": 187
+        }
+      },
+      "Z>=7.5": {
+        "total_bands": {
+          "on": 4141,
+          "orth1": 2593,
+          "orth2": 2695
+        },
+        "sky_dominant_bands": {
+          "on": 1522,
+          "orth1": 175,
+          "orth2": 177
+        }
+      },
+      "Z>=8.0": {
+        "total_bands": {
+          "on": 3117,
+          "orth1": 1713,
+          "orth2": 1748
+        },
+        "sky_dominant_bands": {
+          "on": 1386,
+          "orth1": 160,
+          "orth2": 169
+        }
+      },
+      "Z>=8.5": {
+        "total_bands": {
+          "on": 2419,
+          "orth1": 1160,
+          "orth2": 1180
+        },
+        "sky_dominant_bands": {
+          "on": 1226,
+          "orth1": 149,
+          "orth2": 156
+        }
+      },
+      "Z>=9.0": {
+        "total_bands": {
+          "on": 1891,
+          "orth1": 823,
+          "orth2": 850
+        },
+        "sky_dominant_bands": {
+          "on": 1034,
+          "orth1": 137,
+          "orth2": 144
+        }
+      }
+    },
+    "empirical_p_value": 1.0,
+    "astrophysical_discoveries": 0
+  },
+  "stage4_marginal_outliers": [
+    {
+      "target": "GammaCyg",
+      "category": "young_snr",
+      "f_hz": 552.45139,
+      "fd": -2.02466466745e-09,
+      "fdd": 4.27006980792e-18,
+      "z_gpu": 8.353,
+      "z_fp64": 8.085,
+      "H1": 6.132,
+      "L1": 5.309,
+      "res": 0.59,
+      "O4a": 2.614,
+      "O4b": 4.966,
+      "O4c": 5.943,
+      "rand12_max_z": 2.39,
+      "top20_sft_frac": 0.27,
+      "max_single_sft_dz": 0.178,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0001
+    },
+    {
+      "target": "Tycho",
+      "category": "young_snr",
+      "f_hz": 63.10111,
+      "fd": -2.81203426034e-11,
+      "fdd": 0,
+      "z_gpu": 8.092,
+      "z_fp64": 8.048,
+      "H1": 7.687,
+      "L1": 3.172,
+      "res": 1.925,
+      "O4a": 4.074,
+      "O4b": 4.129,
+      "O4c": 5.803,
+      "rand12_max_z": 4.71,
+      "top20_sft_frac": 0.273,
+      "max_single_sft_dz": 0.183,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0002
+    },
+    {
+      "target": "CTB109",
+      "category": "young_snr",
+      "f_hz": 322.73611,
+      "fd": -3.09323768637e-10,
+      "fdd": 7.1167830132e-19,
+      "z_gpu": 8.058,
+      "z_fp64": 7.991,
+      "H1": 5.039,
+      "L1": 6.309,
+      "res": -1.071,
+      "O4a": 3.083,
+      "O4b": 3.976,
+      "O4c": 6.266,
+      "rand12_max_z": 4.21,
+      "top20_sft_frac": 0.252,
+      "max_single_sft_dz": 0.16,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0003
+    },
+    {
+      "target": "G292.0+1.8",
+      "category": "young_snr",
+      "f_hz": 444.37639,
+      "fd": -1.57473918579e-09,
+      "fdd": 6.40510471188e-18,
+      "z_gpu": 7.822,
+      "z_fp64": 7.394,
+      "H1": 4.389,
+      "L1": 6.183,
+      "res": -1.556,
+      "O4a": 3.19,
+      "O4b": 4.116,
+      "O4c": 5.284,
+      "rand12_max_z": 2.96,
+      "top20_sft_frac": 0.267,
+      "max_single_sft_dz": 0.127,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0268
+    },
+    {
+      "target": "G292.0+1.8",
+      "category": "young_snr",
+      "f_hz": 595.07389,
+      "fd": -2.58707151951e-09,
+      "fdd": 1.42335660264e-18,
+      "z_gpu": 7.778,
+      "z_fp64": 7.636,
+      "H1": 6.693,
+      "L1": 3.931,
+      "res": 1.291,
+      "O4a": 6.98,
+      "O4b": 3.668,
+      "O4c": 4.047,
+      "rand12_max_z": 2.84,
+      "top20_sft_frac": 0.4,
+      "max_single_sft_dz": 0.426,
+      "n_sft_p20": 2,
+      "gauss_expected_in_377B": 0.0042
+    },
+    {
+      "target": "NGC1313X1",
+      "category": "bh_boson_cloud",
+      "f_hz": 180.21472,
+      "fd": 1.82782226922e-10,
+      "fdd": 0,
+      "z_gpu": 7.702,
+      "z_fp64": 7.679,
+      "H1": 6.899,
+      "L1": 3.683,
+      "res": 1.366,
+      "O4a": 4.422,
+      "O4b": 3.491,
+      "O4c": 5.65,
+      "rand12_max_z": 3.67,
+      "top20_sft_frac": 0.276,
+      "max_single_sft_dz": 0.18,
+      "n_sft_p20": 1,
+      "gauss_expected_in_377B": 0.003
+    },
+    {
+      "target": "SGR1900",
+      "category": "bh_boson_cloud",
+      "f_hz": 200.85111,
+      "fd": -2.89639528815e-09,
+      "fdd": 0,
+      "z_gpu": 7.549,
+      "z_fp64": 7.289,
+      "H1": 3.36,
+      "L1": 6.546,
+      "res": -0.933,
+      "O4a": 3.886,
+      "O4b": 3.292,
+      "O4c": 5.288,
+      "rand12_max_z": 1.88,
+      "top20_sft_frac": 0.282,
+      "max_single_sft_dz": 0.15,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0588
+    },
+    {
+      "target": "SGR0501",
+      "category": "bh_boson_cloud",
+      "f_hz": 97.33972,
+      "fd": 1.42007730147e-09,
+      "fdd": 0,
+      "z_gpu": 7.432,
+      "z_fp64": 8.26,
+      "H1": 8.085,
+      "L1": 3.343,
+      "res": 2.618,
+      "O4a": 2.76,
+      "O4b": 3.179,
+      "O4c": 7.3,
+      "rand12_max_z": 2.07,
+      "top20_sft_frac": 0.265,
+      "max_single_sft_dz": 0.181,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0
+    },
+    {
+      "target": "V404Cyg",
+      "category": "bh_boson_cloud",
+      "f_hz": 91.58556,
+      "fd": 1.40601713017e-11,
+      "fdd": 0,
+      "z_gpu": 7.284,
+      "z_fp64": 7.118,
+      "H1": 6.254,
+      "L1": 3.849,
+      "res": 1.664,
+      "O4a": 2.839,
+      "O4b": 4.572,
+      "O4c": 4.733,
+      "rand12_max_z": 2.79,
+      "top20_sft_frac": 0.304,
+      "max_single_sft_dz": 0.183,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.2063
+    },
+    {
+      "target": "M33X7",
+      "category": "bh_boson_cloud",
+      "f_hz": 336.04083,
+      "fd": 1.49037815798e-09,
+      "fdd": 0,
+      "z_gpu": 7.266,
+      "z_fp64": 7.299,
+      "H1": 4.49,
+      "L1": 5.764,
+      "res": -0.298,
+      "O4a": 3.798,
+      "O4b": 3.339,
+      "O4c": 5.351,
+      "rand12_max_z": 1.73,
+      "top20_sft_frac": 0.272,
+      "max_single_sft_dz": 0.135,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0546
+    },
+    {
+      "target": "SGR0501",
+      "category": "bh_boson_cloud",
+      "f_hz": 23.98444,
+      "fd": 4.21805139051e-11,
+      "fdd": 0,
+      "z_gpu": 7.223,
+      "z_fp64": 7.345,
+      "H1": 4.059,
+      "L1": 6.242,
+      "res": 1.13,
+      "O4a": 2.267,
+      "O4b": 5.51,
+      "O4c": 4.322,
+      "rand12_max_z": 3.88,
+      "top20_sft_frac": 0.34,
+      "max_single_sft_dz": 0.174,
+      "n_sft_p20": 0,
+      "gauss_expected_in_377B": 0.0388
+    }
+  ],
+  "binary_orbit_caveat_audit": {
+    "erratum_date": "2026-12-23",
+    "T_sft_isolated_s": 1800,
+    "sft_bin_width_hz": 0.00055556,
+    "bh50_fdot_min_hz_per_s": -3.585344e-09,
+    "bh50_fdot_max_hz_per_s": 3.599404e-09,
+    "bh50_dfdot_hz_per_s": 1.406017e-11,
+    "total_targets": 106,
+    "unaffected_targets": {
+      "total": 71,
+      "binary_demodulated_scox1": 1,
+      "isolated_young_snrs_ccos_pwne_gc": 55,
+      "isolated_magnetars": 9,
+      "isolated_gwtc_merger_remnants": 6
+    },
+    "isolated_kernel_binary_targets": {
+      "total": 35,
+      "gaia_bh_binaries": 3,
+      "xrb_bh_binaries": 17,
+      "ulx_accreting_binaries": 15,
+      "measured_orbit_audited": 18,
+      "unmeasured_or_incomplete_orbit": 17,
+      "by_orbit_status": {
+        "binary_demodulated": 1,
+        "binary_isolated_kernel_mild_o4_apastron": 1,
+        "binary_isolated_kernel_moderate": 1,
+        "binary_isolated_kernel_severe": 16,
+        "binary_isolated_kernel_unmeasured_orbit": 17,
+        "isolated_unaffected": 70
+      },
+      "pulsating_ns_ulx_ids": [
+        "NGC5907X1",
+        "NGC7793P13",
+        "NGC300X1",
+        "M51ULX7",
+        "NGC1313X2"
+      ]
+    },
+    "caveat_statement": "All 50 targets in the black-hole / remnant group were searched with the isolated-source 1800 s StackSlide kernel (512 linear +/-fdot templates, fddot = 0) without binary orbital demodulation. The 15 isolated targets in that group (9 magnetars + 6 GWTC merger remnants), all 55 young Galactic SNRs/CCOs/PWNe/Galactic Center, and binary-demodulated Scorpius X-1 (71/106 targets total) are unaffected. For the remaining 35 binary / accreting-binary targets (Gaia BH1-3, 17 X-ray black-hole binaries, and 15 extragalactic ULXs), quoted h_0^95% values apply only under the isolated-source hypothesis at those sky coordinates and are not valid binary-demodulated upper limits."
+  }
+}

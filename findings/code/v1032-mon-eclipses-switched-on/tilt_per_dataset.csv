@@ -1,0 +1,15 @@
+dataset,year,degrees_from_edge_on,error_deg,limit_only
+Harvard plates 1888-1954,1954,11.5,,yes
+Plates 1955-1972,1965,7.4,,yes
+Plates 1973-1989,1983,8.3,1.0,no
+ASAS-3 2000-2002,2001.5,2.8,0.5,no
+ASAS-3 2002-2004,2003.6,1.6,0.5,no
+ASAS-3 2004-2006,2005.7,0.0,1.6,no
+ASAS-3 2006-2008,2007.8,1.5,0.9,no
+ASAS-3 2008-2009,2009.1,1.2,1.0,no
+Gaia 2014-2017,2015.8,2.7,0.3,no
+Gaia 2017-2020,2018.7,3.6,0.3,no
+TESS sector 6,2018.99,3.79,0.2,no
+TESS sector 33,2021.00,4.28,0.2,no
+TESS sector 87,2025.00,5.60,0.2,no
+TESS sector 111,2026.93,6.23,0.2,no

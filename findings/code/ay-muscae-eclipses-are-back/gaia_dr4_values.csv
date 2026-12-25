@@ -1,0 +1,20 @@
+table,column,value,note
+gaia_source,source_id,5237244607815093504,
+gaia_source,ra_deg (2017.5),172.91776822,
+gaia_source,dec_deg (2017.5),-65.27123964,
+gaia_source,phot_g_mean_mag,10.279577,
+gaia_source,phot_variable_flag,NON_VARIABLE,"data end in January 2020, before the return"
+nss_acceleration_astro,solution_type,JerkColour,
+nss_acceleration_astro,significance,15.795298,
+nss_acceleration_astro,parallax,0.8213688758968635,
+nss_acceleration_astro,parallax_error,0.0073680663,
+nss_acceleration_astro,acceleration_ra,-0.049514398890032826,
+nss_acceleration_astro,acceleration_ra_error,0.0059646596,
+nss_acceleration_astro,acceleration_dec,0.06628244721471097,
+nss_acceleration_astro,acceleration_dec_error,0.0059377886,
+nss_acceleration_astro,ruwe,1.0333503,
+all_source_rvs,rv_nb_transits,24,km/s
+all_source_rvs,rv_min,-23.01038,km/s
+all_source_rvs,rv_max,39.81846,km/s
+all_source_rvs,rv_std_dev,15.946618,km/s
+"nss_two_body_orbit, nss_multiple_orbits, nss_multiplicity, nss_masses, nss_resolved_pair, nss_vim_fl, vari_eclipsing_binary",rows for this star,0,

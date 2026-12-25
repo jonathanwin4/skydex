@@ -1,0 +1,135 @@
+{
+ "object": "V377 And = HD 16097 = HIP 12136 = TIC 139460937 = Gaia DR4 335286213943479296 = Gaia DR3 335286213942782208",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary move or change depth, or that its orbit turns?",
+ "answer": "No report found. The star has been a known eclipsing binary since the Hipparcos catalogue (1997). What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "VSX",
+   "query": "V0377 And (VizieR copy B/vsx)",
+   "result": "EA, 7.46 to 7.58 mag in Hp, period 2.55428 d, from the Hipparcos catalogue; no remark on a change"
+  },
+  {
+   "service": "GCVS (B/gcvs)",
+   "query": "V0377 And",
+   "result": "EA, period 4.06366 d (marked uncertain), epoch 2448700.254, which is a second eclipse; no remark"
+  },
+  {
+   "service": "Hipparcos (I/239)",
+   "query": "HIP 12136",
+   "result": "periodic, 2.55 d; double star, 0.291 arcsec, companion 2.02 mag fainter in Hp"
+  },
+  {
+   "service": "TESS Eclipsing Binary Stars (J/ApJS/258/16)",
+   "query": "position",
+   "result": "TIC 139460937, 4.0635072 d, sector 18 only; second eclipse at 0.664 of the orbit, depth 0.02. No comparison with older data"
+  },
+  {
+   "service": "TESS OBA eclipsing binaries (J/A+A/652/A120) and all-sky list (J/A+A/691/A242)",
+   "query": "position",
+   "result": "listed; the first gives 4.06249 d and eclipses of 20 and 1.9% from 2019 data; no remark on a change"
+  },
+  {
+   "service": "MASCARA variables (J/A+A/617/A32)",
+   "query": "position",
+   "result": "a light curve file for ASCC 383728 is listed; the file could not be downloaded from any mirror"
+  },
+  {
+   "service": "ASAS-SN catalogue of variables (II/366)",
+   "query": "position",
+   "result": "J023618.80+401217.5, type VAR, 454.6 d, mean 8.26 mag: far too bright for that survey, not usable"
+  },
+  {
+   "service": "ZTF periodic variables (J/ApJS/249/18)",
+   "query": "position; control field at 101.4 +10.0",
+   "result": "not listed (too bright); control field returns stars"
+  },
+  {
+   "service": "Eccentric eclipsing binaries with timing diagrams (J/ApJS/235/41)",
+   "query": "tables 3 and 4 read in full for names in Andromeda, HD, TYC; control AS Cam, DI Her",
+   "result": "not listed; controls found"
+  },
+  {
+   "service": "Catalogue of eccentric eclipsing binaries (J/MNRAS/378/179)",
+   "query": "read in full by name; control AS Cam, DI Her",
+   "result": "not listed; controls found"
+  },
+  {
+   "service": "Washington Double Star catalogue (B/wds)",
+   "query": "position",
+   "result": "02363+4012 BAZ 2, 10 measures 1979 to 2015, 0.3 arcsec, 7.65 and 9.68 mag"
+  },
+  {
+   "service": "Hipparcos-Gaia proper motion anomaly (J/A+A/657/A7)",
+   "query": "HIP 12136",
+   "result": "significance 3.0 with Gaia EDR3; RUWE 4.6"
+  },
+  {
+   "service": "Gaia DR4",
+   "query": "both components in the tables of eclipsing binaries, two-body orbits, accelerations, trends; summary of variability",
+   "result": "none of the four tables lists them. Listed: 63 G transits, range 0.38 mag, and a resolved pair with linear motion. Epoch photometry read (80 usable transits in BP and RP)"
+  },
+  {
+   "service": "arXiv",
+   "query": "V377 And; V377 Andromedae; V0377 And; HD 16097; HIP 12136; TIC 139460937; TYC 2836-1005-1; both Gaia numbers; newest 30 papers on apsidal motion with TESS by title",
+   "result": "0 by name; none of the titles names the star"
+  },
+  {
+   "service": "Zenodo",
+   "query": "the same names as exact phrases",
+   "result": "0 records"
+  },
+  {
+   "service": "Zenodo 25292580 (tables A, B, C), 25451082, 25013090",
+   "query": "position and Gaia, TIC, HIP numbers",
+   "result": "not listed"
+  },
+  {
+   "service": "Crossref",
+   "query": "the same names",
+   "result": "no paper on the star"
+  },
+  {
+   "service": "Skydex main",
+   "query": "position, all text files; controls TIC 272824008 and TIC 333716609",
+   "result": "not listed; both controls found"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (all four mirrors down)",
+  "KWS (maintenance)",
+  "SuperWASP and KELT archives (server errors)",
+  "MASCARA light curve",
+  "O-C Gateway"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"V377 And\" OR full:\"V0377 And\" OR full:\"V377 Andromedae\" OR full:\"HD 16097\" OR full:\"HIP 12136\") AND database:astronomy",
+    "papers": 73
+   },
+   {
+    "query": "(full:\"UCAC4 652-010260\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J023618\" OR full:\"J023619\" OR full:\"J02361889\" OR full:\"J023618.89\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "((full:\"J0236+4012\") OR (full:J023618* AND full:4012*) OR (full:J023619* AND full:4012*) OR (full:\"02 36 18\" AND full:\"40 12 17\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"V377 And\" OR full:\"V0377 And\" OR full:\"HD 16097\" OR full:\"HIP 12136\") AND (full:\"apsidal\" OR full:\"eccentric\" OR full:\"secondary minimum\" OR full:\"O-C\" OR full:\"third body\")",
+    "papers": 31
+   },
+   {
+    "query": "(full:\"BD+39 577\" OR full:\"TYC 2836-1005-1\" OR full:\"TIC 139460937\" OR full:\"TIC139460937\" OR full:\"139460937\" OR full:\"335286213943479296\" OR full:\"335286213942782208\" OR full:\"2MASS J02361889+4012174\" OR full:\"WISEA J023618.89+401217.4\" OR full:\"WDS J02363+4012\" OR full:\"J02361889+4012174\" OR full:\"J023618.89+401217.4\" OR full:\"1302-0045061\" OR full:\"GSC 02836-01005\" OR full:\"GSC 2836-1005\")",
+    "papers": 1
+   }
+  ]
+ }
+}

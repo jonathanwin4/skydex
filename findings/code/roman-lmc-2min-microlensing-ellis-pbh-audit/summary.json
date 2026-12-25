@@ -1,0 +1,58 @@
+{
+  "dataset": "NASA Roman Space Telescope LMC 2-minute commissioning F146 (Programs 1018 & 1008)",
+  "prior_work": [
+    "Rubin & Szapudi (2026, arXiv:2612.34368): 8 LMC microlensing candidates",
+    "Skydex @pmcao (2026-12-11/12): independent discovery of WFI04_49789 = Roman J052226.92-692032.8 and L4 LMC sweep"
+  ],
+  "phase1_audit": {
+    "audit_mode": "same_detector_peak_visit_artifact_free",
+    "n_candidates_audited": 8,
+    "n_prefer_fs_ellis": 0,
+    "n_prefer_fs_1r3": 0,
+    "rank1_id": "WFI04_49789",
+    "rank1_skydex_name": "Roman J052226.92-692032.8",
+    "rank1_lnB_fs_ellis_vs_fspl": -11.1,
+    "rank1_lnB_fs_1r3_vs_fspl": -187.36,
+    "rank1_delta_chi2_fs_ellis_vs_fspl": 17.65,
+    "rank1_delta_chi2_gengauss_vs_fspl": -3.55,
+    "rank1_wing_excess_pct": -0.213,
+    "rank1_wing_err_pct": 0.212,
+    "injection_trials_total": 256,
+    "false_ellis_rate_on_standard_pct": 0.0,
+    "true_ps_ellis_recovery_dbic10_pct": 100.0,
+    "true_fs_ellis_recovery_dbic10_pct": 98.4
+  },
+  "phase2_ultrashort_sweep": {
+    "detectors": 18,
+    "n_searched_nov29": 1431755,
+    "n_searched_nov17": 1216488,
+    "n_searched_total_lcs": 2648243,
+    "star_hours_nov29": 30361796.5,
+    "star_hours_total": 38736099.9,
+    "star_years_nov29": 3463.59,
+    "star_years_total": 4418.9,
+    "n_trig_real": 27499,
+    "n_trig_inv": 36876,
+    "n_trig_shuf": 7969,
+    "n_surv_real_ultrashort_lt2hr": 0,
+    "n_surv_real_broad_gt4hr": 1,
+    "n_surv_inv_dimmings": 198,
+    "n_surv_shuf_false_alarms": 0,
+    "n_efficiency_injections_total": 9504,
+    "broad_unconfirmed_survivor": {
+      "designation": "WFI02 85144",
+      "ra_deg": 80.198642,
+      "dec_deg": -69.489655,
+      "f146_mag": 22.488,
+      "fwhm_hr": 4.4519,
+      "l4_peak_pct": 9.19,
+      "l2_core_excess_pct": 4.66,
+      "l2_snr": 7.96,
+      "centroid_shift_px": 0.0029,
+      "dq_ellis_over_std": -1393.79,
+      "dq_harm": 4.1,
+      "l2_verdict": "L2_PIXEL_CONFIRMED",
+      "classification": "unconfirmed_broad_slow_variability_candidate"
+    }
+  }
+}

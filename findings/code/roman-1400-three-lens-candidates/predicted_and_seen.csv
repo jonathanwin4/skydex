@@ -1,0 +1,7 @@
+object,image,model_fitted_to,source_model,position_measured_by,predicted_west_arcsec,predicted_north_arcsec,seen_west_arcsec,seen_north_arcsec,predicted_f158_ab,seen_f158_ab,predicted_f158_aperture_ab,seen_f158_aperture_ab
+J022723.0-205813,second image,arc,one smooth source,spot fit,0.641,-0.032,0.703,-0.120,22.78,23.03,23.12,23.44
+J022723.0-205813,second image,arc,one smooth source; wider limits on the mass shape,spot fit,0.625,-0.016,0.703,-0.120,22.78,23.03,23.11,23.44
+J022723.0-205813,second image,arc,source of two parts,spot fit,0.646,0.090,0.703,-0.120,22.60,23.03,22.90,23.44
+J022151.0-223340,third image,arc and west image,one smooth source,spot fit,-1.249,0.911,-1.054,0.885,22.89,23.53,23.40,24.03
+J022151.0-223340,third image,arc and west image,one smooth source,centre of light; median of 120 model draws,-1.183,0.901,-1.054,0.885,22.93,23.53,,
+J022151.0-223340,none seen,arc,one smooth source,centre of light; median of the 86% of draws that predict one,0.168,1.245,,,23.02,,,

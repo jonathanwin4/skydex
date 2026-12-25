@@ -1,0 +1,264 @@
+{
+  "survey": "Euclid DR1 Wide Survey (mer_catalogue_wide_survey HATS)",
+  "archive_dataset": "nasa-irsa-euclid-dr1/contributed/dr1/hats/reformatted_catalogs/mer_catalogue_wide_survey/euclid_dr1_reformatted_catalogs_mer_catalogue_wide_survey-hats/",
+  "schema_forensics": {
+    "extended_prob_null_partitions": 768,
+    "total_partitions": 768,
+    "finding": "The extended_prob column is NULL across all 768/768 Euclid DR1 wide HATS partitions; clean galaxy selection therefore enforces vis_det == 1, spurious_flag == 0, det_quality_flag == 0, flag_vis == 0, point_like_prob < 0.2, semimajor_axis >= 2.0 pix, segmentation_area >= 15, and positive VIS/Y/J/H 2-FWHM aperture fluxes.",
+    "shredded_nearby_galaxy_finding": "100% of K >= 5 collinear chains in both E-mode (22/22) and 90-deg-rotated B-mode (22/22) trace shredded H II regions and star clusters inside resolved nearby giant galaxies (NGC 2976, NGC 3077, M82, NGC 4236, NGC 1399, NGC 1316, NGC 1365, and Dorado-group galaxies)."
+  },
+  "pre_registered_cuts": {
+    "clean_galaxy_cuts": {
+      "vis_det": 1,
+      "spurious_flag": 0,
+      "det_quality_flag": 0,
+      "flag_vis": 0,
+      "point_like_prob_max": 0.2,
+      "extended_prob_min": 0.5,
+      "vis_ab_mag_range": [
+        18.0,
+        23.5
+      ],
+      "require_positive_vis_y_j_h_flux": true,
+      "semimajor_axis_pix_min": 2.0,
+      "segmentation_area_pix_min": 15
+    },
+    "matched_pair_cuts": {
+      "sep_arcsec_range": [
+        0.5,
+        10.0
+      ],
+      "delta_mag_vis_max": 0.25,
+      "delta_color_vis_y_max": 0.2,
+      "delta_color_y_j_max": 0.2,
+      "delta_color_j_h_max": 0.2,
+      "delta_ln_semimajor_max": 0.2,
+      "delta_ellipticity_max": 0.12,
+      "delta_gal_pa_deg_max_if_e_ge_015": 15.0,
+      "exclude_same_parent_id": true
+    },
+    "collinear_chain_cuts": {
+      "min_pairs_in_chain": 3,
+      "strip_length_arcmin": 5.0,
+      "strip_half_width_arcsec": 15.0,
+      "rel_sep_tol": 0.25,
+      "pair_pa_tol_deg": 12.0,
+      "e_mode_ortho_angle_deg": [
+        75.0,
+        105.0
+      ],
+      "b_mode_parallel_angle_deg": [
+        0.0,
+        15.0
+      ]
+    },
+    "injection_scatter_model": {
+      "n_partitions_stratified": 48,
+      "phot_scatter_mag": 0.04,
+      "ln_size_scatter": 0.05,
+      "ellip_scatter": 0.03,
+      "gal_pa_scatter_deg": 4.0,
+      "min_resolvable_sep_arcsec": 0.5
+    }
+  },
+  "primary_run_vis23p5_5arcmin": {
+    "totals": {
+      "partitions_ok": 768,
+      "partitions_err": 0,
+      "total_raw_sources": 888152165,
+      "total_clean_galaxies": 39264945,
+      "exact_surveyed_area_deg2": 2062.07,
+      "mean_clean_gal_density_per_arcmin2": 5.289,
+      "total_matched_pairs": 28942,
+      "E_mode_chains_K_ge_3": 1,
+      "B_mode_chains_K_ge_3": 0,
+      "E_over_B_ratio_K_ge_3": 1.0,
+      "E_mode_chains_K_ge_4": 0,
+      "B_mode_chains_K_ge_4": 0,
+      "E_mode_chains_K_ge_5": 0,
+      "B_mode_chains_K_ge_5": 0
+    },
+    "E_mode_hist_by_K": {
+      "3": 1
+    },
+    "B_mode_hist_by_K": {},
+    "pair_sep_hist_0p5_to_10p0_step0p5": [
+      4,
+      74,
+      480,
+      771,
+      912,
+      1165,
+      1244,
+      1395,
+      1542,
+      1621,
+      1791,
+      1857,
+      2002,
+      2111,
+      2167,
+      2326,
+      2471,
+      2515,
+      2494
+    ],
+    "synthetic_string_injections": {
+      "1.0e-07": {
+        "Gmu": 1e-07,
+        "dtheta_max_arcsec": 0.518,
+        "n_injected": 96,
+        "n_eligible_3pairs": 0,
+        "n_recovered": 0,
+        "recovery_efficiency": 0.0,
+        "conditional_efficiency_given_3pairs": 0.0
+      },
+      "2.0e-07": {
+        "Gmu": 2e-07,
+        "dtheta_max_arcsec": 1.037,
+        "n_injected": 96,
+        "n_eligible_3pairs": 1,
+        "n_recovered": 1,
+        "recovery_efficiency": 0.0104,
+        "conditional_efficiency_given_3pairs": 1.0
+      },
+      "5.0e-07": {
+        "Gmu": 5e-07,
+        "dtheta_max_arcsec": 2.592,
+        "n_injected": 96,
+        "n_eligible_3pairs": 10,
+        "n_recovered": 6,
+        "recovery_efficiency": 0.0625,
+        "conditional_efficiency_given_3pairs": 0.6
+      },
+      "1.0e-06": {
+        "Gmu": 1e-06,
+        "dtheta_max_arcsec": 5.184,
+        "n_injected": 96,
+        "n_eligible_3pairs": 14,
+        "n_recovered": 9,
+        "recovery_efficiency": 0.0938,
+        "conditional_efficiency_given_3pairs": 0.6429
+      },
+      "2.0e-06": {
+        "Gmu": 2e-06,
+        "dtheta_max_arcsec": 10.368,
+        "n_injected": 96,
+        "n_eligible_3pairs": 37,
+        "n_recovered": 28,
+        "recovery_efficiency": 0.2917,
+        "conditional_efficiency_given_3pairs": 0.7568
+      }
+    },
+    "poisson_95cl_upper_limit_signal": 4.7438645,
+    "segments_per_1deg_string": 12
+  },
+  "deep_extension_vis24p5_15arcmin": {
+    "totals": {
+      "vis_mag_range": [
+        18.0,
+        24.5
+      ],
+      "strip_length_arcmin": 15.0,
+      "total_clean_galaxies": 102659867,
+      "mean_density_per_arcmin2": 13.829,
+      "total_matched_pairs": 110008,
+      "E_mode_K_ge_3": 158,
+      "B_mode_K_ge_3": 155,
+      "E_over_B_K3": 1.0194,
+      "E_mode_K_ge_4": 44,
+      "B_mode_K_ge_4": 45,
+      "E_over_B_K4": 0.9778,
+      "E_mode_K_ge_5": 22,
+      "B_mode_K_ge_5": 22
+    },
+    "E_mode_hist_by_K": {
+      "3": 114,
+      "8": 1,
+      "6": 4,
+      "5": 15,
+      "4": 22,
+      "7": 2
+    },
+    "B_mode_hist_by_K": {
+      "4": 23,
+      "3": 110,
+      "9": 1,
+      "8": 2,
+      "7": 4,
+      "6": 5,
+      "5": 10
+    },
+    "synthetic_injections_15arcmin": {
+      "1.0e-07": {
+        "Gmu": 1e-07,
+        "dtheta_max_arcsec": 0.518,
+        "n_injected": 96,
+        "n_eligible_3pairs": 0,
+        "n_recovered_K3": 0,
+        "eps_K3_per_15arcmin": 0.0,
+        "n_recovered_K4": 0,
+        "eps_K4_per_15arcmin": 0.0
+      },
+      "2.0e-07": {
+        "Gmu": 2e-07,
+        "dtheta_max_arcsec": 1.037,
+        "n_injected": 96,
+        "n_eligible_3pairs": 9,
+        "n_recovered_K3": 7,
+        "eps_K3_per_15arcmin": 0.0729,
+        "n_recovered_K4": 1,
+        "eps_K4_per_15arcmin": 0.0104
+      },
+      "3.0e-07": {
+        "Gmu": 3e-07,
+        "dtheta_max_arcsec": 1.555,
+        "n_injected": 96,
+        "n_eligible_3pairs": 47,
+        "n_recovered_K3": 42,
+        "eps_K3_per_15arcmin": 0.4375,
+        "n_recovered_K4": 19,
+        "eps_K4_per_15arcmin": 0.1979
+      },
+      "5.0e-07": {
+        "Gmu": 5e-07,
+        "dtheta_max_arcsec": 2.592,
+        "n_injected": 96,
+        "n_eligible_3pairs": 67,
+        "n_recovered_K3": 59,
+        "eps_K3_per_15arcmin": 0.6146,
+        "n_recovered_K4": 31,
+        "eps_K4_per_15arcmin": 0.3229
+      },
+      "1.0e-06": {
+        "Gmu": 1e-06,
+        "dtheta_max_arcsec": 5.184,
+        "n_injected": 96,
+        "n_eligible_3pairs": 88,
+        "n_recovered_K3": 86,
+        "eps_K3_per_15arcmin": 0.8958,
+        "n_recovered_K4": 71,
+        "eps_K4_per_15arcmin": 0.7396
+      },
+      "2.0e-06": {
+        "Gmu": 2e-06,
+        "dtheta_max_arcsec": 10.368,
+        "n_injected": 96,
+        "n_eligible_3pairs": 94,
+        "n_recovered_K3": 94,
+        "eps_K3_per_15arcmin": 0.9792,
+        "n_recovered_K4": 94,
+        "eps_K4_per_15arcmin": 0.9792
+      }
+    },
+    "profile_poisson_95cl_excess_K4": 17.8,
+    "profile_poisson_95cl_excess_K3": 35.1,
+    "segments_per_1deg_string": 4
+  },
+  "hst_cosmos_benchmark": {
+    "reference": "Christiansen et al. (2011), Phys. Rev. D 83, 122004",
+    "area_deg2": 1.64,
+    "min_tension_Gmu": 3e-07,
+    "limit_1deg_strings_per_1000deg2": 1827.0
+  }
+}

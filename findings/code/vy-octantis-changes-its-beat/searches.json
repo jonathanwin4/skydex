@@ -1,0 +1,129 @@
+{
+ "object": "VY Octantis = TIC 387132280 = 2MASS J19060913-7542533 = USNO-B1.0 0142-0180944 = Gaia DR3 and DR4 6365825742440241024",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that this star changed its beat, or that it has two beats?",
+ "answer": "No earlier report found. The two periods stand in different catalogues (0.461 d in the GCVS; 0.3419 d in ASAS-SN, Catalina, VSX and Gaia) without a remark that they disagree.",
+ "searches": [
+  {
+   "service": "GCVS 5.1 (VizieR copy)",
+   "query": "VY Oct, all columns and reference table",
+   "result": "RRAB, 0.461 d, epoch JD 2436731.48 (June 1959), 13.8 to 15.3 mag photographic; sources: Veroeff. Sternw. Sonneberg 6, 249 (1974) and 6, 1 (1963); no remark, no HV number"
+  },
+  {
+   "service": "VSX (VizieR copy of 2026-10-18)",
+   "query": "OID 20385, record and reference table",
+   "result": "RRC, 0.341882 d, amplitude 0.35 mag CV; four references: the two Sonneberg papers, the GCVS, MNRAS 469, 3688; the VizieR copy holds no remarks"
+  },
+  {
+   "service": "VizieR (Harvard mirror), all tables",
+   "query": "5 arcsec around the star",
+   "result": "one beat only, RRc, 0.3419 d, in Gaia DR2, Gaia DR3 (I/358/vrrlyr) and ASAS-SN (II/366, 0.34188 d)"
+  },
+  {
+   "service": "VizieR J/MNRAS/469/3688 (Catalina, southern periodic variables)",
+   "query": "10 arcsec",
+   "result": "J190609.2-754252 = VY Oct, RRc, 0.341882 d, amplitude 0.40 mag"
+  },
+  {
+   "service": "VizieR J/MNRAS/377/1263 (multiperiodic RR Lyrae stars of ASAS), J/MNRAS/446/2251, J/ApJS/213/9, J/ApJS/258/8 (TESS RR Lyrae stars), J/A+A/674/A18, J/MNRAS/368/1757, II/264",
+   "query": "10 arcsec (II/264: 90 arcsec); tables of double-mode stars also read whole",
+   "result": "not listed"
+  },
+  {
+   "service": "Gaia DR4 archive",
+   "query": "vari_rrlyrae for this source",
+   "result": "RRc, 0.3418787 d, no second period"
+  },
+  {
+   "service": "Peremennye Zvezdy, lists of double-mode RR Lyrae stars by A. V. Khruslov (34 No. 3; 35 No. 1, 4, 5; 38 No. 1; 43 No. 7; 44 No. 6; 46 No. 8), read as text; positions 2012 to 2026 compared by a second person (468 positions)",
+   "query": "name, position, both periods",
+   "result": "not listed. GSC 0897-00784 in 34 No. 3 has almost the same two periods (0.341883 and 0.460448 d) but is another star (13 19 47 +14 40 22)"
+  },
+  {
+   "service": "Peremennye Zvezdy 46, No. 2 (2026), V5845 Sagittarii",
+   "query": "full text",
+   "result": "seven well-documented switchers of beat, further candidates; VY Oct not among them"
+  },
+  {
+   "service": "Peremennye Zvezdy 46, No. 1 (2026); 40, No. 2 and No. 9 (2020), southern RR Lyrae stars",
+   "query": "full text, tables",
+   "result": "not listed"
+  },
+  {
+   "service": "arXiv, full texts read",
+   "query": "1605.01577, 1410.1542, 1309.1168, 1403.6476 (abstract), 1509.00006, astro-ph/9709024, 2411.09739, 2107.04054, 2109.07329, 2106.01172, 2510.07705, 2612.03525",
+   "result": "star not named, periods not listed"
+  },
+  {
+   "service": "arXiv (titles, abstracts) and Zenodo",
+   "query": "exact phrases: VY Oct, VY Octantis, 2MASS, AllWISE, ASASSN-V, ASAS, SSS and CRTS names, USNO-B1.0, UCAC4, GSC, TIC and Gaia numbers (22 names; a second person searched 29 names for this and one other star)",
+   "result": "0 hits"
+  },
+  {
+   "service": "Web search",
+   "query": "VY Oct, VY Octantis, ASASSN-V J190609.03-754253.4, J190609.2-754252 with double-mode, mode switching, RRd, RR(B)",
+   "result": "nothing on this star"
+  },
+  {
+   "service": "Skydex main, copy of 2026-12-23",
+   "query": "position within 4 arcsec in 14,390 text files (control: TIC 272824008, found)",
+   "result": "no entry"
+  },
+  {
+   "service": "Not searched yet",
+   "query": "ASAS-SN light curve",
+   "result": ""
+  },
+  {
+   "service": "Not reached",
+   "query": "SIMBAD (South African mirror, with control star), GEOS RR Lyrae database, Gaia DR4 epoch photometry",
+   "result": "no answer from the servers"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"VY Oct\" OR full:\"VY Octantis\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"TIC 387132280\" OR full:\"TIC387132280\" OR full:\"387132280\" OR full:\"6365825742440241024\" OR full:\"2MASS J19060913-7542533\" OR full:\"AllWISE J190609.11-754253.2\" OR full:\"ASASSN-V J190609.03-754253.4\" OR full:\"SSS J190609.2-754252\" OR full:\"UCAC4 072-037039\" OR full:\"0142-0180944\" OR full:\"GSC 09458-00914\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J190609\" OR full:\"J19060913\" OR full:\"J190609.11\" OR full:\"J190609.03\" OR full:\"J190609.2\") AND database:astronomy",
+    "papers": 23
+   },
+   {
+    "query": "((full:\"J1906-7542\" OR full:\"J1906-7543\") OR (full:J190609* AND full:7542*) OR (full:\"19 06 09\" AND full:\"75 42 53\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"VY Oct\" OR full:\"VY Octantis\") AND year:1900-2000",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"RR Lyrae\") AND (abs:\"mode switching\" OR abs:\"mode switch\" OR abs:\"mode change\" OR abs:\"mode changing\" OR abs:\"changed its pulsation mode\" OR abs:\"switched pulsation mode\" OR abs:\"mode-switching\") AND year:2010-2027",
+    "papers": 13
+   },
+   {
+    "query": "author:\"Khruslov\" AND (abs:\"RR Lyrae\" OR abs:\"double-mode\" OR abs:\"RR(B)\") AND year:2007-2027",
+    "papers": 39
+   },
+   {
+    "query": "(abs:\"double-mode RR Lyrae\" OR abs:\"RRd stars\" OR abs:\"RRd star\" OR abs:\"anomalous RRd\") AND year:2020-2027",
+    "papers": 30
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1605.01577\") OR identifier:\"arXiv:1605.01577\")",
+    "papers": 2
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1611.08596\") OR identifier:\"arXiv:1611.08596\")",
+    "papers": 184
+   }
+  ]
+ }
+}

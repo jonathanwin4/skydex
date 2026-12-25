@@ -1,0 +1,10 @@
+method,change_f213_mag,change_f184_mag
+circle radius 0.08 arcsec,-2.92,-2.777
+circle radius 0.11 arcsec,-2.917,-2.809
+circle radius 0.14 arcsec,-2.936,-2.828
+"difference image, circle 0.08 arcsec",-2.945,-2.833
+"difference image, circle 0.11 arcsec",-2.941,-2.872
+image match within 0.17 arcsec,-2.797,-2.718
+image match within 0.22 arcsec,-2.784,-2.74
+image match within 0.28 arcsec,-2.812,-2.701
+"circle 0.17 arcsec, second code",-2.895,-2.8

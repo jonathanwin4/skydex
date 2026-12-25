@@ -1,0 +1,20 @@
+window,mjd_from,mjd_to,survey,filter,light,error,means
+before the first fade,57900,58080,ATLAS,all,0.9971,0.0615,30
+before the first fade,57900,58080,Gaia,G,1.0123,0.0141,7
+"first fade, deepest part",58126,58170,ATLAS,all,0.2183,0.1014,13
+second fade,58335,58398,ZTF,g,0.6028,0.0166,37
+second fade,58335,58398,ZTF,r,0.5726,0.0127,41
+second fade,58335,58398,ATLAS,all,0.5616,0.0825,17
+second fade,58335,58398,Gaia,G,0.4871,0.0333,1
+"second fade, core",58351,58374,ZTF,g,0.5438,0.02,14
+"second fade, core",58351,58374,ZTF,r,0.533,0.0174,20
+"second fade, core",58351,58374,ATLAS,all,0.4354,0.1166,8
+"second fade, core",58351,58374,Gaia,G,0.4871,0.0333,1
+after the second fade,58422,58480,ZTF,g,0.9986,0.0385,13
+after the second fade,58422,58480,ZTF,r,0.9781,0.0204,18
+after the second fade,58422,58480,ATLAS,all,0.9154,0.0865,9
+after the second fade,58422,58480,Gaia,G,0.9692,0.0241,2
+normal level,58440,59400,ZTF,g,1.0199,0.0095,199
+normal level,58440,59400,ZTF,r,1.0043,0.0075,227
+normal level,58440,59400,ATLAS,all,1.011,0.0298,73
+normal level,58440,59400,Gaia,G,0.9801,0.0095,15

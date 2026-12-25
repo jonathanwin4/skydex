@@ -1,0 +1,5 @@
+object,ra_deg,dec_deg,source
+SN 1987A,83.86662,-69.26975,Alp et al. 2018
+"bright patch, first measurement",84.07529,-69.27472,this work
+"bright patch, second measurement",84.07556,-69.27467,"this work, centre of light above 0.3 MJy/sr"
+AT 2019xis,84.05708,-69.27353,Cikota et al. 2023

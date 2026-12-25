@@ -1,0 +1,9 @@
+sample,mask,target_re_arcsec,target_delta_chi2,n_controls,n_delta_chi2_at_or_above,rank_fraction,n_radius_at_or_above,target_re_dither_0003_arcsec,target_re_dither_0004_arcsec
+"Roman point-like, F158=0.8–4 uJy",ordinary,0.0375,27.1354,132,29,0.225564,51,0.0405,0.0345
+"Roman point-like, F158=0.8–4 uJy",expanded,0.0345,15.9689,132,31,0.240602,69,0.0405,0.0285
+"Roman point-like, K/M stellar locus",ordinary,0.0375,27.1354,30,2,0.096774,1,0.0405,0.0345
+"Roman point-like, K/M stellar locus",expanded,0.0345,15.9689,30,2,0.096774,2,0.0405,0.0285
+"Roman point-like, K/M stellar locus, F158=1.2–2.4 uJy",ordinary,0.0375,27.1354,17,1,0.111111,0,0.0405,0.0345
+"Roman point-like, K/M stellar locus, F158=1.2–2.4 uJy",expanded,0.0345,15.9689,17,1,0.111111,1,0.0405,0.0285
+"Roman point-like, target skycell",ordinary,0.0375,27.1354,19,8,0.450000,8,0.0405,0.0345
+"Roman point-like, target skycell",expanded,0.0345,15.9689,19,7,0.400000,8,0.0405,0.0285

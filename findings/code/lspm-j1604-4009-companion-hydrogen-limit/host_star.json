@@ -1,0 +1,12 @@
+{
+ "star": "LSPM J1604+4009 (G 180-25), red dwarf",
+ "Ks_mag": 9.768,
+ "Ks_error": 0.018,
+ "Ks_source": "2MASS J16041654+4009193",
+ "relation": "log10(M / solar masses) = sum of a_i (M_Ks - 7.5)^i, Mann et al. 2019 (arXiv:1811.06938)",
+ "a": [-0.642, -0.208, -0.000843, 0.00787, 0.000142, -0.000213],
+ "relation_scatter_percent": 2.0,
+ "mass_adopted_solar": 0.229,
+ "mass_error_adopted_solar": 0.006,
+ "note": "Gaia's parallax minus its tentative bias, 35.050 mas. If the companion gave 5% of the K light, the mass would be 0.006 lower"
+}

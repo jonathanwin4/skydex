@@ -1,0 +1,232 @@
+{
+  "archive_scope": {
+    "source_release": "ESA Gaia DR4 Solar System Archive (December 2026)",
+    "sso_observation_files": 80,
+    "sso_source_files": 20,
+    "sso_reflectance_files": 20,
+    "ccd_observations": 60542356,
+    "transit_epochs": 8283838,
+    "unique_ssos": 436550,
+    "ssos_with_min_28_transits": 114489,
+    "excess_scatter_ssos_scanned": 11150,
+    "frequency_grid_size": 24000,
+    "frequency_range_inv_d": [
+      0.01,
+      3.65
+    ],
+    "period_range_h": [
+      6.575,
+      2400.0
+    ],
+    "gpu_scan_wall_s": 72.2
+  },
+  "binary_asteroid_search": {
+    "null_trials": 500,
+    "null_f_median": 5.6882,
+    "null_f_p99": 14.4138,
+    "null_f_max": 17.8286,
+    "gold_f_threshold": 20.0,
+    "shape_wobble_floor_a_over_R": 0.35,
+    "raw_gold_count": 237,
+    "keplerian_vetted_gold": 157,
+    "johnston_known_recovered": 11,
+    "dpac_dr4_718_additional_matches": 8,
+    "beyond_dpac_dr4_718": 138,
+    "beyond_dpac_split_epoch_verified": 128,
+    "beyond_dpac_split_epoch_fraction": 0.9275,
+    "split_epoch_criteria": "2014-2017 -> 2017-2020 out-of-sample r_split >= 0.50 and >= 3 apparitions"
+  },
+  "dark_comet_and_phase_systematic": {
+    "total_orbits_fitted": 7302,
+    "pre_cphase_large_mba_false_positive_rate": "46/60 (76.7%), median A1_z = +6.95 sigma; (433) Eros = +5.6 sigma",
+    "pre_cphase_small_mba_false_positive_rate": "0/60 (0.0%), median A1_z = +0.22 sigma",
+    "controls_summary": {
+      "CTRL_BIG": {
+        "n": 198,
+        "a1_z_med": 0.1709793162879354,
+        "a1_z_std": 1.119698363304049,
+        "a1_gt5": 0,
+        "a2_z_med": -0.06068458982763577,
+        "a2_z_std": 1.122502419455955,
+        "a2_gt5": 0,
+        "a3_z_med": 0.015304801414852524,
+        "a3_gt5": 1,
+        "jk_gt3": 0
+      },
+      "CTRL_SML": {
+        "n": 196,
+        "a1_z_med": 0.032463673730210335,
+        "a1_z_std": 1.1330688174389416,
+        "a1_gt5": 0,
+        "a2_z_med": 0.15947699316736214,
+        "a2_z_std": 1.029102177278289,
+        "a2_gt5": 0,
+        "a3_z_med": 0.16559735307932338,
+        "a3_gt5": 0,
+        "jk_gt3": 0
+      },
+      "NEA": {
+        "n": 413,
+        "a1_z_med": -0.006093483207157176,
+        "a1_z_std": 0.9964154463814128,
+        "a1_gt5": 0,
+        "a2_z_med": -0.0612429149453761,
+        "a2_z_std": 1.2306422447144676,
+        "a2_gt5": 2,
+        "a3_z_med": -0.055065974074558814,
+        "a3_gt5": 1,
+        "jk_gt3": 0
+      },
+      "MC": {
+        "n": 1990,
+        "a1_z_med": -0.0003347022866060729,
+        "a1_z_std": 1.048879929192077,
+        "a1_gt5": 0,
+        "a2_z_med": -0.03114434720453125,
+        "a2_z_std": 1.0901207672958237,
+        "a2_gt5": 1,
+        "a3_z_med": 0.07161986880174072,
+        "a3_gt5": 0,
+        "jk_gt3": 0
+      },
+      "HIGHE_MBA": {
+        "n": 4505,
+        "a1_z_med": -0.009738969795401405,
+        "a1_z_std": 1.038300619558825,
+        "a1_gt5": 3,
+        "a2_z_med": 0.017091149251137104,
+        "a2_z_std": 1.159452057766919,
+        "a2_gt5": 3,
+        "a3_z_med": 0.03963567535208824,
+        "a3_gt5": 4,
+        "jk_gt3": 1
+      }
+    },
+    "phaethon_nonlinear_A2_aud2": -2.9e-14,
+    "phaethon_nonlinear_eA2_aud2": 9.4e-15,
+    "phaethon_nonlinear_zA2": -3.09,
+    "sole_jackknife_mba_outlier": {
+      "number_mp": 1104,
+      "name": "Syringa",
+      "n_tr": 82,
+      "arc_d": 1900.03,
+      "q_au": 1.7256,
+      "rms0_mas": 0.697,
+      "rms1_mas": 0.562,
+      "A3_aud2": 5.057620711821101e-13,
+      "eA3_aud2": 8.959326907572956e-14,
+      "zA3": 5.645,
+      "jk_min_z": 3.59
+    }
+  },
+  "gr_beta_ppn": {
+    "n_neas": 96,
+    "beta_minus_1": -0.003146,
+    "sigma_beta": 0.00561,
+    "z_score": -0.561,
+    "chi2": 126.49,
+    "dof": 95,
+    "without_phaethon_n": 95,
+    "without_phaethon_beta_minus_1": 0.012024,
+    "without_phaethon_sigma_beta": 0.010768,
+    "without_phaethon_z_score": 1.117
+  },
+  "yukawa_fifth_force": [
+    {
+      "lambda_au": 0.1,
+      "alpha_y": 1.7025138638661359e-09,
+      "sigma_y": 1.2990795597425447e-09,
+      "ul95_abs": 4.248709800961524e-09,
+      "n": 38,
+      "chi2_red": 0.7389977180051911
+    },
+    {
+      "lambda_au": 0.15,
+      "alpha_y": 1.0443380154692861e-09,
+      "sigma_y": 9.460875051715853e-10,
+      "ul95_abs": 2.898669525605593e-09,
+      "n": 38,
+      "chi2_red": 0.7528713810990987
+    },
+    {
+      "lambda_au": 0.2,
+      "alpha_y": 5.989511358155593e-10,
+      "sigma_y": 7.820695836381435e-10,
+      "ul95_abs": 2.1318075197463207e-09,
+      "n": 38,
+      "chi2_red": 0.77026694714739
+    },
+    {
+      "lambda_au": 0.3,
+      "alpha_y": 1.2843535831202113e-10,
+      "sigma_y": 6.119417028064023e-10,
+      "ul95_abs": 1.3278410958125698e-09,
+      "n": 38,
+      "chi2_red": 0.7852939606895327
+    },
+    {
+      "lambda_au": 0.5,
+      "alpha_y": -1.2098771275118196e-10,
+      "sigma_y": 5.347368574260221e-10,
+      "ul95_abs": 1.1690719533061853e-09,
+      "n": 38,
+      "chi2_red": 0.7855634519248776
+    },
+    {
+      "lambda_au": 0.75,
+      "alpha_y": -2.0476369047659712e-10,
+      "sigma_y": 5.924912860451066e-10,
+      "ul95_abs": 1.3660466111250062e-09,
+      "n": 38,
+      "chi2_red": 0.7850879656007479
+    },
+    {
+      "lambda_au": 1.0,
+      "alpha_y": -2.470587291996718e-10,
+      "sigma_y": 7.109745128788605e-10,
+      "ul95_abs": 1.6405687744422384e-09,
+      "n": 38,
+      "chi2_red": 0.7877682482482145
+    },
+    {
+      "lambda_au": 1.5,
+      "alpha_y": -2.7159818382531513e-10,
+      "sigma_y": 1.0457379891625703e-09,
+      "ul95_abs": 2.321244642583953e-09,
+      "n": 38,
+      "chi2_red": 0.7943233604849274
+    },
+    {
+      "lambda_au": 2.0,
+      "alpha_y": -1.9089946434803982e-10,
+      "sigma_y": 1.4759599829743964e-09,
+      "ul95_abs": 3.0837810309778566e-09,
+      "n": 38,
+      "chi2_red": 0.7911838079669495
+    },
+    {
+      "lambda_au": 3.0,
+      "alpha_y": 4.839873946394948e-10,
+      "sigma_y": 2.5406761958958644e-09,
+      "ul95_abs": 5.463712738595388e-09,
+      "n": 38,
+      "chi2_red": 0.764764497781535
+    },
+    {
+      "lambda_au": 5.0,
+      "alpha_y": 4.296659280609374e-09,
+      "sigma_y": 4.825611253128149e-09,
+      "ul95_abs": 1.3754857336740544e-08,
+      "n": 38,
+      "chi2_red": 0.6185905050221354
+    },
+    {
+      "lambda_au": 10.0,
+      "alpha_y": 1.2985671854014136e-08,
+      "sigma_y": 7.209522079132014e-09,
+      "ul95_abs": 2.7116335129112882e-08,
+      "n": 38,
+      "chi2_red": 0.8032301375452843
+    }
+  ]
+}

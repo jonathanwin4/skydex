@@ -1,0 +1,131 @@
+{
+ "star": "S5-HVS1 = Gaia DR4 6513109241989477504 = TIC 161355564 = HE 2251-5127",
+ "date": "2026-12-23",
+ "found": [
+  {
+   "service": "Koposov et al. 2020, arXiv 1907.11725",
+   "result": "Discovery, speed, origin, temperature, mass. No line width or spin; the word 'period' refers to the former pair"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "result": "Flagged VARIABLE; vari_classifier_feature lists 0.7354024 per day and 4.4 +- 0.5 mmag; no class assigned; line broadening (vbroad) not valid"
+  },
+  {
+   "service": "S5 DR1 table (Zenodo)",
+   "result": "No column for line width or rotation"
+  }
+ ],
+ "papers_naming_the_star_with_rotation_terms": {
+  "names": "S5-HVS1 (63 papers); with S5-HVS 1, HE 2251-5127 and the Gaia number 73",
+  "terms": "rotation, rotational velocity, v sin i, vsini, rotational broadening, slow rotator, rotation period",
+  "how": "ADS full text; each paper read around the star's name and around the rotation terms",
+  "result": "None gives a V sin i, a spin or a rotation period for S5-HVS1",
+  "papers": [
+   {
+    "arXiv": "2612.25485",
+    "subject": "Euclid DR1 radial velocities",
+    "note": "names the star as the best case; its V sin i limit (below 50 km/s) is for another star, J0411-3027"
+   },
+   {
+    "arXiv": "2610.14179",
+    "subject": "Discs and black holes in galactic nuclei II",
+    "note": "ejection only"
+   },
+   {
+    "arXiv": "2601.19866",
+    "subject": "Ejected star in DESI DR1",
+    "note": "comparison star; V sin i listed for the DESI star only"
+   },
+   {
+    "arXiv": "2511.11965",
+    "subject": "Close binaries through chaotic tides",
+    "note": "infers a pair closer than 0.3 au; no spin"
+   },
+   {
+    "arXiv": "2307.05666",
+    "subject": "JASMINE",
+    "note": "ejection only"
+   },
+   {
+    "arXiv": "2402.02876",
+    "subject": "High-speed stars II",
+    "note": "comparison of masses; spins are of other stars"
+   },
+   {
+    "arXiv": "2210.08023",
+    "subject": "Quasi-periodic eruptions",
+    "note": "rotation words refer to the black hole"
+   },
+   {
+    "arXiv": "2101.10878",
+    "subject": "blue stars running away from the Milky Way's disk, with Gaia EDR3",
+    "note": "writes S5-HVS 1; its table has a V sin i column, left blank for this star (no spectrum obtained)"
+   },
+   {
+    "arXiv": "2504.14836",
+    "subject": "Blue hypervelocity stars from LAMOST",
+    "note": "comparison star only"
+   },
+   {
+    "arXiv": "2011.01189",
+    "subject": "SkyMapper halo stars",
+    "note": "ejection only"
+   },
+   {
+    "arXiv": "2010.06614",
+    "subject": "Hills mechanism and S-stars",
+    "note": "ejection only"
+   },
+   {
+    "arXiv": "2006.00849",
+    "subject": "Hyper-runaway stars",
+    "note": "ejection only"
+   },
+   {
+    "arXiv": "2003.12766",
+    "subject": "MMT hypervelocity stars revisited",
+    "note": "V sin i of the 40 MMT stars; S5-HVS1 is not in the sample"
+   }
+  ]
+ },
+ "no_hit": [
+  {
+   "service": "arXiv, search by name",
+   "result": "10 papers, none on its spin by title"
+  },
+  {
+   "service": "NASA ADS full text",
+   "result": "63 papers name the star; none has rotation, rotational, rotating, spin, vsini, variability, pulsation or TESS near the name",
+   "control": "HVS8, whose V sin i is published, returned 7 papers with the same terms; HVS1 returned 12 for rotation"
+  },
+  {
+   "service": "Hypervelocity stars in Gaia DR4 RVS spectra, arXiv 2612.25759",
+   "result": "Names the star in the introduction only; no rotation"
+  },
+  {
+   "service": "Papers that cite the prediction (Hansen 2007), 19 in ADS",
+   "result": "By title and date none after 2015, so none on this star"
+  },
+  {
+   "service": "Zenodo",
+   "result": "7 records with the name; the four on this star's motion have no rotation words in their descriptions"
+  },
+  {
+   "service": "SIMBAD (mirror)",
+   "result": "High-velocity star, 45 papers, no title on its spin",
+   "control": "EGB 6 and HS Hya returned"
+  },
+  {
+   "service": "Skydex, main branch and pull requests",
+   "result": "Known fast star or control in several entries (pull requests 2586 and 3063 among them); no spin and no light cycle. None of the 12 open pull requests has it in the title"
+  }
+ ],
+ "could_not_be_reached": [
+  "OpenAlex (rate limit)"
+ ],
+ "not_checked": [
+  "The other 60 papers in full",
+  "Theses, proposals and observing logs beyond ADS",
+  "Files inside Zenodo records"
+ ]
+}

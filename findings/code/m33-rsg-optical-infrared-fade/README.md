@@ -44,3 +44,11 @@ The LGGS position differs by 0.55 arcsec from the adopted coordinates. Gaia DR3 
 A later review of [Pinho’s 2026 archive](https://doi.org/10.5281/zenodo.25243217) located 2MASS J01331067+3027146 in the input catalog `data/simbad_confirmed_rsgs.csv`. We found no match among the reported dimming candidates. [TIC 61289411](https://exofop.ipac.caltech.edu/tess/target.php?id=61289411) links this identifier to Gaia DR3 303282724697220096 and the nearby AllWISE source. Direct SIMBAD queries failed. The search cannot rule out an earlier report under another identifier.
 
 ZTF is a partnership led by Caltech with NSF support. NEOWISE is a project of the Jet Propulsion Laboratory and Caltech, funded by NASA. This work uses NASA/IPAC IRSA, Pan-STARRS, ESA Gaia and DPAC, CDS VizieR and AAVSO VSX.
+
+## Reproducing the new view
+
+Run `python3 presentation.py --gif` in this directory with Python 3.12, NumPy, pandas, Matplotlib, SciPy, Astropy, requests and Pillow with WebP support. Omit the flag for WebP alone. The script checks the Legacy Surveys FITS downloads by SHA-256, applies a mild Gaussian smoothing and a colour-preserving asinh stretch, and locates the target with the FITS world coordinate system. The three fields differ in scale. They are static sky context, independent of the photometry.
+
+The flux scale is 100 times ten raised to −0.4 times the magnitude difference. The optical reference is the median of early annual medians with at least five nights per year, giving 2018–19 in r and 2018–20 in i. The infrared reference uses the same six passes as figure.py. The animation begins with the complete series, then highlights the medians through each year. Earlier NEOWISE passes are visible in the original magnitude figure.
+
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).

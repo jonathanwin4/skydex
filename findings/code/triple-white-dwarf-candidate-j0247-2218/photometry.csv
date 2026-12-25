@@ -1,0 +1,13 @@
+star,band,mag,error,source
+bright,g,17.7179,0.0066,Pan-STARRS1 (AB)
+bright,r,17.5357,0.0046,Pan-STARRS1 (AB)
+bright,i,17.4971,0.0036,Pan-STARRS1 (AB)
+bright,z,17.5284,0.0077,Pan-STARRS1 (AB)
+bright,y,17.5641,0.012,Pan-STARRS1 (AB)
+bright,J,16.833,0.009,VHS DR5 (Vega)
+bright,Ks,16.6284,0.0423,VHS DR5 (Vega)
+companion,g,21.76,0.022,"NSC DR2, DECam (AB)"
+companion,r,20.891,0.01,"NSC DR2, DECam (AB)"
+companion,i,20.515,0.012,"NSC DR2, DECam (AB)"
+companion,z,20.298,0.018,"NSC DR2, DECam (AB)"
+companion,J,19.374,0.072,VHS DR5 (Vega)

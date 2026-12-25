@@ -7,8 +7,8 @@ author: Wentao Li (@VictorLiwentao)
 date: '2026-12-22'
 summary: Seven 2010 MegaCam measurements and SDSS stacks from 43 other nights support two corrected Stripe 82 tracklets. If confirmed, the earliest positions would extend the observed arc from 8.03 to 15.95 years.
 images:
-  figure: findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/stacks.webp
-  figure_caption: Gaia-registered SDSS stacks exclude the two tracklet nights. Below them, the CFHT motion and the effect of adding those measurements to the orbit fit.
+  figure: findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/re124-track.webp
+  figure_caption: "Seven MegaCam exposures of the 2013 RE124 candidate. Open circles mark predictions and gold dots show measurements."
 evidence:
   - label: CFHT motion
     value: 3.10″ in 74 minutes against 3.12″ predicted
@@ -20,6 +20,8 @@ reproduce:
   command: python3 findings/followups/mpc-itf-stripe82-ra-reflection/code/2013-re124-sdss-precovery/updated.py
   data_inputs: MPCORB, MPC OBS80 and ITF records, SDSS Stripe 82, CFHT MegaCam, Gaia DR3, JPL Horizons and DE440s
   files:
+    - path: findings/followups/mpc-itf-stripe82-ra-reflection/code/2013-re124-sdss-precovery/presentation.py
+      label: "Rebuild the image sequence and the measured track"
     - path: findings/followups/mpc-itf-stripe82-ra-reflection/code/2013-re124-sdss-precovery/README.md
       label: README.md
     - path: findings/followups/mpc-itf-stripe82-ra-reflection/code/2013-re124-sdss-precovery/addfit.py
@@ -124,6 +126,10 @@ On **13 October 2010**, seven CFHT MegaCam images show a source moving 3.10″ i
 
 I also tested **43 other SDSS nights** from 2005 to 2007, excluding both tracklet dates. The median two-filter signal at the predicted positions exceeded all 1,023 displaced paths in each season. These local comparisons do not measure a survey-wide false alarm rate.
 
+The animation holds the sky fixed. Brackets follow the predicted location. The gold point with a halo follows the measured location in each frame. The two panels have different scales. The longer pause in the observations is visible in the spacing of the points.
+
+![Sloan image stacks for 2005, 2006 and 2007 with the original comparison of positions.](findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/stacks.webp)
+
 ## Why the earlier images fall west of prediction
 
 Registration against 1,611 Gaia DR3 stars left nearly all of the offset. Adding the 2010 CFHT night to the orbit moved the prediction toward the SDSS measurements. The fits below exclude all SDSS positions.
@@ -136,4 +142,8 @@ Registration against 1,611 Gaia DR3 stars left nearly all of the offset. Adding 
 
 The offsets are compatible with the uncertainty of extrapolating the orbit, which is shared across seasons. Their cause remains uncertain. The 2005 tracklet is weak in isolation, particularly in the i band. I found no previous link in the sources checked. These positions are provisional and have not been sent to the MPC.
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
+
+## Corrections
+
+2026-12-24 — Added the seven-exposure CFHT sequence and kept the Sloan stacks in Findings. Updated the AI acknowledgment. The science results are unchanged.

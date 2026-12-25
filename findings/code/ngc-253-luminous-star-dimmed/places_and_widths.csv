@@ -1,0 +1,6 @@
+image,year,east_mas,north_mas,width_mas,field_width_median_mas,field_width_10pct_mas
+Hubble F160W,2011,-18,8,,,
+Hubble F164N,2011,-19,12,,,
+JWST F164N,2023,-16.6,10.0,77.8,97.7,77.2
+JWST F212N,2023,-14.5,10.1,89.4,97.5,88.1
+JWST F140M,2023,-14.6,9.3,72.6,91.7,72.6

@@ -1,0 +1,8 @@
+282901810 S6 1487.324: offset (-0.16,+0.06) px = E -3.0" N +1.1", error 0.07,0.07 px, peak S/N 17
+282901810 S33 2207.894: offset (-0.05,+0.01) px = E -1.0" N +0.3", error 0.06,0.07 px, peak S/N 18
+282901810 S87 3672.268: offset (-0.17,+0.09) px = E -3.4" N +2.0", error 0.04,0.04 px, peak S/N 22
+   mean offset E -2.5 N 1.2 arcsec, error 1.4
+447960604 S8 1522.863: offset (-0.10,+0.06) px = E +1.5" N -1.8", error 0.05,0.05 px, peak S/N 20
+447960604 S36 2286.058: offset (-0.08,+0.09) px = E -0.3" N -2.4", error 0.06,0.06 px, peak S/N 18
+447960604 S110 4357.77: offset (+0.13,+0.01) px = E -0.5" N -2.6", error 0.04,0.05 px, peak S/N 25
+   mean offset E 0.2 N -2.3 arcsec, error 1.4

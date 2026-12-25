@@ -1,0 +1,4 @@
+source,distance_arcsec,counts_F814W,width_F814W_arcsec,counts_F439W,width_F439W_arcsec
+star,0.0,15.05,0.115,3.83,0.104
+foreground star Gaia DR3 1527951898500733056,9.4,32.59,0.119,0.68,0.107
+second other compact source,8.0,4.51,0.095,0.17,0.081

@@ -1,0 +1,164 @@
+{
+ "object": "LINEAR 3791103 = CSS J123103.5+044037 = USNO-B1.0 0946-0205995 = 2MASS J12310355+0440371 = TIC 388925645 = Gaia DR4 3707762360884979968",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the slow beat of this star faded while its fast beat took over?",
+ "answer": "No report found. The star is catalogued with two beats (Catalina, VSX), with the slow period (LINEAR) or with the fast period (Pan-STARRS, ASAS-SN, Gaia), each time without a remark on a change.",
+ "searches": [
+  {
+   "service": "arXiv",
+   "query": "1405.4290 (Catalina periodic variables), text; VizieR J/ApJS/213/9 by position",
+   "result": "class 6 (two beats, RRd), 0.3297686 d, 0.42 mag. Section 6.4.4 mentions six stars whose beat changed within months and plots one, CSS J172304.0+290810; the other five are not named"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/146/101 (LINEAR periodic variables) by position",
+   "result": "LINEAR 3791103: 0.441286 d, 0.36 mag, class 0 (other)"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/153/204 (Pan-STARRS RR Lyrae stars, arXiv:1611.08596) by position",
+   "result": "class c, 0.33007 d; swings 0.48, 0.34, 0.27, 0.23 mag in g, r, i, z"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/156/241 (ATLAS variable stars) by position",
+   "result": "class MPULSE, 0.659609 d, twice the fast beat"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "II/366 (ASAS-SN catalogue of variable stars) by position",
+   "result": "ASASSN-V J123103.60+044037.6: RRC, 0.3298 d, 0.43 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx (VizieR copy) by position",
+   "result": "LINEAR 3791103: RRD, 0.3297686 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/249/18 (ZTF periodic variables), J/ApJ/781/22, J/AJ/146/21, II/264, J/AJ/132/1202, J/ApJ/678/865 by position",
+   "result": "not listed"
+  },
+  {
+   "service": "Gaia DR3 and DR4 tables",
+   "query": "RR Lyrae tables, source 3707762360884979968",
+   "result": "class RRc in both, 0.329801 d and 0.329807 d; no second period"
+  },
+  {
+   "service": "arXiv",
+   "query": "1605.01577, text",
+   "result": "lists five earlier stars that changed between the slow beat alone and both beats, adds a sixth; says that a change between both beats and the fast beat alone is not known"
+  },
+  {
+   "service": "arXiv",
+   "query": "astro-ph/0310485, abstract and text",
+   "result": "three two-beat stars in the cluster M3 (V166, V200, V251) changed their stronger beat within a year; V200 from slow to fast"
+  },
+  {
+   "service": "arXiv",
+   "query": "1403.6476, 1411.2447, 2411.09739, text",
+   "result": "OGLE-BLG-RRLYR-12245 lost its fast beat in 2005; 15 two-beat stars whose beats grow and shrink; V338 Boo lost its fast beat for a while. This star is not named"
+  },
+  {
+   "service": "arXiv",
+   "query": "2504.05434 (LINEAR and ZTF light curves of RR Lyrae stars), text",
+   "result": "star not named"
+  },
+  {
+   "service": "Lists of stars that changed their beats",
+   "query": "J/PASP paper of 2014 on Magellanic Cloud stars, 2007 list of two-beat stars, lists of 2012 to 2026 in Peremennye Zvezdy (468 positions)",
+   "result": "star not in them (done by an earlier search in this project, taken over)"
+  },
+  {
+   "service": "All VizieR tables by position",
+   "query": "words RR Lyrae, variable, pulsation, light curve",
+   "result": "only the catalogues above (done by an earlier search in this project, taken over)"
+  },
+  {
+   "service": "Zenodo and arXiv, exact phrases",
+   "query": "LINEAR 3791103; CSS J123103.5+044037; USNO-B1.0 0946-0205995; J12310355+0440371; ASASSN-V J123103.60+044037.6; UCAC4 474-048401; TIC 388925645; 3707762360884979968",
+   "result": "0 records each; repeated for this entry"
+  },
+  {
+   "service": "Web search",
+   "query": "the same names; and: RR Lyrae star changing from two beats to the first overtone",
+   "result": "star not named anywhere; no star that ended with the fast beat alone"
+  },
+  {
+   "service": "Skydex",
+   "query": "all positions in 14,390 text files of the main branch, state of 2026-12-23 10:42 UT; control TIC 272824008",
+   "result": "star not found, control found"
+  },
+  {
+   "service": "SIMBAD",
+   "query": "mirrors in South Africa and at Harvard, by position, with AW Mic as control",
+   "result": "no answer from either"
+  },
+  {
+   "service": "APPLAUSE DR4",
+   "query": "Gaia EDR3 number",
+   "result": "33 measurements on 20 plates, 1916 to 1992; seven Hamburg plates of 1930 to 1933 used"
+  },
+  {
+   "service": "SuperWASP DR1 (CERIT)",
+   "query": "position, 30 arcsec",
+   "result": "no light curve"
+  },
+  {
+   "service": "SkyDOT (NSVS and LINEAR light curves)",
+   "query": "web page",
+   "result": "no connection"
+  },
+  {
+   "service": "astroML data repository (7,010 LINEAR light curves)",
+   "query": "LINEAR 3791103 by number and by position",
+   "result": "not in the set, which holds only stars fainter than 14.5 mag"
+  }
+ ],
+ "not_searched": [
+  "ASAS-SN light curve",
+  "AAVSO web pages"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"LINEAR 3791103\" OR full:\"CSS J123103.5+044037\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"0946-0205995\" OR full:\"2MASS J12310355+0440371\" OR full:\"AllWISE J123103.54+044037.1\" OR full:\"UCAC4 474-048401\" OR full:\"GSC 00292-00379\" OR full:\"TIC 388925645\" OR full:\"TIC388925645\" OR full:\"388925645\" OR full:\"3707762360884979968\" OR full:\"ASASSN-V J123103.60+044037.6\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J123103\" OR full:\"J123104\" OR full:\"J123103.5\" OR full:\"J12310355\" OR full:\"J123103.54\" OR full:\"J123103.60\") AND database:astronomy",
+    "papers": 73
+   },
+   {
+    "query": "((full:\"J1231+0440\" OR full:\"J1231+0441\") OR (full:J123103* AND full:0440*) OR (full:J123104* AND full:0440*) OR (full:\"12 31 03\" AND full:\"04 40 37\")) AND database:astronomy",
+    "papers": 6
+   },
+   {
+    "query": "(abs:\"RR Lyrae\") AND (abs:\"mode switching\" OR abs:\"mode switch\" OR abs:\"mode change\" OR abs:\"mode changing\" OR abs:\"changed its pulsation mode\" OR abs:\"switched pulsation mode\" OR abs:\"mode-switching\") AND year:2010-2027",
+    "papers": 13
+   },
+   {
+    "query": "author:\"Khruslov\" AND (abs:\"RR Lyrae\" OR abs:\"double-mode\" OR abs:\"RR(B)\") AND year:2007-2027",
+    "papers": 39
+   },
+   {
+    "query": "(abs:\"double-mode RR Lyrae\" OR abs:\"RRd stars\" OR abs:\"RRd star\" OR abs:\"anomalous RRd\") AND year:2020-2027",
+    "papers": 30
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1605.01577\") OR identifier:\"arXiv:1605.01577\")",
+    "papers": 2
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1611.08596\") OR identifier:\"arXiv:1611.08596\")",
+    "papers": 184
+   }
+  ]
+ }
+}

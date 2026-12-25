@@ -1,0 +1,19 @@
+name,source_id,g_mag,P_true_d,M2_true_Msun,in_search_window,recovered,P_rec_d,M2_min95_rec_Msun,note
+Gaia-BH4,6081751760764752640,13.43,1.88,8.29,false,false,,,below_90d_window
+Gaia-BH17,4306674419080509312,12.57,21.65,7.82,false,false,,,below_90d_window
+Gaia-BH22,5318768172295153664,14.67,104.20,12.14,true,false,,,short_period_edge_miss
+Gaia-BH11,2078568806098099840,15.71,164.13,7.87,true,false,,,short_period_edge_miss
+Gaia-BH1,4373465352415301632,13.79,185.42,8.69,true,true,186.3,8.88,recovered
+Gaia-BH16,4235627310590648832,14.34,925.48,7.59,true,true,882.4,2.49,recovered
+Gaia-BH14,4103755493819511168,14.29,1236.98,9.74,true,true,1204.4,7.47,recovered
+Gaia-BH2,5870569352746779008,12.30,1276.85,8.89,true,true,1301.8,10.30,recovered
+Gaia-BH25,5842914917272391424,15.57,1396.83,7.37,true,true,1407.0,7.40,recovered
+Gaia-BH12,2898663433685425024,12.12,1790.25,9.40,true,true,1776.8,9.77,recovered
+Gaia-BH7,1107730481491145216,15.36,1821.13,14.30,true,true,1776.8,11.83,recovered
+Gaia-BH8,1857856724589659776,14.25,1828.48,11.01,true,true,1776.8,11.01,recovered
+Gaia-BH18,4631221011454900864,14.55,1901.82,17.23,true,true,2243.6,15.24,recovered
+Gaia-BH26,6905816175086865792,13.36,1984.44,8.13,true,true,2075.8,6.69,recovered
+Gaia-BH15,4144158418573343744,12.87,2620.75,37.40,true,true,3062.3,13.37,recovered
+Gaia-BH6,482419939396318208,14.81,2950.68,9.80,true,true,7786.3,32.66,recovered
+Gaia-BH3,4318465066420528000,11.25,4399.63,31.11,true,true,4179.7,32.35,recovered
+OpenOrbit BH 32 (Ceratosaurus),1960994248163670912,15.89,684.50,9.26,true,true,684.7,9.63,unmodeled_in_gaia_dr4_nss_blind_rediscovery

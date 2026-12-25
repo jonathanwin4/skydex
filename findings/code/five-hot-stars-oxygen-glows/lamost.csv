@@ -1,0 +1,9 @@
+position,kind,radius_arcmin,lamost_spectra_inside,of_stars,lamost_spectra_outside,lamost_5007,lamost_error,desi_sdss_5007,desi_sdss_error
+PG 0046+078,counted star,7,22,20,0,0.0664,0.0507,0.5904,0.0541
+WDJ0809+1924,counted star,7,34,33,39,0.1071,0.1055,0.4171,0.0630
+PG 1629+081,counted star,11,40,39,38,0.4234,0.3432,0.6115,0.0934
+TON 353,counted star,11,40,37,38,0.0596,0.0800,0.3461,0.0647
+WDJ0524+1832,too few DESI and SDSS spectra,7,33,33,39,0.1069,0.2037,,
+PG 0948+534,known nebula WPS 54,13,40,31,7,0.1106,0.0732,0.6731,0.0584
+EGB 6,known nebula,9,40,39,30,0.6660,0.2011,1.7094,0.2397
+LAMOST J0450-0315,listed by others,13,28,28,40,-0.6291,0.3596,0.5820,0.0884

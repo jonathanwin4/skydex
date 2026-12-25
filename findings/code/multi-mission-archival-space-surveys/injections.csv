@@ -1,0 +1,13 @@
+morph,brightness,recovered,tested
+fil,0.05,20,352
+fil,0.1,61,352
+fil,0.25,139,352
+fil,0.5,192,352
+fil,1,243,352
+fil,4,340,352
+shell,0.05,9,352
+shell,0.1,44,352
+shell,0.25,115,352
+shell,0.5,175,352
+shell,1,238,352
+shell,4,337,352

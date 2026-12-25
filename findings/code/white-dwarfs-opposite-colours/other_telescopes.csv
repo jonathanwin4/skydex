@@ -1,0 +1,11 @@
+star,data,points,blue_swing_percent,blue_error,red_swing_percent,red_error,shift_turns,shift_error,shift_error_from_period,chance_blue,chance_red,chance_both
+GALEX J0157+3358,Pan-STARRS g against i and z,g:4 i:7 z:6,3.58,3.61,16.68,1.78,0.48,0.06,0.05,0.0357,0.0063,0.0063
+GALEX J0157+3358,Gaia BP against RP,BP:57 RP:56,2.29,4.33,12.51,6.44,0.25,0.32,0.02,0.6000,0.0285,0.0703
+Gaia J0725-0225,Pan-STARRS g against i and z,g:6 i:7 z:4,8.09,1.15,1.74,0.63,0.32,0.05,0.03,0.0020,0.0712,0.0008
+Gaia J0725-0225,Gaia BP against RP,BP:75 RP:70,3.90,1.62,2.31,1.38,0.46,0.12,0.01,0.0138,0.0583,0.0090
+Gaia J0550+3117,Pan-STARRS g against i and z,g:8 i:6 z:6,2.45,1.27,2.23,0.42,0.42,0.06,0.02,0.0635,0.0232,0.0203
+Gaia J0550+3117,Gaia BP against RP,BP:50 RP:55,0.91,0.58,0.76,0.85,0.25,0.20,0.01,0.2695,0.3475,0.4143
+LSPM J0225+5752,Pan-STARRS g against i and z,g:7 i:5 z:7,1.59,1.22,2.75,0.74,0.32,0.08,0.05,0.2838,0.0003,0.0003
+LSPM J0225+5752,Gaia BP against RP,BP:104 RP:106,1.84,0.86,1.81,0.82,0.40,0.11,0.02,0.0902,0.0123,0.0138
+PB 5130,Pan-STARRS g against i and z,g:7 i:11 z:4,1.85,1.99,3.67,1.59,0.46,0.19,0.03,0.1910,0.0182,0.0488
+PB 5130,Gaia BP against RP,BP:60 RP:58,5.73,2.02,9.24,3.28,0.24,0.08,0.01,0.0495,0.0027,0.0018

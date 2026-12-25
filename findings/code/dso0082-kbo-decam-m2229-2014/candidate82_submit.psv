@@ -1,0 +1,41 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2014A-0415 (160 s; g and z on 2014 July
+! line 21 UT, r on July 26 and 28) and program 2014B-0244 (i; 125 s and 250 s on 2014 August 5
+! line UT), field M2229 at RA 337.44, Dec -27.93. NOIRLab Community Pipeline calibrated images
+! line (public; July images fetched through the Legacy Surveys DR11 sky viewer, August images
+! line through the NOIRLab Data Lab cutout service).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line On July 26 and August 5 the object passed 2 to 4 arcsec from a field star; rows whose
+! line remarks say so were measured after a PSF model of that star was subtracted.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0082|CCD|W84|2014-07-21T06:46:05.2Z|337.256872|-28.924814|0.13|0.13|Gaia3|23.74|0.15|g|PS1_DR1|160|0.87||DECam exp 339912 CCD N29; g 160s; S/N 7.5
+DSO0082|CCD|W84|2014-07-21T06:49:14.4Z|337.256789|-28.924814|0.15|0.15|Gaia3|23.94|0.17|g|PS1_DR1|160|0.80||DECam exp 339913 CCD N29; g 160s; S/N 6.3
+DSO0082|CCD|W84|2014-07-21T07:41:58.3Z|337.256185|-28.925151|0.17|0.17|Gaia3|22.39|0.22|z|PS1_DR1|160|0.70||DECam exp 339932 CCD N29; z 160s; S/N 5.0
+DSO0082|CCD|W84|2014-07-26T05:55:34.7Z|337.161725|-28.970462|0.09|0.09|Gaia3|23.27|0.11|r|PS1_DR1|160|0.99||DECam exp 340880 CCD N29; r 160s; S/N 9.7; star 2.0" away subtracted
+DSO0082|CCD|W84|2014-07-26T06:11:14.7Z|337.161499|-28.970547|0.11|0.11|Gaia3|23.39|0.13|r|PS1_DR1|160|0.93||DECam exp 340885 CCD N29; r 160s; S/N 8.6; star 2.2" away subtracted
+DSO0082|CCD|W84|2014-07-26T06:20:39.3Z|337.161400|-28.970627|0.20|0.20|Gaia3|23.40|0.12|r|PS1_DR1|160|0.97||DECam exp 340888 CCD N29; r 160s; S/N 9.4; star 2.5" away subtracted
+DSO0082|CCD|W84|2014-07-26T06:33:09.2Z|337.161222|-28.970693|0.09|0.09|Gaia3|23.37|0.11|r|PS1_DR1|160|0.99||DECam exp 340892 CCD N29; r 160s; S/N 9.7; star 2.9" away subtracted
+DSO0082|CCD|W84|2014-07-26T06:48:49.4Z|337.160942|-28.970805|0.08|0.08|Gaia3|23.31|0.10|r|PS1_DR1|160|1.03||DECam exp 340897 CCD N26; r 160s; S/N 10.7; star 3.6" away subtracted
+DSO0082|CCD|W84|2014-07-28T07:37:31.7Z|337.120020|-28.989214|0.07|0.07|Gaia3|23.20|0.09|r|PS1_DR1|160|1.08||DECam exp 341491 CCD N29; r 160s; S/N 12.0
+DSO0082|CCD|W84|2014-07-28T07:40:39.2Z|337.119943|-28.989246|0.07|0.07|Gaia3|23.44|0.10|r|PS1_DR1|160|1.02||DECam exp 341492 CCD N29; r 160s; S/N 10.6
+DSO0082|CCD|W84|2014-07-28T08:02:24.5Z|337.119595|-28.989377|0.10|0.10|Gaia3|23.32|0.13|r|PS1_DR1|160|0.91||DECam exp 341499 CCD N29; r 160s; S/N 8.2
+DSO0082|CCD|W84|2014-07-28T08:11:48.8Z|337.119531|-28.989440|0.08|0.08|Gaia3|23.23|0.13|r|PS1_DR1|160|0.93||DECam exp 341502 CCD N29; r 160s; S/N 8.6
+DSO0082|CCD|W84|2014-08-05T06:57:19.2Z|336.950070|-29.059149|0.07|0.07|Gaia3|22.86|0.09|i|PS1_DR1|125|1.08||DECam exp 344203 CCD x50; i 125s; S/N 11.9; bright star 2.0" away subtracted
+DSO0082|CCD|W84|2014-08-05T08:15:49.6Z|336.948853|-29.059627|0.15|0.15|Gaia3|23.15|0.10|i|PS1_DR1|250|1.04||DECam exp 344221 CCD x59; i 250s; S/N 11.1; bright star 2.5" away subtracted

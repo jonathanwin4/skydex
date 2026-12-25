@@ -1,0 +1,481 @@
+{
+  "finding_id": "tyche-2026-jwst-venus14-z14-frontier-null",
+  "hunt_id": "redshift-frontier-z14",
+  "program": "JWST Cycle 4 GO-6882 (VENUS) - 14 Disjoint Untouched Lensing Clusters",
+  "dedup_audit": {
+    "skydex_findings_checked": 2069,
+    "prior_venus_clusters_excluded": 24,
+    "overlap_count": 0,
+    "status": "CLEAR"
+  },
+  "survey_footprint": {
+    "n_clusters": 14,
+    "total_area_5band_arcmin2": 132.5154,
+    "total_area_5band_deg2": 0.03681,
+    "median_5sig_r16_ab": {
+      "F150W": 27.349,
+      "F200W": 27.531,
+      "F277W": 28.097,
+      "F356W": 28.317,
+      "F444W": 28.314
+    },
+    "comoving_volume_z15_20_geom_mpc3": 650181.0
+  },
+  "selection_funnel": {
+    "pos_raw_lw_detections": 96993,
+    "pos_lw_ge5_psf_clean": 45790,
+    "pos_stage1_f150_f200_dropouts": 1150,
+    "pos_10band_blue_clean": 299,
+    "pos_sed_finalists_dchi2_ge5": 2,
+    "pos_gate2_vetted_survivors": 0,
+    "neg_raw_lw_detections": 137283,
+    "neg_stage1_dropouts": 235,
+    "neg_sed_finalists_dchi2_ge5": 9,
+    "neg_gate2_vetted_survivors": 0
+  },
+  "published_sed_controls": {
+    "MoM-z14 (z_spec=14.44, Naidu+25)": {
+      "M0": {
+        "chi2": 2.55,
+        "bic": 8.788,
+        "params": [
+          15.2,
+          -3.0
+        ],
+        "k": 3
+      },
+      "M1": {
+        "chi2": 15.455,
+        "bic": 23.772,
+        "params": [
+          3.5,
+          0.0,
+          10.0
+        ],
+        "k": 4
+      },
+      "M2": {
+        "chi2": 8.917,
+        "bic": 17.235,
+        "params": [
+          3.95,
+          1.0,
+          3000.0
+        ],
+        "k": 4
+      },
+      "M3": {
+        "chi2": 13.586,
+        "bic": 17.745,
+        "params": [
+          1600.0,
+          0.0
+        ],
+        "k": 2
+      },
+      "n_bands": 8,
+      "delta_chi2": 6.367,
+      "delta_bic": 8.447,
+      "best_lowz_model": "M2",
+      "z_phot_m0": 15.2,
+      "beta_m0": -3.0
+    },
+    "JADES-GS-z14-0 (z_spec=14.32, Carniani+24)": {
+      "M0": {
+        "chi2": 0.553,
+        "bic": 6.791,
+        "params": [
+          15.2,
+          -2.0
+        ],
+        "k": 3
+      },
+      "M1": {
+        "chi2": 14.77,
+        "bic": 23.087,
+        "params": [
+          4.2,
+          0.0,
+          10.0
+        ],
+        "k": 4
+      },
+      "M2": {
+        "chi2": 44.297,
+        "bic": 52.614,
+        "params": [
+          3.45,
+          2.5,
+          3000.0
+        ],
+        "k": 4
+      },
+      "M3": {
+        "chi2": 33.288,
+        "bic": 37.447,
+        "params": [
+          1250.0,
+          0.0
+        ],
+        "k": 2
+      },
+      "n_bands": 8,
+      "delta_chi2": 14.217,
+      "delta_bic": 16.296,
+      "best_lowz_model": "M1",
+      "z_phot_m0": 15.2,
+      "beta_m0": -2.0
+    },
+    "CEERS-93316 (z_spec=4.91, Arrabal Haro+23)": {
+      "M0": {
+        "chi2": 2.926,
+        "bic": 8.763,
+        "params": [
+          17.0,
+          -3.0
+        ],
+        "k": 3
+      },
+      "M1": {
+        "chi2": 26.319,
+        "bic": 34.103,
+        "params": [
+          5.0,
+          0.0,
+          10.0
+        ],
+        "k": 4
+      },
+      "M2": {
+        "chi2": 6.611,
+        "bic": 14.394,
+        "params": [
+          4.85,
+          2.5,
+          3000.0
+        ],
+        "k": 4
+      },
+      "M3": {
+        "chi2": 44.919,
+        "bic": 48.811,
+        "params": [
+          1250.0,
+          0.0
+        ],
+        "k": 2
+      },
+      "n_bands": 7,
+      "delta_chi2": 3.685,
+      "delta_bic": 5.631,
+      "best_lowz_model": "M2",
+      "z_phot_m0": 17.0,
+      "beta_m0": -3.0
+    }
+  },
+  "synthetic_injections": {
+    "total_injected": 2800,
+    "total_recovered": 1582,
+    "completeness_m_le_27p7": 0.9498,
+    "m_50_ab": 28.15,
+    "bins": [
+      {
+        "m_lo": 26.2,
+        "m_hi": 26.6,
+        "m_mid": 26.4,
+        "n_inj": 366,
+        "n_rec": 356,
+        "completeness": 0.9727,
+        "err_lo": 0.0099,
+        "err_hi": 0.0073
+      },
+      {
+        "m_lo": 26.6,
+        "m_hi": 27.0,
+        "m_mid": 26.8,
+        "n_inj": 336,
+        "n_rec": 326,
+        "completeness": 0.9702,
+        "err_lo": 0.0108,
+        "err_hi": 0.008
+      },
+      {
+        "m_lo": 27.0,
+        "m_hi": 27.4,
+        "m_mid": 27.2,
+        "n_inj": 334,
+        "n_rec": 306,
+        "completeness": 0.9162,
+        "err_lo": 0.0164,
+        "err_hi": 0.014
+      },
+      {
+        "m_lo": 27.4,
+        "m_hi": 27.7,
+        "m_mid": 27.55,
+        "n_inj": 257,
+        "n_rec": 240,
+        "completeness": 0.9339,
+        "err_lo": 0.0172,
+        "err_hi": 0.0139
+      },
+      {
+        "m_lo": 27.7,
+        "m_hi": 28.0,
+        "m_mid": 27.85,
+        "n_inj": 226,
+        "n_rec": 189,
+        "completeness": 0.8363,
+        "err_lo": 0.0261,
+        "err_hi": 0.0231
+      },
+      {
+        "m_lo": 28.0,
+        "m_hi": 28.2,
+        "m_mid": 28.1,
+        "n_inj": 153,
+        "n_rec": 89,
+        "completeness": 0.5817,
+        "err_lo": 0.0403,
+        "err_hi": 0.0392
+      },
+      {
+        "m_lo": 28.2,
+        "m_hi": 28.4,
+        "m_mid": 28.3,
+        "n_inj": 155,
+        "n_rec": 50,
+        "completeness": 0.3226,
+        "err_lo": 0.0363,
+        "err_hi": 0.0386
+      },
+      {
+        "m_lo": 28.4,
+        "m_hi": 28.6,
+        "m_mid": 28.5,
+        "n_inj": 156,
+        "n_rec": 15,
+        "completeness": 0.0962,
+        "err_lo": 0.0211,
+        "err_hi": 0.0262
+      },
+      {
+        "m_lo": 28.6,
+        "m_hi": 28.9,
+        "m_mid": 28.75,
+        "n_inj": 234,
+        "n_rec": 6,
+        "completeness": 0.0256,
+        "err_lo": 0.0085,
+        "err_hi": 0.0125
+      },
+      {
+        "m_lo": 28.9,
+        "m_hi": 29.3,
+        "m_mid": 29.1,
+        "n_inj": 317,
+        "n_rec": 5,
+        "completeness": 0.0158,
+        "err_lo": 0.0056,
+        "err_hi": 0.0087
+      },
+      {
+        "m_lo": 29.3,
+        "m_hi": 29.6,
+        "m_mid": 29.45,
+        "n_inj": 265,
+        "n_rec": 0,
+        "completeness": 0.0,
+        "err_lo": 0.0,
+        "err_hi": 0.0038
+      }
+    ]
+  },
+  "upper_limits_95cl": {
+    "poisson_95_zero_events": 2.99573,
+    "sigma_95_raw_arcmin2": 0.02261,
+    "sigma_95_raw_deg2": 81.38,
+    "sigma_95_eff_m27p7_arcmin2": 0.0238,
+    "sigma_95_eff_m27p7_deg2": 85.69,
+    "uvlf_z15_20_unlensed_conservative": [
+      {
+        "M_uv": -22.0,
+        "m_app_z15": 26.11,
+        "m_app_z17p5": 26.32,
+        "mean_completeness": 0.9726,
+        "V_eff_mpc3": 569138.2,
+        "phi_95_mpc3_mag1": 5.2636e-06
+      },
+      {
+        "M_uv": -21.5,
+        "m_app_z15": 26.61,
+        "m_app_z17p5": 26.82,
+        "mean_completeness": 0.9627,
+        "V_eff_mpc3": 563773.0,
+        "phi_95_mpc3_mag1": 5.3137e-06
+      },
+      {
+        "M_uv": -21.0,
+        "m_app_z15": 27.11,
+        "m_app_z17p5": 27.32,
+        "mean_completeness": 0.9239,
+        "V_eff_mpc3": 540452.1,
+        "phi_95_mpc3_mag1": 5.543e-06
+      },
+      {
+        "M_uv": -20.5,
+        "m_app_z15": 27.61,
+        "m_app_z17p5": 27.82,
+        "mean_completeness": 0.8245,
+        "V_eff_mpc3": 485939.1,
+        "phi_95_mpc3_mag1": 6.1648e-06
+      },
+      {
+        "M_uv": -20.0,
+        "m_app_z15": 28.11,
+        "m_app_z17p5": 28.32,
+        "mean_completeness": 0.3125,
+        "V_eff_mpc3": 190299.7,
+        "phi_95_mpc3_mag1": 1.5742e-05
+      }
+    ]
+  },
+  "gate2_top5_pos_audit": [
+    {
+      "rank": 1,
+      "obs_prefix": "jw06882-o016",
+      "cluster": "PLCKG171-40.7",
+      "ra": 48.2381811,
+      "dec": 8.3888984,
+      "z_phot_m0": 22.0,
+      "chi2_m0": 45.287,
+      "delta_chi2": 21.56,
+      "delta_bic": 23.862,
+      "conc_356": 2.241,
+      "conc_444": 2.449,
+      "snr10": {
+        "F150W": -1.06,
+        "F200W": -0.49,
+        "F277W": 7.17,
+        "F356W": 21.35,
+        "F444W": 10.95,
+        "F090W": -1.15,
+        "F115W": -0.54,
+        "F210M": -0.4,
+        "F300M": 17.06,
+        "F410M": 12.53
+      },
+      "verdict": "REJECTED: bright-star 6-pointed diffraction-spike knot (F356W/F444W conc=2.24/2.45, wht_min/med=0.208, chi2_M0=45.3)"
+    },
+    {
+      "rank": 2,
+      "obs_prefix": "jw06882-o020",
+      "cluster": "MACSJ0429-0253",
+      "ra": 67.4055653,
+      "dec": -2.9347073,
+      "z_phot_m0": 21.0,
+      "chi2_m0": 6.243,
+      "delta_chi2": 5.674,
+      "delta_bic": 7.977,
+      "conc_356": 2.303,
+      "conc_444": 2.521,
+      "snr10": {
+        "F150W": -1.67,
+        "F200W": 0.88,
+        "F277W": 7.38,
+        "F356W": 12.16,
+        "F444W": 11.27,
+        "F090W": 1.13,
+        "F115W": 0.61,
+        "F210M": -1.01,
+        "F300M": 9.84,
+        "F410M": 7.45
+      },
+      "verdict": "REJECTED: bright-star horizontal diffraction-spike knot (F356W/F444W conc=2.30/2.52, box_max=101.5sig)"
+    },
+    {
+      "rank": 3,
+      "obs_prefix": "jw06882-o043",
+      "cluster": "RXCJ2211-0350",
+      "ra": 332.9288499,
+      "dec": -3.7786101,
+      "z_phot_m0": 15.3,
+      "chi2_m0": 2.226,
+      "delta_chi2": 4.66,
+      "delta_bic": 3.557,
+      "conc_356": 1.448,
+      "conc_444": 1.806,
+      "snr10": {
+        "F150W": -0.53,
+        "F200W": 1.0,
+        "F277W": 5.44,
+        "F356W": 5.24,
+        "F444W": 3.94,
+        "F090W": 0.56,
+        "F115W": -0.16,
+        "F210M": 3.04,
+        "F300M": 5.42,
+        "F410M": 2.85
+      },
+      "verdict": "BELOW_BAR / IN-FIELD CONTROL: faint compact red source with F200W/F210M counterpart (dChi2=+4.66 < 5.0)"
+    },
+    {
+      "rank": 4,
+      "obs_prefix": "jw06882-o061",
+      "cluster": "MACSJ0159-0849",
+      "ra": 29.9252974,
+      "dec": -8.7966688,
+      "z_phot_m0": 14.8,
+      "chi2_m0": 10.607,
+      "delta_chi2": 4.27,
+      "delta_bic": 6.573,
+      "conc_356": 0.903,
+      "conc_444": 1.436,
+      "snr10": {
+        "F150W": -1.8,
+        "F200W": 1.95,
+        "F277W": 6.68,
+        "F356W": 5.05,
+        "F444W": 4.84,
+        "F090W": 0.53,
+        "F115W": 0.81,
+        "F210M": 3.82,
+        "F300M": 3.23,
+        "F410M": 1.51
+      },
+      "verdict": "BELOW_BAR / IN-FIELD CONTROL: isolated compact optically-dark red source visible in F200W/F210M+LW (dChi2=+4.27, chi2_M0=10.6)"
+    },
+    {
+      "rank": 5,
+      "obs_prefix": "jw06882-o020",
+      "cluster": "MACSJ0429-0253",
+      "ra": 67.3859487,
+      "dec": -2.8948023,
+      "z_phot_m0": 15.7,
+      "chi2_m0": 3.546,
+      "delta_chi2": 4.12,
+      "delta_bic": 6.422,
+      "conc_356": 2.346,
+      "conc_444": 1.562,
+      "snr10": {
+        "F150W": -0.08,
+        "F200W": 1.04,
+        "F277W": 5.95,
+        "F356W": 5.28,
+        "F444W": 3.83,
+        "F090W": 1.04,
+        "F115W": -0.65,
+        "F210M": 3.81,
+        "F300M": 4.19,
+        "F410M": 2.32
+      },
+      "verdict": "REJECTED: saturated bright-star diffraction spike (box_max=20,985sig in F200W)"
+    }
+  ],
+  "gate2_neg9_summary": {
+    "total_neg_sed_finalists": 9,
+    "killed_bright_star_halo_or_spike": 6,
+    "killed_lw_negative_snowball_or_deadpix": 3,
+    "surviving_physical_psf_neg_triggers": 0
+  }
+}

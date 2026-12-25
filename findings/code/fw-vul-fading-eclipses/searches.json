@@ -1,0 +1,35 @@
+{
+ "object": "FW Vul = TIC 216098513 = Gaia DR3 and DR4 2025117972507515264",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary change?",
+ "answer": "No report found. The star is a known eclipsing binary and a published triple candidate. What could not be reached is listed at the end.",
+ "searches": [
+  {"service": "VSX, live page and VizieR copy B/vsx", "query": "name, position", "result": "type EA/DM, 4.526148 d, 12.7 to 13.4 mag (photographic), epoch 2434706.18, no remark on a change"},
+  {"service": "GCVS 5.1, live page and VizieR copy", "query": "name", "result": "EA/DM, 12.7 to 13.4, second eclipse 12.9 (photographic), 4.526148 d; only remark: 'Min II 12.9'. Source: Wachmann 1964, Bergedorf Abh. 6, no. 3 (ADS 1964AAHam...6..179W)"},
+  {"service": "VizieR, catalogues of eclipsing binaries", "query": "position, 6 arcsec", "result": "V/124 (approximate elements, tilt 89 degrees), J/A+A/446/785 (0.70 and 0.20 mag), J/AN/334/860 (0.70 mag), J/AcA/54/207 (Kreiner 2004: 4.526149 d from 8 eclipse times of 1948 to 2004). No remark on a change"},
+  {"service": "ASAS-SN catalogue of variable stars, VizieR II/366", "query": "position", "result": "listed as FW Vul, EA, 4.5257 d, amplitude 0.08 mag; no remark on the difference from the older 0.7 mag"},
+  {"service": "VizieR J/A+A/670/A75 (Czavalinga et al. 2023, triple candidates from Gaia DR3)", "query": "position", "result": "listed: inner period 4.526148 d, outer period 620.8 d. In the text of the paper (arXiv:2212.02903) no mention of FW Vul and no mention of eclipse depths"},
+  {"service": "VizieR J/ApJS/235/6 (catalogue of multiple stars)", "query": "position", "result": "listed as 19409+2713"},
+  {"service": "VizieR, other lists", "query": "position, 6 arcsec: J/ApJS/258/16, J/ApJS/279/50, J/ApJS/249/18, J/MNRAS/517/2190, J/A+A/682/A164, J/AJ/170/331, J/A+A/417/263", "result": "not listed"},
+  {"service": "Gaia DR3 and DR4 archive", "query": "source id in all tables of non-single stars and in vari_eclipsing_binary", "result": "outer orbit of 620.8 d (DR3) and 588.9 d (DR4); eclipsing binary of 4.52616 d (DR4)"},
+  {"service": "SIMBAD, copy at simbad.idia.ac.za", "query": "position, 20 arcsec; HS Hya as control", "result": "V* FW Vul, eclipsing binary, also SV* HBV 360; 12 papers from 1964 to 2023 (Wachmann 1964, catalogues, eclipse times in IBVS 5583, 5731 and 6010, one on contamination in the Kepler field), none on a change by its title"},
+  {"service": "VizieR J/ApJS/235/41 (Kim et al. 2018, eclipsing binaries with eccentric orbits)", "query": "position", "result": "listed: 4.5261448 d, 9 times of main and 3 of second eclipses, second eclipse at phase 0.496 (marked uncertain); no remark on a change"},
+  {"service": "arXiv:2612.32025 and Zenodo 25408167 (outer orbits of Gaia DR4 eclipsing binaries, timing with ZTF and TESS)", "query": "name, TIC and Gaia number in the source text and all data tables", "result": "not in them"},
+  {"service": "arXiv:2611.41608 (eclipses switched off by orbital precession in a triple)", "query": "abstract", "result": "another star, Gaia DR3 3430035374498386432"},
+  {"service": "NASA ADS full text", "query": "FW Vul, FW Vulpeculae, TIC number, Gaia number, 2MASS and WISE names", "result": "one paper: 1999IBVS.4675....1S (identifications); 0 for the numbers"},
+  {"service": "NASA ADS", "query": "abstracts on changing, fading or vanishing eclipses entered since October 2026; eclipse depth with triple or precession 2025 to 2027; papers on eclipses that cite Czavalinga et al. 2023", "result": "8, 14 and 9 papers, none on this star by title"},
+  {"service": "arXiv", "query": "FW Vul, FW Vulpeculae; eclipse depth variation with triple", "result": "0 by name; 5 on other stars"},
+  {"service": "Zenodo search", "query": "FW Vul, FW Vulpeculae, TIC number, Gaia number", "result": "0 records"},
+  {"service": "Zenodo, files searched for the star's names and numbers", "query": "25292580 (changing eclipse depths among Gaia DR4 binaries), 25013090, 25488115, 24817706, 25307447, 25244484, 24972171, 25405999; PDF files and figures not searched", "result": "not in them"},
+  {"service": "GitHub code search", "query": "name, Gaia number", "result": "two lists of Gaia triples: a copy of the Czavalinga table and a TESS check of the 4.5 d period in a project on triple alignment; no mention of a change"},
+  {"service": "Skydex", "query": "name and numbers in all files of the clone and in pull requests", "result": "nothing on this star. Similar objects: v507-mon-fading-eclipses, css-j120035-3-035530-fading-eclipses"}
+ ],
+ "not_reached": [
+  "Wachmann 1964 itself (original paper), not opened",
+  "Czech O-C gateway: page moved; the Krakow page on this star shows only the linear period",
+  "Light-curve sheets of the German variable-star association BAV: behind a web form",
+  "Zenodo 25401404, 124 candidate multiple-star systems among known eclipsing binaries: closed; it could contain this star",
+  "ATLAS forced photometry: not used",
+  "Radial velocities: Gaia DR4 lists no spectroscopic orbit, and we did not look at its single velocities"
+ ]
+}

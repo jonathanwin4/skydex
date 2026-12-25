@@ -1,0 +1,159 @@
+{
+ "object": "GALEX J0157+3358, Gaia J0725-0225, Gaia J0550+3117, LSPM J0225+5752 (and PB 5130 and the other known magnetic stars used for comparison)",
+ "date": "2026-12-23",
+ "question": "Were the periods known, are the stars known to be magnetic, and has anyone reported colours that swing in opposite ways?",
+ "answer": "Periods only in Gaia DR4's own tables. No listing as magnetic and no public spectrum beyond Gaia's low-resolution ones found. No report of opposite colours found for these four or for the seven known magnetic stars. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "spurious_signal, vari_classifier_feature, vari_classifier_result, vari_short_timescale, vari_rotation_modulation, vari_eclipsing_binary, vari_compact_companion, vari_planetary_transit by source_id",
+   "result": "Period of all four in spurious_signal (log10 of the chance probability -13.3, -13.1, -5.9, -8.3), of three also in vari_classifier_feature; flagged VARIABLE (LSPM J0225+5752: POSSIBLE). No row for the four in the other tables. PB 5130 is there too and classed WD"
+  },
+  {
+   "service": "VSX (VizieR copy B/vsx)",
+   "query": "5 arcsec around all stars",
+   "result": "None of the four. CSO 572: 0.120901 d; GALEX J0319+4628: 13.2802 d (discoverers Minrui Ning and Jiashuo Zhang)"
+  },
+  {
+   "service": "VizieR J/ApJS/249/18 (Chen et al. 2020), tables 2 and 3",
+   "query": "3 arcsec; control LP 217-47 found",
+   "result": "None of the four. CSO 572 and GALEX J0319+4628 among the suspected variables, there with their period in r and another one, not significant, in g"
+  },
+  {
+   "service": "VizieR II/366 (ASAS-SN variables), J/AJ/156/241 (ATLAS variables)",
+   "query": "5 to 6 arcsec",
+   "result": "None of the stars; the control star is not in them either"
+  },
+  {
+   "service": "VizieR J/A+A/712/A243 (Jestin et al. 2026, variable white dwarfs vetted with ZTF)",
+   "query": "5 arcsec; control LP 217-47 found",
+   "result": "None of the four. EGGR 250: periodic, 0.75155 per day"
+  },
+  {
+   "service": "VizieR J/MNRAS/508/3877, J/MNRAS/482/4570, J/MNRAS/518/5106, J/A+A/682/A5, J/A+A/679/A127, J/ApJ/898/84, J/MNRAS/527/8687",
+   "query": "2 to 5 arcsec",
+   "result": "White dwarfs in Gentile Fusillo et al. 2019 and 2021. Types from Gaia's low-resolution spectra (Vincent et al. 2024; Garcia-Zamora et al. 2023): Gaia J0550+3117 DC; Gaia J0725-0225 DA, uncertain; LSPM J0225+5752 DC, uncertain; GALEX J0157+3358 not included. The same work types the magnetic EGGR 428, SDSS J1630+2724 and PB 5130 DC"
+  },
+  {
+   "service": "Spectra by position: SDSS DR18 (SkyServer), DESI DR1 (Data Lab; VizieR V/161), LAMOST (VizieR V/156, V/164)",
+   "query": "3 to 7 arcsec; controls SDSS J1630+2724, CSO 572 and PB 5130 found in DESI and LAMOST",
+   "result": "None of the four."
+  },
+  {
+   "service": "ESO archive; Keck archive (LRIS, ESI, HIRES, DEIMOS, KCWI)",
+   "query": "position of the four stars",
+   "result": "No public spectrum"
+  },
+  {
+   "service": "SIMBAD",
+   "query": "position, all 723 comparison stars and the four",
+   "result": "Types D, DA, D and none for the four; none magnetic. The lists of papers could not be read (service not answering)"
+  },
+  {
+   "service": "Montreal White Dwarf Database",
+   "query": "by Gaia DR2 number; controls GALEX J0319+4628 and SDSS J1630+2724 listed as DAH",
+   "result": "LSPM J0225+5752: DC uncertain, D; Gaia J0725-0225: DA; Gaia J0550+3117: DC, D; no field for any. GALEX J0157+3358: no page under any of its names. PB 5130 (as SDSS J221828.59-000012.2): DAH, 96 and 258 million gauss in two models. CSO 572: DAH (Kilic et al. 2026), DH (Kepler et al. 2015)"
+  },
+  {
+   "service": "Zenodo doi:10.5281/zenodo.18332706, allfits_magnetic.pdf (model fits of Kilic et al. 2026, ApJ 1000, 216, arXiv:2602.07246)",
+   "query": "CSO 572 = WDJ151542.17+325751.71",
+   "result": "DAH, 134.0 million gauss, 12781 K, 1.060 solar masses, from its DESI spectrum of 2021-05-15"
+  },
+  {
+   "service": "CatWISE2020 and unWISE; 2RXS (ROSAT), 4XMM-DR13 (VizieR)",
+   "query": "4 arcsec in the infrared, 20 to 60 arcsec in X-rays; X-ray control AM Her found",
+   "result": "GALEX J0157+3358: no infrared source within 10 arcsec, W1 fainter than about 17.8. The other three have infrared sources, for LSPM J0225+5752 and Gaia J0550+3117 blended with their neighbours. No X-ray source at any of the four"
+  },
+  {
+   "service": "arXiv listing search",
+   "query": "magnetic white dwarf with antiphase, anti-phase, out of phase, opposite phase, dichroism, wavelength, multicolor, spots; names of the comparison stars",
+   "result": "No report of opposite colours for any of the stars. Related: arXiv:1802.02636 (SDSS J1603+1409, shift of 0.2 turn between g and r, i in one of two runs), arXiv:2509.03216 (ZTF J1901+1458, maximum depends on wavelength; models with a changing field), arXiv:2001.10147 (review: Feige 7, patchy make-up and field-dependent absorption), arXiv:2412.15153 (ZTF J0146+4914, cyclotron light), arXiv:2104.04117 (patches of different make-up), arXiv:2103.01993 and arXiv:2603.12048 (emission lines, not colours, opposite to the brightness)"
+  },
+  {
+   "service": "arXiv, text of papers",
+   "query": "2401.15158, 2407.04827, 2411.10270, 2507.06102, 2212.08014, 2612.07689 for the names of the four stars and for opposite phases",
+   "result": "None of the four named. Fields and periods of EGGR 428, EGGR 250, GALEX J0319+4628 and SDSS J1630+2724 taken from there"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: four names each and Gaia numbers of the four stars and PB 5130; 'magnetic white dwarf' AND antiphase; 'white dwarf' AND 'opposite colours'; 'white dwarf' AND 'anti-phase' AND ZTF; 'magnetic white dwarf' AND 'Gaia DR4'",
+   "result": "Nothing on these stars or on opposite colours. LSPM J0225+5752 stands in the tables of doi:10.5281/zenodo.25382203 (white dwarfs with a tentative infrared excess), without a period. WDJ2150+4712 has a candidate cycle of 3.431 days in doi:10.5281/zenodo.23113325 (October 2026), without a word on opposite colours in its description"
+  },
+  {
+   "service": "Skydex main of 2026-12-23 and titles of open pull requests",
+   "query": "all positions in all text files up to 400 kB, control EGGR 250 found; Gaia numbers",
+   "result": "None of the four as a variable star. PB 5130 (J2218-0000) stands with 209.110 minutes in periods.csv of magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas; the entry gives larger swings in r than in g and does not mention their phases. EGGR 250 in white-dwarf-periodic-candidates-gaia-dr4-ztf-tess"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD's lists of papers",
+  "Gaia DR4 light curve service (light curves read from the bulk files instead)",
+  "ATLAS light curves of the four stars"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"GALEX J015705.6+335819\" OR full:\"WDJ015705.61+335819.65\" OR full:\"305859945592155136\" OR full:\"TIC 620728006\" OR full:\"TIC620728006\" OR full:\"620728006\" OR full:\"ZTF24abhhjii\" OR full:\"1239-0033079\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J015705\" OR full:\"J015706\" OR full:\"J015705.6\" OR full:\"WDJ015705.61\" OR full:\"WDJ015705\" OR full:\"SDSSJ015705\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "((full:\"J0157+3358\") OR (full:J015705* AND full:3358*) OR (full:WDJ015705* AND full:3358*) OR (full:SDSSJ015705* AND full:3358*) OR (full:J015706* AND full:3358*) OR (full:WDJ015706* AND full:3358*) OR (full:SDSSJ015706* AND full:3358*) OR (full:\"01 57 05\" AND full:\"33 58 19\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"WDJ072520.56-022540.22\" OR full:\"3061553019027208064\" OR full:\"TIC 754733675\" OR full:\"TIC754733675\" OR full:\"754733675\" OR full:\"0875-0199702\" OR full:\"0875-0199703\" OR full:\"J072520.38-022539.2\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J072520\" OR full:\"J072521\" OR full:\"WDJ072520.56\" OR full:\"J072520.38\" OR full:\"WDJ072520\" OR full:\"SDSSJ072520\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J0725-0225\" OR full:\"J0725-0226\") OR (full:J072520* AND full:0225*) OR (full:WDJ072520* AND full:0225*) OR (full:SDSSJ072520* AND full:0225*) OR (full:J072521* AND full:0225*) OR (full:WDJ072521* AND full:0225*) OR (full:SDSSJ072521* AND full:0225*) OR (full:\"07 25 20\" AND full:\"02 25 40\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"WDJ055059.27+311705.13\" OR full:\"3444911290081835136\" OR full:\"TIC 722541865\" OR full:\"TIC722541865\" OR full:\"722541865\" OR full:\"1212-0103038\" OR full:\"1212-0103041\" OR full:\"J05505938+3117065\" OR full:\"TIC 308806784\" OR full:\"TIC308806784\" OR full:\"308806784\" OR full:\"3444911285786571520\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J055059\" OR full:\"WDJ055059.27\" OR full:\"J05505938\" OR full:\"WDJ055059\" OR full:\"SDSSJ055059\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J0550+3117\" OR full:\"J0551+3117\") OR (full:J055059* AND full:3117*) OR (full:WDJ055059* AND full:3117*) OR (full:SDSSJ055059* AND full:3117*) OR (full:\"05 50 59\" AND full:\"31 17 05\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"LSPM J0225+5752\" OR full:\"WDJ022511.68+575228.04\" OR full:\"458875306644097408\" OR full:\"TIC 445665447\" OR full:\"TIC445665447\" OR full:\"445665447\" OR full:\"J02251166+5752281\" OR full:\"1478-0104643\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J022511\" OR full:\"J022512\" OR full:\"J0225\" OR full:\"WDJ022511.68\" OR full:\"J02251166\" OR full:\"WDJ022511\" OR full:\"SDSSJ022511\") AND database:astronomy",
+    "papers": 114
+   },
+   {
+    "query": "((full:\"J0225+5752\") OR (full:J022511* AND full:5752*) OR (full:WDJ022511* AND full:5752*) OR (full:SDSSJ022511* AND full:5752*) OR (full:J022512* AND full:5752*) OR (full:WDJ022512* AND full:5752*) OR (full:SDSSJ022512* AND full:5752*) OR (full:\"02 25 11\" AND full:\"57 52 28\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"white dwarf\" OR abs:\"white dwarfs\") AND (abs:\"antiphase\" OR abs:\"anti-phase\" OR abs:\"in antiphase\" OR abs:\"opposite phase\" OR abs:\"phase shift\" OR abs:\"out of phase\") AND (abs:\"photometric\" OR abs:\"light curve\" OR abs:\"light curves\" OR abs:\"photometry\" OR abs:\"colour\" OR abs:\"color\") AND year:2000-2027",
+    "papers": 1142
+   },
+   {
+    "query": "(full:\"EGGR 250\" OR full:\"PG 1031+234\" OR full:\"Feige 7\") AND (full:\"antiphase\" OR full:\"anti-phase\" OR full:\"opposite phase\" OR full:\"out of phase\" OR full:\"colour variation\" OR full:\"color variation\")",
+    "papers": 104
+   },
+   {
+    "query": "(abs:\"white dwarf\" OR abs:\"white dwarfs\") AND (abs:\"spot\" OR abs:\"spots\" OR abs:\"rotation\") AND (abs:\"ZTF\" OR abs:\"Zwicky Transient Facility\") AND year:2024-2027",
+    "papers": 30
+   }
+  ]
+ }
+}

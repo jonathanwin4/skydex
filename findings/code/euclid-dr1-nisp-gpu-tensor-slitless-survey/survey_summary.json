@@ -1,0 +1,241 @@
+{
+  "survey": "Euclid DR1 NISP RGS Slitless Spectroscopy (SIR_COMBINED_SPECTRA)",
+  "wavelength_range_um": [
+    1.2,
+    1.87
+  ],
+  "spectral_resolution_R": 480,
+  "tiles_swept": 434,
+  "phase1_benchmark_and_controls": {
+    "wall_sec": 62.71,
+    "n_spectra_loaded": 37596,
+    "benchmark": {
+      "gpu": "NVIDIA L4",
+      "batch_size": 4096,
+      "cpu_fp64_direct_sps": 21.1,
+      "cpu_fp64_fft_sps": 1013.3,
+      "gpu_e2e_2pass_f32_sps": 17033.9,
+      "gpu_kern_f32_plus_tc_sps": 96291.9,
+      "gpu_kern_f16_plus_tc_sps": 96131.5,
+      "speedup_gpu_e2e_vs_cpu_direct": 807.2,
+      "speedup_gpu_kern_f32_vs_cpu_direct": 4563.3,
+      "speedup_gpu_kern_f16_vs_cpu_direct": 4555.7,
+      "speedup_gpu_kern_f32_vs_cpu_fft": 95.0,
+      "parity_cpu_direct_vs_fft_max": 0.0,
+      "parity_gpu_iso_f32_vs_fp64_max": 6e-06,
+      "parity_gpu_iso_f16_vs_fp64_med": 0.000958,
+      "parity_gpu_iso_f16_vs_fp64_max": 0.017292,
+      "parity_gpu_e2e_f32_vs_fp64_med": 9e-06,
+      "parity_gpu_e2e_f32_vs_fp64_max": 0.134386
+    },
+    "spe_controls": {
+      "n_spe_highrel_elg_matched": 288,
+      "n_spe_multiroll_snr_ge7": 121,
+      "n_spe_linesnr_ge10": 116,
+      "line_recovery_all": 0.6285,
+      "line_recovery_multiroll_ge7": 0.9835,
+      "line_recovery_spe_snr10": 0.7759,
+      "exact_z_recovery_multiroll_ge7": 0.9421,
+      "median_line_dv_kms": 73.6,
+      "n_known_lenses_with_spectra": 25,
+      "n_known_lenses_with_spe_z": 1,
+      "known_lens_controls_sample": [
+        {
+          "lens_name": "Q1_102023479_NEG632106383460162877",
+          "oid": -632110929460155581,
+          "sep_arcsec": 2.86,
+          "z_spe": 1.1995,
+          "z_det": 1.1987,
+          "snr1": 6.96,
+          "tmpl": "SINGLE_NARROW_450",
+          "line_recovered": true
+        }
+      ]
+    },
+    "injections_and_contam": {
+      "dspl_n_injected": 71,
+      "dspl_gpu_recovery_frac": 0.9437,
+      "dspl_full_vetted_recovery_frac": 0.9437,
+      "lrd_n_injected": 150,
+      "lrd_full_vetted_recovery_frac": 0.7067,
+      "binary_smbh_n_injected": 150,
+      "binary_smbh_full_vetted_recovery_frac": 0.6467,
+      "contam_1roll_fp_rate": 0.0,
+      "contam_2roll_fp_rate": 0.0
+    },
+    "null_controls": {
+      "n_valid_null_spectra": 33226,
+      "shuffled_dspl_raw_count": 254,
+      "shuffled_dspl_vetted_count": 6,
+      "shuffled_dspl_fp_rate": 0.000181,
+      "shuffled_lrd_fp_rate": 0.0,
+      "shuffled_dbl_fp_rate": 0.0,
+      "inverted_dspl_raw_count": 274,
+      "inverted_dspl_multiroll_vetted_count": 0,
+      "inverted_dspl_fp_rate": 0.0
+    },
+    "gates": {
+      "parity_lt_1e-3": true,
+      "spe_elg_recovery_ge_90pct": true,
+      "dspl_injection_ge_90pct": true,
+      "shuffled_null_lt_0.1pct": true,
+      "contam_1_2_roll_rejected": true
+    },
+    "ALL_GATES_PASSED": true
+  },
+  "phase2_production_totals": {
+    "n_shards_completed": 96,
+    "n_files_ok": 48000,
+    "n_files_err": 0,
+    "total_gb_streamed": 1837.36,
+    "n_total_comb": 12953751,
+    "n_valid_spec": 11519661,
+    "total_lens_spectra_matched": 4864,
+    "unique_lens_redshifts_measured": 255,
+    "total_gpu_compute_sec": 617.72,
+    "total_io_sec": 13701.74,
+    "total_worker_wall_sec": 19114.6,
+    "triggers_by_channel": {
+      "DSPL": 103804,
+      "LRD": 22587,
+      "TDWARF": 6569,
+      "BINARY_SMBH": 1338
+    },
+    "vetted_raw_by_channel": {
+      "LRD": 5536,
+      "TDWARF": 4,
+      "DSPL": 2
+    },
+    "vetted_unique_by_channel": {
+      "DSPL": 2,
+      "DSPL_known_lens": 0,
+      "LRD": 5535,
+      "BINARY_SMBH": 0,
+      "TDWARF": 4
+    }
+  },
+  "stage3_vetting_summary": {
+    "n_mer_enriched_top250_lrd": 169,
+    "n_spe_enriched_top250_lrd": 207,
+    "n_lrd_compact_red_gold": 5,
+    "n_lrd_compact_blue_qso": 137,
+    "tdwarf_unique_multiroll": 3,
+    "tdwarf_confirmed_blind_recovery": 1,
+    "tdwarf_rejected_qso_impostors": 2,
+    "dspl_multiroll_survivors": 2,
+    "dspl_confirmed": 0,
+    "binary_smbh_multiroll_survivors": 0
+  },
+  "calibrated_upper_limits_95cl": {
+    "dspl_among_255_elg_lenses_uncorrected": 0.01175,
+    "dspl_among_255_elg_lenses_eff_corrected": 0.01245,
+    "dspl_among_187_unique_lens_systems_uncorrected": 0.01602,
+    "dspl_among_187_unique_lens_systems_eff_corrected": 0.01698,
+    "dspl_injection_completeness": 0.9437,
+    "binary_smbh_per_spectrum_uncorrected": 2.601e-07,
+    "binary_smbh_per_spectrum_eff_corrected": 4.021e-07,
+    "binary_smbh_injection_completeness": 0.6467
+  },
+  "ned_and_literature_checks": {
+    "check_date": "2026-12-22",
+    "ned_matches": {
+      "DSPL_01": "HTTP Error 503: Service Unavailable",
+      "TDWARF_01": [
+        [
+          "1",
+          "WISEA J035909.75-474056.8",
+          " 59.79063 ",
+          " -47.68246 ",
+          "IrS",
+          "",
+          ""
+        ]
+      ],
+      "LRD_RED_01": [
+        [
+          "1",
+          "WISEA J032202.39-435020.8",
+          " 50.50997 ",
+          " -43.83914 ",
+          "IrS",
+          "",
+          ""
+        ]
+      ],
+      "LRD_RED_02": [
+        [
+          "1",
+          "WISEA J034346.10-434648.8",
+          " 55.94212 ",
+          " -43.78023 ",
+          "IrS",
+          "",
+          ""
+        ]
+      ],
+      "LRD_RED_03": [
+        [
+          "1",
+          "WISEA J025729.36-351323.0",
+          " 44.37236 ",
+          " -35.22308 ",
+          "UvS",
+          "",
+          ""
+        ]
+      ],
+      "LRD_RED_04": [
+        [
+          "1",
+          "WISEA J024213.42-410119.1",
+          " 40.55594 ",
+          " -41.02199 ",
+          "IrS",
+          "",
+          ""
+        ]
+      ],
+      "LRD_RED_05": [
+        [
+          "1",
+          "WISEA J152224.55+425640.6",
+          "230.60232 ",
+          "  42.94463 ",
+          "*",
+          "619072",
+          " 2.065000 "
+        ]
+      ]
+    },
+    "openalex_exact_wisea_counts": {
+      "TDWARF_01 (WISEA J035909.75-474056.8)": {
+        "count": 2,
+        "references": [
+          "Zhang et al. 2024, A&A (DOI: 10.1051/0004-6361/202348769)",
+          "Mohandasan et al. 2026, A&A (DOI: 10.1051/0004-6361/202660157)"
+        ],
+        "status": "Blind recovery of published EDF-S T8.0 brown dwarf"
+      },
+      "LRD_RED_01 (WISEA J032202.39-435020.8)": {
+        "count": 0,
+        "status": "No prior redshift in NED; 0 OpenAlex hits"
+      },
+      "LRD_RED_02 (WISEA J034346.10-434648.8)": {
+        "count": 0,
+        "status": "No prior redshift in NED; 0 OpenAlex hits"
+      },
+      "LRD_RED_03 (WISEA J025729.36-351323.0)": {
+        "count": 0,
+        "status": "No prior redshift in NED; SPE=galaxy misclassified; 0 OpenAlex hits"
+      },
+      "LRD_RED_04 (WISEA J024213.42-410119.1)": {
+        "count": 0,
+        "status": "No prior redshift in NED; SPE=galaxy misclassified; 0 OpenAlex hits"
+      },
+      "LRD_RED_05 (WISEA J152224.55+425640.6)": {
+        "count": 0,
+        "status": "NED * entry z=2.065 vs NISP Ha z=1.481; SPE=galaxy misclassified; 0 OpenAlex hits"
+      }
+    }
+  }
+}

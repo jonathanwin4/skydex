@@ -1,0 +1,14 @@
+check,what_was_measured,result
+ATLAS at the ZTF period and phase,"60 exposures within 1 minute of predicted mid-eclipse, 60 nights","mean drop 13.9 +- 1.0%; 39 of 60 faint by more than twice the scatter, 60 of 965 elsewhere"
+ATLAS's own forced photometry,"93 exposures within 1 minute of predicted mid-eclipse, 91 nights; 60 of the 93 are the exposures of the row above","mean drop 11.9 +- 1.1%; 39 of 93 faint by more than twice the scatter, 241 of 4321 elsewhere; half an orbit away -0.4 +- 1.0%. Median drop per visit 1.48 times the noise (73 visits within 0.8 minutes), just under the 1.5 our usual test asks for; in our own photometry of the archive images it is 1.85 (60 visits)"
+ATLAS at wrong phases,the same test at 32 other orbital phases,no detection at any of them; the most dip-like has a chance probability of 0.28
+ATLAS comparison stars,3 nearby stars on the same exposures,"no dip: -0.2 +- 0.5%, 1.7 +- 1.4%, 0.3 +- 1.7%"
+Repeated eclipses,"nights with an exposure faint by at least twice the scatter and twice the exposure's own error, within 0.8 minutes of predicted mid-eclipse; in ATLAS compared with exposures from the same stretch of time","21 in ZTF, 28 in ATLAS"
+"ZTF images, predicted eclipses",our photometry on 26 usable ZTF images within 0.8 minutes of predicted mid-eclipse,faint in 25 of 26; mean light 85.0 +- 1.0% of normal
+"ZTF images, control time",22 usable ZTF images a quarter of an orbit away,faint in 2 of 22; mean light 100.9 +- 0.7%
+"ZTF images, field star","another star on the same images at the eclipse times, Gaia DR3 1450496153342498560",faint in 4 of 23; mean light 99.4 +- 0.5%
+Other Gaia sources,"every Gaia source within 10 arcminutes, 37 of them without a measured motion","nearest 27.2 arcsec away; none can have come within 3.7 arcsec of the star. 35 would have to move faster than any known star, and Pan-STARRS shows the other 2 where Gaia does"
+Faint neighbour,"the only source within 8 arcsec in Pan-STARRS, Legacy Surveys DR10 or Gaia, 4.1 arcsec away","at most 2.9% of the light in any band; the eclipse takes 11 to 18%, depending on the filter"
+"Survey pictures, Pan-STARRS","the stacked i image shows a double core; 8 single i exposures and SDSS g, r, i measured at the second peak","stacking fault: -0.3 +- 0.9% of the star in the single exposures, at most 3.4% in SDSS"
+"Survey pictures, Legacy Surveys",a notch in the star's glow and a stretched core,"not in SDSS or the single Pan-STARRS exposures, which show one point source. A second star closer than 0.8 arcsec would not be seen"
+Period,"half, double and daily aliases of 1.758372 h",none fits

@@ -1,0 +1,20 @@
+quantity,one_star_model,measured,measured_error,source_of_measurement,used_in_model,note
+Teff_K,5631,5540,80,APOGEE DR17,yes,
+FeH,0.34,0.30,0.08,APOGEE DR17,yes,
+logg,4.26,4.21,,APOGEE DR17,no,from the spectrum; the independent check
+logg,4.26,4.22,0.01,APOGEE DR20 (fit value),no,from the same spectra; the calibrated value is 3.99 and carries a warning flag
+logg,4.26,4.20,0.03,APOGEE DR20 (APOGEE Net),no,from the same spectra
+logg,4.26,4.26,0.06,APOGEE DR20 (astroNN),no,from the same spectra
+logg,4.26,4.37,0.06,APOGEE DR20 (The Payne),no,from the same spectra
+logg,4.26,4.22,0.18,GALAH DR3,no,rests on the star's brightness and parallax: not an independent check
+logg,4.26,4.22,0.10,GALAH DR4,no,may rest on brightness as in DR3: not counted as a check
+logg,4.26,4.23,,Gaia DR4,no,not counted as a check: may use brightness and parallax
+G_mag_measured_minus_model,-0.006,0,0.03,Gaia DR4,yes,
+BP_mag_measured_minus_model,-0.004,0,0.03,Gaia DR4,yes,
+RP_mag_measured_minus_model,-0.019,0,0.03,Gaia DR4,yes,
+J_mag_measured_minus_model,0.023,0,0.04,2MASS,yes,
+H_mag_measured_minus_model,0.057,0,0.04,2MASS,yes,
+K_mag_measured_minus_model,-0.024,0,0.04,2MASS,yes,
+mass_msun,1.05,,0.05,MIST isochrones,result,posterior; best single model 1.07
+radius_rsun,1.27,,0.03,MIST isochrones,result,posterior
+age_gyr,8,,,MIST isochrones,result,posterior range 6 to 11

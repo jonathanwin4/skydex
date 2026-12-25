@@ -1,0 +1,472 @@
+{
+  "audit_scope": {
+    "n_all_audited": 6362,
+    "n_stars_with_ge6_rvs_epochs": 5780,
+    "n_rvs_epochs_in_audit": 204199,
+    "n_rvs_single_raw_stars_streamed": 5890,
+    "n_rvs_single_raw_epochs_streamed": 204547,
+    "n_rvs_double_allsky_files": 1684,
+    "n_rvs_double_allsky_sb2_stars": 37643,
+    "n_astro_priority_targets": 879,
+    "n_astro_fov_transits": 91131,
+    "cohort_membership_counts": {
+      "allsky_epoch_astro": 95,
+      "bh_ns_control": 14,
+      "dr4_bh_table": 126,
+      "high_fm_sb1": 3245,
+      "nss_dark": 3298,
+      "nss_supp": 393
+    }
+  },
+  "veto_summary": {
+    "n_vetoed_eb": 451,
+    "n_vetoed_eb_period_match": 289,
+    "n_vetoed_sb2_any": 249,
+    "n_vetoed_rvs_double": 239,
+    "n_vetoed_galah_sb2": 7,
+    "n_vetoed_apogee_sb2": 8,
+    "n_vetoed_eb_or_sb2_unique": 658,
+    "n_detailed_6d_audited": 155,
+    "detailed_6d_verdict_counts": {
+      "AIRTIGHT_6D_BH_CANDIDATE": 70,
+      "AIRTIGHT_6D_NS_OR_WD_CANDIDATE": 5,
+      "LOW_MASS_BINARY": 4,
+      "SURVIVING_ASTRO_CLOSED_BH_CAND": 14,
+      "SURVIVING_ASTRO_NS_CAND": 3,
+      "SURVIVING_ASTRO_PARTIAL_BH_CAND": 3,
+      "VETO_ECCENTRICITY_BOUNDARY": 53,
+      "VETO_LUMINOUS_PHOTOCENTER_DILUTION": 2,
+      "VETO_RV_CONFLICT": 1
+    },
+    "explicit_eb_refutations": [
+      {
+        "source_id": 2166006123961498880,
+        "nss_period_d": 37.74,
+        "eb_period_d": 37.734,
+        "primary_eclipse_depth_mag": 0.855,
+        "verdict": "VETO_ECLIPSING_BINARY"
+      },
+      {
+        "source_id": 5850193237592455552,
+        "nss_period_d": 40.722,
+        "eb_period_d": 40.745,
+        "primary_eclipse_depth_mag": 0.664,
+        "verdict": "VETO_ECLIPSING_BINARY"
+      }
+    ],
+    "rv_inconsistent_artifact_flagged": {
+      "source_id": 2182874732581270400,
+      "e_85": 0.85,
+      "K_ratio_obs_over_pred": 0.254,
+      "dchi2_6d_consistency": 99.84,
+      "note": "Flagged as RV-inconsistent high-eccentricity artifact"
+    }
+  },
+  "positive_controls": {
+    "short_P_recovered": 8,
+    "short_P_total": 10,
+    "gate_ge_8of10_pass": true,
+    "all_15_recovered": 13,
+    "all_15_total": 15
+  },
+  "far_calibration": {
+    "n_trials_each": 10000,
+    "threshold": {
+      "dchi2_sc_min": 50.0,
+      "jk1_sc_min": 35.0,
+      "K_min_kms": 10.0
+    },
+    "shuffled_rv": {
+      "fp_pre_jk": 2,
+      "fp_rate_pre_jk": 0.0002,
+      "fp_post_jk": 1,
+      "fp_rate_post_jk": 0.0001,
+      "max_dchi2_sc_post_jk": 197.98,
+      "p999_jk1": 45.68
+    },
+    "tilted_3pct_outlier": {
+      "fp_pre_jk": 2008,
+      "fp_rate_pre_jk": 0.2008,
+      "fp_post_jk": 446,
+      "fp_rate_post_jk": 0.0446,
+      "max_dchi2_sc_post_jk": 282.47,
+      "p999_jk1": 234.42
+    },
+    "tilted_3pct_outlier_jk2": {
+      "n_trials": 10000,
+      "fp_post_jk2": 17,
+      "fp_rate_post_jk2": 0.0017,
+      "p999_jk2": 82.36
+    },
+    "outlier_suppression_factor_jk2": 118.12,
+    "gate_pass_lt_0p05pct": true
+  },
+  "headline_candidates": [
+    {
+      "source_id": 5446330728209366528,
+      "ra_deg": 152.257272,
+      "dec_deg": -35.945357,
+      "g_mag": 12.552,
+      "n_rv_epochs_valid": 50,
+      "nss_sol_type": null,
+      "acc_sol_type": "JerkColour",
+      "verdict": "AIRTIGHT_6D_BH_CANDIDATE",
+      "m1_msun": 1.478,
+      "feh": -0.091,
+      "has_gaia_rv_6d": true,
+      "fit_e85": {
+        "P": 3157.86,
+        "e": 0.2752,
+        "M0": 2.0791,
+        "a0_mas": 3.2559,
+        "plx": 0.8461,
+        "plx_err": 0.01,
+        "inc_deg": 104.4,
+        "omega_deg": -44.17,
+        "chi2_astro": 47.15,
+        "s_orb": 1.0,
+        "dchi2_astro_scaled": 5556.79,
+        "fM_opt": 0.7624,
+        "M2_opt": 2.162,
+        "M2_plx95": 2.08,
+        "K1_pred_astro": 13.36,
+        "at_e_boundary": false,
+        "P_gt_Tspan": true,
+        "chi2_rv_coupled": 57.89,
+        "chi2_rv_decoupled": 51.17,
+        "dchi2_6d_consistency": 6.73,
+        "K1_obs_rv": 11.08,
+        "K_ratio_obs_over_pred": 0.829,
+        "gamma_coupled": -5.72
+      },
+      "e99_e": 0.2752,
+      "e99_M2_msun": 2.162,
+      "cetin85_floor95_msun": 1.926,
+      "cetin99_floor95_msun": 1.926,
+      "holdout_20pct": {
+        "withhold_first_20pct": {
+          "n_test": 25,
+          "chi2_pred_5p": 6178.66,
+          "chi2_pred_7p_acc": 18168.98,
+          "chi2_pred_9p_jerk": 2056.33,
+          "chi2_pred_kep": 46.5,
+          "logscore_gain_vs_best_poly": 1004.92,
+          "P_train": 25000.0,
+          "e_train": 0.85
+        },
+        "withhold_last_20pct": {
+          "n_test": 25,
+          "chi2_pred_5p": 3523.24,
+          "chi2_pred_7p_acc": 8914.07,
+          "chi2_pred_9p_jerk": 1078.65,
+          "chi2_pred_kep": 293.37,
+          "logscore_gain_vs_best_poly": 392.64,
+          "P_train": 2257.6,
+          "e_train": 0.314
+        }
+      }
+    },
+    {
+      "source_id": 3438146029397802368,
+      "ra_deg": 93.875326,
+      "dec_deg": 31.683861,
+      "g_mag": 14.614,
+      "n_rv_epochs_valid": 8,
+      "nss_sol_type": null,
+      "acc_sol_type": null,
+      "verdict": "AIRTIGHT_6D_BH_CANDIDATE",
+      "m1_msun": 3.0,
+      "feh": -0.083,
+      "has_gaia_rv_6d": true,
+      "fit_e85": {
+        "P": 952.55,
+        "e": 0.024,
+        "M0": 3.7923,
+        "a0_mas": 0.425,
+        "plx": 0.1521,
+        "plx_err": 0.0196,
+        "inc_deg": 47.63,
+        "omega_deg": 150.2,
+        "chi2_astro": 32.07,
+        "s_orb": 1.0,
+        "dchi2_astro_scaled": 702.5,
+        "fM_opt": 3.2064,
+        "M2_opt": 6.713,
+        "M2_plx95": 4.491,
+        "K1_pred_astro": 23.58,
+        "at_e_boundary": false,
+        "P_gt_Tspan": false,
+        "chi2_rv_coupled": 24.76,
+        "chi2_rv_decoupled": 8.04,
+        "dchi2_6d_consistency": 16.73,
+        "K1_obs_rv": 24.62,
+        "K_ratio_obs_over_pred": 1.044,
+        "gamma_coupled": 31.91
+      },
+      "e99_e": 0.024,
+      "e99_M2_msun": 6.713,
+      "cetin85_floor95_msun": 5.103,
+      "cetin99_floor95_msun": 5.103,
+      "holdout_20pct": {
+        "withhold_first_20pct": {
+          "n_test": 12,
+          "chi2_pred_5p": 478.37,
+          "chi2_pred_7p_acc": 1295.56,
+          "chi2_pred_9p_jerk": 43857.25,
+          "chi2_pred_kep": 23.29,
+          "logscore_gain_vs_best_poly": 227.54,
+          "P_train": 930.2,
+          "e_train": 0.088
+        },
+        "withhold_last_20pct": {
+          "n_test": 12,
+          "chi2_pred_5p": 218.76,
+          "chi2_pred_7p_acc": 274.39,
+          "chi2_pred_9p_jerk": 18581.8,
+          "chi2_pred_kep": 11.48,
+          "logscore_gain_vs_best_poly": 103.64,
+          "P_train": 927.0,
+          "e_train": 0.033
+        }
+      }
+    },
+    {
+      "source_id": 1988736232207535360,
+      "ra_deg": 341.148953,
+      "dec_deg": 49.971912,
+      "g_mag": 9.136,
+      "n_rv_epochs_valid": 18,
+      "nss_sol_type": null,
+      "acc_sol_type": null,
+      "verdict": "AIRTIGHT_6D_BH_CANDIDATE",
+      "m1_msun": 2.0,
+      "feh": -1.946,
+      "has_gaia_rv_6d": true,
+      "fit_e85": {
+        "P": 2492.34,
+        "e": 0.371,
+        "M0": 2.6469,
+        "a0_mas": 0.7715,
+        "plx": 0.1432,
+        "plx_err": 0.0102,
+        "inc_deg": 123.04,
+        "omega_deg": -132.64,
+        "chi2_astro": 79.01,
+        "s_orb": 1.0,
+        "dchi2_astro_scaled": 1941.04,
+        "fM_opt": 3.3603,
+        "M2_opt": 5.983,
+        "M2_plx95": 4.625,
+        "K1_pred_astro": 21.23,
+        "at_e_boundary": false,
+        "P_gt_Tspan": true,
+        "chi2_rv_coupled": 351.06,
+        "chi2_rv_decoupled": 342.75,
+        "dchi2_6d_consistency": 8.31,
+        "K1_obs_rv": 20.79,
+        "K_ratio_obs_over_pred": 0.979,
+        "gamma_coupled": -61.17
+      },
+      "e99_e": 0.371,
+      "e99_M2_msun": 5.983,
+      "cetin85_floor95_msun": 4.627,
+      "cetin99_floor95_msun": 4.627,
+      "holdout_20pct": {
+        "withhold_first_20pct": {
+          "n_test": 19,
+          "chi2_pred_5p": 3687.16,
+          "chi2_pred_7p_acc": 710.0,
+          "chi2_pred_9p_jerk": 224.18,
+          "chi2_pred_kep": 967.7,
+          "logscore_gain_vs_best_poly": -371.76,
+          "P_train": 1531.5,
+          "e_train": 0.575
+        },
+        "withhold_last_20pct": {
+          "n_test": 19,
+          "chi2_pred_5p": 2033.83,
+          "chi2_pred_7p_acc": 605.13,
+          "chi2_pred_9p_jerk": 125.4,
+          "chi2_pred_kep": 57.46,
+          "logscore_gain_vs_best_poly": 33.97,
+          "P_train": 2909.7,
+          "e_train": 0.0
+        }
+      }
+    },
+    {
+      "source_id": 4574055683941436288,
+      "ra_deg": 259.940938,
+      "dec_deg": 26.713152,
+      "g_mag": 15.763,
+      "n_rv_epochs_valid": 0,
+      "nss_sol_type": null,
+      "acc_sol_type": "JerkColour",
+      "verdict": "SURVIVING_ASTRO_NS_CAND",
+      "m1_msun": 0.75,
+      "feh": -1.698,
+      "has_gaia_rv_6d": false,
+      "fit_e85": {
+        "P": 3489.71,
+        "e": 0.3495,
+        "M0": 4.6568,
+        "a0_mas": 5.9371,
+        "plx": 0.8834,
+        "plx_err": 0.0214,
+        "inc_deg": 46.8,
+        "omega_deg": 19.22,
+        "chi2_astro": 76.77,
+        "s_orb": 1.0,
+        "dchi2_astro_scaled": 10129.5,
+        "fM_opt": 3.326,
+        "M2_opt": 4.521,
+        "M2_plx95": 4.054,
+        "K1_pred_astro": 16.3,
+        "at_e_boundary": false,
+        "P_gt_Tspan": true
+      },
+      "e99_e": 0.3495,
+      "e99_M2_msun": 4.521,
+      "cetin85_floor95_msun": 1.732,
+      "cetin99_floor95_msun": 1.732,
+      "holdout_20pct": {
+        "withhold_first_20pct": {
+          "n_test": 22,
+          "chi2_pred_5p": 14953.06,
+          "chi2_pred_7p_acc": 5761.85,
+          "chi2_pred_9p_jerk": 2916.14,
+          "chi2_pred_kep": 317.02,
+          "logscore_gain_vs_best_poly": 1299.56,
+          "P_train": 3892.5,
+          "e_train": 0.442
+        },
+        "withhold_last_20pct": {
+          "n_test": 22,
+          "chi2_pred_5p": 12901.27,
+          "chi2_pred_7p_acc": 4468.53,
+          "chi2_pred_9p_jerk": 1409.89,
+          "chi2_pred_kep": 3217.44,
+          "logscore_gain_vs_best_poly": -903.78,
+          "P_train": 2082.0,
+          "e_train": 0.382
+        }
+      }
+    },
+    {
+      "source_id": 5910684308584493056,
+      "ra_deg": 263.505846,
+      "dec_deg": -61.537176,
+      "g_mag": 15.532,
+      "n_rv_epochs_valid": 0,
+      "nss_sol_type": null,
+      "acc_sol_type": null,
+      "verdict": "SURVIVING_ASTRO_CLOSED_BH_CAND",
+      "m1_msun": 1.945,
+      "feh": -0.631,
+      "has_gaia_rv_6d": false,
+      "fit_e85": {
+        "P": 1455.28,
+        "e": 0.4245,
+        "M0": 3.6864,
+        "a0_mas": 0.616,
+        "plx": 0.1856,
+        "plx_err": 0.0267,
+        "inc_deg": 33.34,
+        "omega_deg": 88.68,
+        "chi2_astro": 61.67,
+        "s_orb": 1.0,
+        "dchi2_astro_scaled": 916.94,
+        "fM_opt": 2.304,
+        "M2_opt": 4.64,
+        "M2_plx95": 2.963,
+        "K1_pred_astro": 15.06,
+        "at_e_boundary": false,
+        "P_gt_Tspan": false
+      },
+      "e99_e": 0.4245,
+      "e99_M2_msun": 4.64,
+      "cetin85_floor95_msun": 2.923,
+      "cetin99_floor95_msun": 2.923,
+      "holdout_20pct": {
+        "withhold_first_20pct": {
+          "n_test": 16,
+          "chi2_pred_5p": 926.89,
+          "chi2_pred_7p_acc": 2195.38,
+          "chi2_pred_9p_jerk": 1180.64,
+          "chi2_pred_kep": 293.75,
+          "logscore_gain_vs_best_poly": 316.57,
+          "P_train": 2183.7,
+          "e_train": 0.616
+        },
+        "withhold_last_20pct": {
+          "n_test": 16,
+          "chi2_pred_5p": 2163.93,
+          "chi2_pred_7p_acc": 2240.9,
+          "chi2_pred_9p_jerk": 1372.4,
+          "chi2_pred_kep": 1352.84,
+          "logscore_gain_vs_best_poly": 9.78,
+          "P_train": 1131.5,
+          "e_train": 0.85
+        }
+      }
+    }
+  ],
+  "lead_4574_desi_prediction": {
+    "source_id": 4574055683941436288,
+    "m1_halo_msun": 0.75,
+    "desi_mjd": 59744.3,
+    "desi_date": "2022-06-14",
+    "desi_rv_kms": -131.43,
+    "desi_rv_err_kms": 0.68,
+    "desi_teff_K": 5768,
+    "desi_logg": 4.41,
+    "desi_feh": -1.7,
+    "desi_alpha_fe": 0.37,
+    "M2_opt_m1_0p75": 4.521,
+    "M2_opt_m1_0p95": 4.78,
+    "cetin99_floor95_m1_0p75": 1.732,
+    "branch_plus_2027_0_kms": -124.58,
+    "branch_minus_2027_0_kms": -138.28,
+    "branch_plus_2029_0_kms": -103.63,
+    "branch_minus_2029_0_kms": -159.23,
+    "branch_plus_peak_2029_5_kms": -101.77,
+    "branch_minus_peak_2029_5_kms": -161.09
+  },
+  "multidecade_rv_swings_null": {
+    "verdict": "CLEAN_NULL",
+    "n_confirmed_p_gt_10yr": 0,
+    "same_date_calibration": {
+      "survey_pair": "GALAH DR4 vs Gaia DR3",
+      "n_clean_overlap": 20000,
+      "n_gt_30_kms": 3,
+      "rate_gt_30_kms": 0.00015,
+      "n_gt_50_kms": 2
+    },
+    "raw_counts": {
+      "galah_gt30": 134,
+      "apogee_dr19_2vis_gt30": 13,
+      "unique_audited_g4": 35
+    },
+    "n_pre_forensic_apogee_gaia_steady": 2,
+    "forensic_refutations": [
+      {
+        "source_id": 487803766801920128,
+        "g_mag": 12.65,
+        "rv_gaia_dr4_kms": -36.86,
+        "rv_apogee_dr19_kms": 13.56,
+        "n_apogee_visits": 4,
+        "apogee_mjd_range": "57374-57407",
+        "refutation_cause": "Neighbor fiber blend: G=12.96 Gaia DR4 487803766798446080 lies 1.7 arcsec away (0.52 arcsec from APOGEE fiber) with Gaia DR4 RV = +15.18 km/s"
+      },
+      {
+        "source_id": 1529488916974114432,
+        "g_mag": 12.35,
+        "rv_gaia_dr4_kms": -35.24,
+        "rv_apogee_dr19_kms": 14.69,
+        "n_apogee_visits": 2,
+        "apogee_mjd_range": "57077-57079",
+        "refutation_cause": "Co-eval epoch discrepancy (not P > 10 yr): Gaia DR4 RVS measured -29.07 +/- 2.94 km/s on MJD 57055 (22 d prior) and -34.20 +/- 2.91 km/s on MJD 57101 (22 d after)"
+      }
+    ]
+  }
+}

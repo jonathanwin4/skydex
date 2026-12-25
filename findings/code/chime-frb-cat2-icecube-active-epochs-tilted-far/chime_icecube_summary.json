@@ -1,0 +1,223 @@
+{
+  "catalog_inputs": {
+    "chime_frb_cat2": {
+      "url": "https://assets.chime-frb.ca/catalogs/catalog2/releases/20251231/data/chimefrbcat2.csv",
+      "landing_page": "https://chime-frb.ca/catalogs/catalog2",
+      "sha256": "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48"
+    },
+    "icecat1_tracks": {
+      "url": "https://raw.githubusercontent.com/G-Sommani/tsmaps_converter/42357fd090d505141baf56a13dd5d58f1e367858/data/IceCube_Gold_Bronze_Tracks.csv",
+      "release_page": "https://icecube.wisc.edu/data-releases/2023/04/icecat-1-the-icecube-event-catalog-of-alert-tracks/",
+      "sha256": "7d5013db3f210004b58414badcac739fc4bf6f90c5b5a495347f8a9080767e15",
+      "note": "Pinned public mirror of extended Gold/Bronze ICECAT-1 CSV (348 rows total, 275 pre-2021, 73 in overlap MJD [58324, 59214))."
+    },
+    "overlap_mjd": [
+      58324,
+      59214
+    ],
+    "reference_paper": "https://arxiv.org/abs/2603.24983"
+  },
+  "overlap_reproduction": {
+    "calendar_extra": [
+      "FRB20201231B",
+      "FRB20201231A"
+    ],
+    "rows": 5045,
+    "events": 4539,
+    "raw": 1823,
+    "flags": {
+      "excluded_flag": 145,
+      "sidelobe_flag": 9,
+      "citizen_science_flag": 13
+    },
+    "accepted": 1662,
+    "nonrepeat": 1423,
+    "fluence": 1332,
+    "repeat": 239,
+    "alerts": 73,
+    "spatial_pairs": 124,
+    "within350": 0,
+    "time_only350": 0,
+    "nearest": [
+      "FRB20190630C",
+      "IC190629A",
+      0.9342132257006597
+    ],
+    "max_utc_error_sec": 1.9073486328125e-06,
+    "dispersion_constant_s_MHz2": [
+      4145.295338762408,
+      4145.3284353517065,
+      4145.3328184493075
+    ],
+    "sub_before_zero": 6
+  },
+  "paper_checks": {
+    "raw_single": 1562,
+    "pairs30": 11,
+    "alerts30": 7,
+    "ic190629a": 5,
+    "earliest_sub_nearest": 0.9342132257006597,
+    "nearest_time_only_repeater_s": 4407.20290497411,
+    "nearest_earliest_repeater_s": 4407.20290497411,
+    "59214": {
+      "hits": 25807,
+      "n": 100000,
+      "plus_one": 0.25807741922580774
+    },
+    "59224": {
+      "hits": 25590,
+      "n": 100000,
+      "plus_one": 0.25590744092559076
+    }
+  },
+  "repeater_active_epoch_audit": {
+    "status": "ideal uptime only, uncalibrated",
+    "sources": 58,
+    "established": 49,
+    "established_bursts": 230,
+    "windows": 216,
+    "seconds": 439906.9131034892,
+    "spatial_pairs": 4,
+    "time_pairs": 0,
+    "score": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "occupied_strata": 59,
+    "singleton_alerts": 46,
+    "sidereal": {
+      "n": 100000,
+      "positive": [
+        0,
+        0
+      ],
+      "ties": [
+        100000,
+        100000
+      ],
+      "plus_one": [
+        1.0,
+        1.0
+      ]
+    },
+    "day": {
+      "n": 100000,
+      "positive": [
+        0,
+        0
+      ],
+      "ties": [
+        100000,
+        100000
+      ],
+      "plus_one": [
+        1.0,
+        1.0
+      ]
+    },
+    "off": {
+      "n": 100000,
+      "positive": [
+        0,
+        0
+      ],
+      "ties": [
+        100000,
+        100000
+      ],
+      "plus_one": [
+        1.0,
+        1.0
+      ]
+    },
+    "shifted_rejections_of_10000": 0,
+    "power": [
+      {
+        "count": 1,
+        "hits": 1754,
+        "n": 2000,
+        "power": 0.877,
+        "ci95": [
+          0.8618011694538267,
+          0.89108358275971
+        ]
+      },
+      {
+        "count": 2,
+        "hits": 1966,
+        "n": 2000,
+        "power": 0.983,
+        "ci95": [
+          0.9763245937726601,
+          0.9881990121026537
+        ]
+      },
+      {
+        "count": 3,
+        "hits": 1994,
+        "n": 2000,
+        "power": 0.997,
+        "ci95": [
+          0.9934817813900255,
+          0.9988982817749746
+        ]
+      },
+      {
+        "count": 5,
+        "hits": 2000,
+        "n": 2000,
+        "power": 1.0,
+        "ci95": [
+          0.998157260206594,
+          1
+        ]
+      }
+    ]
+  },
+  "supplemental_checks": {
+    "rotated_day_positive": [
+      0,
+      0
+    ],
+    "n": 100000,
+    "dense_verified": 100,
+    "detected_poisson90": 2.3025850929940455,
+    "linked_poisson90_plugin": 2.6255246214299266,
+    "fixed_count_upper90": 1,
+    "independent_quarter_ra_positive": [
+      11,
+      11
+    ]
+  },
+  "spatial_only_repeater_alert_pairs": [
+    {
+      "repeater": "FRB20180910A",
+      "alert": "IC190629A",
+      "min_abs_dt_days": 87.41
+    },
+    {
+      "repeater": "FRB20190212A",
+      "alert": "IC190629A",
+      "min_abs_dt_days": 136.09
+    },
+    {
+      "repeater": "FRB20190320E",
+      "alert": "IC190629A",
+      "min_abs_dt_days": 100.84
+    },
+    {
+      "repeater": "FRB20200809E",
+      "alert": "IC190629A",
+      "min_abs_dt_days": 406.68
+    }
+  ],
+  "nearest_time_only_repeater_pair": {
+    "burst": "FRB20180908B",
+    "repeater": "FRB20180908B",
+    "alert": "IC180908A",
+    "abs_dt_seconds": 4407.20290497411
+  },
+  "caveats": "Public CHIME/FRB Cat 2 and ICECAT-1 tables omit detector run masks, measured live-window durations, configuration history, effective areas, and neutrino spectral assumptions. The repeater randomizations and injection curves quantify conditional geometric/temporal sensitivity under idealized constant uptime only and do not constitute a calibrated detector p-value or physical neutrino flux upper limit."
+}

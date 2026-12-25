@@ -1,0 +1,18 @@
+quantity,gaia_dr4,gaia_dr4_err,gaia_dr3,gaia_dr3_err,unit,table
+class,DCEP,,DCEP,,,vari_cepheid
+mode,FIRST_OVERTONE,,FIRST_OVERTONE,,,vari_cepheid
+beat (p1_o),2.5164699,0.0000254,2.5165656,0.0000739,d,vari_cepheid
+brightest moment in G (epoch_g),56949.6598,0.0336,56957.1661,0.0001,JD-2400000,vari_cepheid
+brightest moment in BP (epoch_bp),56942.1255,0.0112,56957.2275,0.0001,JD-2400000,vari_cepheid
+brightest moment in RP (epoch_rp),56942.1682,0.0037,56957.2703,0.0001,JD-2400000,vari_cepheid
+mean time of the G data,57975.378,,,,JD-2400000,vari_summary
+swing in G,0.0654,0.0008,0.0660,0.0019,mag,vari_cepheid
+swing in BP (blue),0.0811,0.0017,0.0867,0.0031,mag,vari_cepheid
+swing in RP (red),0.0555,0.0009,0.0581,0.0014,mag,vari_cepheid
+mean G,9.2178,0.0003,9.1916,0.0005,mag,vari_cepheid
+orbital period (velocities),357.42,0.25,,,d,vari_cepheid
+orbital velocity swing K,18.14,0.34,,,km/s,vari_cepheid
+eccentricity (velocities),0.340,0.007,,,,vari_cepheid
+orbital period (positions),356.95,0.66,,,d,nss_two_body_orbit
+inclination,79.4,3.8,,,deg,nss_two_body_orbit
+parallax,0.961,0.031,1.271,0.020,mas,gaia_source

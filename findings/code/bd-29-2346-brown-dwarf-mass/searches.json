@@ -1,0 +1,40 @@
+{
+ "object": "BD+29 2346 = Gaia DR4 1464103812327049984",
+ "date": "2026-12-22 (EST)",
+ "question": "Is the companion known, does it have a published orbit or mass, and is there a joint fit of Gaia's positions and ground-based velocities?",
+ "answer": "Known candidate with a velocity orbit (2016) and a Gaia DR4 orbit and mass. A public census fitted the amplitude of ground-based velocities on Gaia's fixed orbit and printed a mass of 63 Jupiter masses in its first table. No joint fit of Gaia's positions and ground-based velocities was found. What could not be opened is listed at the end.",
+ "searches": [
+  {"service": "Theses (NASA ADS and full text)", "query": "thesis search by topic; Quinn 2016, Exoplanets in Open Clusters and Binaries, Georgia State University, doi:10.57709/8851138, read", "result": "object CB0086 = 2MASS J12573686+2858448: period 2750 +- 100 d, minimum mass 61.18 +- 0.92 Jupiter masses for a host of 1.00 solar masses, 69 spectra over 1,162 d; listed under binaries, 'likely to be stars'. No other thesis names the star"},
+  {"service": "Gaia DR4", "query": "nss_two_body_orbit, nss_masses, dark-companion masses and validation list, by source id", "result": "Gaia-BDASOI-00803. Period 2648 +- 164 d, eccentricity 0.846. Mass 58.3 (46.2 to 70.7) Jupiter masses, method ORBITAL_LIA_M1, which adds Gaia's own spectra; 66.5 for a dark companion. Control: Gaia-4 returned"},
+  {"service": "Gaia DR3", "query": "orbit, acceleration, non-linear and binary-mass tables, by source id", "result": "acceleration solution (Acceleration9), no orbit. Control: Gaia-4 returned"},
+  {"service": "OpenOrbit v2.4 (independent orbits from Gaia DR4 epoch astrometry)", "query": "source id and position", "result": "period 2633 +- 131 d, eccentricity 0.837 +- 0.019, no companion mass. Control: Gaia BH1 returned"},
+  {"service": "Public census of Gaia brown dwarf candidates against archival velocities, github.com/CraigVG/gaia-dr4-bd-archival-rv v1.0.0, doi:10.5281/zenodo.24885218", "query": "source id in the released tables", "result": "36 nights from APOGEE, LAMOST, BOSS and Soubiran et al. 2018 on Gaia's fixed orbit: amplitude 1.64 +- 0.13 km/s (Gaia 1.72 +- 0.15). data/census/original.csv gives 63.0 Jupiter masses and the verdict 'inconclusive'; data/census/corrected.csv, after a stricter test, leaves the mass empty and keeps 'inconclusive'. No joint fit"},
+  {"service": "APOGEE binary lists", "query": "Price-Whelan et al. 2018 and 2020 (brown dwarf candidate table included), Joker tables of DR16 and DR17, Troup et al. 2016, Laos et al. 2020, Lewis et al. 2022, Kounkel et al. 2021, Saad et al. 2026, Seeburger et al. 2026; by APOGEE id or position", "result": "not listed as a binary; the Joker tables find no unique period. Controls: published counts reproduced, own rows returned"},
+  {"service": "Brown dwarf and planet lists", "query": "Wilson et al. 2016, Feng et al. 2022, Kiefer et al. 2025, ExoDNN, NASA Exoplanet Archive, exoplanet.eu, TOI, by position; Unger et al. 2023, Grieves et al. 2021 and a 2023 list of 214 brown dwarfs, by name", "result": "no match. Controls: HD 30246 found in Feng et al. 2022, HD 209458 b and Gaia-4 b in the planet archives"},
+  {"service": "VizieR", "query": "SB9 (older copy) and WDS, cone 30 arcsec; cluster catalogues", "result": "no spectroscopic orbit, no visual double. Member of Coma Berenices (Melotte 111) in J/A+A/640/A1, J/A+A/675/A28, J/A+A/673/A114 (probability 0.35), J/A+A/616/A10, J/ApJ/862/106 and others"},
+  {"service": "Agueros et al. 2025, ApJ 993, 144, table 2", "query": "source id", "result": "'High Confidence Member' of Coma Berenices, flagged as a confirmed binary; cluster age 675 +- 100 Myr from isochrones, 560 +- 40 Myr from one white dwarf"},
+  {"service": "Gratton et al. 2025, J/A+A/694/A175", "query": "2MASS name", "result": "companion of 0.26 +- 0.12 solar masses at 2.6 +- 3.0 au, inferred from Gaia's astrometric excess, not from an orbit"},
+  {"service": "NASA ADS full text", "query": "Gaia source id", "result": "0 papers. Control: Gaia BH1 19 papers"},
+  {"service": "SIMBAD", "query": "names through the Sesame resolver (CfA copy); the list of 27 papers through ADS", "result": "emission-line star, no binary type; the papers are cluster, velocity-standard and survey papers. Controls: the ADS counts equal SIMBAD's for NN Ser (291) and Gaia BH1 (77). SIMBAD's own pages did not answer at either site at 19:34"},
+  {"service": "arXiv", "query": "sources of 76 papers on Gaia DR4 orbits, APOGEE binaries, brown dwarf companions and clusters, searched for the ids, names and position", "result": "only the cluster papers name the star"},
+  {"service": "Zenodo and DataCite", "query": "BD+29 2346, Gaia-BDASOI-00803, source id, 2MASS name; titles and descriptions of public and closed records", "result": "0 records. Control: UCAC4 591-051095 finds record 24885218"},
+  {"service": "GitHub code search", "query": "Gaia source id", "result": "15 files, mostly cluster member lists and rotation tables, and the census above"},
+  {"service": "Web search", "query": "names of the star, and lists of Gaia companions checked with APOGEE", "result": "no publication found"},
+  {"service": "Keck Observatory Archive, all public instrument tables", "query": "position, 0.01 deg; programme C353", "result": "NIRC2, 2025-03-19, programme C353, 'A Dynamically-Informed Search for Brown Dwarfs and Exoplanets in Young Moving Groups with KPIC/VFN and Keck/NIRC2': 24 files, which are 12 exposures in two versions. By their headers one exposure is on the star (10:49:54 UT, L' filter, narrow camera, 100 x 0.2 s, adaptive optics loop closed); the other 11 (one test frame, ten labelled 'flat') were taken 34 arcsec beside it. Also 12 guide-camera frames of the same programme and 5 KCWI flat-lamp frames of another programme that carry the star's name. 18 months of protection, public since September 2026. Nothing in HIRES, KPF, ESI, NIRES, NIRSPEC, OSIRIS, LRIS, DEIMOS, MOSFIRE. No paper on the NIRC2 image found in NASA ADS full text. Control: HD 209458 found in eight of the tables"},
+  {"service": "ESO archive", "query": "raw and reduced data, position, 0.01 deg", "result": "0 records. Control: HD 209458, 200 rows (the limit) in each"},
+  {"service": "Gemini archive", "query": "position", "result": "0 records. Control: HD 209458, 500 records"},
+  {"service": "CADC (CFHT, Subaru, HST, NOIRLab and others)", "query": "position", "result": "spectra: only the SDSS APOGEE ones; images: wide-field and survey frames that cover the position, none aimed at the star; TESS: two-minute light curves of the star from sectors 23 (2020) and 49 (2022). Control: HD 209458, spectra from several observatories"},
+  {"service": "TNG archive (HARPS-N, GIANO)", "query": "position, 0.012 deg", "result": "0 records. Control: HD 209458, 16,975 records"},
+  {"service": "NEID archive", "query": "position, 0.05 deg", "result": "0 records. Control: 51 Peg, 141 spectra"},
+  {"service": "IRTF archive", "query": "name only (BD+29 2346, TYC 1995-1867)", "result": "0 records. Control: HD 209458, 6 records"},
+  {"service": "AAVSO VSX", "query": "cone, 20 arcsec", "result": "listed as a rotating variable (ROT), no binary type"},
+  {"service": "Skydex", "query": "main branch of 2026-12-23 01:58 UTC with data files, and the five pull requests open at 02:12 UTC; by source id, names and position", "result": "0 matches"}
+ ],
+ "not_opened_or_not_reached": [
+  "Zenodo record 25451894, Astrometric-Spectroscopic Companion Mass Solutions in Gaia DR4, 2026-12-20, closed until 2027-07-01: 14 unnamed systems. This star could be among them",
+  "Zenodo record 24319325, Unresolved binaries from Gaia XP to SPHEREx, 2026-11-17, closed: tables of stars within 100 pc",
+  "APOGEE binary table of El-Badry et al. 2018; web table of Troup et al. 2016 and the 2017 thesis on APOGEE companions behind it",
+  "DACE; the current SB9 and the SBX servers; the SOPHIE and ELODIE archives (closed); the Calar Alto archive (its search form returned nothing for the star or for control stars)",
+  "Files inside other Zenodo records"
+ ]
+}

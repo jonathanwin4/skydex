@@ -1,0 +1,4 @@
+mjd_utc_start,bjd_tdb_mid,band,sign,after_searched_data,east_arcsec,north_arcsec,arcsec_from_neighbour
+60292.46157,2460292.966663,g,-1,0,0.09,0.31,
+60403.21409,2460403.717220,r,-1,0,-0.20,0.26,
+61059.42627,2461059.932862,r,-1,1,0.22,0.41,

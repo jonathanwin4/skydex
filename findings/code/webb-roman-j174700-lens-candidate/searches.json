@@ -1,0 +1,138 @@
+{
+ "object": "J174700.31-283400.8, RA 266.75128, Dec -28.56690",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported this star or its brightening, and does another telescope show it?",
+ "answer": "No report found. What was not reached or not searched is listed at the end.",
+ "searches": [
+  {
+   "service": "Zenodo 25547245, version 4 (Mutch 2026)",
+   "query": "positions of the twelve lens candidates from Roman programme 1054",
+   "result": "not among them; nearest is Candidate 10, 29 arcmin away"
+  },
+  {
+   "service": "Zenodo 25146629 (Cao et al. 2026)",
+   "query": "656 positions in the data files",
+   "result": "nearest 15 arcmin away"
+  },
+  {
+   "service": "Zenodo 25166318 (Mathur 2026) and 24845646 (Tetik 2026)",
+   "query": "positions in the code archives",
+   "result": "the first repeats positions of Cao et al.; the second has none in the Galactic Centre region"
+  },
+  {
+   "service": "Zenodo",
+   "query": "\"Roman Space Telescope\" AND commissioning; \"Galactic Center\" AND Roman; \"Galactic Centre\" AND Roman; \"Roman\" AND microlensing AND candidates; \"10678\" AND JWST; \"J174700.31\"; \"266.7512\"",
+   "result": "nothing else on this star"
+  },
+  {
+   "service": "arXiv",
+   "query": "Roman, microlensing, commissioning, Galactic Center; JWST, variable, F212N; PRIME microlensing",
+   "result": "nothing on this star. arXiv:2611.24110 (Webb team) mentions 37 strongly variable stars in programme 10678 and older Webb images, without names or positions"
+  },
+  {
+   "service": "Skydex, staged clone of the main branch, 17,381 text files, and titles of 11 open pull requests",
+   "query": "position and name",
+   "result": "nearest listed position 43 arcsec away (another object). roman-j174700-285411-microlensing-candidate is a different star, 20.2 arcmin away"
+  },
+  {
+   "service": "OGLE Early Warning System",
+   "query": "2026 event list, by position",
+   "result": "928 events; nearest 54.8 arcmin away. Optical (I band): dust hides this place"
+  },
+  {
+   "service": "KMTNet",
+   "query": "2026 event list, by position",
+   "result": "2,248 events; nearest 34.2 arcmin away. Optical (I band)"
+  },
+  {
+   "service": "VSX, B/vsx/vsx",
+   "query": "position, 5 arcsec",
+   "result": "none. Control: 92 within 10 arcmin, nearest 42 arcsec"
+  },
+  {
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 3 arcsec",
+   "result": "none. Control: 1,080 within 5 arcmin, nearest 11 arcsec"
+  },
+  {
+   "service": "Matsunaga et al. 2009 and 2013, J/MNRAS/399/1709 and J/MNRAS/429/385",
+   "query": "position, 3 arcsec",
+   "result": "none. Controls: 25 within 15 arcmin (nearest 12 arcmin), 23 within 30 arcmin (nearest 18 arcmin); this place lies outside the area they searched"
+  },
+  {
+   "service": "Chandra, J/ApJS/181/110 and IX/57; 4XMM, IX/69",
+   "query": "position, 3 arcsec",
+   "result": "none. Controls: 1,007 within 15 arcmin, 543 and 329 within 10 arcmin; nearest 33 arcsec"
+  },
+  {
+   "service": "VVV DR2, II/348; VIRAC2 (ESO archive)",
+   "query": "position, 1.2 arcsec",
+   "result": "none; nearest 1.27 arcsec away is a known neighbour. VIRAC2 table of rejected sources: none within 1 arcsec"
+  },
+  {
+   "service": "GALACTICNUCLEUS, J/A+A/653/A133",
+   "query": "position, 25 arcsec",
+   "result": "no star at the place; nearest 0.9 arcsec away"
+  },
+  {
+   "service": "MAST",
+   "query": "all images at the position",
+   "result": "Webb programme 10678 and Roman programme 1054, all public; otherwise only TESS, Pan-STARRS and Swift ultraviolet images, which cannot show this star"
+  },
+  {
+   "service": "ESO archive",
+   "query": "all images at the position",
+   "result": "VISTA (VVV, VVVX); HAWK-I of 2017 (195.B-0283); HAWK-I H and Ks raw images of September 2021 nearby (105.20CM.001, 108.227U.001), not reduced, not used"
+  }
+ ],
+ "not_covered": [
+  "SIMBAD: the copy at IDIA and the CfA mirror did not answer, the Strasbourg server was offline",
+  "The star catalogue made from the Roman commissioning images (arXiv:2612.19240, doi:10.5281/zenodo.24993197): not opened",
+  "MOA and PRIME alert pages: no answer. PRIME observes this region in the infrared, so an alert there is not excluded",
+  "Astronomer's Telegrams and GCN circulars: not searched",
+  "Transient Name Server: not queried",
+  "UKIDSS (II/316) and eRASS1 (J/A+A/682/A34) returned nothing near the place, so they test nothing"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"J174700.31-283400.8\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J174700\" OR full:\"J174700.31\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J1747-2834\") OR (full:J174700* AND full:2834*) OR (full:\"17 47 00\" AND full:\"28 34 00\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"microlensing event\" OR full:\"microlensing events\" OR full:\"microlensing candidate\" OR full:\"lens candidate\" OR full:\"lens candidates\") AND (full:\"commissioning\" OR full:\"first images\") AND year:2026-2027",
+    "papers": 35
+   },
+   {
+    "query": "full:\"Roman Space Telescope\" AND (full:\"Galactic Center\" OR full:\"Galactic Centre\" OR full:\"Galactic bulge\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"transient\" OR abs:\"transients\" OR abs:\"faded\" OR abs:\"dimming\") AND year:2026-2027",
+    "papers": 76
+   },
+   {
+    "query": "(abs:\"Galactic Center\" OR abs:\"Galactic Centre\") AND (abs:\"JWST\" OR abs:\"NIRCam\") AND (abs:\"variable stars\" OR abs:\"variability\" OR abs:\"variables\" OR abs:\"microlensing\" OR abs:\"dimming\") AND year:2025-2027",
+    "papers": 13
+   },
+   {
+    "query": "(full:\"10678\") AND (full:\"JWST\" OR full:\"NIRCam\") AND year:2026-2027",
+    "papers": 5
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2611.24110\") OR identifier:\"arXiv:2611.24110\")",
+    "papers": 1
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2612.19240\") OR identifier:\"arXiv:2612.19240\")",
+    "papers": 1
+   }
+  ]
+ }
+}

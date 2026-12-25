@@ -1,0 +1,490 @@
+{
+  "primary_vis23p5_5arcmin_candidate": {
+    "partition": "5_8478",
+    "k": 3,
+    "ra_cen_deg": 78.565554,
+    "dec_cen_deg": -51.710009,
+    "sep_med_arcsec": 8.338,
+    "sep_std_arcsec": 0.847,
+    "phi_med_deg": 57.6,
+    "strip_psi_deg": 161.04,
+    "perp_rms_arcsec": 8.48,
+    "span_arcsec": 297.2,
+    "max_member_vis_mag": 23.393,
+    "withheld_segment_extension_test": {
+      "extended_strip_arcmin": 15.0,
+      "extended_vis_limit": 24.5,
+      "additional_duplicated_pairs": 0,
+      "verdict": "REJECTED (chance 3-pair alignment; zero extension in 15' / VIS <= 24.5 vs 97.9% K>=4 recovery for synthetic Gmu ~ 1.6e-6 strings)"
+    },
+    "pair_details": [
+      {
+        "oid1": -785870726517476527,
+        "oid2": -785836952517489069,
+        "ra1": 78.587073,
+        "dec1": -51.747653,
+        "ra2": 78.583695,
+        "dec2": -51.748907,
+        "vis1": 23.392,
+        "vis2": 23.393,
+        "sep_as": 8.778,
+        "phi_deg": 59.04
+      },
+      {
+        "oid1": -785647543517119747,
+        "oid2": -785618159517134066,
+        "ra1": 78.564754,
+        "dec1": -51.711975,
+        "ra2": 78.561816,
+        "dec2": -51.713407,
+        "vis1": 22.197,
+        "vis2": 22.158,
+        "sep_as": 8.338,
+        "phi_deg": 51.82
+      },
+      {
+        "oid1": -785467072516695615,
+        "oid2": -785492796516685492,
+        "ra1": 78.546707,
+        "dec1": -51.669562,
+        "ra2": 78.54928,
+        "dec2": -51.668549,
+        "vis1": 22.9,
+        "vis2": 22.672,
+        "sep_as": 6.802,
+        "phi_deg": 57.6
+      }
+    ]
+  },
+  "deep_E_mode_K_ge_5_chains": [
+    {
+      "k": 8,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.812579,
+      "dec_cen_deg": 67.965238,
+      "sep_med_arcsec": 8.092,
+      "strip_psi_deg": 94.12,
+      "perp_rms_arcsec": 4.53,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 7,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.927502,
+      "dec_cen_deg": 68.790268,
+      "sep_med_arcsec": 8.412,
+      "strip_psi_deg": 95.29,
+      "perp_rms_arcsec": 6.71,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 7,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.937167,
+      "dec_cen_deg": 68.788407,
+      "sep_med_arcsec": 7.183,
+      "strip_psi_deg": 93.71,
+      "perp_rms_arcsec": 9.99,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.787347,
+      "dec_cen_deg": 67.87347,
+      "sep_med_arcsec": 8.538,
+      "strip_psi_deg": 129.03,
+      "perp_rms_arcsec": 5.81,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.742048,
+      "dec_cen_deg": 67.939293,
+      "sep_med_arcsec": 7.85,
+      "strip_psi_deg": 175.24,
+      "perp_rms_arcsec": 6.68,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1901",
+      "ra_cen_deg": 149.050953,
+      "dec_cen_deg": 69.730274,
+      "sep_med_arcsec": 7.427,
+      "strip_psi_deg": 58.18,
+      "perp_rms_arcsec": 9.03,
+      "host_association": "M82 / NGC 3034 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.764686,
+      "dec_cen_deg": 67.965393,
+      "sep_med_arcsec": 8.212,
+      "strip_psi_deg": 110.02,
+      "perp_rms_arcsec": 10.77,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.916653,
+      "dec_cen_deg": 67.930779,
+      "sep_med_arcsec": 6.232,
+      "strip_psi_deg": 147.84,
+      "perp_rms_arcsec": 3.98,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.773247,
+      "dec_cen_deg": 67.9172,
+      "sep_med_arcsec": 9.318,
+      "strip_psi_deg": 17.85,
+      "perp_rms_arcsec": 5.05,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.726879,
+      "dec_cen_deg": 67.8985,
+      "sep_med_arcsec": 7.573,
+      "strip_psi_deg": 151.19,
+      "perp_rms_arcsec": 5.42,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.733151,
+      "dec_cen_deg": 67.950306,
+      "sep_med_arcsec": 8.603,
+      "strip_psi_deg": 176.7,
+      "perp_rms_arcsec": 5.66,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_8633",
+      "ra_cen_deg": 54.586207,
+      "dec_cen_deg": -35.402014,
+      "sep_med_arcsec": 7.632,
+      "strip_psi_deg": 113.74,
+      "perp_rms_arcsec": 5.77,
+      "host_association": "NGC 1399 (Fornax cluster)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.742575,
+      "dec_cen_deg": 67.936413,
+      "sep_med_arcsec": 5.251,
+      "strip_psi_deg": 176.22,
+      "perp_rms_arcsec": 6.38,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.758118,
+      "dec_cen_deg": 67.960847,
+      "sep_med_arcsec": 7.072,
+      "strip_psi_deg": 23.43,
+      "perp_rms_arcsec": 7.54,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.8053,
+      "dec_cen_deg": 67.908911,
+      "sep_med_arcsec": 9.273,
+      "strip_psi_deg": 26.61,
+      "perp_rms_arcsec": 8.51,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_8633",
+      "ra_cen_deg": 54.69022,
+      "dec_cen_deg": -35.497293,
+      "sep_med_arcsec": 7.577,
+      "strip_psi_deg": 144.6,
+      "perp_rms_arcsec": 8.85,
+      "host_association": "NGC 1399 (Fornax cluster)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.713988,
+      "dec_cen_deg": 67.949826,
+      "sep_med_arcsec": 4.216,
+      "strip_psi_deg": 12.08,
+      "perp_rms_arcsec": 9.34,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_8623",
+      "ra_cen_deg": 50.616293,
+      "dec_cen_deg": -37.229834,
+      "sep_med_arcsec": 8.871,
+      "strip_psi_deg": 66.87,
+      "perp_rms_arcsec": 9.38,
+      "host_association": "NGC 1316 (Fornax A)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.953199,
+      "dec_cen_deg": 68.785569,
+      "sep_med_arcsec": 9.011,
+      "strip_psi_deg": 125.35,
+      "perp_rms_arcsec": 10.1,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.915027,
+      "dec_cen_deg": 68.810464,
+      "sep_med_arcsec": 8.712,
+      "strip_psi_deg": 23.95,
+      "perp_rms_arcsec": 10.23,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.861635,
+      "dec_cen_deg": 68.783875,
+      "sep_med_arcsec": 8.192,
+      "strip_psi_deg": 88.67,
+      "perp_rms_arcsec": 10.92,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.865277,
+      "dec_cen_deg": 67.870035,
+      "sep_med_arcsec": 5.593,
+      "strip_psi_deg": 109.19,
+      "perp_rms_arcsec": 11.79,
+      "host_association": "NGC 2976 (M81 group)"
+    }
+  ],
+  "deep_B_mode_K_ge_5_logged_chains": [
+    {
+      "k": 9,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.827197,
+      "dec_cen_deg": 67.96433,
+      "sep_med_arcsec": 6.525,
+      "strip_psi_deg": 116.17,
+      "perp_rms_arcsec": 5.41,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 8,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.751446,
+      "dec_cen_deg": 67.970345,
+      "sep_med_arcsec": 8.232,
+      "strip_psi_deg": 67.24,
+      "perp_rms_arcsec": 6.3,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 8,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.814688,
+      "dec_cen_deg": 67.954381,
+      "sep_med_arcsec": 8.769,
+      "strip_psi_deg": 112.78,
+      "perp_rms_arcsec": 7.67,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 7,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.773265,
+      "dec_cen_deg": 67.968239,
+      "sep_med_arcsec": 4.216,
+      "strip_psi_deg": 89.83,
+      "perp_rms_arcsec": 5.35,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 7,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.904812,
+      "dec_cen_deg": 68.790393,
+      "sep_med_arcsec": 8.528,
+      "strip_psi_deg": 95.95,
+      "perp_rms_arcsec": 8.0,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 7,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.751591,
+      "dec_cen_deg": 67.881003,
+      "sep_med_arcsec": 7.707,
+      "strip_psi_deg": 119.85,
+      "perp_rms_arcsec": 8.31,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 7,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.852802,
+      "dec_cen_deg": 67.936681,
+      "sep_med_arcsec": 8.089,
+      "strip_psi_deg": 166.12,
+      "perp_rms_arcsec": 9.08,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.731293,
+      "dec_cen_deg": 67.89264,
+      "sep_med_arcsec": 7.134,
+      "strip_psi_deg": 140.34,
+      "perp_rms_arcsec": 3.8,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_8623",
+      "ra_cen_deg": 50.627425,
+      "dec_cen_deg": -37.263985,
+      "sep_med_arcsec": 5.587,
+      "strip_psi_deg": 52.34,
+      "perp_rms_arcsec": 4.67,
+      "host_association": "NGC 1316 (Fornax A)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1901",
+      "ra_cen_deg": 148.848525,
+      "dec_cen_deg": 69.7003,
+      "sep_med_arcsec": 7.713,
+      "strip_psi_deg": 58.36,
+      "perp_rms_arcsec": 6.19,
+      "host_association": "M82 / NGC 3034 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.899119,
+      "dec_cen_deg": 67.938711,
+      "sep_med_arcsec": 8.29,
+      "strip_psi_deg": 148.33,
+      "perp_rms_arcsec": 8.19,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 6,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.720605,
+      "dec_cen_deg": 67.958214,
+      "sep_med_arcsec": 7.226,
+      "strip_psi_deg": 23.26,
+      "perp_rms_arcsec": 8.25,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.887151,
+      "dec_cen_deg": 67.864506,
+      "sep_med_arcsec": 7.908,
+      "strip_psi_deg": 47.76,
+      "perp_rms_arcsec": 0.85,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_2990",
+      "ra_cen_deg": 184.087656,
+      "dec_cen_deg": 69.461168,
+      "sep_med_arcsec": 9.545,
+      "strip_psi_deg": 158.88,
+      "perp_rms_arcsec": 2.67,
+      "host_association": "NGC 4236"
+    },
+    {
+      "k": 5,
+      "partition": "5_1901",
+      "ra_cen_deg": 149.098729,
+      "dec_cen_deg": 69.73336,
+      "sep_med_arcsec": 5.802,
+      "strip_psi_deg": 106.61,
+      "perp_rms_arcsec": 3.79,
+      "host_association": "M82 / NGC 3034 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1901",
+      "ra_cen_deg": 150.914577,
+      "dec_cen_deg": 68.788464,
+      "sep_med_arcsec": 5.552,
+      "strip_psi_deg": 93.92,
+      "perp_rms_arcsec": 4.44,
+      "host_association": "NGC 3077 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_8317",
+      "ra_cen_deg": 63.233413,
+      "dec_cen_deg": -57.766935,
+      "sep_med_arcsec": 5.553,
+      "strip_psi_deg": 33.79,
+      "perp_rms_arcsec": 6.07,
+      "host_association": "Dorado-group bright galaxy (5_8317)"
+    },
+    {
+      "k": 5,
+      "partition": "5_8633",
+      "ra_cen_deg": 54.619634,
+      "dec_cen_deg": -35.40161,
+      "sep_med_arcsec": 6.325,
+      "strip_psi_deg": 91.79,
+      "perp_rms_arcsec": 6.09,
+      "host_association": "NGC 1399 (Fornax cluster)"
+    },
+    {
+      "k": 5,
+      "partition": "5_1900",
+      "ra_cen_deg": 146.907583,
+      "dec_cen_deg": 67.924207,
+      "sep_med_arcsec": 6.232,
+      "strip_psi_deg": 51.84,
+      "perp_rms_arcsec": 6.87,
+      "host_association": "NGC 2976 (M81 group)"
+    },
+    {
+      "k": 5,
+      "partition": "5_8633",
+      "ra_cen_deg": 54.690571,
+      "dec_cen_deg": -35.459201,
+      "sep_med_arcsec": 9.478,
+      "strip_psi_deg": 155.98,
+      "perp_rms_arcsec": 7.94,
+      "host_association": "NGC 1399 (Fornax cluster)"
+    }
+  ],
+  "deep_K_ge_5_totals": {
+    "E_mode_total": 22,
+    "B_mode_total": 22,
+    "E_over_B_ratio": 1.0,
+    "logged_E_count": 22,
+    "logged_B_count": 20
+  }
+}

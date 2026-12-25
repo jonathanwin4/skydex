@@ -1,0 +1,139 @@
+{
+ "object": "SSS J214230.4-402150 = 2MASS J21423064-4021470 = USNO-B1.0 0496-0797116 = TIC 159858808 = Gaia DR4 6584574779079293184",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that this star has two beats, or that its main beat changed from slow to fast?",
+ "answer": "No report found. Catalogues list one beat each: the slow one (Siding Spring, 2015) or the fast one (Gaia), without a remark on the difference.",
+ "searches": [
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "all tables within 5 arcsec of 325.627673 -40.363095",
+   "result": "117 catalogue and table titles; those on variable stars are listed below, the rest are sky surveys"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/MNRAS/446/2251 (RR Lyrae stars of the Siding Spring Survey, arXiv:1410.7653)",
+   "result": "SSS J214230.4-402150: class ab, 0.47427 d, 0.58 mag, 223 observations. The listed position is 4.2 arcsec from the star; Gaia shows no other star within 47 arcsec"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx/vsx (VSX, state of 2026-10-18)",
+   "result": "SSS_J214230.4-402150: RRAB, 0.47427 d, 0.58 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "II/366 (ASAS-SN catalogue of variable stars)",
+   "result": "ASASSN-V J214230.39-402150.2: class VAR, no period"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/MNRAS/469/3688 (Southern Catalina periodic variables)",
+   "result": "not listed; eight other stars within one degree as control"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "I/345/rrlyrae, I/358/vrrlyr (Gaia DR2, DR3)",
+   "result": "RRc, 0.352287 d and 0.352281 d; no second period"
+  },
+  {
+   "service": "Gaia DR4 tables",
+   "query": "variability table of RR Lyrae stars, source 6584574779079293184",
+   "result": "first overtone 0.352274 d; no second period"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/156/241 (ATLAS variable stars), J/ApJ/763/32, J/ApJS/258/8, J/A+A/674/A18",
+   "result": "not listed"
+  },
+  {
+   "service": "SIMBAD through the Sesame name service",
+   "query": "Gaia DR3 6584574779079293184; control NN Ser",
+   "result": "RR Lyrae star, V 17.06 from the catalogue of 2015; the list of papers could not be read"
+  },
+  {
+   "service": "SIMBAD",
+   "query": "position, mirrors in South Africa and at Harvard, with VY Oct as control",
+   "result": "no answer from either"
+  },
+  {
+   "service": "arXiv and Zenodo, exact phrases",
+   "query": "SSS J214230.4-402150; SSS_J214230.4-402150; J214230.4-402150; J21423064-4021470; 21423064-4021470; 0496-0797116; SCI8007293; 159858808; 6584574779079293184; J214230.63-402147.5; J214230.63-402147.0; J214230.39-402150.2; J214230.6-402146; 0496-0874133; J214230.6-402147; J2142-4021. Control: 1171-0309158",
+   "result": "0 records each on both; the control finds arXiv:1605.01577 on arXiv"
+  },
+  {
+   "service": "arXiv, topic searches",
+   "query": "RR Lyrae with mode switching; RRab and RRd and switched; anomalous RRd",
+   "result": "known cases in clusters, OGLE and Catalina; this star is not among them"
+  },
+  {
+   "service": "arXiv",
+   "query": "1608.00576, abstract",
+   "result": "period ratios of 0.742 to 0.748 for normal two-beat stars, 0.725 to 0.738 for the anomalous ones"
+  },
+  {
+   "service": "arXiv",
+   "query": "1605.01577, abstract",
+   "result": "another Catalina star that changed its pulsation mode, in the opposite direction"
+  },
+  {
+   "service": "Lists of two-beat and beat-changing stars",
+   "query": "Peremennye Zvezdy, 2012 to 2026 (468 positions)",
+   "result": "nearest entry 16 degrees away (list compiled by an earlier search in this project)"
+  },
+  {
+   "service": "Skydex",
+   "query": "all positions in 14,390 text files of the main branch, state of 2026-12-23 10:42 UT, and the names above; control TIC 272824008",
+   "result": "star not found, control found"
+  },
+  {
+   "service": "DASCH DR7 (Harvard plates)",
+   "query": "position",
+   "result": "one measurement, not usable"
+  }
+ ],
+ "not_searched": [
+  "ASAS-SN light curve",
+  "AAVSO web pages"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"SSS J214230.4-402150\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 159858808\" OR full:\"TIC159858808\" OR full:\"159858808\" OR full:\"6584574779079293184\" OR full:\"2MASS J21423064-4021470\" OR full:\"AllWISE J214230.63-402147.5\" OR full:\"0496-0797116\" OR full:\"GSC2.3 SCI8007293\" OR full:\"SMSS J214230.63-402147.0\" OR full:\"ASASSN-V J214230.39-402150.2\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J214230\" OR full:\"J214231\" OR full:\"J214230.4\" OR full:\"J21423064\" OR full:\"J214230.63\" OR full:\"J214230.39\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J2142-4021\" OR full:\"J2143-4022\") OR (full:J214230* AND full:4021*) OR (full:J214231* AND full:4021*) OR (full:\"21 42 30\" AND full:\"40 21 47\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(abs:\"RR Lyrae\") AND (abs:\"mode switching\" OR abs:\"mode switch\" OR abs:\"mode change\" OR abs:\"mode changing\" OR abs:\"changed its pulsation mode\" OR abs:\"switched pulsation mode\" OR abs:\"mode-switching\") AND year:2010-2027",
+    "papers": 13
+   },
+   {
+    "query": "author:\"Khruslov\" AND (abs:\"RR Lyrae\" OR abs:\"double-mode\" OR abs:\"RR(B)\") AND year:2007-2027",
+    "papers": 39
+   },
+   {
+    "query": "(abs:\"double-mode RR Lyrae\" OR abs:\"RRd stars\" OR abs:\"RRd star\" OR abs:\"anomalous RRd\") AND year:2020-2027",
+    "papers": 30
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1605.01577\") OR identifier:\"arXiv:1605.01577\")",
+    "papers": 2
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1611.08596\") OR identifier:\"arXiv:1611.08596\")",
+    "papers": 184
+   }
+  ]
+ }
+}

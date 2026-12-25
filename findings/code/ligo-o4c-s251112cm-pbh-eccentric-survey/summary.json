@@ -1,0 +1,313 @@
+{
+  "dataset": "GWOSC LIGO O4c_4KHZ_R1 (public release 2026-12-16; combined with O4a_4KHZ_R1 and O4b_4KHZ_R1)",
+  "o4c_exposure": {
+    "coincident_pairs_assigned": 2964,
+    "coincident_pairs_clean": 2738,
+    "coincident_pairs_skipped_alignment_or_io": 180,
+    "coincident_pairs_zero_seg": 46,
+    "pbh_clean_hr": 2327.68,
+    "pbh_clean_yr": 0.26554,
+    "pbh_segments_128s": 349152,
+    "pbh_ffts_131k_fp16": 11441012736,
+    "ecc_clean_hr": 2393.93,
+    "ecc_clean_yr": 0.27309,
+    "ecc_template_hours": 93152733.9
+  },
+  "combined_o4a_o4b_o4c_exposure": {
+    "o4ab_pbh_hr": 2177.69,
+    "o4ab_pbh_yr": 0.24842,
+    "combined_pbh_hr": 4505.37,
+    "combined_pbh_yr": 0.51396,
+    "o4ab_ecc_hr": 2150.6,
+    "o4ab_ecc_yr": 0.245334,
+    "combined_ecc_hr": 4544.53,
+    "combined_ecc_yr": 0.51843,
+    "combined_ecc_template_hours": 176836751.4
+  },
+  "s251112cm_forensic_audit": {
+    "superevent_id": "S251112cm",
+    "gracedb_t0_gps": 1446995943.362357,
+    "gracedb_pipeline": "MBTA (search=SSM)",
+    "gracedb_far_hz": 5.102904e-09,
+    "gracedb_far_per_yr": 0.161,
+    "gracedb_ifar_yr": 6.21,
+    "gracedb_bilby_has_ssm": 1.0,
+    "gracedb_bilby_dist_mpc": {
+      "mean": 93.21,
+      "std": 27.47
+    },
+    "gracedb_bayestar": {
+      "dist_mean_mpc": 96.39,
+      "dist_std_mpc": 28.87,
+      "log_bci": 6.1,
+      "log_bsn": 12.28
+    },
+    "detectors_dq": {
+      "H1": {
+        "dq_val": 511,
+        "inj_val": 23,
+        "good_at_t0": true
+      },
+      "L1": {
+        "dq_val": 511,
+        "inj_val": 23,
+        "good_at_t0": true
+      },
+      "V1": {
+        "dq_val": 511,
+        "inj_val": 31,
+        "good_at_t0": true
+      }
+    },
+    "gpu_blind_zoom_templates": 1355200,
+    "definitive_peak_256s_28_1800_hz": {
+      "mc": 0.275892,
+      "eta": 0.24,
+      "chi": 0.06,
+      "m1": 0.3897,
+      "m2": 0.2598,
+      "h1_snr": 6.5689,
+      "h1_rw": 6.3631,
+      "h1_chi2": 1.1242,
+      "h1_dt0_ms": 0.924,
+      "l1_snr": 7.0832,
+      "l1_rw": 7.0832,
+      "l1_chi2": 0.9953,
+      "l1_dt0_ms": 2.389,
+      "v1_snr": 1.8435,
+      "v1_chi2": 1.0685,
+      "net_hl_snr": 9.6603,
+      "net_hl_rwsnr": 9.5216,
+      "dt_hl_ms": -1.465,
+      "band_edges_hz": [
+        34.5,
+        43.6,
+        50.3,
+        57.0,
+        63.6,
+        70.5,
+        77.6,
+        85.8,
+        96.6,
+        109.8,
+        127.0,
+        149.6,
+        178.9,
+        218.9,
+        278.7,
+        397.0,
+        1800.0
+      ],
+      "h1_band_snr_proj": [
+        0.1332,
+        0.7901,
+        -0.2611,
+        0.5153,
+        0.3695,
+        -0.0385,
+        0.8439,
+        0.6027,
+        0.491,
+        0.752,
+        0.0232,
+        0.4916,
+        0.413,
+        0.6187,
+        0.4277,
+        0.3965
+      ],
+      "l1_band_snr_proj": [
+        0.1051,
+        0.3321,
+        0.6288,
+        0.1966,
+        0.443,
+        0.1089,
+        0.9919,
+        0.7002,
+        0.7199,
+        0.371,
+        0.2351,
+        0.2104,
+        0.4484,
+        0.2712,
+        0.7323,
+        0.5881
+      ]
+    },
+    "lalsimulation_taylorf2_512s_50_1800_hz": {
+      "m1_msun": 0.39,
+      "m2_msun": 0.26,
+      "chi": 0.06,
+      "h1_snr": 5.83,
+      "l1_snr": 6.68,
+      "net_hl_snr": 8.86,
+      "dt_hl_ms": -1.46
+    },
+    "q_transform_forensics": {
+      "H1": {
+        "peak_q_energy": 14.61,
+        "peak_freq_hz": 305.0,
+        "peak_dt_s": 0.0019,
+        "ac_60hz_frac": 0.405,
+        "lf_lt24hz_frac": 0.0,
+        "hf_gt380hz_frac": 0.0,
+        "off_src_p90_at_peakf": 3.71
+      },
+      "L1": {
+        "peak_q_energy": 14.03,
+        "peak_freq_hz": 512.0,
+        "peak_dt_s": -0.1998,
+        "ac_60hz_frac": 0.13,
+        "lf_lt24hz_frac": 0.007,
+        "hf_gt380hz_frac": 0.102,
+        "off_src_p90_at_peakf": 5.15
+      },
+      "V1": {
+        "peak_q_energy": 14.75,
+        "peak_freq_hz": 143.1,
+        "peak_dt_s": 0.1665,
+        "ac_60hz_frac": 0.062,
+        "lf_lt24hz_frac": 0.094,
+        "hf_gt380hz_frac": 0.101,
+        "off_src_p90_at_peakf": 4.13
+      }
+    },
+    "same_template_offsource_424s": {
+      "max_h1_snr": 5.5645,
+      "max_l1_snr": 5.3318
+    },
+    "local_timeslide_background": {
+      "window_sec": 1104.0,
+      "n_shifts": 480,
+      "bg_live_hr": 115.07,
+      "bg_live_yr": 0.013126,
+      "h1_bg_trigs": 1221,
+      "l1_bg_trigs": 1240,
+      "n_bg_coincs": 258,
+      "max_bg_net_rwsnr": 9.8998,
+      "s251112cm_net_rwsnr": 8.3827,
+      "n_bg_louder": 230,
+      "local_far_per_yr": 17521.842,
+      "is_upper_bound": false
+    },
+    "o4c_look_elsewhere_p_null_mbta": 0.043,
+    "verdict": "CLEAN_GLITCH_FREE_COHERENT_MARGINAL_SUBSOLAR_CANDIDATE_BELOW_5SIGMA"
+  },
+  "validation_controls_gate": {
+    "real_o4c_controls_tested": 6,
+    "real_o4c_controls_recovered": 5,
+    "real_o4c_max_fp64_delta_snr": 0.01701,
+    "pbh_injections_passed": 4,
+    "pbh_injections_max_fp64_delta_snr": 0.01333,
+    "ecc_injections_passed": 2,
+    "ecc_injections_max_fp64_delta_snr": 0.01437,
+    "null_control_coinc_fp_ge_10": 0,
+    "gate_pass": true
+  },
+  "pbh_sweep_o4c": {
+    "n_templates": 32768,
+    "n_h1_trigs": 6207240,
+    "n_l1_trigs": 6320777,
+    "n_zero_lag_coincs": 2441,
+    "n_slides": 1200,
+    "bg_live_yr": 318.64,
+    "n_bg_coincs": 2698786,
+    "max_bg_net_rwsnr": 10.7104,
+    "loudest_raw_net_rwsnr": 10.2186,
+    "loudest_vetted_net_rwsnr": 9.9473,
+    "n_far_lt_1yr_raw": 2,
+    "n_surviving_after_fp64_same_template_veto": 0,
+    "same_template_forensics": [
+      {
+        "rank": 1,
+        "gps": 1423053555.3208,
+        "net_rwsnr": 10.2186,
+        "far_yr": 0.27617,
+        "mc_mean": 0.25497,
+        "h1_tpl_on_H1": {
+          "snr": 7.47,
+          "chi2_r": 1.064,
+          "rwsnr": 7.349,
+          "gps": 1423053555.3125
+        },
+        "h1_tpl_on_L1": {
+          "snr": 2.855,
+          "chi2_r": 1.731,
+          "rwsnr": 2.365,
+          "gps": 1423053555.3291
+        },
+        "same_tpl_H1_net_rw": 7.72,
+        "l1_tpl_on_H1": {
+          "snr": 3.651,
+          "chi2_r": 1.74,
+          "rwsnr": 3.018,
+          "gps": 1423053555.30078
+        },
+        "l1_tpl_on_L1": {
+          "snr": 6.924,
+          "chi2_r": 0.908,
+          "rwsnr": 6.924,
+          "gps": 1423053555.32812
+        },
+        "same_tpl_L1_net_rw": 7.553,
+        "dq_h1": 511,
+        "dq_l1": 511,
+        "verdict": "VETOED_MISMATCHED_TPL"
+      },
+      {
+        "rank": 2,
+        "gps": 1425357340.67529,
+        "net_rwsnr": 10.1842,
+        "far_yr": 0.37974,
+        "mc_mean": 0.30674,
+        "h1_tpl_on_H1": {
+          "snr": 6.801,
+          "chi2_r": 0.781,
+          "rwsnr": 6.801,
+          "gps": 1425357340.67871
+        },
+        "h1_tpl_on_L1": {
+          "snr": 3.628,
+          "chi2_r": 0.562,
+          "rwsnr": 3.628,
+          "gps": 1425357340.68555
+        },
+        "same_tpl_H1_net_rw": 7.708,
+        "l1_tpl_on_H1": {
+          "snr": 2.843,
+          "chi2_r": 0.879,
+          "rwsnr": 2.843,
+          "gps": 1425357340.66406
+        },
+        "l1_tpl_on_L1": {
+          "snr": 7.578,
+          "chi2_r": 1.0,
+          "rwsnr": 7.578,
+          "gps": 1425357340.67188
+        },
+        "same_tpl_L1_net_rw": 8.094,
+        "dq_h1": 511,
+        "dq_l1": 511,
+        "verdict": "VETOED_MISMATCHED_TPL"
+      }
+    ]
+  },
+  "ecc_sweep_o4c": {
+    "n_templates": 38912,
+    "n_h1_trigs": 4390029,
+    "n_l1_trigs": 5282013,
+    "n_zero_lag_coincs": 6013,
+    "n_slides": 2500,
+    "bg_live_yr": 682.73,
+    "n_bg_all": 14547743,
+    "max_bg_all": 31.884,
+    "n_bg_bbh_strat": 1000417,
+    "max_bg_bbh_strat": 24.766,
+    "n_bg_imbh_strat": 7801,
+    "max_bg_imbh_strat": 27.092,
+    "n_lvk_recovered": 26,
+    "n_strat_unmatched_far_lt_1yr": 0,
+    "n_surviving_uncataloged": 0
+  }
+}

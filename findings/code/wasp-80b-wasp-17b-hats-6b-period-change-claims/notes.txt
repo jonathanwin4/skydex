@@ -1,0 +1,36 @@
+NOTES
+
+Changes after the plan (plan.md) was written
+- Published orbit parameters rounded too coarsely for six planets were replaced by the Ivshina & Winn (2022, IW22) linear ephemerides, and KELT-1 b's by hand, as starting values only.
+- HAT-P-37: a neighbouring variable star contaminates the TESS aperture. Its signal was fitted outside transit and removed.
+- WASP-80 b and WASP-17 b were not decided by the space-only test (undecided there). They are judged by the plan's section on causes, which was written for contradicted claims only.
+- TOI-2337 b met the rule for "contradicted", but the second code puts one sector 20 minutes away, so it is listed as undecided.
+- HATS-6 b: the comparison with the printed quadratic ephemeris was added after the first fit.
+- Another survey's rates (Jordan 2026, Skydex hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905) were compared after ours were final.
+
+Running the timing codes
+- Set TIMING_DIR to a folder holding lc/<planet>/ (TESS SPOC 2-minute files), ffi/<planet>/ (TESS-SPOC full-frame files), kep/<planet>/ (Kepler and K2 short cadence), iw22/ (a clone of github.com/transit-timing/tt) and an empty out/. Then: tess_transit_times.py HATS-6_b, second_timing_code.py HATS-6_b [rate to put in].
+
+Errors
+- The 18 s on the HATS-6 b forecast miss is the measurement error of the 25 transits only. The published rate is itself uncertain by 20 %, roughly 50 s at these dates, so the rate comparison (4.5 sigma) is the fairer measure.
+- HATS-6 b: the IW22 times of the same TESS sectors plus the two JWST times give +136 +- 84 ms/yr, so the published significance depends on which TESS times are used.
+- "Unscaled" errors use the published error bars as they are, as the claims do. "Scaled" errors are multiplied by the square root of reduced chi2. With scaled errors the WASP-80 b list gives -30 +- 18 ms/yr, so the claim was weak even before the clock was corrected.
+- 5 s is added in quadrature to each time in fits that mix instruments.
+
+What limits each result
+- Contradicted, but not after dropping the most useful sector: WASP-45 b, WASP-46 b, WASP-19 b (SG25 rate). XO-3 b and KELT-1 b have too few epochs for that test. Not contradicted at 3 sigma in every version: see sigma_apart_worst_leave_one_out in verdicts.csv.
+- WASP-46 b: our +18 +- 10 ms/yr and Jordan's +18.5 +- 9.6 leave room for a small real drift; Gaia DR4 lists an acceleration of the star.
+- TrES-5 b: "same sign and size" rests on three years of data and is not a confirmation.
+- WASP-161 b, WASP-19 b, XO-3 b, KELT-1 b and TOI-1181 b: the claim papers or later papers already voiced doubts (IW22; Adams et al. 2024; Sodickson & Grunblatt 2025).
+- WASP-80 b: after the clock correction the four times still sit about 20 s before the line. The TESS and JWST times alone span two years and cannot test the claim.
+- WASP-80 b, transit of 2013-06-16: Sedaghati et al. (2017) print T0 in JD as 2456459.80879 and "barycentric corrected BJD_TDB" 2456459.809578, 68 s later. The UTC to TDB step alone is 67 s; the light travel time was 373 s. Their time is 413 s before the mean of the five by Mancini et al. (2014); 41 s stays unexplained. Wang et al. (2024) had already rejected this point in their stricter fit.
+- WASP-17 b: Bento et al. (2014) print the epoch as MJD 54558.68535 without naming a time scale. IW22 lists it 63 s later as BJD_TDB. It is 408 +- 24 s later than the epoch of Anderson et al. (2011), 5 orbits on. The light travel time was 314 s and TDB-UTC 65 s, 379 s together. That the light travel time was already in the printed value is inferred from the size.
+- WASP-45 b and WASP-46 b: the trend comes from the table of Ciceri et al. (2016), which mixes professional and amateur times. No clock explanation was found: offsets differ in sign between nights.
+
+The Ivshina & Winn (2022) rows left open by our earlier audit
+- 409 rows whose value is not in the source paper's text: the largest groups (about 170 rows from Wang et al. 2021, 81 from Lee et al. 2011) come from papers whose times were published as machine-readable tables, which the text comparison cannot see. In the groups that could be tested against the other times of the same planet to 25 s, only two small ones have the offset of a missing or doubled correction: the WASP-121 b times from Evans et al. 2018 (already in our earlier entry) and two WASP-4 b times (+48 +- 12 s). The 15 XO-6 b times of Garai et al. 2020 are about 520 s off and match no simple correction.
+- 234 rows marked plain BJD: 125 could be tested. The sets for WASP-80 b (Triaud et al. 2013), TrES-3 b (Christiansen et al. 2011), WASP-127 b (Lam et al. 2017) and WASP-151 b (Demangeon et al. 2018) run 67 to 91 s early, as UTC values would. Only the first was checked against the wording of the paper.
+
+Times by other teams
+- Our TESS times and those of IW22 for the same 925 transits of 34 planets differ by 0.4 s (median over planets).
+- Recovery test: the published rate was put into the time stamps of the raw light curves and recovered within 0.5 sigma of (input + rate without input) for TrES-2 b, HATS-6 b, WASP-45 b, WASP-46 b, KELT-1 b, TOI-1181 b, WASP-19 b, XO-3 b and WASP-17 b.

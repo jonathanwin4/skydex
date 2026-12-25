@@ -1,0 +1,3 @@
+label,obj_id,tile_id,ra,dec,lam1_A,lam2_A,snr1_exact,snr2_exact,n_rolls_det,loo_snr,visual_verdict,notes,simbad_hit
+DSPL_01,2297817125440734944,102140881,229.781713,44.073494,16992.1,15070.2,14.46,13.19,4,25.7,REJECTED_SINGLE_Z_QSO_OI8446_PASCHEN,"Bright z=0.7801 Seyfert-1/QSO (VIS=17.18, PtProb=0.96): 15070A = OI 8446A Bowen fluorescence + 16992A = [SIII]9531+Pa8 9546A (+ Pa9 9229, Pa-delta 10052, HeI 7065 all at z=0.7801).",[]
+DSPL_02,2697550722761215620,102163974,269.755072,76.121562,17926.7,12878.5,9.59,6.79,3,6.13,REJECTED_CONTAM_ABSORPTION_ARTIFACT,Severe 2D slitless contamination (contam=8 in RGS000_0/RGS180_0) with deep negative extraction troughs at 1.34um and 1.72um; not a genuine dual-redshift lens.,[]

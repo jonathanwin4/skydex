@@ -1,0 +1,341 @@
+set,planted,recovered
+best-fit strength,0,7.75
+best-fit strength,0,3.25
+best-fit strength,0,2.75
+best-fit strength,0,4.75
+best-fit strength,0,4.75
+best-fit strength,0,2.25
+best-fit strength,0,1.25
+best-fit strength,0,3.75
+best-fit strength,0,3.0
+best-fit strength,0,3.0
+best-fit strength,0,5.5
+best-fit strength,0,5.5
+best-fit strength,40,39.5
+best-fit strength,40,41.75
+best-fit strength,40,38.25
+best-fit strength,40,35.5
+best-fit strength,40,46.25
+best-fit strength,40,39.0
+best-fit strength,40,34.0
+best-fit strength,40,44.5
+best-fit strength,40,27.5
+best-fit strength,40,38.75
+best-fit strength,40,46.0
+best-fit strength,40,31.5
+best-fit strength,72,81.0
+best-fit strength,72,62.25
+best-fit strength,72,76.5
+best-fit strength,72,86.0
+best-fit strength,72,64.5
+best-fit strength,72,68.5
+best-fit strength,72,69.25
+best-fit strength,72,71.5
+best-fit strength,72,65.75
+best-fit strength,72,57.0
+best-fit strength,72,67.0
+best-fit strength,72,61.25
+best-fit strength,120,156.25
+best-fit strength,120,133.5
+best-fit strength,120,97.5
+best-fit strength,120,113.0
+best-fit strength,120,76.25
+best-fit strength,120,113.5
+best-fit strength,120,88.75
+best-fit strength,120,117.75
+best-fit strength,120,130.0
+best-fit strength,120,142.75
+best-fit strength,120,129.25
+best-fit strength,120,108.5
+best-fit strength,200,241.75
+best-fit strength,200,172.75
+best-fit strength,200,188.75
+best-fit strength,200,171.5
+best-fit strength,200,169.5
+best-fit strength,200,190.25
+best-fit strength,200,198.0
+best-fit strength,200,198.25
+best-fit strength,200,175.25
+best-fit strength,200,197.25
+best-fit strength,200,187.25
+best-fit strength,200,207.0
+published metallicity,0,1.5
+published metallicity,0,6.0
+published metallicity,0,9.25
+published metallicity,0,2.0
+published metallicity,0,2.75
+published metallicity,0,0.0
+published metallicity,0,1.25
+published metallicity,0,2.0
+published metallicity,0,1.5
+published metallicity,0,12.0
+published metallicity,0,2.5
+published metallicity,0,11.75
+published metallicity,40,41.25
+published metallicity,40,42.25
+published metallicity,40,47.0
+published metallicity,40,38.5
+published metallicity,40,36.25
+published metallicity,40,43.75
+published metallicity,40,37.75
+published metallicity,40,38.5
+published metallicity,40,50.75
+published metallicity,40,41.25
+published metallicity,40,34.0
+published metallicity,40,36.0
+published metallicity,72,59.25
+published metallicity,72,66.0
+published metallicity,72,99.75
+published metallicity,72,86.0
+published metallicity,72,77.25
+published metallicity,72,91.75
+published metallicity,72,47.25
+published metallicity,72,83.0
+published metallicity,72,81.0
+published metallicity,72,53.5
+published metallicity,72,88.5
+published metallicity,72,71.75
+published metallicity,120,111.25
+published metallicity,120,104.75
+published metallicity,120,131.75
+published metallicity,120,175.5
+published metallicity,120,139.25
+published metallicity,120,126.0
+published metallicity,120,108.5
+published metallicity,120,147.0
+published metallicity,120,127.25
+published metallicity,120,118.25
+published metallicity,120,118.0
+published metallicity,120,107.25
+published metallicity,200,227.5
+published metallicity,200,186.5
+published metallicity,200,208.75
+published metallicity,200,239.25
+published metallicity,200,187.0
+published metallicity,200,217.25
+published metallicity,200,168.25
+published metallicity,200,234.0
+published metallicity,200,233.0
+published metallicity,200,175.75
+published metallicity,200,223.25
+published metallicity,200,182.0
+"best-fit strength, larger run",60,73.0
+"best-fit strength, larger run",60,59.25
+"best-fit strength, larger run",60,68.75
+"best-fit strength, larger run",60,62.5
+"best-fit strength, larger run",60,46.75
+"best-fit strength, larger run",60,59.75
+"best-fit strength, larger run",60,73.25
+"best-fit strength, larger run",60,80.0
+"best-fit strength, larger run",60,53.5
+"best-fit strength, larger run",60,67.5
+"best-fit strength, larger run",60,49.75
+"best-fit strength, larger run",60,59.5
+"best-fit strength, larger run",60,58.75
+"best-fit strength, larger run",60,56.75
+"best-fit strength, larger run",60,66.25
+"best-fit strength, larger run",60,54.0
+"best-fit strength, larger run",60,55.75
+"best-fit strength, larger run",60,65.5
+"best-fit strength, larger run",60,57.75
+"best-fit strength, larger run",60,61.25
+"best-fit strength, larger run",60,51.75
+"best-fit strength, larger run",60,57.5
+"best-fit strength, larger run",60,61.5
+"best-fit strength, larger run",60,34.25
+"best-fit strength, larger run",60,58.0
+"best-fit strength, larger run",60,58.5
+"best-fit strength, larger run",60,54.25
+"best-fit strength, larger run",60,58.75
+"best-fit strength, larger run",60,74.75
+"best-fit strength, larger run",60,60.0
+"best-fit strength, larger run",60,52.75
+"best-fit strength, larger run",60,75.5
+"best-fit strength, larger run",60,53.0
+"best-fit strength, larger run",60,64.25
+"best-fit strength, larger run",60,55.25
+"best-fit strength, larger run",60,57.0
+"best-fit strength, larger run",60,41.75
+"best-fit strength, larger run",60,66.0
+"best-fit strength, larger run",60,58.75
+"best-fit strength, larger run",60,62.0
+"best-fit strength, larger run",60,69.75
+"best-fit strength, larger run",60,52.5
+"best-fit strength, larger run",60,65.0
+"best-fit strength, larger run",60,62.0
+"best-fit strength, larger run",60,61.25
+"best-fit strength, larger run",60,51.0
+"best-fit strength, larger run",60,61.5
+"best-fit strength, larger run",60,66.75
+"best-fit strength, larger run",60,55.5
+"best-fit strength, larger run",60,50.75
+"best-fit strength, larger run",60,65.0
+"best-fit strength, larger run",60,64.75
+"best-fit strength, larger run",60,69.25
+"best-fit strength, larger run",60,64.0
+"best-fit strength, larger run",60,57.5
+"best-fit strength, larger run",60,59.0
+"best-fit strength, larger run",60,47.0
+"best-fit strength, larger run",60,70.5
+"best-fit strength, larger run",60,67.5
+"best-fit strength, larger run",60,72.0
+"best-fit strength, larger run",72.6,56.25
+"best-fit strength, larger run",72.6,71.25
+"best-fit strength, larger run",72.6,69.75
+"best-fit strength, larger run",72.6,68.75
+"best-fit strength, larger run",72.6,69.0
+"best-fit strength, larger run",72.6,52.25
+"best-fit strength, larger run",72.6,57.0
+"best-fit strength, larger run",72.6,71.0
+"best-fit strength, larger run",72.6,82.75
+"best-fit strength, larger run",72.6,61.25
+"best-fit strength, larger run",72.6,78.25
+"best-fit strength, larger run",72.6,105.5
+"best-fit strength, larger run",72.6,61.0
+"best-fit strength, larger run",72.6,80.75
+"best-fit strength, larger run",72.6,71.0
+"best-fit strength, larger run",72.6,69.25
+"best-fit strength, larger run",72.6,76.5
+"best-fit strength, larger run",72.6,66.0
+"best-fit strength, larger run",72.6,68.75
+"best-fit strength, larger run",72.6,76.0
+"best-fit strength, larger run",72.6,66.5
+"best-fit strength, larger run",72.6,72.25
+"best-fit strength, larger run",72.6,77.0
+"best-fit strength, larger run",72.6,81.25
+"best-fit strength, larger run",72.6,59.25
+"best-fit strength, larger run",72.6,73.75
+"best-fit strength, larger run",72.6,72.75
+"best-fit strength, larger run",72.6,72.75
+"best-fit strength, larger run",72.6,71.5
+"best-fit strength, larger run",72.6,32.25
+"best-fit strength, larger run",72.6,74.0
+"best-fit strength, larger run",72.6,63.25
+"best-fit strength, larger run",72.6,60.75
+"best-fit strength, larger run",72.6,74.25
+"best-fit strength, larger run",72.6,88.25
+"best-fit strength, larger run",72.6,57.75
+"best-fit strength, larger run",72.6,80.0
+"best-fit strength, larger run",72.6,75.75
+"best-fit strength, larger run",72.6,80.25
+"best-fit strength, larger run",72.6,63.0
+"best-fit strength, larger run",72.6,63.75
+"best-fit strength, larger run",72.6,65.0
+"best-fit strength, larger run",72.6,69.5
+"best-fit strength, larger run",72.6,79.0
+"best-fit strength, larger run",72.6,80.25
+"best-fit strength, larger run",72.6,69.5
+"best-fit strength, larger run",72.6,74.0
+"best-fit strength, larger run",72.6,71.0
+"best-fit strength, larger run",72.6,66.0
+"best-fit strength, larger run",72.6,73.5
+"best-fit strength, larger run",72.6,61.25
+"best-fit strength, larger run",72.6,81.25
+"best-fit strength, larger run",72.6,85.75
+"best-fit strength, larger run",72.6,57.75
+"best-fit strength, larger run",72.6,63.25
+"best-fit strength, larger run",72.6,60.75
+"best-fit strength, larger run",72.6,74.0
+"best-fit strength, larger run",72.6,122.5
+"best-fit strength, larger run",72.6,67.0
+"best-fit strength, larger run",72.6,102.25
+"best-fit strength, larger run",72.6,61.5
+"best-fit strength, larger run",72.6,107.0
+"best-fit strength, larger run",72.6,59.5
+"best-fit strength, larger run",72.6,80.0
+"best-fit strength, larger run",72.6,51.0
+"best-fit strength, larger run",72.6,72.0
+"best-fit strength, larger run",72.6,93.0
+"best-fit strength, larger run",72.6,74.75
+"best-fit strength, larger run",72.6,64.75
+"best-fit strength, larger run",72.6,52.75
+"best-fit strength, larger run",72.6,69.25
+"best-fit strength, larger run",72.6,69.75
+"best-fit strength, larger run",72.6,44.5
+"best-fit strength, larger run",72.6,57.5
+"best-fit strength, larger run",72.6,65.25
+"best-fit strength, larger run",72.6,83.25
+"best-fit strength, larger run",72.6,66.0
+"best-fit strength, larger run",72.6,72.75
+"best-fit strength, larger run",72.6,57.25
+"best-fit strength, larger run",72.6,69.75
+"best-fit strength, larger run",72.6,78.5
+"best-fit strength, larger run",72.6,79.25
+"best-fit strength, larger run",72.6,63.5
+"best-fit strength, larger run",72.6,61.0
+"best-fit strength, larger run",72.6,67.75
+"best-fit strength, larger run",72.6,73.0
+"best-fit strength, larger run",72.6,69.0
+"best-fit strength, larger run",72.6,64.5
+"best-fit strength, larger run",72.6,68.25
+"best-fit strength, larger run",72.6,63.5
+"best-fit strength, larger run",72.6,56.5
+"best-fit strength, larger run",72.6,58.5
+"best-fit strength, larger run",72.6,69.75
+"best-fit strength, larger run",72.6,69.25
+"best-fit strength, larger run",72.6,55.25
+"best-fit strength, larger run",72.6,67.5
+"best-fit strength, larger run",72.6,83.0
+"best-fit strength, larger run",72.6,65.25
+"best-fit strength, larger run",72.6,70.75
+"best-fit strength, larger run",72.6,78.5
+"best-fit strength, larger run",78,70.25
+"best-fit strength, larger run",78,76.25
+"best-fit strength, larger run",78,79.75
+"best-fit strength, larger run",78,81.25
+"best-fit strength, larger run",78,87.25
+"best-fit strength, larger run",78,101.5
+"best-fit strength, larger run",78,114.75
+"best-fit strength, larger run",78,82.75
+"best-fit strength, larger run",78,66.0
+"best-fit strength, larger run",78,72.75
+"best-fit strength, larger run",78,77.75
+"best-fit strength, larger run",78,70.5
+"best-fit strength, larger run",78,65.0
+"best-fit strength, larger run",78,76.25
+"best-fit strength, larger run",78,66.25
+"best-fit strength, larger run",78,91.0
+"best-fit strength, larger run",78,72.5
+"best-fit strength, larger run",78,70.25
+"best-fit strength, larger run",78,62.25
+"best-fit strength, larger run",78,111.5
+"best-fit strength, larger run",78,48.25
+"best-fit strength, larger run",78,88.25
+"best-fit strength, larger run",78,82.75
+"best-fit strength, larger run",78,59.0
+"best-fit strength, larger run",78,79.5
+"best-fit strength, larger run",78,71.0
+"best-fit strength, larger run",78,70.75
+"best-fit strength, larger run",78,57.75
+"best-fit strength, larger run",78,61.5
+"best-fit strength, larger run",78,79.5
+"best-fit strength, larger run",78,67.0
+"best-fit strength, larger run",78,73.5
+"best-fit strength, larger run",78,49.25
+"best-fit strength, larger run",78,62.25
+"best-fit strength, larger run",78,89.0
+"best-fit strength, larger run",78,93.0
+"best-fit strength, larger run",78,74.0
+"best-fit strength, larger run",78,70.75
+"best-fit strength, larger run",78,82.25
+"best-fit strength, larger run",78,67.25
+"best-fit strength, larger run",78,71.5
+"best-fit strength, larger run",78,84.75
+"best-fit strength, larger run",78,79.25
+"best-fit strength, larger run",78,61.75
+"best-fit strength, larger run",78,79.75
+"best-fit strength, larger run",78,83.0
+"best-fit strength, larger run",78,74.5
+"best-fit strength, larger run",78,72.75
+"best-fit strength, larger run",78,70.5
+"best-fit strength, larger run",78,85.0
+"best-fit strength, larger run",78,71.5
+"best-fit strength, larger run",78,87.25
+"best-fit strength, larger run",78,66.25
+"best-fit strength, larger run",78,77.25
+"best-fit strength, larger run",78,96.0
+"best-fit strength, larger run",78,54.5
+"best-fit strength, larger run",78,63.75
+"best-fit strength, larger run",78,99.75
+"best-fit strength, larger run",78,89.75
+"best-fit strength, larger run",78,81.75

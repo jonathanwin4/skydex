@@ -1,0 +1,64 @@
+{
+  "n_attempted": 4000,
+  "n_eligible": 3825,
+  "n_insufficient_baseline": 175,
+  "total_streamed_gb": 27.325,
+  "total_file_errors": 0,
+  "status_counts_fwd": {
+    "insufficient_baseline": 175,
+    "no_q1_9_trigger": 3575,
+    "disc_only_no_q10_17_match": 176,
+    "rejected_periodic": 49,
+    "SURVIVOR": 25
+  },
+  "status_counts_rev_neg_control": {
+    "insufficient_baseline": 175,
+    "no_q1_9_trigger": 3577,
+    "disc_only_no_q10_17_match": 178,
+    "rejected_periodic": 49,
+    "SURVIVOR": 21
+  },
+  "status_counts_inv_rev_neg_control": {
+    "insufficient_baseline": 175,
+    "no_q1_9_trigger": 3678,
+    "disc_only_no_q10_17_match": 91,
+    "SURVIVOR": 35,
+    "rejected_periodic": 21
+  },
+  "n_fwd_survivors": 25,
+  "n_rev_neg_survivors": 21,
+  "n_inv_rev_neg_survivors": 35,
+  "n_fwd_periodic_rejects": 49,
+  "published_exclusions_in_top4000": [
+    {
+      "kic": 8027456,
+      "kepmag": 9.697,
+      "teff": 8951,
+      "ref": "Kennedy et al. 2019 (MNRAS 482, 5587)"
+    },
+    {
+      "kic": 3542116,
+      "kepmag": 9.979,
+      "teff": 6681,
+      "ref": "Rappaport et al. 2018 (MNRAS 474, 1453)"
+    },
+    {
+      "kic": 11084727,
+      "kepmag": 9.987,
+      "teff": 6990,
+      "ref": "Rappaport et al. 2018 (MNRAS 474, 1453)"
+    }
+  ],
+  "global_sync_spacecraft_epochs_bkjd": [
+    914.672,
+    1145.874,
+    1235.293,
+    132.371,
+    1268.868,
+    1038.192
+  ],
+  "arxiv_2510_14687_audit": {
+    "status": "ok",
+    "n_kics_extracted": 85
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "map": "gnilc",
+ "benchmarks": {
+  "NGC 224": {
+   "excess": 0.07033496203406794,
+   "foreground": 0.06042411870828813,
+   "sfd_removed": false
+  },
+  "NGC 598": {
+   "excess": 0.2170083607062921,
+   "foreground": 0.04678859565619298,
+   "sfd_removed": true
+  },
+  "NGC 253": {
+   "excess": 0.004869642860904385,
+   "foreground": 0.009654142560376874,
+   "sfd_removed": true
+  },
+  "NGC 5194": {
+   "excess": 0.03792275514722031,
+   "foreground": 0.019034490626482246,
+   "sfd_removed": true
+  },
+  "NGC 4631": {
+   "excess": 0.017229153826076746,
+   "foreground": 0.01382516660274425,
+   "sfd_removed": true
+  },
+  "NGC 6946": {
+   "excess": 0.050595558047700884,
+   "foreground": 0.33321346140250196,
+   "sfd_removed": true
+  }
+ },
+ "injection": {
+  "true_mean": 0.04556249815077431,
+  "recovered_mean": 0.04556249759641861,
+  "ratio": 0.9999999878330705,
+  "worst_host_ratio": 0.9999997492901208
+ }
+}

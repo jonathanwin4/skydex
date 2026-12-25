@@ -1,0 +1,8 @@
+place,per_day,swing
+2 old - new,2.8761,0.0026
+2 new - old,3.2584,0.0024
+2 old - third,2.9507,0.0031
+2 third - old,3.1093,0.0022
+2 new - third,3.2055,0.0026
+2 third - new,2.9819,0.0023
+"strongest leftover, 1.2 to 8 per day",2.9941,0.0096

@@ -651,7 +651,7 @@ def pr_check_passed(repo: str, head_sha: str, token: str) -> bool:
     return latest.get("status") == "completed" and latest.get("conclusion") == "success"
 
 
-def list_open_passing_prs_graphql(repo: str, token: str, limit: int = 50) -> list[int]:
+def list_open_passing_prs_graphql(repo: str, token: str, limit: int = 100) -> list[int]:
     """Return PR numbers of recently updated open non-draft PRs whose latest commit checks succeeded (single real-time GraphQL call)."""
     if "/" not in repo:
         return []
@@ -711,7 +711,7 @@ def sweep_open_passing_prs(
     repo: str,
     token: str,
     revalidate_secret: str,
-    max_merges: int = 25,
+    max_merges: int = 60,
 ) -> int:
     """Fast real-time catch-up sweep via single GraphQL query (zero search-index lag)."""
     all_slugs: list[str] = []
@@ -719,7 +719,7 @@ def sweep_open_passing_prs(
     last_sha = ""
     merged_count = 0
 
-    pr_nums = list_open_passing_prs_graphql(repo, token, limit=50)
+    pr_nums = list_open_passing_prs_graphql(repo, token, limit=100)
     for pr_num in pr_nums:
         if merged_count >= max_merges:
             break

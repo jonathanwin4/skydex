@@ -1,0 +1,141 @@
+{
+  "survey": "NASA Roman Space Telescope Program 1087 (Dataset E, WFI F146, Oct & Nov 2026)",
+  "footprint_l4": {
+    "l4_catalogs_scanned": 17784,
+    "l2_frames_covering_kois": 4922,
+    "l2_frames_ok": 4649,
+    "l2_frames_skipped": 273,
+    "unique_hosts_covered": 3364,
+    "non_fp_kois_covered": 4400,
+    "non_fp_kois_total": 4725,
+    "confirmed_planets_covered": 2554,
+    "confirmed_planets_total": 2748,
+    "nov_2026_visits": 317,
+    "oct_2026_visits": 182,
+    "hosts_l2_scored": 3248,
+    "hosts_multi_exposure": 1973
+  },
+  "injection_calibration": {
+    "n_injections": 1552,
+    "kp_min": 14.5,
+    "photometric_bias_mag": 0.016,
+    "photometric_mad_mag": 0.057,
+    "astrometric_median_err_mas": 6.3,
+    "n_bright_recovered_for_acc": 690,
+    "rotated_psf_single_exp_nulls": 2300,
+    "rotated_psf_fp_snr6_pct": 2.9,
+    "rotated_psf_fp_snr8_pct": 0.7
+  },
+  "negative_residual_mirror_nulls": {
+    "n_multi_exp_hosts": 1973,
+    "sub1_arcsec_nulls": 0,
+    "core_lt3_arcsec_nulls": 6,
+    "outer_3to4_arcsec_nulls": 174,
+    "sub1_fp_rate_per_host_pct": 0.0,
+    "core_lt3_fp_rate_per_host_pct": 0.3
+  },
+  "yield_verified": {
+    "total_verified_0p15_to_4p0": 1532,
+    "unique_hosts_verified": 1004,
+    "sat_wing_risk_quarantined_total": 56,
+    "sat_wing_risk_quarantined_sub1": 16,
+    "clean_core_lt3_total": 920,
+    "clean_core_lt3_unique_hosts": 705,
+    "clean_core_lt3_by_provenance": {
+      "KNOWN_AO_LIT": 235,
+      "KNOWN_GAIA_DR3": 77,
+      "NEW_ROMAN_DISCOVERY": 608
+    },
+    "clean_sub1_total": 120,
+    "clean_sub1_by_provenance": {
+      "KNOWN_AO_LIT": 30,
+      "KNOWN_GAIA_DR3": 4,
+      "NEW_ROMAN_DISCOVERY": 86
+    },
+    "clean_new_sub1_gold": 66,
+    "clean_new_sub1_confirmed_detections": 35,
+    "clean_new_sub1_confirmed_unique_hosts": 34
+  },
+  "planet_dilution_impact": {
+    "total_kois_in_dilution_table": 1297,
+    "kois_with_any_new_roman_neighbor": 865,
+    "confirmed_with_any_new_roman_neighbor": 480,
+    "kois_within_3arcsec_of_new_roman": 640,
+    "confirmed_within_3arcsec_of_new_roman": 352,
+    "clean_sub1_new_confirmed_planets": 43,
+    "clean_sub1_new_candidate_kois": 54,
+    "clean_sub1_new_candidate_beb50": 49
+  },
+  "gaia_dr3_ruwe_validation": {
+    "clean_wide_2to3_arcsec": {
+      "n_gt_1p4": 64,
+      "n_with_ruwe": 491,
+      "pct_gt_1p4": 13.0
+    },
+    "clean_new_sub1_arcsec": {
+      "n_gt_1p4": 25,
+      "n_with_ruwe": 83,
+      "pct_gt_1p4": 30.1
+    },
+    "clean_known_ao_sub1_arcsec": {
+      "n_gt_1p4": 20,
+      "n_with_ruwe": 29,
+      "pct_gt_1p4": 69.0
+    }
+  },
+  "nov_contrast_medians_5sigma": {
+    "11.5-13.0": {
+      "n_hosts": 256,
+      "c5_0.30": 0.77,
+      "c5_0.42": 2.09,
+      "c5_0.60": 6.13,
+      "c5_0.85": 6.91,
+      "c5_1.16": 7.73,
+      "c5_1.54": 8.3,
+      "c5_2.09": 8.69,
+      "c5_2.86": 9.21,
+      "c5_3.74": 9.48
+    },
+    "13.0-14.5": {
+      "n_hosts": 746,
+      "c5_0.30": 0.81,
+      "c5_0.42": 4.57,
+      "c5_0.60": 5.72,
+      "c5_0.85": 6.92,
+      "c5_1.16": 7.83,
+      "c5_1.54": 8.36,
+      "c5_2.09": 8.7,
+      "c5_2.86": 9.2,
+      "c5_3.74": 9.4
+    },
+    "14.5-15.5": {
+      "n_hosts": 807,
+      "c5_0.30": 3.53,
+      "c5_0.42": 4.26,
+      "c5_0.60": 5.54,
+      "c5_0.85": 7.04,
+      "c5_1.16": 7.91,
+      "c5_1.54": 8.36,
+      "c5_2.09": 8.62,
+      "c5_2.86": 9.05,
+      "c5_3.74": 9.19
+    },
+    "15.5-16.5": {
+      "n_hosts": 400,
+      "c5_0.30": 3.29,
+      "c5_0.42": 4.2,
+      "c5_0.60": 5.57,
+      "c5_0.85": 7.01,
+      "c5_1.16": 7.83,
+      "c5_1.54": 8.25,
+      "c5_2.09": 8.46,
+      "c5_2.86": 8.84,
+      "c5_3.74": 8.95
+    }
+  },
+  "caveats": {
+    "gaia_dr4_tap_status": "ReadTimeout during archival cross-match; novelty strictly verified against published AO/speckle catalogs (2014-2021) and Gaia DR3",
+    "single_bandpass": "F146 (0.93-2.0 um) only; all sources are projected close neighbors with local P_bg until multi-band color or common proper motion is established",
+    "outer_taper_zone": "3.0-4.0 arcsec shows 174 negative-residual mirror nulls near the ePSF cosine taper boundary; headline claims are restricted to 0.15-3.00 arcsec"
+  }
+}

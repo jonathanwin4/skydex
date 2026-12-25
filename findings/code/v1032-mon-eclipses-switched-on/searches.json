@@ -1,0 +1,27 @@
+{
+ "object": "V1032 Mon = TYC 5378-1590-1 = TIC 120023539 = Gaia DR3 and DR4 3098543961740082688",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of this known binary change?",
+ "answer": "No report found. The star is a known eccentric eclipsing binary with two published studies. What could not be reached is listed at the end.",
+ "searches": [
+  {"service": "SIMBAD, South African mirror", "query": "TYC 5378-1590-1", "result": "found, 6 papers: 2023A&A...670A..39Z, 2021A&A...652A.120I, 2019AJ....157...78J (possible wide pair with TYC 5378-2053-1, 192 arcsec away), 2018A&A...619A..85Z, 2013IBVS.6100...12M, 2004JAVSO..32...26M (on DV Mon). Control: HS Hya found"},
+  {"service": "Papers read", "query": "arXiv:2302.04595 and arXiv:1811.08471 (text, tables and figures), IBVS 6100", "result": "no mention of a change of eclipse depth; tilts 89.85 and 85.52 degrees. The other papers were not read in full; of 2021A&A...652A.120I the catalogue row was read"},
+  {"service": "NASA ADS full text", "query": "V1032 Mon; V1032 Monocerotis; TYC 5378-1590-1 and spellings; TIC, Gaia and 2MASS numbers", "result": "2023A&A...670A..39Z and its data table only; that paper has no citations in ADS. Control: V505 Mon, 17 papers. The 2018 paper is not found by name in full text, so the index has gaps"},
+  {"service": "NASA ADS abstracts", "query": "eclipse depth variation with inclination, 2023 to 2026", "result": "8 papers, none on this star by title; 2025AJ....170..331B treats seven other binaries"},
+  {"service": "arXiv", "query": "V1032 Mon; TYC 5378-1590-1", "result": "arXiv:2302.04595 only"},
+  {"service": "Zenodo", "query": "V1032 Mon; TYC 5378-1590-1; TIC number", "result": "0 records"},
+  {"service": "VSX", "query": "V1032 Mon", "result": "EA, 3.7323 d, 10.86 to 11.42 mag (V), eclipse at 2457745.719"},
+  {"service": "VizieR (CfA mirror)", "query": "position, 8 arcsec: J/A+A/652/A120, J/AJ/170/331, J/ApJS/258/16, J/ApJS/279/50, J/ApJS/235/6, J/A+A/682/A164, J/AJ/156/241, J/AJ/155/39, J/AJ/157/78, J/MNRAS/517/2190, J/ApJS/249/18, I/358/veb, II/366, I/239", "result": "J/A+A/652/A120: 3.734 d, light lost 0.311 and 0.257; J/AJ/155/39 (KELT) lists a period of 1.244 d, a third of the orbital period, and says nothing on eclipses; J/AJ/157/78: possible wide pair; I/239 (Tycho): 121 measurements, scatter 0.85 mag; not in the others"},
+  {"service": "Gaia DR4 (ESA archive)", "query": "source id in vari_eclipsing_binary, epoch photometry and six tables of companions", "result": "eclipsing binary, 3.7324 d, depths 0.50 and 0.40 mag; RUWE 1.06; no companion entry"},
+  {"service": "GitHub code search", "query": "V1032 Mon, 5378-1590 and TIC number in macrogrants/skydex", "result": "0 hits. Control: V507 found"},
+  {"service": "Skydex", "query": "names in the main branch, titles of the 12 open pull requests", "result": "nothing on this star. Similar objects: v507-mon-fading-eclipses"},
+  {"service": "Web search", "query": "V1032 Mon, TYC 5378-1590-1, eclipse depth, inclination", "result": "the 2023 paper; similar case V907 Sco, arXiv:2302.04613"}
+ ],
+ "not_reached": [
+  "NSVS server: no connection",
+  "Main site of VizieR",
+  "Single Tycho measurements of 1989 to 1993",
+  "ASAS-SN photometry: not requested",
+  "Revision history of the VSX entry"
+ ]
+}

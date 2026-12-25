@@ -1,0 +1,5 @@
+year,band,images,mag,err,note
+2018,g,36,21.09,0.18,steep profile fit; 21.24 with a wider profile
+2018,r,45,20.11,0.10,20.27 with a wider profile
+2019,g,45,20.74,0.08,
+2019,r,45,19.86,0.10,19.98-20.01 with a wider profile

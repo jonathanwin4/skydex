@@ -1,0 +1,425 @@
+{
+ "tic": 149628034,
+ "date": "2026-12-21",
+ "what": "Summary of an independent review (S4): an AI referee asked to break the candidate with its own code on public data it downloaded itself, and to say what, if anything, the analysis adds to the Planet Hunters TESS report (2026-10-28) and its first independent check (2026-10-30). 'ours' in numbers_vs_reviewed_draft is the factory pipeline's draft (2026-12-21); where the two differ the entry uses the review's values. Full text: critique.md, verdict.json and the step scripts in out/factory/149628034/s4/ (not posted).",
+ "label": "planet candidate, not validated",
+ "verdict": "survives with caveats",
+ "p_false_alarm": [
+  0.001,
+  1e-05,
+  0.01
+ ],
+ "p_astro_fp": [
+  0.007,
+  0.0006,
+  0.05
+ ],
+ "p_planet": [
+  0.992,
+  0.94,
+  0.999
+ ],
+ "p_astro_fp_split": {
+  "planet_on_bound_companion": [
+   0.005,
+   0.0005,
+   0.05
+  ],
+  "background_eb_or_transited_star": [
+   0.001,
+   0.0001,
+   0.005
+  ],
+  "eb_bound_to_target": [
+   0.0008,
+   1e-05,
+   0.004
+  ],
+  "eb_or_bd_on_target": [
+   0.0002,
+   0.0,
+   0.001
+  ]
+ },
+ "p_planet_without_the_reviews_gaia_limits": 0.95,
+ "probability_note": "Judgements built on measured limits, not a computed posterior: [best, low, high]. A planet on an unresolved bound companion counts as a false positive because the host and radius would be wrong. The low end of the companion share rests on the reviewer's own reading of Gaia DR4 products released on 2026-11-30 (residual image, epoch astrometry); without it the planet probability is about the stated p_planet_without_the_reviews_gaia_limits.",
+ "numbers_vs_reviewed_draft": {
+  "period_d": {
+   "ours": 6.767346,
+   "yours": 6.767346,
+   "err": 1.05e-05,
+   "agree": true
+  },
+  "epoch_btjd": {
+   "ours": 2236.3224,
+   "yours": 2236.322,
+   "err": 0.0014,
+   "agree": true
+  },
+  "depth_ppm": {
+   "ours": 447.0,
+   "yours": 422.0,
+   "err": 23.0,
+   "agree": true,
+   "note": "ours is the minimum of one best-fit model, quoted without an error; mine is the mid-transit depth"
+  },
+  "t14_h": {
+   "ours": 2.42,
+   "yours": 2.4,
+   "err": 0.08,
+   "agree": true
+  },
+  "snr_null_calibrated": {
+   "ours": 14.4,
+   "yours": 13.4,
+   "err": 1.0,
+   "agree": true,
+   "note": "300 nulls; a signal-to-noise ratio has unit error"
+  },
+  "stellar_radius_rsun": {
+   "ours": 0.676,
+   "yours": 0.647,
+   "err": 0.019,
+   "agree": true
+  },
+  "stellar_mass_msun": {
+   "ours": 0.722,
+   "yours": 0.626,
+   "err": 0.019,
+   "agree": false
+  },
+  "stellar_teff_k": {
+   "ours": 4559.0,
+   "yours": 4130.0,
+   "err": 90.0,
+   "agree": false
+  },
+  "distance_pc": {
+   "ours": 80.1,
+   "yours": 79.56,
+   "err": 0.2,
+   "agree": false,
+   "note": "0.6% apart; ours is the raw inverse parallax"
+  },
+  "planet_radius_re": {
+   "ours": 1.42,
+   "yours": 1.33,
+   "err": 0.06,
+   "agree": true,
+   "note": "with the stellar-density prior; density free: 1.34 +- 0.07; lower than ours by the stellar radius and Rp/R*; no mass is measured: a rocky planet of this radius would have 5.2 to 11.8 g/cc (pure rock to pure iron), 6.7 if Earth-like"
+  },
+  "impact_parameter": {
+   "ours": 0.36,
+   "yours": 0.42,
+   "err": 0.1,
+   "agree": true,
+   "note": "both use a stellar-density prior; density free: 0.40 +- 0.26"
+  },
+  "ffi_recovery_snr": {
+   "ours": 10.6,
+   "yours": 13.6,
+   "err": 1.0,
+   "agree": true,
+   "note": "ours: s1.json, TESS-SPOC sectors only, ephemeris of the SPOC TCE, 200 nulls (p <= 0.005); mine: all 26 FFI-only sectors at a 2-min-only ephemeris, 0 of 2500 nulls, z 16.0; different sector sets, so the two S/N are not the same quantity; both recover the signal, hence agree"
+  },
+  "secondary_best_phase": {
+   "ours": 0.822,
+   "yours": 0.575,
+   "err": 0.01,
+   "agree": false,
+   "note": "the phase of the largest value is not reproduced, as expected for noise: mine 70 +- 24 ppm, p = 0.55"
+  },
+  "secondary_depth_phase_0.5_ppm": {
+   "ours": 1.3,
+   "yours": -2.0,
+   "err": 24.0,
+   "agree": true
+  },
+  "odd_even_depth_difference_sigma": {
+   "ours": 0.6,
+   "yours": 0.5,
+   "err": 1.0,
+   "agree": true
+  },
+  "localisation_radius_997_arcsec": {
+   "ours": 13.4,
+   "yours": 8.5,
+   "err": 3.0,
+   "agree": true,
+   "note": "ours: bootstrap radius (s3.json also has 6.7 from a region); the target is inside both; my best position is 3.6 arcsec from the target (delta chi2 7.0)"
+  },
+  "ttv_p_value": {
+   "ours": 2.19e-08,
+   "yours": 0.95,
+   "err": 0.02,
+   "agree": false,
+   "note": "ours is the stale value still in s2.json (the draft says 'not reported'); mine: blocks, 250 periodic injections"
+  },
+  "fpp": {
+   "ours": 0.076,
+   "yours": 0.048,
+   "err": 0.004,
+   "agree": false,
+   "note": "ours 0.073-0.080; reproduced with the draft's star (0.076 +- 0.004); with the corrected star 0.048 (sd 0.018) for all cadences and 0.031 (sd 0.011) for short cadences; all without a companion limit, like the draft. With companion limits read from Gaia DR4 (not done by the draft): 0.020 +- 0.002 with the image limit, 0.010 +- 0.001 with the astrometric limit added (all cadences, standard errors)"
+  },
+  "rv_mass_limit_3sigma_mjup": {
+   "ours": 7.3,
+   "yours": 7.3,
+   "err": 0.5,
+   "agree": true,
+   "note": "95% limit: 4.0 Jupiter masses"
+  },
+  "crowding_target_fraction": {
+   "ours": 0.993,
+   "yours": 0.96,
+   "err": 0.01,
+   "agree": false,
+   "note": "ours is the 2-min header value; mine is the PRF scene fit (0.95 to 0.97)"
+  }
+ },
+ "corrections": {
+  "n": 33,
+  "by_kind": {
+   "wrong or misleading": 4,
+   "overstated": 5,
+   "understated": 1,
+   "missing": 9,
+   "not reproduced": 3,
+   "confirmed as written": 11
+  },
+  "list": [
+   {
+    "where": "line 5-6",
+    "kind": "wrong or misleading",
+    "text": "from SPOC 2-min PDCSAP in sectors 2-4, 6, 7, 9-13 (114 transits in the fit)",
+    "fix": "from 36 sectors (SPOC 2-min in 2-13, TESS-SPOC FFI in 1 and 27-69, QLP in 87-98); 114 transit windows, 29 of them in 2-min data. The 2-min data alone give P = 6.76742 +- 0.00017 d and are not a significant blind detection (p about 0.08 per star)."
+   },
+   {
+    "where": "line 9",
+    "kind": "wrong or misleading",
+    "text": "Teff 4559 K (Gaia DR4 GSP-Phot)",
+    "fix": "Teff 4130 +- 90 K (spectroscopy and SED); K7 V. GSP-Phot assumed 1.00 mag of extinction at 80 pc; this answers the question on lines 10-11: the FLAME bias is present here."
+   },
+   {
+    "where": "line 9",
+    "kind": "wrong or misleading",
+    "text": "M = 0.722 Msun (Gaia DR4 FLAME)",
+    "fix": "0.626 +- 0.019 Msun (Mann et al. 2019, M_Ks)"
+   },
+   {
+    "where": "line 12",
+    "kind": "wrong or misleading",
+    "text": "(CROWDSAP 0.993)",
+    "fix": "crowding 0.96 +- 0.01 (PRF scene fit; TIC contamination ratio 0.0425); effect on the radius below 1%"
+   },
+   {
+    "where": "line 7",
+    "kind": "overstated",
+    "text": "b = 0.36 (0.19-0.49)",
+    "fix": "b = 0.42 +0.08/-0.11 with the stellar-density prior; b < 0.81 (95%) from the light curve alone"
+   },
+   {
+    "where": "line 9",
+    "kind": "overstated",
+    "text": "R = 0.676 Rsun",
+    "fix": "0.647 +- 0.019 Rsun (Mann et al. 2015, M_Ks)"
+   },
+   {
+    "where": "line 12",
+    "kind": "overstated",
+    "text": "Planet radius 1.42 (1.34-1.50) Re, 95% range 1.27-1.57 Re",
+    "fix": "1.33 +- 0.06 Earth radii (about 1.21 to 1.45 at 95%)"
+   },
+   {
+    "where": "line 13",
+    "kind": "overstated",
+    "text": "secondary-eclipse search 3.2 sigma (best phase not yet examined: test it)",
+    "fix": "no secondary eclipse: the largest of 377 phase steps is 70 +- 24 ppm at phase 0.575, exceeded by 55% of null scans; the draft's phase 0.822 gives 63 +- 27 ppm; phase 0.5 gives -2 +- 24 ppm"
+   },
+   {
+    "where": "line 21",
+    "kind": "overstated",
+    "text": "a planet candidate of about 1.4 Earth radii on a 6.77 d orbit around a nearby K dwarf, not validated",
+    "fix": "a planet candidate of about 1.3 Earth radii (1.33 +- 0.06) on a 6.767 d orbit around a K7 dwarf at 79.6 pc, not validated; first reported by others on 2026-10-28"
+   },
+   {
+    "where": "line 16",
+    "kind": "understated",
+    "text": "16 Gaia neighbours excluded by radius only",
+    "fix": "each of the 18 Gaia DR4 sources able to make the dip is excluded on its own by delta chi2 of at least 46.5; 99.7% region within 8.5 arcsec of the target"
+   },
+   {
+    "where": "line 7",
+    "kind": "missing",
+    "text": "Depth about 447 ppm (model)",
+    "fix": "mid-transit depth 422 +- 23 ppm; (Rp/R*)^2 = 356 +- 25 ppm"
+   },
+   {
+    "where": "line 9-11",
+    "kind": "missing",
+    "text": "Host: K dwarf ... Gaia RV 27.5 +- 0.3 km/s from 38 transits",
+    "fix": "add: APOGEE DR17 and GALAH DR3 spectra (single-lined; 27.79 and 27.09 km/s); Gaia DR4 epoch RVs give K < 0.58 km/s (95%), below 4.0 Jupiter masses; Gaia DR4 epoch astrometry shows no acceleration or orbit; the field is the LMC outskirts (1,118 Gaia sources within 200 arcsec)"
+   },
+   {
+    "where": "line 14",
+    "kind": "missing",
+    "text": "Recovered in other reductions: QLP, TESS-SPOC FFI and SPOC 2-min, SAP and PDCSAP each",
+    "fix": "add: sectors 87-98 give a smaller depth by 0.4 to 2.2 sigma depending on the reduction; sectors 87-89 alone do not recover the signal (S/N 2.5)"
+   },
+   {
+    "where": "line 15",
+    "kind": "missing",
+    "text": "Transit timing: not reported",
+    "fix": "no timing variations: block O-C scatter 4.9 min rms, p = 0.95 against 250 periodic injections; remove the stale ttv_p_cal = 2.2e-8 from s2.json"
+   },
+   {
+    "where": "line 16",
+    "kind": "missing",
+    "text": "Pixel test: on target",
+    "fix": "add: best position 3.6 arcsec south-west of the target; the target is disfavoured at delta chi2 = 7.0 (p = 0.03); no Gaia source within 11.2 arcsec"
+   },
+   {
+    "where": "line 16",
+    "kind": "missing",
+    "text": "16 Gaia neighbours excluded by radius only",
+    "fix": "add: the Gaia DR4 all-source table has two entries 1.43 and 2.11 arcsec west of the star, flagged as diffraction-spike artefacts and too faint to host (0.063% and 0.046% of the G light); Gaia's stacked image shows no co-moving companion brighter than delta G = 6.9 between 0.3 and 1.2 arcsec"
+   },
+   {
+    "where": "line 18-20",
+    "kind": "missing",
+    "text": "Eclipsing-binary share 0.002-0.003",
+    "fix": "add: the whole FPP is the scenario of a planet on an unresolved bound companion (STP); eclipsing-binary scenarios are below 5e-4"
+   },
+   {
+    "where": "line 23-26",
+    "kind": "missing",
+    "text": "Prior listings ...",
+    "fix": "add the Planet Hunters TESS Talk discussion 4165512 (2026-10-28: P 6.767344 +- 0.000023 d, depth 447 +34/-31 ppm, 1.43 +- 0.12 Earth radii) as the first public candidate report; the PlanetCandidates entry is a check of it (2026-10-30: 425 +- 27 ppm, centroid, depth map); eumemic lists a raw signal only, flagged as a possible rotation alias; the PlanetFinder rows copy the SPOC TCE. The pipeline's own list (prior_work.json) was corrected after the draft was built; the draft was not"
+   },
+   {
+    "where": "whole draft",
+    "kind": "missing",
+    "text": "(no statement on future data)",
+    "fix": "no TESS observation of this star is planned through sector 134 (tess-point pointing table)"
+   },
+   {
+    "where": "line 9",
+    "kind": "not reproduced",
+    "text": "distance 80.1 pc",
+    "fix": "79.56 +- 0.20 pc (parallax bias corrected); minor"
+   },
+   {
+    "where": "line 16",
+    "kind": "not reproduced",
+    "text": "z_pix 4.8 against 6.0 expected (130 transits)",
+    "fix": "PRF fit S/N 10.0 (398 +- 40 ppm) from 107 clean transits; 128 epochs have any data"
+   },
+   {
+    "where": "line 18-19",
+    "kind": "not reproduced",
+    "text": "FPP 0.080 default, 0.073 localised, 0.076 localised with the Gaia epoch-RV constraint",
+    "fix": "FPP 0.03 to 0.05 with the corrected star and no companion limit (0.048 +- 0.018 all cadences, 0.031 +- 0.011 short cadences; sd of 20 runs of N = 1e5); 0.076 +- 0.017 only with the draft's star; 0.01 to 0.02 with companion limits read from Gaia DR4; not validated"
+   },
+   {
+    "where": "line 5",
+    "kind": "confirmed as written",
+    "text": "P = 6.767346 (+1.4e-5 / -1.2e-5) d, T0 = BTJD 2236.3224 (+0.0013 / -0.0015)",
+    "fix": "mine: 6.7673460 +- 0.0000105 d, 2236.3220 +- 0.0014"
+   },
+   {
+    "where": "line 6",
+    "kind": "confirmed as written",
+    "text": "FFI-only sectors: 1, 27-34, 36-39, 61, 62, 64, 65, 68, 69, 87-89, 95-98",
+    "fix": "no change"
+   },
+   {
+    "where": "line 7",
+    "kind": "confirmed as written",
+    "text": "T14 = 2.42 (2.34-2.50) h",
+    "fix": "mine: 2.40 +- 0.08 h"
+   },
+   {
+    "where": "line 8",
+    "kind": "confirmed as written",
+    "text": "Null-calibrated S/N of the fit 14.4",
+    "fix": "mine: 13.4 (2-min alone 6.8, FFI-only 11.9)"
+   },
+   {
+    "where": "line 10",
+    "kind": "confirmed as written",
+    "text": "G = 12.07, BP-RP 1.68, RUWE 0.98, Gaia RV 27.5 +- 0.3 km/s from 38 transits",
+    "fix": "no change"
+   },
+   {
+    "where": "line 13",
+    "kind": "confirmed as written",
+    "text": "Odd/even depth difference 0.6 sigma",
+    "fix": "mine: 0.5 sigma (29 +- 62 ppm); timing difference 2.0 +- 6.3 min"
+   },
+   {
+    "where": "line 14",
+    "kind": "confirmed as written",
+    "text": "Recovered in other reductions",
+    "fix": "box depths 330 to 386 ppm in seven reductions, errors 28 to 48 ppm"
+   },
+   {
+    "where": "line 17",
+    "kind": "confirmed as written",
+    "text": "the star moved 4.7\" since ~1978",
+    "fix": "4.4 to 5.1 arcsec depending on the TESS epoch"
+   },
+   {
+    "where": "line 20",
+    "kind": "confirmed as written",
+    "text": "Not validated by the usual FPP < 0.015 threshold",
+    "fix": "no change for the draft's inputs; with Gaia-based companion limits the package gives 0.010 to 0.020 (all cadences), which is not treated as a validation: the limits are the referee's own reading of Gaia DR4 products, not an imaging contrast curve"
+   },
+   {
+    "where": "line 23-25",
+    "kind": "confirmed as written",
+    "text": "ExoMiner++ 2.0 ... PC, score 0.575 +- 0.158; eumemic/exoplanets ... ; moosesteve21/PlanetCandidates ... ; desenyon/PlanetFinder ...",
+    "fix": "the four listings exist with the stated values and dates; the ExoMiner++ 2.0 row was re-read from the Zenodo table"
+   },
+   {
+    "where": "line 26",
+    "kind": "confirmed as written",
+    "text": "No TOI, CTOI or exofinder review found",
+    "fix": "checked 2026-12-21: also no ExoFOP files and no Skydex entry"
+   }
+  ],
+  "ledger": "out/factory/149628034/s5/corrections_applied.json (not posted)"
+ },
+ "caveats": [
+  "Planet candidate, not validated: no high-resolution image exists. TRICERATOPS FPP 0.048 +- 0.004 with no companion limit, 0.020 +- 0.002 with the referee's Gaia image limit and 0.010 +- 0.001 with the Gaia astrometric limit added (all cadences, standard errors; short cadences 0.031, 0.013, 0.006); threshold 0.015. The lower values rest on the referee's own reading of Gaia DR4 products, not on an imaging contrast curve.",
+  "The companion limit between 0.3 and 1.2 arcsec (no co-moving companion brighter than delta G = 6.9) comes from the referee's calibration of the Gaia DR4 residual image on 12 neighbours of 11 comparison stars, with 1.5 mag held back; it has not been checked by anyone else. Companions fainter than about 4 mag between 1.2 and 2.2 arcsec are seen by nothing here. Of the 0.010 left with all Gaia limits, 0.008 is a nearly equal pair closer than 0.2 arcsec, which the luminosity-temperature test disfavours at 3.0 to 3.5 sigma.",
+  "The candidate is not new: first reported on Planet Hunters TESS Talk on 2026-10-28 and checked independently on 2026-10-30.",
+  "Pixel localisation prefers a point 3.6 arcsec south-west of the target (target at delta chi2 7.0, p = 0.03); FFI and 2-min pixels each lean west; the SPOC DV centroid, the flux-weighted centroid and the public check of 2026-10-30 lean the same way (same 2-min pixels); Gaia DR4 has no source within 11.2 arcsec in its main table. Positions 1.2 to 2.2 arcsec from the star fit better than the star's position by a factor 2.7 on average.",
+  "Sectors 87-98 give a smaller depth than sectors 1-69 by 0.4 to 2.2 sigma depending on the reduction; sectors 87-89 alone do not recover the signal (S/N 2.5).",
+  "The 2-min data alone are not a significant blind detection (p about 0.08 per star); the detection rests on the FFI sectors.",
+  "GALAH DR3 gives Teff 4598 +- 100 K, discordant with APOGEE, Gaia GSP-Spec, the SED and the absolute magnitude; not adopted.",
+  "Shape, timing and astrometric limits assume circular orbits; TRICERATOPS was run with N = 1e5 (20 repeats) instead of 1e6.",
+  "No TESS observation of the star is planned through sector 134."
+ ],
+ "decisive_followup": "High-resolution imaging: optical speckle imaging on a 4-m-class or larger southern telescope (or near-infrared adaptive optics). It must (1) confirm with a standard product what the Gaia image says between 0.3 and 1.2 arcsec, (2) close the window from 1.2 to 3 arcsec for companions 4 to 6 mag fainter, (3) look inside 0.2 arcsec for a nearly equal pair. Needed: contrast of at least 5 mag from 1 to 3 arcsec, 4 mag at 0.5 arcsec and 2.5 mag at 0.15 arcsec in the I band, resolution 0.07 arcsec or better; any other host must be within 5.8 mag of the target (transit shape). Target I about 11.1 at Dec -64.5 deg: airmass 1.2 at culmination from latitude -30 deg, a routine 10 to 15 minute observation, best October to March. A clean image with that curve gives TRICERATOPS FPP 0.008 +- 0.003 on its own and 0.004 +- 0.002 with the Gaia limits (all cadences, sd of 20 runs; computed for a hypothetical curve), both under 0.015: statistical validation then becomes possible. A companion within 2 arcsec and 5.8 mag makes the host ambiguous, the radius a lower limit, and stops validation.",
+ "adds_beyond_prior_work": "No new discovery. The signal is the unpromoted SPOC TCE of sectors 1-13 (ExoMiner++ 2.0 score 0.575 +- 0.158). It was reported as a planet candidate of about 1.4 Earth radii, with ephemeris, depth, season-by-season recovery and the weak late sectors, on Planet Hunters TESS Talk on 2026-10-28 (discussion 4165512), and checked independently on 2026-10-30 (moosesteve21/PlanetCandidates: depth 425 +- 27 ppm, four other reductions, centroid, per-source depth map, request for high-resolution imaging). Beyond those listings this analysis adds: (1) Gaia DR4 epoch radial velocities, K < 0.58 km/s (95%), so no eclipsing binary or brown dwarf on the target (below 4.0 Jupiter masses at 95%, 7.3 at 3 sigma); (2) Gaia DR4 epoch astrometry with no acceleration or orbit, excluding companions of 0.09 to 0.57 solar masses on orbits out to 28 AU (0.35 arcsec); (3) a free-position PRF localisation (99.7% within 8.5 arcsec) with each of 18 capable Gaia DR4 neighbours excluded by delta chi2 of at least 46.5, and a 2 sigma offset of 3.6 arcsec to report; (4) a false-alarm statement that does not lean on the 2-min data (blind detection in FFI-only sectors at S/N 12.6; recovery at a 2-min-only ephemeris, 0 of 2500 nulls); (5) host parameters with spectroscopy (K7 V, 4130 +- 90 K, 0.647 +- 0.019 Rsun, 0.626 +- 0.019 Msun) and a radius of 1.33 +- 0.06 Earth radii, consistent with the first report's 1.43 +- 0.12; (6) TRICERATOPS FPP 0.03 to 0.05 with no companion limit, all of it a planet on an unresolved bound companion; (7) limits from the transit shape, the full phase scan and calibrated timing, and a check of the six other raw signals one listing reports for the star (two listed deep events are absent, four weak periodic rows are not confirmed); (8) a companion limit from Gaia DR4's stacked (residual) image of the star, calibrated on 12 known neighbours of 11 comparison stars: no co-moving companion brighter than delta G = 6.9 between 0.3 and 1.2 arcsec; the two Gaia all-source entries at 1.43 and 2.11 arcsec are spike artefacts too faint to host; with these limits TRICERATOPS gives 0.020 +- 0.002, and 0.010 +- 0.001 with the astrometric limits added (all cadences), still not a validation because the limits are the referee's own reading of a three-week-old product. This is supporting analysis for a candidate found by others, not grounds for a new-candidate claim. If anything is submitted it should be offered as follow-up that credits the Planet Hunters TESS report as the discovery; items 1 to 3, 6 and 8 are the parts worth sharing, and item 8 should be checked by someone else first.",
+ "stellar": {
+  "R_sun": [
+   0.647,
+   0.019
+  ],
+  "M_sun": [
+   0.626,
+   0.019
+  ],
+  "Teff_K": [
+   4130.0,
+   90.0
+  ],
+  "binary_flag": "none: single-lined in APOGEE DR17 and GALAH DR3, Gaia DR4 RUWE 0.975, no epoch-RV or epoch-astrometry motion, one point source in the Gaia DR4 environment analysis and residual image (no co-moving companion brighter than delta G = 6.9 between 0.3 and 1.2 arcsec), luminosity and temperature of one K7 dwarf (an equal pair is 3.5 sigma off); untested: companions fainter than about 4 mag between 1.2 and 2.2 arcsec"
+ },
+ "files": {
+  "critique": "out/factory/149628034/s4/critique.md",
+  "verdict": "out/factory/149628034/s4/verdict.json",
+  "scripts": "out/factory/149628034/s4/scripts/"
+ }
+}

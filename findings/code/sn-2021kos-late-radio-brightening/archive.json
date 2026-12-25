@@ -1,0 +1,265 @@
+{
+ "vlass": {
+  "archive": "CADC",
+  "images": [
+   "nrao:VLASS/VLASS1.1.ql.T13t18.J114216+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS1.1.ql.T13t18.J114212+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS2.1.ql.T13t18.J114216+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS2.1.ql.T13t18.J114212+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS3.1.ql.T13t18.J114216+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS3.1.ql.T13t18.J114212+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS4.1.ql.T13t18.J114216+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS4.1.ql.T13t18.J114212+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits",
+   "nrao:VLASS/VLASS3.1.se.T13t18.J114216+093000.06.2048.v1.I.iter3.image.pbcor.tt0.subim.fits"
+  ],
+  "cutout": "radius 10 arcmin around the supernova"
+ },
+ "askap": {
+  "archive": "CASDA",
+  "cutout": "radius 12 arcmin around the supernova",
+  "images": [
+   {
+    "cube": "cube-72224",
+    "scan": "SB13584 (RACS-low DR1)",
+    "file": "RACS-DR1_1147+06A.fits",
+    "mjd": 58969.5534,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-83889",
+    "scan": "SB20797",
+    "file": "image.i.RACS_1149+09.SB20797.cont.taylor.0.restored.conv.fits",
+    "mjd": 59217.877,
+    "MHz": 1367.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-362082",
+    "scan": "SB35281",
+    "file": "image.i.RACS_1149+09.SB35281.cont.taylor.0.restored.conv.fits",
+    "mjd": 59582.9084,
+    "MHz": 1655.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-397500",
+    "scan": "SB38655",
+    "file": "image.i.RACS_1147+06.SB38655.cont.taylor.0.restored.conv.fits",
+    "mjd": 59666.6159,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-436259",
+    "scan": "SB40465",
+    "file": "image.i.RACS_1147+06.SB40465.cont.taylor.0.restored.conv.fits",
+    "mjd": 59709.5015,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-147898",
+    "scan": "SB50479",
+    "file": "image.i.VAST_1147+06.SB50479.cont.taylor.0.restored.conv.fits",
+    "mjd": 60108.4882,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-171162",
+    "scan": "SB50904",
+    "file": "image.i.SMART_23.SB50904.cont.taylor.0.restored.conv.fits",
+    "mjd": 60125.4296,
+    "MHz": 842.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-162833",
+    "scan": "SB51195",
+    "file": "image.i.VAST_1147+06.SB51195.cont.taylor.0.restored.conv.fits",
+    "mjd": 60130.4248,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-185555",
+    "scan": "SB52281",
+    "file": "image.i.VAST_1147+06.SB52281.cont.taylor.0.restored.conv.fits",
+    "mjd": 60186.1795,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-200939",
+    "scan": "SB54158",
+    "file": "image.i.VAST_1147+06.SB54158.cont.taylor.0.restored.conv.fits",
+    "mjd": 60243.1169,
+    "MHz": 887.5,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-243278",
+    "scan": "SB56365",
+    "file": "image.i.RACS_1149+09.SB56365.cont.taylor.0.restored.conv.fits",
+    "mjd": 60308.9207,
+    "MHz": 943.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-320833",
+    "scan": "SB61201",
+    "file": "image.i.VAST_1147+06.SB61201.cont.taylor.0.restored.conv.fits",
+    "mjd": 60417.5445,
+    "MHz": 887.5,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-369134",
+    "scan": "SB62833",
+    "file": "image.i.VAST_1147+06.SB62833.cont.taylor.0.restored.conv.fits",
+    "mjd": 60474.3829,
+    "MHz": 887.5,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-381990",
+    "scan": "SB63406",
+    "file": "image.i.FLASH_611.SB63406.cont.taylor.0.restored.conv.fits",
+    "mjd": 60491.489,
+    "MHz": 855.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-388016",
+    "scan": "SB64751",
+    "file": "image.i.VAST_1147+06.SB64751.cont.taylor.0.restored.conv.fits",
+    "mjd": 60536.2769,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-423823",
+    "scan": "SB66690",
+    "file": "image.i.VAST_1147+06.SB66690.cont.taylor.0.restored.conv.fits",
+    "mjd": 60600.0345,
+    "MHz": 887.5,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-493516",
+    "scan": "SB67297",
+    "file": "image.i.RACS_1149+09.SB67297.cont.taylor.0.restored.conv.fits",
+    "mjd": 60613.0906,
+    "MHz": 1367.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-443758",
+    "scan": "SB69590",
+    "file": "image.i.VAST_1147+06.SB69590.cont.taylor.0.restored.conv.fits",
+    "mjd": 60663.8538,
+    "MHz": 887.5,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-458640",
+    "scan": "SB70954",
+    "file": "image.i.VAST_1147+06.SB70954.cont.taylor.0.restored.conv.fits",
+    "mjd": 60722.6962,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-472090",
+    "scan": "SB72865",
+    "file": "image.i.VAST_1147+06.SB72865.cont.taylor.0.restored.conv.fits",
+    "mjd": 60778.5529,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-490012",
+    "scan": "SB74339",
+    "file": "image.i.VAST_1147+06.SB74339.cont.taylor.0.restored.conv.fits",
+    "mjd": 60835.3876,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-514038",
+    "scan": "SB76057",
+    "file": "image.i.VAST_1147+06.SB76057.cont.taylor.0.restored.conv.fits",
+    "mjd": 60907.2039,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-531156",
+    "scan": "SB77954",
+    "file": "image.i.VAST_1147+06.SB77954.cont.taylor.0.restored.conv.fits",
+    "mjd": 60963.0344,
+    "MHz": 887.5,
+    "quality": "UNCERTAIN"
+   },
+   {
+    "cube": "cube-561294",
+    "scan": "SB80116",
+    "file": "image.i.VAST_1147+06.SB80116.cont.taylor.0.restored.conv.fits",
+    "mjd": 61019.9153,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-600242",
+    "scan": "SB82217",
+    "file": "image.i.VAST_1147+06.SB82217.cont.taylor.0.restored.conv.fits",
+    "mjd": 61083.8428,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-611710",
+    "scan": "SB83583",
+    "file": "image.i.VAST_1147+06.SB83583.cont.taylor.0.restored.conv.fits",
+    "mjd": 61140.5682,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-621780",
+    "scan": "SB85461",
+    "file": "image.i.VAST_1147+06.SB85461.cont.taylor.0.restored.conv.fits",
+    "mjd": 61197.411,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-640602",
+    "scan": "SB87149",
+    "file": "image.i.VAST_1147+06.SB87149.cont.taylor.0.restored.conv.fits",
+    "mjd": 61253.3571,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   },
+   {
+    "cube": "cube-649113",
+    "scan": "SB88807",
+    "file": "image.i.VAST_1147+06.SB88807.cont.taylor.0.restored.conv.fits",
+    "mjd": 61310.1653,
+    "MHz": 887.5,
+    "quality": "GOOD"
+   }
+  ]
+ },
+ "not_used": "Four public ASKAP images of field RACS_1127+09 (SB21423, SB35214, SB56363, SB67045) reach the position only at their edge, with three to five times the noise. VAST images rated REJECTED or not yet validated were not used.",
+ "others": [
+  "FIRST and NVSS images (SkyView)",
+  "LoTSS DR3 cutout, 144 MHz: 17 mJy within 30 arcsec, extended like the disc",
+  "RACS-low DR1 and RACS-mid catalogues (VizieR)",
+  "NEOWISE single exposures (IRSA)",
+  "Pan-STARRS DR2 mean catalogue (MAST)",
+  "ZTF light curve (ALeRCE)",
+  "Gaia Alerts page of Gaia21ccl"
+ ]
+}

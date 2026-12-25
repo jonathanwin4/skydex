@@ -1,0 +1,95 @@
+{
+ "object": "LP 217-47, SDSS J1300+3931, SDSS J0906+4702, Gaia J0351+1937, SDSS J0832-0408, Gaia J0703+0102, SDSS J1835+6429 (and WD 0318-074)",
+ "date": "2026-12-23",
+ "question": "Which periods were known, and has anyone reported that these cool carbon white dwarfs swing most in g?",
+ "answer": "Periods known outside Gaia DR4's tables: LP 217-47, SDSS J1300+3931, Gaia J0351+1937, SDSS J0832-0408. For the other three, only Gaia DR4. One study of a single star, Myung 2026 on SDSS J0832-0408, reports the larger swing in g and carbon bands that vary with the turn. No report of the colour pattern for these stars as a group found. What could not be reached is listed at the end.",
+ "searches": [
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "spurious_signal, vari_classifier_feature, vari_summary, vari_short_timescale, vari_rotation_modulation, vari_eclipsing_binary, vari_classifier_result by source_id",
+   "result": "A period for all seven in spurious_signal and vari_classifier_feature. LP 217-47 also in vari_short_timescale (2.80462 per day). None in the rotation or eclipsing-binary tables. The classifier's best class is 'eclipsing binary' for Gaia J0351+1937 (0.65) and WD 0318-074; no class for five of the others"
+  },
+  {
+   "service": "VSX (VizieR copy B/vsx)",
+   "query": "15 arcsec around all eight positions",
+   "result": "Only SDSS J1300+3931 (STSP J130031.94+393119.6, type R = binary with a strong reflection effect, 0.673764 d). The VSX record gives spectral type DQ and names Minrui Ning and Jiashuo Zhang as discoverers"
+  },
+  {
+   "service": "VizieR J/ApJS/249/18 (Chen et al. 2020, ZTF periodic variables)",
+   "query": "6 arcsec, all eight",
+   "result": "In the suspected-variable list: LP 217-47 (g 0.35654 d, r 0.35656 d, amplitudes 0.151 and 0.072 mag) and SDSS J1300+3931 (g 0.67367 d, amplitudes 0.385 and 0.157 mag)"
+  },
+  {
+   "service": "VizieR J/A+A/712/A243 (Jestin et al. 2026, Gaia DR3 variable white dwarfs vetted by ZTF); paper text",
+   "query": "6 arcsec, all eight; text search",
+   "result": "LP 217-47: periodic, 2.8046062 per day, amplitudes 0.181 (g) and 0.111 (r) mag, no class. The text (arXiv:2509.15133) uses the ratio of the two amplitudes to sort stars into classes, but mentions neither this star nor carbon white dwarfs"
+  },
+  {
+   "service": "VizieR, by position",
+   "query": "II/366 (ASAS-SN), J/AJ/156/241 (ATLAS variables), I/358 (Gaia DR3 variability), J/ApJ/912/125, J/A+A/704/A70, J/MNRAS/486/4574, J/A+A/677/A137, J/ApJS/281/52",
+   "result": "No period for any of the eight"
+  },
+  {
+   "service": "VizieR, by position",
+   "query": "J/A+A/682/A5, J/MNRAS/508/3877, J/MNRAS/486/2169, J/A+A/628/A102, J/ApJ/898/84, J/MNRAS/518/5106, II/349",
+   "result": "Types, temperatures, names, neighbours"
+  },
+  {
+   "service": "Steen et al. 2024 (arXiv:2404.02201, 105 white dwarfs with Gaia DR3 periods)",
+   "query": "text search for all names",
+   "result": "None of the eight"
+  },
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "all eight by Gaia number, with all references",
+   "result": "4 to 31 papers each, none about variability by title. Control: LP 217-47's list contains the 2013 polarization paper; EGGR 535 (LP 790-29) returns 98 references"
+  },
+  {
+   "service": "NASA ADS, full text",
+   "query": "every star by its names and short names",
+   "result": "No paper on variability of any of them. Vornanen et al. 2013 (2013A&A...557A..38V) finds LP 217-47 magnetic; Blouin & Dufour 2019 (2019MNRAS.490.4166B) lists J0906+4702 and J1835+6429"
+  },
+  {
+   "service": "NASA ADS",
+   "query": "DQ or carbon white dwarfs with rotation, variability, spots, light curves; Swan or C2 bands with variability; 2008 to 2026",
+   "result": "Hot and warm carbon white dwarfs vary (2008ApJ...678L..51M, 2013MNRAS.433.1599L, 2016ApJ...817...27W and others). Cool ones: a search for spots on GJ 1117 and EGGR 78 found none (2012A&A...544L...6V); a conference abstract and a thesis of 2018 on warm and cool ones (2018AAS...23114501D, 2018MsT.........14D) report hints of slow rotation in several unnamed stars"
+  },
+  {
+   "service": "arXiv",
+   "query": "'DQ white dwarf' with variability or rotation; 'white dwarf' with 'C2 Swan'",
+   "result": "Same papers"
+  },
+  {
+   "service": "Theses of East Texas A&M University (lair.etamu.edu), abstracts only",
+   "query": "variability or rotation of DQ white dwarfs",
+   "result": "Dupuis 2018 (etd/444): hints of slow rotation in several unnamed stars. Zhu 2024 (etd/1120), rotation in cool ones: a period for one star, not named in the abstract. Adhikari 2024 (etd/1182), 28 stars with TESS: GJ 3614, Gaia DR2 6079710620510474240 and WD 1300-355 vary, none of ours"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: \"DQ white dwarf\", \"cool DQ\", \"Swan bands\" AND \"white dwarf\", \"C2 Swan\", \"white dwarf\" AND \"Swan absorption\"",
+   "result": "One relevant record: doi:10.5281/zenodo.24815787 (Myung, 4 December 2026), WDJ083231.55-040806.97 = SDSS J0832-0408, 7.20 hours. README, manuscript and table of band strengths read"
+  },
+  {
+   "service": "Zenodo",
+   "query": "the seven stars and WD 0318-074 by WDJ, SDSS, WD and short names and Gaia numbers; \"DQ white dwarfs\", \"carbon white dwarf\", \"DQpec\", \"DQ stars\"",
+   "result": "Nothing further. Control: the full WDJ name of SDSS J0832-0408 finds the record above, but its Gaia number and short name do not, so names inside descriptions or files can be missed"
+  },
+  {
+   "service": "Zenodo",
+   "query": "\"white dwarf\" AND \"rotation period\" AND ZTF; \"white dwarf\" AND \"Gaia DR4\" AND (rotation OR rotating OR spin OR spot); Myung's ten records that mention white dwarfs",
+   "result": "doi:10.5281/zenodo.25340877 (Flanagan, 17 December 2026), 47 periodic white dwarfs: its table has WD 0318-074 (657.23 minutes), none of the seven. Records 24818758 and 25059536, also on periodic white dwarfs in Gaia DR4: none of our stars in their files. Myung's nine other records are about other stars, by their titles"
+  },
+  {
+   "service": "Skydex, main branch and open pull requests",
+   "query": "Gaia numbers in all files; names and 'DQ', 'white dwarf' in pull requests",
+   "result": "white-dwarf-periodic-candidates-gaia-dr4-ztf-tess has LP 217-47 in its tables all_123_passers_without_vsx_period.csv (0.3565555 d; 0.0747 mag in g, 0.0384 in r; marked as already published) and two_survey_matches_180_with_vsx.csv, and its follow-up fainter-batch-g18-19 lists Gaia J0351+1937 (0.1303916 d, 'orbital period is twice the listed one'; 0.0636 mag in g, 0.0311 in r). magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas has LP 618-6, one of our comparison stars, in its table periods.csv (977.18 minutes). A comparison by position with all of Skydex main found no entry on the others"
+  }
+ ],
+ "not_reached": [
+  "Full texts of the three master's theses (Dupuis 2018, 2018MsT.........14D; Zhu 2024; Adhikari 2024): the first two may name some of these stars",
+  "Gaia DR4 light curves: the service did not respond on 2026-12-23",
+  "TESS and ATLAS light curves of these stars: not looked at",
+  "VizieR copies of 2024ApJ...967..166S and 2025ApJ...979..157K: not held by the mirror",
+  "Texts inside open Skydex pull requests: only titles and descriptions were searched"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "k": {
+  "value": 0.11089,
+  "plus": 0.00245,
+  "minus": 0.00253
+ },
+ "b": {
+  "value": 0.199,
+  "plus": 0.109,
+  "minus": 0.122
+ },
+ "inclination_deg": {
+  "value": 89.905,
+  "plus": 0.059,
+  "minus": 0.056
+ },
+ "a_over_Rstar": {
+  "value": 118.8,
+  "plus": 2.6,
+  "minus": 3.2
+ },
+ "rho_star_solar": {
+  "value": 1.893,
+  "plus": 0.129,
+  "minus": 0.15
+ },
+ "u1": {
+  "value": 0.367,
+  "plus": 0.085,
+  "minus": 0.08
+ },
+ "u2": {
+  "value": 0.201,
+  "plus": 0.098,
+  "minus": 0.095
+ },
+ "T14_h": {
+  "value": 7.642,
+  "plus": 0.127,
+  "minus": 0.113
+ },
+ "T23_h": {
+  "value": 6.048,
+  "plus": 0.12,
+  "minus": 0.128
+ },
+ "geometric_depth_k2_ppm": {
+  "value": 12297.0,
+  "plus": 550.0,
+  "minus": 555.0
+ },
+ "midtransit_depth_ppm": {
+  "value": 14459.0,
+  "plus": 597.0,
+  "minus": 609.0
+ },
+ "period_d": {
+  "value": 109.03491,
+  "plus": 0.00018,
+  "minus": 0.00018
+ },
+ "Tc_S8": {
+  "value": 2458522.8611,
+  "plus": 0.0042,
+  "minus": 0.0041
+ },
+ "Tc_S36": {
+  "value": 2459286.0568,
+  "plus": 0.0035,
+  "minus": 0.0034
+ },
+ "Tc_S110": {
+  "value": 2461357.7689,
+  "plus": 0.0027,
+  "minus": 0.0027
+ },
+ "S36_minus_linear_min": {
+  "value": -70.0,
+  "plus": 6.5,
+  "minus": 7.1
+ },
+ "Rp_Rjup_fit_error_only": {
+  "value": 0.832,
+  "plus": 0.018,
+  "minus": 0.019
+ },
+ "Rp_Rjup": {
+  "value": 0.832,
+  "plus": 0.042,
+  "minus": 0.04
+ },
+ "Rp_Rearth": {
+  "value": 9.32,
+  "plus": 0.47,
+  "minus": 0.45
+ },
+ "Teq_K": {
+  "value": 327.0,
+  "plus": 8.0,
+  "minus": 8.0
+ },
+ "insolation_earth": {
+  "value": 1.95,
+  "plus": 0.0,
+  "minus": 0.0
+ },
+ "next_transit_BJD": {
+  "value": 2461466.8038,
+  "plus": 0.0027,
+  "minus": 0.0028
+ }
+}

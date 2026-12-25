@@ -1,0 +1,2010 @@
+{
+ "constants": {
+  "This law": {
+   "frozen": [
+    1.451,
+    -0.143,
+    0.114,
+    0.091
+   ],
+   "refitted": [
+    1.4511,
+    -0.1434,
+    0.114,
+    0.0907
+   ],
+   "rms on training": 0.0369,
+   "error": [
+    0.0151,
+    0.0024,
+    0.0027,
+    0.0018
+   ]
+  },
+  "PySR cubic": {
+   "frozen": [
+    0.68888,
+    0.09779,
+    1.10293
+   ],
+   "refitted": [
+    0.6889,
+    0.0978,
+    1.1029
+   ],
+   "rms on training": 0.0371
+  },
+  "Colour only": {
+   "frozen": [
+    0.65719,
+    1.19325,
+    1.69432,
+    -1.57686
+   ],
+   "refitted": [
+    0.6572,
+    1.1933,
+    1.6944,
+    -1.5767
+   ],
+   "rms on training": 0.0402
+  },
+  "Stasinska & Sodre 2001 (two equivalent widths)": {
+   "frozen": [
+    0.68244,
+    0.06257
+   ],
+   "refitted": [
+    0.6824,
+    0.0626
+   ],
+   "rms on training": 0.0411
+  },
+  "Garn & Best 2010 (mass)": {
+   "frozen": [
+    0.60054,
+    0.11772,
+    0.02061,
+    -0.01473,
+    -0.00344
+   ],
+   "refitted": [
+    0.6005,
+    0.1177,
+    0.0206,
+    -0.0148,
+    -0.0035
+   ],
+   "rms on training": 0.0517
+  },
+  "Maheson+ 2024 (mass, metallicity, line width)": {
+   "frozen": [
+    0.63104,
+    0.05183,
+    0.0003,
+    -0.00102
+   ],
+   "refitted": [
+    0.631,
+    0.0518,
+    0.0003,
+    -0.001
+   ],
+   "rms on training": 0.0488
+  },
+  "Maheson+ 2024, weights free": {
+   "frozen": [
+    0.62206,
+    0.05762,
+    0.00255,
+    -0.00098,
+    3.84131,
+    1.80178
+   ],
+   "refitted": [
+    0.6221,
+    0.0576,
+    0.0025,
+    -0.001,
+    3.8448,
+    1.8033
+   ],
+   "rms on training": 0.0486
+  },
+  "Xiao+ 2012 (Halpha luminosity, metallicity, tilt)": {
+   "frozen": [
+    -2.06129,
+    2.80197,
+    0.15456,
+    -0.80594,
+    -0.36131,
+    -0.97214
+   ],
+   "refitted": [
+    -2.0613,
+    2.8017,
+    0.1546,
+    -0.8058,
+    -0.3611,
+    -0.9749
+   ],
+   "rms on training": 0.0522
+  },
+  "Xiao+ 2012 (Halpha surface brightness, metallicity, tilt)": {
+   "frozen": [
+    -2.12637,
+    2.88012,
+    0.22284,
+    -0.75479,
+    -0.15255,
+    -1.21514
+   ],
+   "refitted": [
+    -2.1265,
+    2.8793,
+    0.2231,
+    -0.755,
+    -0.1518,
+    -1.2192
+   ],
+   "rms on training": 0.0525
+  },
+  "Koyama+ 2015 (Halpha/ultraviolet, Halpha width)": {
+   "frozen": [
+    0.51919,
+    -0.12837,
+    0.15596,
+    -0.01947
+   ],
+   "refitted": [
+    0.5192,
+    -0.1284,
+    0.156,
+    -0.0195
+   ],
+   "rms on training": 0.0557
+  },
+  "Koyama+ 2015 (Halpha/ultraviolet, mass)": {
+   "frozen": [
+    0.5833,
+    0.06946,
+    0.08987,
+    0.04756
+   ],
+   "refitted": [
+    0.5833,
+    0.0694,
+    0.0899,
+    0.0476
+   ],
+   "rms on training": 0.0441
+  }
+ },
+ "scores": {
+  "SDSS": {
+   "galaxies": 58396,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.03326,
+     "median": 0.00043,
+     "minus law": -0.00355,
+     "sigma": -40.65215
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.03673,
+     "median": 0.00037,
+     "minus law": -8e-05,
+     "sigma": -2.20102
+    },
+    "This law": {
+     "rms": 0.03682,
+     "median": 4e-05,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "PySR cubic": {
+     "rms": 0.03686,
+     "median": 4e-05,
+     "minus law": 4e-05,
+     "sigma": 1.51698
+    },
+    "Colour only": {
+     "rms": 0.03987,
+     "median": -0.00076,
+     "minus law": 0.00306,
+     "sigma": 31.24442
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.04117,
+     "median": -0.00029,
+     "minus law": 0.00436,
+     "sigma": 35.78246
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.04796,
+     "median": -0.00095,
+     "minus law": 0.01115,
+     "sigma": 61.27058
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.04816,
+     "median": -0.00066,
+     "minus law": 0.01134,
+     "sigma": 62.40511
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.05137,
+     "median": -0.00085,
+     "minus law": 0.01455,
+     "sigma": 62.11615
+    },
+    "Xiao+ 2012 (Halpha luminosity, metallicity, tilt)": {
+     "rms": 0.0514,
+     "median": -0.00225,
+     "minus law": 0.01458,
+     "sigma": 71.15607
+    },
+    "Xiao+ 2012 (Halpha surface brightness, metallicity, tilt)": {
+     "rms": 0.05181,
+     "median": -0.002,
+     "minus law": 0.01499,
+     "sigma": 71.0527
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.05188,
+     "median": 0.00429,
+     "minus law": 0.01506,
+     "sigma": 63.843
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.06678,
+     "median": 0.03957,
+     "minus law": 0.02996,
+     "sigma": 104.9962
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.10685,
+     "median": 0.09142,
+     "minus law": 0.07004,
+     "sigma": 188.07292
+    }
+   }
+  },
+  "SDSS with GALEX ultraviolet": {
+   "galaxies": 22730,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.03243,
+     "median": -0.00122,
+     "minus law": -0.00368,
+     "sigma": -25.57294
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.03598,
+     "median": -0.00161,
+     "minus law": -0.00013,
+     "sigma": -2.18235
+    },
+    "This law": {
+     "rms": 0.03611,
+     "median": -0.00169,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "PySR cubic": {
+     "rms": 0.03619,
+     "median": -0.00174,
+     "minus law": 8e-05,
+     "sigma": 1.82289
+    },
+    "Colour only": {
+     "rms": 0.03928,
+     "median": -0.00408,
+     "minus law": 0.00317,
+     "sigma": 21.60323
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.04094,
+     "median": -0.00324,
+     "minus law": 0.00483,
+     "sigma": 26.36384
+    },
+    "Koyama+ 2015 (Halpha/ultraviolet, mass)": {
+     "rms": 0.04272,
+     "median": 0.00015,
+     "minus law": 0.00661,
+     "sigma": 23.17676
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.04489,
+     "median": -0.00415,
+     "minus law": 0.00878,
+     "sigma": 31.08591
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.04502,
+     "median": -0.00375,
+     "minus law": 0.00891,
+     "sigma": 31.41202
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.04745,
+     "median": -0.00494,
+     "minus law": 0.01135,
+     "sigma": 34.79504
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.04749,
+     "median": 0.00015,
+     "minus law": 0.01138,
+     "sigma": 34.6735
+    },
+    "Xiao+ 2012 (Halpha luminosity, metallicity, tilt)": {
+     "rms": 0.04828,
+     "median": -0.00658,
+     "minus law": 0.01217,
+     "sigma": 36.5548
+    },
+    "Xiao+ 2012 (Halpha surface brightness, metallicity, tilt)": {
+     "rms": 0.04903,
+     "median": -0.00834,
+     "minus law": 0.01292,
+     "sigma": 38.4811
+    },
+    "Koyama+ 2015 (Halpha/ultraviolet, Halpha width)": {
+     "rms": 0.0503,
+     "median": -0.00092,
+     "minus law": 0.01419,
+     "sigma": 36.85688
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.06159,
+     "median": 0.03351,
+     "minus law": 0.02548,
+     "sigma": 59.05152
+    },
+    "Koyama+ 2015, as published": {
+     "rms": 0.06404,
+     "median": 0.03774,
+     "minus law": 0.02793,
+     "sigma": 52.66264
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.10227,
+     "median": 0.08899,
+     "minus law": 0.06616,
+     "sigma": 119.88865
+    }
+   }
+  },
+  "DESI": {
+   "galaxies": 566350,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.05832,
+     "median": 0.0025,
+     "minus law": -0.00401,
+     "sigma": -90.9149
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.06208,
+     "median": -0.01247,
+     "minus law": -0.00024,
+     "sigma": -17.45231
+    },
+    "This law": {
+     "rms": 0.06233,
+     "median": -0.01344,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "PySR cubic": {
+     "rms": 0.06256,
+     "median": -0.01355,
+     "minus law": 0.00024,
+     "sigma": 23.21699
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06455,
+     "median": -0.00452,
+     "minus law": 0.00223,
+     "sigma": 35.26366
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.06476,
+     "median": -0.00196,
+     "minus law": 0.00244,
+     "sigma": 37.7296
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06501,
+     "median": -0.00193,
+     "minus law": 0.00269,
+     "sigma": 43.7477
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.06564,
+     "median": -0.00717,
+     "minus law": 0.00331,
+     "sigma": 55.67549
+    },
+    "Colour only": {
+     "rms": 0.06613,
+     "median": -0.01842,
+     "minus law": 0.0038,
+     "sigma": 98.14205
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.06745,
+     "median": -0.02064,
+     "minus law": 0.00512,
+     "sigma": 142.2141
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07775,
+     "median": 0.02693,
+     "minus law": 0.01542,
+     "sigma": 142.14553
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.1088,
+     "median": 0.08921,
+     "minus law": 0.04648,
+     "sigma": 266.27623
+    }
+   }
+  },
+  "DESI, one offset per formula": {
+   "galaxies": 566350,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.05839,
+     "median": 0.0025,
+     "minus law": -0.00215,
+     "sigma": -71.14701
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.06052,
+     "median": -0.01247,
+     "minus law": -2e-05,
+     "sigma": -1.44534
+    },
+    "This law": {
+     "rms": 0.06054,
+     "median": -0.01344,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "PySR cubic": {
+     "rms": 0.06076,
+     "median": -0.01355,
+     "minus law": 0.00022,
+     "sigma": 20.71136
+    },
+    "Colour only": {
+     "rms": 0.06355,
+     "median": -0.01842,
+     "minus law": 0.00301,
+     "sigma": 95.79396
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.064,
+     "median": -0.02064,
+     "minus law": 0.00346,
+     "sigma": 116.45723
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06425,
+     "median": -0.00452,
+     "minus law": 0.00371,
+     "sigma": 58.2244
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.06462,
+     "median": 0.08921,
+     "minus law": 0.00408,
+     "sigma": 60.65492
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.06467,
+     "median": -0.00196,
+     "minus law": 0.00413,
+     "sigma": 62.72343
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06495,
+     "median": -0.00193,
+     "minus law": 0.00441,
+     "sigma": 67.85266
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.0651,
+     "median": -0.00717,
+     "minus law": 0.00456,
+     "sigma": 69.94462
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07538,
+     "median": 0.02693,
+     "minus law": 0.01485,
+     "sigma": 158.8175
+    }
+   }
+  },
+  "DESI north, one offset per formula": {
+   "galaxies": 201240,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.06001,
+     "median": 0.0029,
+     "minus law": -0.00233,
+     "sigma": -47.32916
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.06232,
+     "median": -0.01233,
+     "minus law": -2e-05,
+     "sigma": -0.88377
+    },
+    "This law": {
+     "rms": 0.06234,
+     "median": -0.01336,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "PySR cubic": {
+     "rms": 0.06261,
+     "median": -0.01341,
+     "minus law": 0.00027,
+     "sigma": 14.89068
+    },
+    "Colour only": {
+     "rms": 0.06515,
+     "median": -0.0181,
+     "minus law": 0.00281,
+     "sigma": 51.78821
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06566,
+     "median": -0.00225,
+     "minus law": 0.00331,
+     "sigma": 29.73797
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.06586,
+     "median": 0.09065,
+     "minus law": 0.00352,
+     "sigma": 32.71453
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.06592,
+     "median": -0.0208,
+     "minus law": 0.00358,
+     "sigma": 66.87229
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.06603,
+     "median": 0.00054,
+     "minus law": 0.00368,
+     "sigma": 32.36692
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06622,
+     "median": -0.00015,
+     "minus law": 0.00388,
+     "sigma": 38.95638
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.06638,
+     "median": -0.00535,
+     "minus law": 0.00403,
+     "sigma": 40.18511
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07655,
+     "median": 0.03031,
+     "minus law": 0.01421,
+     "sigma": 87.58165
+    }
+   }
+  },
+  "DESI south, one offset per formula": {
+   "galaxies": 365110,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.05751,
+     "median": 0.0023,
+     "minus law": -0.00205,
+     "sigma": -55.67095
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.05954,
+     "median": -0.01254,
+     "minus law": -2e-05,
+     "sigma": -1.0152
+    },
+    "This law": {
+     "rms": 0.05956,
+     "median": -0.01348,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "PySR cubic": {
+     "rms": 0.05975,
+     "median": -0.01361,
+     "minus law": 0.0002,
+     "sigma": 15.95958
+    },
+    "Colour only": {
+     "rms": 0.06269,
+     "median": -0.01858,
+     "minus law": 0.00313,
+     "sigma": 82.76242
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.06295,
+     "median": -0.02055,
+     "minus law": 0.0034,
+     "sigma": 88.2786
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06347,
+     "median": -0.00576,
+     "minus law": 0.00391,
+     "sigma": 47.81777
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.0639,
+     "median": -0.00334,
+     "minus law": 0.00434,
+     "sigma": 52.4196
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.06394,
+     "median": 0.0884,
+     "minus law": 0.00438,
+     "sigma": 51.56709
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06425,
+     "median": -0.00287,
+     "minus law": 0.00469,
+     "sigma": 59.27765
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.0644,
+     "median": -0.00813,
+     "minus law": 0.00484,
+     "sigma": 60.58114
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07472,
+     "median": 0.0251,
+     "minus law": 0.01516,
+     "sigma": 153.7026
+    }
+   }
+  },
+  "DESI, first set to z = 0.3": {
+   "galaxies": 320288,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.06182,
+     "median": 0.00955,
+     "minus law": -0.0054,
+     "sigma": -106.25567
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06657,
+     "median": -0.00507,
+     "minus law": -0.00065,
+     "sigma": -5.84139
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06658,
+     "median": -0.0036,
+     "minus law": -0.00064,
+     "sigma": -5.84285
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.06683,
+     "median": -0.00303,
+     "minus law": -0.00039,
+     "sigma": -3.49245
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.06711,
+     "median": 0.00348,
+     "minus law": -0.00011,
+     "sigma": -5.47391
+    },
+    "PySR cubic": {
+     "rms": 0.06719,
+     "median": 0.00222,
+     "minus law": -3e-05,
+     "sigma": -1.90183
+    },
+    "This law": {
+     "rms": 0.06722,
+     "median": 0.00321,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.0674,
+     "median": -0.00876,
+     "minus law": 0.00019,
+     "sigma": 1.81154
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.07097,
+     "median": -0.00079,
+     "minus law": 0.00375,
+     "sigma": 86.18305
+    },
+    "Colour only": {
+     "rms": 0.07167,
+     "median": 0.00246,
+     "minus law": 0.00445,
+     "sigma": 94.54745
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07828,
+     "median": 0.0338,
+     "minus law": 0.01106,
+     "sigma": 80.12019
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.10455,
+     "median": 0.08384,
+     "minus law": 0.03733,
+     "sigma": 164.37488
+    }
+   }
+  },
+  "DESI, first set to z = 0.3, one offset per formula": {
+   "galaxies": 320288,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.0618,
+     "median": 0.00955,
+     "minus law": -0.00552,
+     "sigma": -106.46604
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06612,
+     "median": -0.00507,
+     "minus law": -0.00121,
+     "sigma": -12.49722
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06632,
+     "median": -0.0036,
+     "minus law": -0.001,
+     "sigma": -9.89693
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.06642,
+     "median": -0.00876,
+     "minus law": -0.0009,
+     "sigma": -8.87462
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.06655,
+     "median": 0.08384,
+     "minus law": -0.00078,
+     "sigma": -7.12508
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.0666,
+     "median": -0.00303,
+     "minus law": -0.00073,
+     "sigma": -7.31625
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.06722,
+     "median": 0.00348,
+     "minus law": -0.00011,
+     "sigma": -5.36675
+    },
+    "PySR cubic": {
+     "rms": 0.06728,
+     "median": 0.00222,
+     "minus law": -5e-05,
+     "sigma": -2.83054
+    },
+    "This law": {
+     "rms": 0.06733,
+     "median": 0.00321,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.07092,
+     "median": -0.00079,
+     "minus law": 0.00359,
+     "sigma": 103.36755
+    },
+    "Colour only": {
+     "rms": 0.07171,
+     "median": 0.00246,
+     "minus law": 0.00438,
+     "sigma": 98.1342
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07438,
+     "median": 0.0338,
+     "minus law": 0.00705,
+     "sigma": 63.22882
+    }
+   }
+  },
+  "DESI, first set, z < 0.2, one offset per formula": {
+   "galaxies": 201811,
+   "table": {
+    "No formula: trees with eight inputs": {
+     "rms": 0.05878,
+     "median": 0.00191,
+     "minus law": -0.00216,
+     "sigma": -37.74019
+    },
+    "This law": {
+     "rms": 0.06094,
+     "median": -0.0135,
+     "minus law": 0.0,
+     "sigma": 0.0
+    },
+    "No formula: trees with the same two inputs": {
+     "rms": 0.06096,
+     "median": -0.01256,
+     "minus law": 2e-05,
+     "sigma": 0.84903
+    },
+    "PySR cubic": {
+     "rms": 0.06118,
+     "median": -0.01375,
+     "minus law": 0.00024,
+     "sigma": 10.70393
+    },
+    "Colour only": {
+     "rms": 0.06419,
+     "median": -0.01817,
+     "minus law": 0.00324,
+     "sigma": 62.26203
+    },
+    "Stasinska & Sodre 2001 (two equivalent widths)": {
+     "rms": 0.0644,
+     "median": -0.02056,
+     "minus law": 0.00346,
+     "sigma": 72.89985
+    },
+    "Maheson+ 2024, weights free": {
+     "rms": 0.06488,
+     "median": -0.00539,
+     "minus law": 0.00394,
+     "sigma": 36.8182
+    },
+    "Song+ 2026 (mass), as published": {
+     "rms": 0.06525,
+     "median": 0.08789,
+     "minus law": 0.00431,
+     "sigma": 35.58631
+    },
+    "Maheson+ 2024 (mass, metallicity, line width)": {
+     "rms": 0.0653,
+     "median": -0.00284,
+     "minus law": 0.00436,
+     "sigma": 39.72276
+    },
+    "Garn & Best 2010, as published": {
+     "rms": 0.06543,
+     "median": -0.00288,
+     "minus law": 0.00449,
+     "sigma": 40.565
+    },
+    "Garn & Best 2010 (mass)": {
+     "rms": 0.06559,
+     "median": -0.00811,
+     "minus law": 0.00465,
+     "sigma": 41.78843
+    },
+    "Maheson+ 2024, as published": {
+     "rms": 0.07558,
+     "median": 0.02667,
+     "minus law": 0.01464,
+     "sigma": 112.43873
+    }
+   }
+  }
+ },
+ "bins": [
+  {
+   "set": "SDSS",
+   "column": "c",
+   "from": -0.45,
+   "to": -0.2,
+   "n": 1381,
+   "x": -0.2283,
+   "median": 0.0084,
+   "error": 0.0011
+  },
+  {
+   "set": "SDSS",
+   "column": "c",
+   "from": -0.2,
+   "to": -0.12,
+   "n": 8581,
+   "x": -0.1443,
+   "median": -0.0005,
+   "error": 0.0005
+  },
+  {
+   "set": "SDSS",
+   "column": "c",
+   "from": -0.12,
+   "to": -0.04,
+   "n": 22880,
+   "x": -0.0763,
+   "median": -0.0015,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "c",
+   "from": -0.04,
+   "to": 0.04,
+   "n": 20664,
+   "x": -0.0069,
+   "median": 0.0012,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "c",
+   "from": 0.04,
+   "to": 0.1,
+   "n": 4267,
+   "x": 0.0589,
+   "median": 0.0026,
+   "error": 0.001
+  },
+  {
+   "set": "SDSS",
+   "column": "c",
+   "from": 0.1,
+   "to": 0.35,
+   "n": 623,
+   "x": 0.1174,
+   "median": 0.0051,
+   "error": 0.0032
+  },
+  {
+   "set": "SDSS",
+   "column": "w_n2",
+   "from": 0,
+   "to": 4,
+   "n": 839,
+   "x": 3.416,
+   "median": -0.01,
+   "error": 0.0023
+  },
+  {
+   "set": "SDSS",
+   "column": "w_n2",
+   "from": 4,
+   "to": 8,
+   "n": 9429,
+   "x": 6.625,
+   "median": -0.0014,
+   "error": 0.0005
+  },
+  {
+   "set": "SDSS",
+   "column": "w_n2",
+   "from": 8,
+   "to": 12,
+   "n": 18211,
+   "x": 10.038,
+   "median": 0.0013,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "w_n2",
+   "from": 12,
+   "to": 16,
+   "n": 13732,
+   "x": 13.761,
+   "median": 0.0006,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "w_n2",
+   "from": 16,
+   "to": 24,
+   "n": 11328,
+   "x": 18.774,
+   "median": -0.0005,
+   "error": 0.0005
+  },
+  {
+   "set": "SDSS",
+   "column": "w_n2",
+   "from": 24,
+   "to": 200,
+   "n": 4857,
+   "x": 29.339,
+   "median": 0.0001,
+   "error": 0.0008
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.02,
+   "to": 0.05,
+   "n": 15828,
+   "x": 0.0344,
+   "median": 0.0018,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.05,
+   "to": 0.08,
+   "n": 18079,
+   "x": 0.0659,
+   "median": 0.0016,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.08,
+   "to": 0.11,
+   "n": 12668,
+   "x": 0.0908,
+   "median": -0.005,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.11,
+   "to": 0.15,
+   "n": 7869,
+   "x": 0.1286,
+   "median": -0.0044,
+   "error": 0.0006
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.15,
+   "to": 0.2,
+   "n": 2849,
+   "x": 0.1692,
+   "median": 0.0064,
+   "error": 0.0011
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.2,
+   "to": 0.25,
+   "n": 901,
+   "x": 0.2189,
+   "median": 0.0253,
+   "error": 0.0014
+  },
+  {
+   "set": "SDSS",
+   "column": "z",
+   "from": 0.25,
+   "to": 0.3,
+   "n": 202,
+   "x": 0.2649,
+   "median": 0.0385,
+   "error": 0.0032
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 7,
+   "to": 8.5,
+   "n": 946,
+   "x": 8.3,
+   "median": 0.0032,
+   "error": 0.0014
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 8.5,
+   "to": 9,
+   "n": 3158,
+   "x": 8.81,
+   "median": -0.0046,
+   "error": 0.0007
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 9,
+   "to": 9.5,
+   "n": 7882,
+   "x": 9.3,
+   "median": -0.0043,
+   "error": 0.0005
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 9.5,
+   "to": 10,
+   "n": 16452,
+   "x": 9.77,
+   "median": -0.0025,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 10,
+   "to": 10.5,
+   "n": 19380,
+   "x": 10.23,
+   "median": 0.0013,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 10.5,
+   "to": 11,
+   "n": 9749,
+   "x": 10.66,
+   "median": 0.0086,
+   "error": 0.0006
+  },
+  {
+   "set": "SDSS",
+   "column": "mass",
+   "from": 11,
+   "to": 12.5,
+   "n": 829,
+   "x": 11.09,
+   "median": 0.0141,
+   "error": 0.0027
+  },
+  {
+   "set": "SDSS",
+   "column": "ba",
+   "from": 0.05,
+   "to": 0.3,
+   "n": 3483,
+   "x": 0.25,
+   "median": 0.0014,
+   "error": 0.0008
+  },
+  {
+   "set": "SDSS",
+   "column": "ba",
+   "from": 0.3,
+   "to": 0.45,
+   "n": 9724,
+   "x": 0.38,
+   "median": 0.0026,
+   "error": 0.0005
+  },
+  {
+   "set": "SDSS",
+   "column": "ba",
+   "from": 0.45,
+   "to": 0.6,
+   "n": 12919,
+   "x": 0.52,
+   "median": 0.0005,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "ba",
+   "from": 0.6,
+   "to": 0.75,
+   "n": 13977,
+   "x": 0.67,
+   "median": -0.0001,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "ba",
+   "from": 0.75,
+   "to": 0.9,
+   "n": 12940,
+   "x": 0.82,
+   "median": -0.0011,
+   "error": 0.0004
+  },
+  {
+   "set": "SDSS",
+   "column": "ba",
+   "from": 0.9,
+   "to": 1.01,
+   "n": 5353,
+   "x": 0.94,
+   "median": -0.0031,
+   "error": 0.0007
+  },
+  {
+   "set": "SDSS",
+   "column": "sigma",
+   "from": 0,
+   "to": 60,
+   "n": 22536,
+   "x": 50.0,
+   "median": -0.0025,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "sigma",
+   "from": 60,
+   "to": 80,
+   "n": 17161,
+   "x": 68.0,
+   "median": 0.0014,
+   "error": 0.0003
+  },
+  {
+   "set": "SDSS",
+   "column": "sigma",
+   "from": 80,
+   "to": 100,
+   "n": 9605,
+   "x": 88.0,
+   "median": 0.0033,
+   "error": 0.0005
+  },
+  {
+   "set": "SDSS",
+   "column": "sigma",
+   "from": 100,
+   "to": 130,
+   "n": 6484,
+   "x": 111.0,
+   "median": 0.0036,
+   "error": 0.0007
+  },
+  {
+   "set": "SDSS",
+   "column": "sigma",
+   "from": 130,
+   "to": 200,
+   "n": 2491,
+   "x": 144.0,
+   "median": -0.0025,
+   "error": 0.0014
+  },
+  {
+   "set": "SDSS",
+   "column": "sigma",
+   "from": 200,
+   "to": 1000,
+   "n": 119,
+   "x": 223.0,
+   "median": -0.0457,
+   "error": 0.0112
+  },
+  {
+   "set": "DESI",
+   "column": "c",
+   "from": -0.45,
+   "to": -0.2,
+   "n": 5302,
+   "x": -0.2239,
+   "median": -0.0209,
+   "error": 0.001
+  },
+  {
+   "set": "DESI",
+   "column": "c",
+   "from": -0.2,
+   "to": -0.12,
+   "n": 74479,
+   "x": -0.1395,
+   "median": -0.0312,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "c",
+   "from": -0.12,
+   "to": -0.04,
+   "n": 292391,
+   "x": -0.0785,
+   "median": -0.019,
+   "error": 0.0002
+  },
+  {
+   "set": "DESI",
+   "column": "c",
+   "from": -0.04,
+   "to": 0.04,
+   "n": 174925,
+   "x": -0.0114,
+   "median": 0.0087,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI",
+   "column": "c",
+   "from": 0.04,
+   "to": 0.1,
+   "n": 18425,
+   "x": 0.0539,
+   "median": 0.0511,
+   "error": 0.0039
+  },
+  {
+   "set": "DESI",
+   "column": "c",
+   "from": 0.1,
+   "to": 0.35,
+   "n": 828,
+   "x": 0.113,
+   "median": 0.1088,
+   "error": 0.0807
+  },
+  {
+   "set": "DESI",
+   "column": "w_n2",
+   "from": 0,
+   "to": 4,
+   "n": 28010,
+   "x": 3.233,
+   "median": -0.0291,
+   "error": 0.0039
+  },
+  {
+   "set": "DESI",
+   "column": "w_n2",
+   "from": 4,
+   "to": 8,
+   "n": 149685,
+   "x": 6.318,
+   "median": -0.0156,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "w_n2",
+   "from": 8,
+   "to": 12,
+   "n": 176610,
+   "x": 9.886,
+   "median": -0.0132,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "w_n2",
+   "from": 12,
+   "to": 16,
+   "n": 112239,
+   "x": 13.687,
+   "median": -0.0134,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "w_n2",
+   "from": 16,
+   "to": 24,
+   "n": 79246,
+   "x": 18.554,
+   "median": -0.0098,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI",
+   "column": "w_n2",
+   "from": 24,
+   "to": 200,
+   "n": 20548,
+   "x": 27.719,
+   "median": 0.0004,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.02,
+   "to": 0.05,
+   "n": 42886,
+   "x": 0.0373,
+   "median": -0.0245,
+   "error": 0.001
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.05,
+   "to": 0.08,
+   "n": 81781,
+   "x": 0.0671,
+   "median": -0.0167,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.08,
+   "to": 0.11,
+   "n": 103601,
+   "x": 0.094,
+   "median": -0.0109,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.11,
+   "to": 0.15,
+   "n": 155752,
+   "x": 0.1308,
+   "median": -0.0139,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI",
+   "column": "z",
+   "from": 0.15,
+   "to": 0.2,
+   "n": 182130,
+   "x": 0.1758,
+   "median": -0.0097,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 7,
+   "to": 8.5,
+   "n": 25259,
+   "x": 8.2,
+   "median": -0.035,
+   "error": 0.0012
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 8.5,
+   "to": 9,
+   "n": 49638,
+   "x": 8.81,
+   "median": -0.0336,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 9,
+   "to": 9.5,
+   "n": 118746,
+   "x": 9.29,
+   "median": -0.0304,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 9.5,
+   "to": 10,
+   "n": 174933,
+   "x": 9.75,
+   "median": -0.0176,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 10,
+   "to": 10.5,
+   "n": 134610,
+   "x": 10.21,
+   "median": 0.0081,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 10.5,
+   "to": 11,
+   "n": 55352,
+   "x": 10.67,
+   "median": 0.0419,
+   "error": 0.0015
+  },
+  {
+   "set": "DESI",
+   "column": "mass",
+   "from": 11,
+   "to": 12.5,
+   "n": 7812,
+   "x": 11.1,
+   "median": 0.0812,
+   "error": 0.0053
+  },
+  {
+   "set": "DESI",
+   "column": "sigma",
+   "from": 0,
+   "to": 60,
+   "n": 349272,
+   "x": 41.0,
+   "median": -0.0227,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "sigma",
+   "from": 60,
+   "to": 80,
+   "n": 110266,
+   "x": 68.0,
+   "median": -0.0012,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI",
+   "column": "sigma",
+   "from": 80,
+   "to": 100,
+   "n": 57191,
+   "x": 88.0,
+   "median": 0.0119,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI",
+   "column": "sigma",
+   "from": 100,
+   "to": 130,
+   "n": 36712,
+   "x": 110.0,
+   "median": 0.0213,
+   "error": 0.0016
+  },
+  {
+   "set": "DESI",
+   "column": "sigma",
+   "from": 130,
+   "to": 200,
+   "n": 12490,
+   "x": 143.0,
+   "median": 0.0295,
+   "error": 0.002
+  },
+  {
+   "set": "DESI",
+   "column": "sigma",
+   "from": 200,
+   "to": 1000,
+   "n": 419,
+   "x": 214.0,
+   "median": 0.0076,
+   "error": 0.024
+  },
+  {
+   "set": "DESI first",
+   "column": "c",
+   "from": -0.45,
+   "to": -0.2,
+   "n": 2267,
+   "x": -0.2235,
+   "median": -0.0168,
+   "error": 0.0024
+  },
+  {
+   "set": "DESI first",
+   "column": "c",
+   "from": -0.2,
+   "to": -0.12,
+   "n": 39912,
+   "x": -0.1378,
+   "median": -0.0178,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI first",
+   "column": "c",
+   "from": -0.12,
+   "to": -0.04,
+   "n": 178919,
+   "x": -0.078,
+   "median": 0.001,
+   "error": 0.0003
+  },
+  {
+   "set": "DESI first",
+   "column": "c",
+   "from": -0.04,
+   "to": 0.04,
+   "n": 91413,
+   "x": -0.0142,
+   "median": 0.0211,
+   "error": 0.0007
+  },
+  {
+   "set": "DESI first",
+   "column": "c",
+   "from": 0.04,
+   "to": 0.1,
+   "n": 7436,
+   "x": 0.0533,
+   "median": 0.0556,
+   "error": 0.0065
+  },
+  {
+   "set": "DESI first",
+   "column": "c",
+   "from": 0.1,
+   "to": 0.35,
+   "n": 341,
+   "x": 0.115,
+   "median": 0.0902,
+   "error": 0.1019
+  },
+  {
+   "set": "DESI first",
+   "column": "w_n2",
+   "from": 0,
+   "to": 4,
+   "n": 9943,
+   "x": 3.207,
+   "median": -0.0311,
+   "error": 0.0077
+  },
+  {
+   "set": "DESI first",
+   "column": "w_n2",
+   "from": 4,
+   "to": 8,
+   "n": 57773,
+   "x": 6.415,
+   "median": -0.0119,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI first",
+   "column": "w_n2",
+   "from": 8,
+   "to": 12,
+   "n": 90436,
+   "x": 10.042,
+   "median": -0.0001,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI first",
+   "column": "w_n2",
+   "from": 12,
+   "to": 16,
+   "n": 75537,
+   "x": 13.789,
+   "median": 0.0059,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI first",
+   "column": "w_n2",
+   "from": 16,
+   "to": 24,
+   "n": 66414,
+   "x": 18.714,
+   "median": 0.0128,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI first",
+   "column": "w_n2",
+   "from": 24,
+   "to": 200,
+   "n": 20181,
+   "x": 27.815,
+   "median": 0.0255,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.02,
+   "to": 0.05,
+   "n": 15867,
+   "x": 0.0368,
+   "median": -0.0253,
+   "error": 0.0012
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.05,
+   "to": 0.08,
+   "n": 27120,
+   "x": 0.0671,
+   "median": -0.0175,
+   "error": 0.0007
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.08,
+   "to": 0.11,
+   "n": 37574,
+   "x": 0.0938,
+   "median": -0.0113,
+   "error": 0.0009
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.11,
+   "to": 0.15,
+   "n": 51513,
+   "x": 0.1305,
+   "median": -0.0137,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.15,
+   "to": 0.2,
+   "n": 69737,
+   "x": 0.1754,
+   "median": -0.0097,
+   "error": 0.0008
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.2,
+   "to": 0.25,
+   "n": 67947,
+   "x": 0.2251,
+   "median": 0.0209,
+   "error": 0.0008
+  },
+  {
+   "set": "DESI first",
+   "column": "z",
+   "from": 0.25,
+   "to": 0.3,
+   "n": 50474,
+   "x": 0.2725,
+   "median": 0.0565,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 7,
+   "to": 8.5,
+   "n": 9106,
+   "x": 8.19,
+   "median": -0.0351,
+   "error": 0.0009
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 8.5,
+   "to": 9,
+   "n": 17162,
+   "x": 8.8,
+   "median": -0.0336,
+   "error": 0.001
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 9,
+   "to": 9.5,
+   "n": 42778,
+   "x": 9.3,
+   "median": -0.0299,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 9.5,
+   "to": 10,
+   "n": 87256,
+   "x": 9.78,
+   "median": -0.0126,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 10,
+   "to": 10.5,
+   "n": 103341,
+   "x": 10.23,
+   "median": 0.0223,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 10.5,
+   "to": 11,
+   "n": 53117,
+   "x": 10.67,
+   "median": 0.0604,
+   "error": 0.001
+  },
+  {
+   "set": "DESI first",
+   "column": "mass",
+   "from": 11,
+   "to": 12.5,
+   "n": 7528,
+   "x": 11.11,
+   "median": 0.1008,
+   "error": 0.0052
+  },
+  {
+   "set": "DESI first",
+   "column": "sigma",
+   "from": 0,
+   "to": 60,
+   "n": 153473,
+   "x": 42.0,
+   "median": -0.0161,
+   "error": 0.0005
+  },
+  {
+   "set": "DESI first",
+   "column": "sigma",
+   "from": 60,
+   "to": 80,
+   "n": 69625,
+   "x": 69.0,
+   "median": 0.0111,
+   "error": 0.0004
+  },
+  {
+   "set": "DESI first",
+   "column": "sigma",
+   "from": 80,
+   "to": 100,
+   "n": 45328,
+   "x": 88.0,
+   "median": 0.0301,
+   "error": 0.0006
+  },
+  {
+   "set": "DESI first",
+   "column": "sigma",
+   "from": 100,
+   "to": 130,
+   "n": 35621,
+   "x": 111.0,
+   "median": 0.0477,
+   "error": 0.0007
+  },
+  {
+   "set": "DESI first",
+   "column": "sigma",
+   "from": 130,
+   "to": 200,
+   "n": 15692,
+   "x": 144.0,
+   "median": 0.063,
+   "error": 0.0016
+  },
+  {
+   "set": "DESI first",
+   "column": "sigma",
+   "from": 200,
+   "to": 1000,
+   "n": 549,
+   "x": 213.0,
+   "median": 0.0611,
+   "error": 0.0129
+  }
+ ],
+ "controls": {
+  "real data, law refitted": 0.0366,
+  "no formula at all (constant)": 0.0772,
+  "mass relation (Garn & Best form)": 0.0511,
+  "colour and nitrogen shuffled together": 0.0773,
+  "shuffled only among galaxies of equal mass": 0.0611,
+  "colour shuffled": 0.0735,
+  "nitrogen shuffled": 0.0394,
+  "nitrogen shuffled among galaxies of equal colour": 0.0394,
+  "mock with the law true: constants returned": [
+   1.4489,
+   -0.1435,
+   0.1167,
+   0.0915
+  ],
+  "zero-dust ratio left free: Halpha/Hbeta": 2.957,
+  "nitrogen scale left free (10 in the law), Angstrom": 8.34,
+  "law with an offset refitted on DESI": [
+   1.6767,
+   -0.1491,
+   0.0976,
+   0.0694,
+   -0.0158
+  ],
+  "law refitted on unseen SDSS": [
+   1.4454,
+   -0.1425,
+   0.1091,
+   0.09
+  ]
+ },
+ "JWST": {
+  "all": {
+   "galaxies": 1758,
+   "measured minus predicted, dex: This law": 0.025,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.011
+  },
+  "z 0.7-1.5": {
+   "galaxies": 139,
+   "measured minus predicted, dex: This law": 0.047,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": 0.021
+  },
+  "z 1.5-2.5": {
+   "galaxies": 432,
+   "measured minus predicted, dex: This law": 0.066,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": 0.025
+  },
+  "z 2.5-3.5": {
+   "galaxies": 472,
+   "measured minus predicted, dex: This law": 0.028,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.023
+  },
+  "z 3.5-5": {
+   "galaxies": 455,
+   "measured minus predicted, dex: This law": 0.01,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.028
+  },
+  "z 5-7.5": {
+   "galaxies": 260,
+   "measured minus predicted, dex: This law": -0.038,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.038
+  },
+  "log mass 6-9": {
+   "galaxies": 742,
+   "measured minus predicted, dex: This law": -0.023,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.042
+  },
+  "log mass 9-9.5": {
+   "galaxies": 473,
+   "measured minus predicted, dex: This law": 0.007,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.023
+  },
+  "log mass 9.5-10": {
+   "galaxies": 278,
+   "measured minus predicted, dex: This law": 0.051,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": -0.006
+  },
+  "log mass 10-10.5": {
+   "galaxies": 166,
+   "measured minus predicted, dex: This law": 0.096,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": 0.025
+  },
+  "log mass 10.5-12": {
+   "galaxies": 99,
+   "measured minus predicted, dex: This law": 0.289,
+   "measured minus predicted, dex: Garn & Best 2010 (mass)": 0.218
+  }
+ }
+}

@@ -1,0 +1,5 @@
+true_lens_class,n_trials,ellis_pref_dbic_gt6,ellis_pref_dbic_gt6_pct,ellis_pref_dbic_gt10,ellis_pref_dbic_gt10_pct,std_pref_dbic_lt_m6,median_dbic_std_minus_ellis,n_hi_snr25,hi_snr25_ellis_gt10_pct
+PSPL,64,0,0.0,0,0.0,64,-238.44,64,0.0
+FSPL,64,0,0.0,0,0.0,64,-284.64,64,0.0
+PS_Ellis,64,64,100.0,64,100.0,0,604.87,58,100.0
+FS_Ellis,64,63,98.4,63,98.4,1,333.85,64,98.4

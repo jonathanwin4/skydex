@@ -1,0 +1,48 @@
+{
+  "dataset": "Public GWOSC LIGO O4a+O4b H1+L1 strain (2,520 paired 4096-s HDF5 files)",
+  "gps_min": 1368550028,
+  "gps_max": 1415740044,
+  "baseline_days": 546.2,
+  "freq_band_hz": [
+    20.0,
+    600.0
+  ],
+  "sft_duration_sec": 1800,
+  "n_sft_H1": 3582,
+  "n_sft_L1": 4155,
+  "n_sft_total": 7737,
+  "n_sft_O4a": 3324,
+  "n_sft_O4b": 4413,
+  "hours_H1": 1791.0,
+  "hours_L1": 2077.5,
+  "hours_total": 3868.5,
+  "total_glitch_hits_gated": 39671,
+  "n_dq_rejected": 2170,
+  "n_glitch_rejected": 173,
+  "width_bins": 1045800,
+  "veto_H1_post_masked_bins": 52835,
+  "veto_H1_live_pct": 94.95,
+  "veto_L1_post_masked_bins": 50560,
+  "veto_L1_live_pct": 95.17,
+  "veto_H1_o4b_med5_bins": 2729,
+  "veto_L1_o4b_med5_bins": 1981,
+  "spin_bank_pairs": 2211,
+  "n_fdot": 201,
+  "n_fddot": 11,
+  "fd_range_hz_s": [
+    -4.680324565157129e-09,
+    0.0
+  ],
+  "fdd_range_hz_s2": [
+    0.0,
+    1.9714894231691942e-17
+  ],
+  "total_template_evals": 27699408000,
+  "hw_injections_tested": 9,
+  "hw_injections_recovered": 3,
+  "hw_injections_orth_passes": 0,
+  "total_raw_clusters": 226,
+  "total_stage1_beats_orth": 6,
+  "total_final_survivors": 0,
+  "non_converged_disclosure": "All 20-60 Hz bands (all 4 targets) and 20 of 25 unmasked 60-600 Hz Galactic Center bands (plus 1 Vela Jr and 4 G347.3 bands) failed upper-limit bisection convergence (holdout_eff < 0.90) due to circular-polarization detector-residual vetoing and P=64 SFT clipping; they are flagged converged=False in upper_limits_bands.csv and excluded from reported upper-limit curves."
+}

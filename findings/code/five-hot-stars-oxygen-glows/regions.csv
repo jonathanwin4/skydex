@@ -1,0 +1,53 @@
+region,ra_deg,dec_deg,radius_arcmin,kind,position_chosen
+PG 0046+078,12.1579,8.0457,7.0,glow,
+WDJ0809+1924,122.3412,19.4000,7.0,glow,
+PG 1629+081,248.0057,7.9944,9.0,glow,
+TON 353,132.2745,24.7522,9.0,glow,
+HS 0615+6535,95.1255,65.5725,7.0,glow,
+PG 0834+501,129.4056,49.8743,9.0,"glow, not counted",
+EGB 6 (known nebula),148.2456,13.7422,9.0,known nebula,
+Hewett 1 (known nebula),159.2659,-0.1387,9.0,known nebula,
+WDJ0228+1520,37.2075,15.3428,9.0,glow without the line,
+WDJ1705+2120,256.2868,21.3387,5.0,glow without the line,
+WDJ1739+3708,264.9281,37.1341,9.0,glow without the line,
+empty 01,3.4075,1.7948,9.0,empty,without looking at the picture
+empty 02,46.4333,-9.0629,9.0,empty,without looking at the picture
+empty 03,121.3117,33.3831,9.0,empty,without looking at the picture
+empty 04,123.6362,16.4182,9.0,empty,without looking at the picture
+empty 05,254.0867,14.1282,9.0,empty,without looking at the picture
+empty 06,256.9568,5.2523,9.0,empty,without looking at the picture
+empty 07,333.5380,8.6479,9.0,empty,without looking at the picture
+empty 08,341.2212,14.2138,9.0,empty,without looking at the picture
+empty 09,13.6535,6.9783,7.0,empty,no glow in the picture
+empty 10,14.0491,8.4581,7.0,empty,no glow in the picture
+empty 11,37.5501,13.3796,9.0,empty,no glow in the picture
+empty 12,38.1995,16.9392,9.0,empty,no glow in the picture
+empty 13,70.8144,-4.0614,9.0,empty,no glow in the picture
+empty 14,71.2409,-4.8330,9.0,empty,no glow in the picture
+empty 15,73.8066,-3.6924,9.0,empty,no glow in the picture
+empty 16,74.8544,2.3308,9.0,empty,no glow in the picture
+empty 17,75.0313,0.3955,9.0,empty,no glow in the picture
+empty 18,95.6739,66.9470,7.0,empty,no glow in the picture
+empty 19,98.7704,64.1596,7.0,empty,no glow in the picture
+empty 20,120.8228,18.4363,7.0,empty,no glow in the picture
+empty 21,123.3726,21.2229,7.0,empty,no glow in the picture
+empty 22,127.7105,51.2785,9.0,empty,no glow in the picture
+empty 23,130.3998,24.3919,9.0,empty,no glow in the picture
+empty 24,130.9657,23.3079,9.0,empty,no glow in the picture
+empty 25,131.8495,26.0868,9.0,empty,no glow in the picture
+empty 26,132.2370,50.0137,9.0,empty,no glow in the picture
+empty 27,137.6972,61.3390,9.0,empty,no glow in the picture
+empty 28,141.1376,58.6610,9.0,empty,no glow in the picture
+empty 29,141.5036,59.9581,9.0,empty,no glow in the picture
+empty 30,146.2767,53.8846,9.0,empty,no glow in the picture
+empty 31,150.3997,53.7853,9.0,empty,no glow in the picture
+empty 32,246.3325,6.6315,9.0,empty,no glow in the picture
+empty 33,247.0411,7.3553,9.0,empty,no glow in the picture
+empty 34,249.7021,6.7916,9.0,empty,no glow in the picture
+empty 35,257.0093,19.7154,5.0,empty,no glow in the picture
+empty 36,257.3061,22.5314,5.0,empty,no glow in the picture
+empty 37,264.9332,35.7838,9.0,empty,no glow in the picture
+empty 38,266.1695,36.8363,9.0,empty,no glow in the picture
+empty 39,271.6306,78.4998,9.0,empty,no glow in the picture
+empty 40,280.1049,78.7749,9.0,empty,no glow in the picture
+empty 41,341.4013,32.8813,7.0,empty,no glow in the picture

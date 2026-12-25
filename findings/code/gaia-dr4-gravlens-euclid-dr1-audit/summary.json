@@ -1,0 +1,83 @@
+{
+  "audit_title": "Euclid DR1 0.16-arcsec Space-Imaging Forensic Audit of Gaia DR4 GravLens",
+  "survey_footprint": {
+    "euclid_dr1_wide_moc_deg2": 2018.17,
+    "moc_nuniq_cells": 430569,
+    "moc_order_max": 13,
+    "euclid_mer_hats_partitions": 768,
+    "euclid_mer_sources_total": 888152165,
+    "euclid_mer_valid_sources": 832074082,
+    "eclipse_dr1_lenses_checked": 18024
+  },
+  "gaia_dr4_gravlens_stream": {
+    "component_shards": 1764,
+    "component_rows_total": 7286992,
+    "component_rows_in_moc": 319110,
+    "systems_in_moc": 249858,
+    "single_component_systems_in_moc": 197599,
+    "multi_component_systems_in_moc": 52259,
+    "multi_component_breakdown_in_moc": {
+      "doubles_n2": 42420,
+      "triples_n3": 7323,
+      "quads_n4": 1439,
+      "five_or_more_n5plus": 1077
+    },
+    "combination_rows_streamed_in_overlapping_sectors": 275392,
+    "outlier_rows_streamed_in_overlapping_sectors": 4931095,
+    "outlier_rows_in_moc": 1671210,
+    "outlier_burst_clusters_in_moc": 83064,
+    "outlier_burst_clusters_on_eclipse": 37,
+    "active_2025_2026_lensed_sne_detected": 0
+  },
+  "euclid_crossmatch_audit": {
+    "n_multi_audited_in_euclid": 50745,
+    "n_eclipse_overlap_within_5arcsec": 27,
+    "class_counts_all_multi": {
+      "SINGLE_OR_ARTIFACT": 31255,
+      "TIGHT_BLENDED_EXTENDED": 9423,
+      "STAR_GALAXY_PROJECTION": 2830,
+      "GALACTIC_BINARY_STAR": 2752,
+      "GALAXY_MERGER_OR_HII": 743,
+      "SILVER_QSO_PAIR_OR_LENS": 2540,
+      "GOLD_LENSED_QSO_CAND": 1202
+    },
+    "class_counts_hesiod_ge_070": {
+      "SINGLE_OR_ARTIFACT": 223,
+      "TIGHT_BLENDED_EXTENDED": 0,
+      "STAR_GALAXY_PROJECTION": 229,
+      "GALACTIC_BINARY_STAR": 109,
+      "GALAXY_MERGER_OR_HII": 53,
+      "SILVER_QSO_PAIR_OR_LENS": 89,
+      "GOLD_LENSED_QSO_CAND": 12
+    }
+  },
+  "visual_audit_48_cutouts": {
+    "cutout_fov_arcsec": 8.0,
+    "pixel_scale_arcsec": 0.10,
+    "bands": ["VIS", "Y", "J", "H"],
+    "total_cutouts_inspected": 48,
+    "eclipse_control_rows": 8,
+    "eclipse_control_unique_lenses": 7,
+    "known_lens_blind_recovery_rows": 6,
+    "known_lens_blind_recovery_unique_lenses": 5,
+    "known_lens_blind_recoveries": [
+      "WGD J0405-3308 (quad, 1.42 arcsec)",
+      "DES J0350-4611 (z=1.505 double, 1.40 arcsec)",
+      "DES J0509-2350 (z=2.08 double, 1.99 arcsec)",
+      "DES J0544-5922 (z=1.319 double, 1.26 arcsec)",
+      "DES J0526-3933 (z=2.410 double, 1.37 arcsec; Agnello & Spiniello 2019; Lemon et al. 2023; He et al. 2023)"
+    ],
+    "unlisted_lensed_qso_candidates": 6,
+    "rejected_wide_star_projections": 19,
+    "rejected_streak_artifacts": 1,
+    "confirmed_contaminant_binaries": 4,
+    "confirmed_contaminant_mergers": 4
+  },
+  "classification_rules": {
+    "euclid_extended_indicator": "point_like_prob < 0.25 and semimajor_axis >= 1.8 px (required because extended_prob is NaN in Euclid DR1 Wide HATS)",
+    "component_match_radius_arcsec": 0.45,
+    "red_deflector_criteria": "distinct Euclid MER source with extended indicator > 0.60, distance to midpoint < max(1.2 arcsec, 0.75 * max_sep), and VIS - H > 0.7",
+    "gold_criteria": "distinct_2 and pl0 > 0.50 and pl1 > 0.50 and deflector_found and |delta(VIS-H)| < 0.90 and deflector_(VIS-H) > min(vh0, vh1) + 0.35",
+    "silver_criteria": "distinct_2 and pl0 > 0.50 and pl1 > 0.50 and (any_is_quasar or hesiod_max > 0.55) and |delta(VIS-H)| < 0.70 and max_sep >= 0.55 arcsec"
+  }
+}

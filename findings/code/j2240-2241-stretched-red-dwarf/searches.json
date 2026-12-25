@@ -1,0 +1,26 @@
+{
+ "object": "2MASS J22400676+2241074 = Gaia DR3 and DR4 1875834152010046720 = TIC 242553550",
+ "date": "2026-12-23",
+ "question": "Has anyone reported a 3.54-hour period, a stretched star or a companion?",
+ "answer": "No report found. The star is known for its infrared excess. What could not be reached is listed at the end.",
+ "searches": [
+  {"service": "SIMBAD, South African mirror", "query": "position and name", "result": "high proper motion star, one paper: 2017AJ....153..165T (Theissen and West). Control: BY Cam, 270 references"},
+  {"service": "NASA ADS full text", "query": "all names in the entry, SDSS object numbers, J2240+2241, Gaia number", "result": "0 papers. Control: BY Cam, 311 papers"},
+  {"service": "NASA ADS citations", "query": "papers citing 2017AJ....153..165T", "result": "13, none about this star by title; full texts not read"},
+  {"service": "NASA ADS abstracts", "query": "M dwarf, infrared excess, white dwarf, cyclotron", "result": "one: 2013MNRAS.436..241P on SDSS J030308.35+005444.1, cited in the entry"},
+  {"service": "arXiv", "query": "J22400676, J2240+2241, Gaia number", "result": "0"},
+  {"service": "Zenodo", "query": "exact phrases, one by one: 2MASS J22400676+2241074, J224006.68+224106.7, J224006.68+224106.9, J224006.70+224107.1, J2240+2241, Gaia number, TIC 242553550", "result": "0. Control: TIC 470710327 and V1674 Her, one record each"},
+  {"service": "Variable star lists on VizieR", "query": "position, 5 to 10 arcsec: B/vsx, ZTF J/ApJS/249/18 (tables 2 and 3), ATLAS J/AJ/156/241, ASAS-SN II/366, B/cb", "result": "not listed. Control: the first four return rows elsewhere; J/ApJS/249/18 lists four other stars within 20 arcmin"},
+  {"service": "Paper", "query": "magnetic white dwarfs in close pairs found with ZTF, 2025A&A...696A.242V (arXiv:2412.15153), object names in the text", "result": "no J2240; SDSS J0303+0054 and the paper's own ZTF finds are there"},
+  {"service": "Gaia DR4", "query": "source number in the variability tables", "result": "strongest frequency 13.546646 per day (1.77 hours), label SOLARLIKE, rotation period 0.631 d; not in the tables of compact companions, short timescales or eclipsing binaries"},
+  {"service": "Spectra", "query": "position: SDSS DR18 and DR19, DESI DR1 (zpix), LAMOST V/153, V/156, V/164", "result": "none. Control: DESI and LAMOST return rows nearby or elsewhere"},
+  {"service": "X-rays and gamma rays", "query": "position: logs of XMM-Newton, Chandra and Swift within 15 arcmin or more; 2RXS J/A+A/588/A103; 4XMM IX/69; 4FGL J/ApJS/247/33", "result": "no observation, no source. Control: AM Her and Cyg X-1 return rows; the nearest 4FGL source is 2.5 degrees away"},
+  {"service": "Skydex", "query": "findings in the main branch, pull requests and code by J2240, J22400676 and Gaia number", "result": "0"}
+ ],
+ "not_reached": [
+  "live VSX page (blocked for programs; the VizieR copy was used)",
+  "a search of all VizieR tables at once (service down)",
+  "LAMOST releases after DR7",
+  "2SXPS and the Chandra source catalogue on VizieR (the control returned nothing; the observation logs were used)"
+ ]
+}

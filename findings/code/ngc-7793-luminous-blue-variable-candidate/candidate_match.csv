@@ -1,0 +1,4 @@
+source,M_V_F555W,F438W_minus_F555W,F555W_minus_F814W,F547M_minus_F657N,note
+brightest unnamed candidate in the colour-magnitude figure of Wofford et al. 2020 (read from the figure),-9.02,0.435,0.522,0.72,"read with the axes calibrated on 26 numbered stars, scatter 0.002"
+"J235748.28-323538.6 in the public LEGUS star catalogue, west field (F438W 19.092, F555W 18.659, F814W 18.138 Vega)",-9.021,0.433,0.521,0.737,"distance modulus 27.68 as in the paper; the last colour is not in the catalogue, measured by us in the images of 7 December 2014 and tied to 12 stars with printed values"
+nearest other catalogue star of the west field in these three numbers (RA 359.45001 Dec -32.59253),-8.802,0.463,0.419,,11 other stars of the field are brighter than F555W 19.2

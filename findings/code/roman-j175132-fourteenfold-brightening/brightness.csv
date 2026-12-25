@@ -1,0 +1,10 @@
+date_utc,filter,wavelength_um,exposures_60s,detectors,mag_ab,change_mag,change_error,times_brighter,measured,note
+2026-10-07T20:44,F062,0.62,2,WFI13 WFI15,,,,,no,"not seen; fainter than about 26.6 (3 sigma, small circle)"
+2026-10-07T23:13,F184,1.84,2,WFI13 WFI15,19.4,0,,1,yes,"reference date"
+2026-10-08T01:42,F213,2.13,2,WFI13 WFI15,19.4,0,,1,yes,"reference date"
+2026-10-12T01:41,F106,1.06,3,WFI13 WFI14 WFI11,,-0.58,0.30,1.7,inferred,"from the colour of 7/8 October and steady neighbours"
+2026-10-12T04:34,F129,1.29,3,WFI13 WFI14 WFI11,,-0.61,0.20,1.75,inferred,"from the colour of 7/8 October and steady neighbours"
+2026-10-12T07:02,F158,1.58,3,WFI13 WFI14 WFI11,,-0.61,0.15,1.75,inferred,"from the colour of 7/8 October and steady neighbours"
+2026-10-19T22:36,F213,2.13,1,WFI10,16.5,-2.89,0.10,14.3,yes,"catalogue magnitude 16.49"
+2026-10-19T23:37,F062,0.62,1,WFI10,25.5,,,,yes,"about 6 sigma"
+2026-10-20T00:34,F184,1.84,1,WFI10,16.6,-2.80,0.10,13.2,yes,"catalogue magnitude 16.61"

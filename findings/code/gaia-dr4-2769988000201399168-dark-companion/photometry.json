@@ -1,0 +1,26 @@
+{
+ "galex": {
+  "sources_within_6_arcmin": 882,
+  "nearest_arcsec": 18.5,
+  "max_nuv_exposure_s": 3361.3,
+  "nuv_depth_AB": 22.99
+ },
+ "white_dwarf_max_T_K": {
+  "1.0": 9800,
+  "1.2": 11000,
+  "1.3": 12300
+ },
+ "sdss": {
+  "measurements": 4,
+  "u_minus_g": 2.371,
+  "err": 0.056,
+  "twins": 5000,
+  "twin_u_minus_g_16_50_84": [
+   2.49,
+   2.64,
+   2.78
+  ],
+  "fraction_of_twins_bluer": 0.041,
+  "note": "SkyServer unreachable on the last run; twin values recorded from the same query on 2026-12-24"
+ }
+}

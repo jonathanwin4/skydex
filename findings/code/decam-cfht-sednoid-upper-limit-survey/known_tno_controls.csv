@@ -1,0 +1,11 @@
+mpc_designation,observatory,band,cal_mag_ab,d_hel_au,d_ref_au,snr,verification
+2025 MQ398,568 (CFHT MegaCam),gri,23.46,51.0,55.5,158.7,"MPC 26.2"" (1-yr precovery of 29-day 1-opp arc, H=6.84)"
+2015 VC170,568 (CFHT MegaCam),gri,23.85,49.6,52.6,109.7,"IMCCE SkyBoT 0.80"" (KBO 7:4)"
+2025 NK551,568 (CFHT MegaCam),r,23.69,49.0,52.8,92.5,"MPC 167"" (2-yr precovery of 27-day 1-opp arc, H=7.12)"
+2015 VU172,568 (CFHT MegaCam),gri,24.53,42.4,48.3,71.8,"IMCCE SkyBoT 0.48"" (Classical KBO)"
+2015 RU277,568 (CFHT MegaCam),r,23.63,46.2,35.8,52.5,"IMCCE SkyBoT 0.38"" (KBO 3:2)"
+2015 RB280,568 (CFHT MegaCam),r,23.77,60.7,50.1,45.7,"IMCCE SkyBoT 0.07"" (KBO 7:4; 60.7 AU control)"
+2015 VD173,568 (CFHT MegaCam),gri,25.01,45.7,51.1,41.7,"IMCCE SkyBoT 0.45"" (KBO 9:5; Phase-1 benchmark)"
+2015 RY279,568 (CFHT MegaCam),r,24.32,48.2,47.5,33.8,"IMCCE SkyBoT 0.59"" (KBO 11:6)"
+2015 RE278,568 (CFHT MegaCam),r,25.25,46.2,49.8,14.6,"IMCCE SkyBoT 0.44"" (KBO 7:4)"
+2015 VK172,568 (CFHT MegaCam),gri,26.08,37.0,43.1,14.3,"MPC 75.2"" / SkyBoT 83.4"" (6-yr drift of 2-opp arc, V=26.0)"

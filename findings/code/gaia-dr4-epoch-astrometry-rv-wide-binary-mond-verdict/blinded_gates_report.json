@@ -1,0 +1,125 @@
+{
+  "blinding_status": "BLINDED_NEWTONIAN_ONLY_S_200_1000_AU",
+  "cuts_sha256": "e418e99db565654738293ca54f5126829537943ec23dde5cd67a9cd190bc325d",
+  "cuts_frozen": {
+    "mg_min": 3.0,
+    "mg_max": 12.0,
+    "cmd_dmg_max": 0.75,
+    "z_plx_max": 2.5,
+    "sig_vtilde_max": 0.12,
+    "v_tilde_max": 2.5,
+    "ruwe_dr3_max": 1.25,
+    "ruwe_dr4_max": 1.2,
+    "s5_max": 1.35,
+    "dchi2_acc7_sc_max": 12.0,
+    "dchi2_jerk9_sc_max": 18.0,
+    "dchi2_scan_sc_max": 15.0,
+    "rv_chi2_red_jk1_max": 3.0,
+    "rv_dchi2_lin_max": 12.0,
+    "rv_ab_sigma_max": 3.5,
+    "rv_ab_kms_floor": 2.5,
+    "beta_a_opik": 1.6,
+    "alpha_e_newton": 0.85,
+    "alpha_e_calibrated_newton": 0.85
+  },
+  "all_sky_catalog_provenance": {
+    "gaia_source_parquet_files": 2813,
+    "n_nearby_g16_d250_stars": 1425432,
+    "n_raw_pairs": 56165,
+    "n_isolated_noncluster_pairs": 49394,
+    "n_unique_component_stars": 98788,
+    "chance_alignment_rate_overall": 0.0043,
+    "n_rvs_epoch_stars_extracted": 98427,
+    "n_epoch_astro_stars_fitted": 55561,
+    "n_epoch_astro_stars_targeted": 55562,
+    "n_epoch_astro_files_scanned": 11830,
+    "n_comp_nss_two_body_orbit": 10610,
+    "n_comp_nss_acceleration_astro": 2818,
+    "n_comp_vari_eclipsing_binary": 389,
+    "n_pairs_sb2": 1310,
+    "separation_bins_chance_alignment": [
+      {
+        "s_lo": 200,
+        "s_hi": 500,
+        "n_real": 11118,
+        "n_mock_chance": 0,
+        "chance_frac": 0.0
+      },
+      {
+        "s_lo": 500,
+        "s_hi": 1000,
+        "n_real": 11248,
+        "n_mock_chance": 0,
+        "chance_frac": 0.0
+      },
+      {
+        "s_lo": 1000,
+        "s_hi": 2000,
+        "n_real": 9270,
+        "n_mock_chance": 1,
+        "chance_frac": 0.0001
+      },
+      {
+        "s_lo": 2000,
+        "s_hi": 5000,
+        "n_real": 8815,
+        "n_mock_chance": 10,
+        "chance_frac": 0.0011
+      },
+      {
+        "s_lo": 5000,
+        "s_hi": 10000,
+        "n_real": 4185,
+        "n_mock_chance": 17,
+        "chance_frac": 0.0041
+      },
+      {
+        "s_lo": 10000,
+        "s_hi": 20000,
+        "n_real": 2865,
+        "n_mock_chance": 63,
+        "chance_frac": 0.022
+      },
+      {
+        "s_lo": 20000,
+        "s_hi": 30000,
+        "n_real": 1149,
+        "n_mock_chance": 101,
+        "chance_frac": 0.0879
+      }
+    ]
+  },
+  "gate1_triple_injection": {
+    "n_injected_mond_mimics": 2000,
+    "dr3_ruwe_proxy_rejection_rate": 1.0,
+    "dr4_66mo_astro_only_rejection_rate": 1.0,
+    "dr4_66mo_rv_only_rejection_rate": 0.503,
+    "dr4_66mo_combined_rejection_rate": 1.0,
+    "gate1_ge_90pct_pass": true
+  },
+  "gate2_newton_control": {
+    "n_dr3_like": 7273,
+    "n_dr4_66mo_clean": 3191,
+    "alpha_e_fitted_shape": 0.85,
+    "obs_median_vtilde_dr4": 0.5388,
+    "sim_median_vtilde_newton": 0.5341,
+    "gamma_g_dr4_66mo": 1.0089,
+    "gamma_g_dr4_err": 0.0145,
+    "abs_dev_from_1": 0.0089,
+    "gamma_g_dr3_like": 1.0372,
+    "sub_bins": {
+      "200_500_AU": {
+        "n": 840,
+        "gamma_g": 1.0191,
+        "err": 0.0257
+      },
+      "500_1000_AU": {
+        "n": 2351,
+        "gamma_g": 1.0059,
+        "err": 0.0184
+      }
+    },
+    "gate2_abs_dev_lt_0p025_pass": true
+  },
+  "BOTH_BLINDED_GATES_PASSED": true
+}

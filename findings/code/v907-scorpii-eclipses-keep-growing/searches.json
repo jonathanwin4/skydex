@@ -1,0 +1,117 @@
+{
+ "object": "V907 Sco = HD 163302 = TIC 261030551 = Gaia DR3 and DR4 4042267470644838784",
+ "date": "2026-12-23",
+ "question": "The return and the forecast growth of the eclipses are known. Has anyone published depths or times of eclipses after 2022, or the timing swings?",
+ "answer": "No report found.",
+ "searches": [
+  {
+   "service": "arXiv:2302.04613 (Zasche et al. 2023, AJ 165, 81)",
+   "query": "read in full, with its figures",
+   "result": "TESS to 2021, FRAM 2022; forecast 0.10, 0.28, 0.58 and 0.68 mag for 2022, 2025, 2030 and 2035; eclipses until about 2049; outer period 142.01 d; timing swings 'expected, but not detected yet'"
+  },
+  {
+   "service": "arXiv:2201.01243 (Borkovits 2022)",
+   "query": "all passages on V907 Sco",
+   "result": "return of the eclipses in TESS: 0.001 mag in 2019, about 0.05 mag in 2021"
+  },
+  {
+   "service": "OpenCitations and Crossref",
+   "query": "papers citing Zasche et al. 2023",
+   "result": "OpenCitations lists 3, Crossref counts 4. arXiv:2504.17298 and arXiv:2303.05272 (read) name the star only as an example; AJ 170, 331 (abstract) studies seven other binaries"
+  },
+  {
+   "service": "arXiv",
+   "query": "V907 Sco in all fields; control SS Lac",
+   "result": "1 paper (2302.04613); control 3 papers"
+  },
+  {
+   "service": "arXiv",
+   "query": "exact phrases: V0907 Sco, HD 163302, CD-34 12293, USNO-B1.0 0552-0610272, 2MASS J17565556-3445011, UCAC4 277-140995, GSC 07386-01185, TYC 7386-1185-1, TIC 261030551, the Gaia number, ASASSN-V J175655.79-344501.3",
+   "result": "tried, but the service throttled these queries: an empty answer does not count"
+  },
+  {
+   "service": "arXiv:2403.12041, arXiv:2604.04004 (eclipse timing of triples with TESS)",
+   "query": "full text searched for V907, TIC 261030551, HD 163302",
+   "result": "not named"
+  },
+  {
+   "service": "Web search",
+   "query": "V907 Sco, V907 Scorpii, HD 163302, TIC 261030551, TYC 7386-1185-1 with depth, timing, 2024 to 2026, outer period 144 days",
+   "result": "only the papers named here"
+  },
+  {
+   "service": "VSX (VizieR copy)",
+   "query": "position",
+   "result": "V0907 Sco, EA/DM, 3.7762049 d, 8.61 to 9.20 mag (V); no remark on new depths"
+  },
+  {
+   "service": "ASAS-SN catalogue (II/366 and names)",
+   "query": "position and name",
+   "result": "ASASSN-V J175655.79-344501.3, type VAR, no eclipse period (the star is too bright there)"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source id in gaia_source, nss_multiple_orbits, nss_two_body_orbit, nss_acceleration_astro, rvs_two_body_orbit, vari_eclipsing_binary",
+   "result": "one row in nss_multiple_orbits: inner orbit 3.776218 d, outer orbit 143.6106 +- 0.0258 d, eccentricity 0.443. No row in the other special tables"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases V907 Sco, V907 Scorpii, HD 163302, TIC 261030551; control SS Lac",
+   "result": "0 records; control 1"
+  },
+  {
+   "service": "Zenodo 25292580, 25451082, 25013090",
+   "query": "tables by position or Gaia number, descriptions by name",
+   "result": "not listed"
+  },
+  {
+   "service": "MAST",
+   "query": "TESS sectors at the position",
+   "result": "13, 39, 66, 91, 92, 93; nothing later than June 2025"
+  },
+  {
+   "service": "Skydex",
+   "query": "position against every table of the main branch (3.9 million positions, control CSS J120035 found); V907 Sco, HD 163302, TIC and Gaia number in all files of the copy of 2026-12-23, 10:42 UT",
+   "result": "nothing"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (no connection)",
+  "AAVSO observations of the star",
+  "full text of AJ 170, 331 and one or two further citing papers that could not be identified"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"V907 Sco\" OR full:\"V0907 Sco\" OR full:\"V907 Scorpii\" OR full:\"HD 163302\") AND database:astronomy",
+    "papers": 37
+   },
+   {
+    "query": "(full:\"CD-34 12293\" OR full:\"TIC 261030551\" OR full:\"TIC261030551\" OR full:\"261030551\" OR full:\"4042267470644838784\" OR full:\"TYC 7386-1185-1\" OR full:\"2MASS J17565556-3445011\" OR full:\"AllWISE J175655.55-344501.1\" OR full:\"UCAC4 277-140995\" OR full:\"0552-0610272\" OR full:\"ASASSN-V J175655.79-344501.3\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J175655\" OR full:\"J175656\" OR full:\"J17565556\" OR full:\"J175655.55\" OR full:\"J175655.79\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J1756-3445\" OR full:\"J1757-3445\") OR (full:J175655* AND full:3445*) OR (full:J175656* AND full:3445*) OR (full:\"17 56 55\" AND full:\"34 45 01\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"V907 Sco\" OR full:\"V0907 Sco\" OR full:\"V907 Scorpii\" OR full:\"HD 163302\") AND year:2023-2027",
+    "papers": 8
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2302.04613\") OR identifier:\"arXiv:2302.04613\")",
+    "papers": 6
+   },
+   {
+    "query": "(citations(bibcode:\"1999AJ....117..541L\") OR bibcode:\"1999AJ....117..541L\")",
+    "papers": 37
+   }
+  ]
+ }
+}

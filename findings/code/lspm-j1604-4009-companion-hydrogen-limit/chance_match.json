@@ -1,0 +1,26 @@
+{
+ "D": 2.8748814596378516,
+ "degrees_of_freedom": 3,
+ "random_omega_and_phase": {
+  "n": 20000,
+  "as_good": 1695,
+  "percent": 8.475000000000001
+ },
+ "random_phase": {
+  "n": 20000,
+  "as_good": 3467,
+  "percent": 17.335
+ },
+ "other_order": {
+  "n": 23,
+  "as_good": 0,
+  "lowest_D": 20.24474954993794
+ },
+ "other_stars": {
+  "n": 1128,
+  "as_good": 0,
+  "lowest_D": 102.2501783841283,
+  "similar_range": 24,
+  "similar_range_as_good": 0
+ }
+}

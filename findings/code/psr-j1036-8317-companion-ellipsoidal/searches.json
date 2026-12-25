@@ -1,0 +1,106 @@
+{
+ "star": "Companion of PSR J1036-8317 = Gaia DR4 5192229742737133696 (same number in DR3) = TIC 842590741",
+ "date": "2026-12-22 (EST); SIMBAD 2026-12-23",
+ "names_used": [
+  "PSR J1036-8317",
+  "J1036-8317",
+  "Gaia DR4/DR3 5192229742737133696",
+  "4FGL J1036.5-8318",
+  "position 159.16923 -83.29893"
+ ],
+ "found": [
+  {
+   "service": "Gaia DR4, gaia_source, spurious_signal, vari_classifier_result",
+   "result": "Flagged VARIABLE. spurious_signal lists 5.9679713 per day in G, twice the orbital frequency. Labelled ELL (ellipsoidal) with 0.938 by one classifier and 0.033 by the other. No row in vari_compact_companion, vari_eclipsing_binary or vari_short_timescale."
+  },
+  {
+   "service": "https://ethandavidmagalei.com/research/pulsars/ and https://github.com/edscott321/research-programs, folder soar-pulsars, commit fdbe722892 of 2026-10-22",
+   "result": "Twelve public SOAR/Goodman spectra of 2016-01-15: speed 248 +- 20 km/s, about 9,300 K, log g below 6.5, about 0.16 solar masses, tilt 56 degrees. Page, README and results read: no light curve and no mention of brightness changes of this star. The velocities are in soar-pulsars/results/pulsars.json there; not copied here."
+  },
+  {
+   "service": "Camilo et al. 2015, arXiv 1507.04451",
+   "result": "Discovery of the pulsar; companion probably a white dwarf; optical study suggested."
+  },
+  {
+   "service": "Venkatraman Krishnan et al. 2025, arXiv 2512.16161",
+   "result": "Identifies the Gaia star as the companion from magnitude and colour; NTT spectra taken. No light curve."
+  },
+  {
+   "service": "Moran et al. 2026, arXiv 2612.31509",
+   "result": "Gaia DR4 parallax and distance. No variability."
+  },
+  {
+   "service": "Skydex gaia-dr4-psr-j1957-2516-ellipsoidal (pull request 2188, 2026-12-18) and its repository",
+   "result": "Same method on PSR J1957+2516. This star is in the input list (t_psr.csv), not among the fitted stars (t_phase.csv)."
+  },
+  {
+   "service": "Mathur 2026, Zenodo 25173518",
+   "result": "Lists the DR4 star for this pulsar; not analysed."
+  },
+  {
+   "service": "ESO raw archive",
+   "result": "14 NTT spectra of 2025-03-28, programme 114.27Q8.001, spanning 5.2 hours, public since 2026-03-28. Not used here."
+  },
+  {
+   "service": "NOIRLab Astro Data Archive",
+   "result": "SOAR/Goodman frames of 2015-04-03/04, 2016-01-15 and 2016-01-16; DECam exposures of the region on 2014-06-01. Not used here."
+  },
+  {
+   "service": "MAST",
+   "result": "TESS (used here), GALEX and Swift UVOT images of the field. No Hubble or JWST data."
+  },
+  {
+   "service": "Fermi LAT third pulsar catalogue, arXiv 2307.11132, and Gaia DR3 pulsar positions, arXiv 2212.07178",
+   "result": "Both use the Gaia match of this star: a parallax distance of 2.16 (+0.65, -0.27) kpc, and its Gaia DR3 number. No light curve."
+  }
+ ],
+ "no_hit": [
+  {
+   "service": "SIMBAD (mirror simbad.idia.ac.za, by Gaia DR3 number, 2026-12-23)",
+   "result": "PSR J1036-8317, type pulsar, no variability type, 22 papers. All 22 checked by title, abstract and ADS full-text search, six of them in the text: radio timing, gamma-ray catalogues, gravitational-wave searches and pulsar positions; no optical light curve and no brightness change of the companion",
+   "control": "PSR J1738+0333 returned with 191 papers"
+  },
+  {
+   "service": "NASA ADS full text, names and Gaia number; theses; 'J1036-8317' with ellipsoidal, light curve or photometry",
+   "result": "8 papers name the pulsar, 1 the Gaia number; none has a light curve of the companion",
+   "control": "PSR J1738+0333 returned 321"
+  },
+  {
+   "service": "arXiv abstracts: pulsar with ellipsoidal, Gaia DR4, helium white dwarf, optical companion, to 2026-12-22",
+   "result": "None on this star's light"
+  },
+  {
+   "service": "Zenodo (open, restricted and embargoed records) and DataCite",
+   "result": "One record names the pulsar (23379254, a search for its birth cluster); no closed record matches by title or description"
+  },
+  {
+   "service": "GitHub repository search and Sourcegraph code search",
+   "result": "Only the pulsar list of Stellarium",
+   "control": "PSR J1738+0333 returned the same list and two others"
+  },
+  {
+   "service": "Skydex main branch (all files) and pull requests by title and text",
+   "result": "0 for the pulsar and for the Gaia number",
+   "control": "PSR J1957+2516 returned"
+  },
+  {
+   "service": "Gemini Observatory Archive",
+   "result": "0 within 1 arcmin",
+   "control": "PSR J1738+0333 returned 500 files"
+  },
+  {
+   "service": "SpiderCat v4, ATNF pulsar catalogue 2.7.0, neutron star mass list (MPIfR), list of Galactic millisecond pulsars (UMD)",
+   "result": "No optical light curve of this companion listed; the UMD list has the radio orbit only"
+  }
+ ],
+ "could_not_be_reached": [
+  "NOIRLab Source Catalog and Legacy Survey tables (database without free connections on every try)",
+  "GitHub code search (needs an account); grep.app (browser check)",
+  "Public list of LAT-detected pulsars (SLAC Confluence); the web lists of millisecond pulsars at WVU"
+ ],
+ "not_checked": [
+  "Files inside Zenodo records",
+  "Proposals and observing logs beyond the archives above",
+  "Papers that name the pulsar only in gamma-ray or gravitational-wave tables were not read in full"
+ ]
+}

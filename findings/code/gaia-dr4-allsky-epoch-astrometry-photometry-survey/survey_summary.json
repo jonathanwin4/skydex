@@ -1,0 +1,174 @@
+{
+  "survey": "Gaia DR4 All-Sky Epoch Astrometry and Epoch Photometry Survey",
+  "release_date": "2026-12-22",
+  "archive_coverage": {
+    "gaia_source_compact_catalog": {
+      "files_scanned": 2813,
+      "files_total": 2813,
+      "file_errors": 0,
+      "compact_stars_selected": 1197281,
+      "white_dwarfs": 1141426,
+      "hot_subdwarfs_blue_stragglers": 55855
+    },
+    "epoch_photometry_allsky": {
+      "files_scanned": 33470,
+      "files_total": 33470,
+      "file_errors": 0,
+      "sources_total": 2751275248,
+      "sources_clean": 1314657127,
+      "compact_stars_swept": 1197281,
+      "compact_dip_triggers": 31001,
+      "compact_non_variable_triggers": 12709,
+      "compact_gaia_ecl_overlap": 919,
+      "blind_field_dip_triggers": 518023,
+      "ztf_dr24_priority_targets": 3095,
+      "ztf_dr24_matched_targets": 1976,
+      "ztf_dr24_pixels_scanned": 1320
+    },
+    "epoch_astrometry_golden_sample_allsky": {
+      "files_scanned": 12435,
+      "files_total": 12435,
+      "file_errors": 0,
+      "sources_total_g_lt_16": 77326234,
+      "sources_clean": 70858395,
+      "scan_angle_2psi_3psi_blends_vetoed": 1194869,
+      "stage1_triggers": 3229940,
+      "stage2_fine_fits": 531401,
+      "stage2_survivors_tap_enriched": 3361
+    }
+  },
+  "controls_and_null_calibration": {
+    "astrometry_blind_bh_controls_g_lt_16": {
+      "in_search_window_p_ge_90d": 15,
+      "recovered_p_ge_90d": 13,
+      "recovery_fraction_p_ge_90d": 0.8667,
+      "in_window_p_gt_170d": 13,
+      "recovered_p_gt_170d": 13,
+      "recovery_fraction_p_gt_170d": 1.0,
+      "in_window_p_gt_205d_non_alias": 12,
+      "recovered_p_gt_205d_non_alias": 12,
+      "recovery_fraction_p_gt_205d_non_alias": 1.0,
+      "out_of_range_p_lt_90d": 2,
+      "missed_short_period_edge": [
+        "Gaia-BH11",
+        "Gaia-BH22"
+      ],
+      "blind_rediscovery_unmodeled_nss": {
+        "name": "OpenOrbit BH 32 (Ceratosaurus)",
+        "source_id": 1960994248163670912,
+        "P_true_d": 684.5,
+        "P_rec_d": 684.7,
+        "period_rel_error_pct": 0.029,
+        "e_true": 0.616,
+        "e_rec": 0.61,
+        "M2_cetin95_Msun": 9.63,
+        "M2_opt_Msun": 13.11
+      }
+    },
+    "astrometry_shuffled_residual_nulls": {
+      "pilot_trials": 200,
+      "pilot_false_positives": 0,
+      "pilot_max_dchi2": 28.1,
+      "allsky_trials": 123681,
+      "allsky_pre_jackknife_ge_69": 53,
+      "allsky_pre_jackknife_rate_pct": 0.0429,
+      "jackknife_veto": "JK1 >= 69, JK2 >= 50, |delta_a0|/a0 < 0.35 eliminates single-transit outliers"
+    },
+    "photometry_joint_gaia_ztf_controls": {
+      "pilot_controls_rank1_recovered": [
+        "SDSS J0821+4559 (2.7 ppm)",
+        "QS Vir (0.9 ppm)"
+      ],
+      "pilot_duty_cycle_misses": [
+        "WD 1856+534 (0 dips in 78 Gaia visits)",
+        "CSS 41177 (0 dips in 45 Gaia visits)"
+      ],
+      "synthetic_gaia_only_injection_top10_rate": 0.66,
+      "production_shuffled_time_null_trials": 98,
+      "production_shuffled_time_null_pass": 0,
+      "production_shuffled_null_max_snr": 25.1,
+      "known_eclipsing_wd_blind_recoveries": 5
+    }
+  },
+  "astrometry_funnel": {
+    "stage2_survivors_total": 3361,
+    "in_gaia_dr4_bh_two_body_orbit": 35,
+    "in_gaia_dr4_nss_two_body_orbit": 1427,
+    "in_gaia_dr4_nss_two_body_orbit_supp": 16,
+    "in_gaia_dr4_nss_acceleration_only": 117,
+    "completely_unmodeled_in_nss": 1766,
+    "clean_novel_pool": 618,
+    "bounded_e_jackknife_cetin_survivors": 66,
+    "matched_dec2026_blackholeatlas": 2,
+    "visually_demoted_edge_eccentricity_artifacts": 4,
+    "visually_verified_unpublished_dark_companions": 6,
+    "headline_metalpoor_candidate": {
+      "source_id": 4574055683941436288,
+      "twomass_id": "2MASS 17194583+2642480",
+      "desi_dr1_targetid": 2305843043292433439,
+      "desi_dr1_mjd": 59744.29,
+      "desi_dr1_obs_date": "2022-06-14",
+      "desi_dr1_rv_kms": -131.43,
+      "desi_dr1_rv_err_kms": 0.68,
+      "desi_dr1_feh": -1.70,
+      "desi_dr1_alphafe": 0.37,
+      "desi_dr1_teff_K": 5768.1,
+      "desi_dr1_logg": 4.41,
+      "M1_ref_Msun": 0.75,
+      "M1_sensitivity_range_Msun": [
+        0.75,
+        0.95
+      ],
+      "M2_opt_Msun": 4.52,
+      "M2_opt_range_Msun": [
+        4.52,
+        4.78
+      ],
+      "M2_cetin95_floor_Msun": 2.26,
+      "P_opt_d": 3489.8,
+      "e_opt": 0.349,
+      "a0_mas": 5.938,
+      "orbital_phase_coverage_fraction": 0.548,
+      "predicted_rv_semiamplitude_kms_over_sini": 22.4,
+      "dchi2_scaled": 10129.5,
+      "jk2_dchi2": 8882.2,
+      "s_orb": 1.0,
+      "max_abs_r9_sigma": 2.35,
+      "n_transits": 110
+    }
+  },
+  "photometry_funnel": {
+    "confirmed_unique_multi_survey_systems": 14,
+    "uncataloged_eclipsing_white_dwarfs": 3,
+    "prior_period_eclipsing_white_dwarfs": 1,
+    "period_corrected_field_eclipsing_binaries": 2,
+    "known_eclipsing_wd_blind_recoveries": 5,
+    "visually_demoted_aperiodic_or_alias_dippers": 3,
+    "prior_period_wd_eclipse_confirmation": {
+      "source_id": 4409006786607484672,
+      "wdj_name": "WDJ161752.97+015840.92",
+      "prior_catalog_credit": "Jocelyn Legault (@joce), Skydex PR 2340 (2026-12-19), P = 0.08530153 d",
+      "P_d": 0.08530146,
+      "P_min": 122.8341,
+      "P_hr": 2.047,
+      "eclipse_fwhm_min": 5.0,
+      "faint_points_within_3min": [
+        13,
+        15
+      ],
+      "reflection_cos1": {
+        "ztf_g": [-0.030, 0.005],
+        "ztf_r": [-0.085, 0.005],
+        "ztf_i": [-0.114, 0.014],
+        "gaia_G": [-0.065, 0.002],
+        "gaia_BP": [-0.058, 0.024],
+        "gaia_RP": [-0.081, 0.039]
+      },
+      "residual_4p09h_alias_gaia_G_cos": [0.001, 0.002],
+      "companion_radius_lower_limit_Rsun": [0.074, 0.101],
+      "classification": "irradiated_bd_or_low_mass_mdwarf_candidate",
+      "bp_rp": -0.258,
+      "mg_abs": 9.16
+    }
+  }
+}

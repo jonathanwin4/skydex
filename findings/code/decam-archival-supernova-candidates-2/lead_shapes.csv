@@ -1,0 +1,17 @@
+kind,chi2,n,z,peak_abs_mag_B,extra_dust_ebv,template,distance
+IIn,77.0,11,0.146,-20.2,0.2,v19-2006aa-corr,fixed at the galaxy's redshift
+II,90.5,11,0.146,-20.1,0.1,v19-2013fs-corr,fixed at the galaxy's redshift
+IIb,106.8,11,0.146,-21.0,0.1,v19-1993j-corr,fixed at the galaxy's redshift
+Ic,121.7,11,0.146,-23.0,0.0,v19-1994i-corr,fixed at the galaxy's redshift
+Ic-BL,126.5,11,0.146,-22.1,0.0,v19-2002ap-corr,fixed at the galaxy's redshift
+Ib,138.6,11,0.146,-22.2,0.0,v19-2009jf-corr,fixed at the galaxy's redshift
+Ia-91bg,194.3,11,0.146,-21.5,0.0,nugent-sn91bg,fixed at the galaxy's redshift
+Ia,222.1,11,0.146,-22.7,0.0,salt3,fixed at the galaxy's redshift
+II,17.1,11,0.02,-15.0,0.0,nugent-sn2p,free
+IIn,66.0,11,0.645,-23.5,0.15,v19-2011ht-corr,free
+Ic,73.9,11,0.02,-17.3,0.0,v19-2007gr-corr,free
+IIb,85.0,11,0.023,-17.6,0.0,v19-2008ax-corr,free
+Ic-BL,95.2,11,0.02,-16.1,0.0,v19-2002ap-corr,free
+Ib,98.3,11,0.02,-16.6,0.0,v19-2009jf-corr,free
+Ia,121.8,11,0.503,-25.1,0.0,salt3,free
+Ia-91bg,187.5,11,0.02,-18.0,0.0,nugent-sn91bg,free

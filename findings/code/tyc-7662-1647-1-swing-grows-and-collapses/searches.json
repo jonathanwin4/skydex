@@ -1,0 +1,147 @@
+{
+ "object": "TYC 7662-1647-1 = TIC 185024046 = ASAS J083357-3831.7 = 2MASS J08335737-3831400 = Gaia DR3 and DR4 5529523007785725824",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that this star's swing grows and collapses?",
+ "answer": "No earlier report found. The star is a known variable with one period and one swing in each catalogue.",
+ "searches": [
+  {
+   "service": "VizieR, all tables by position (Harvard mirror)",
+   "query": "5 arcsec",
+   "result": "339 tables and catalogues answer; the variable star lists among them are named below"
+  },
+  {
+   "service": "VSX (VizieR copy)",
+   "query": "5 arcsec",
+   "result": "ASAS J083357-3831.7, type RS (spotted star), 1.63821 d, 10.65 to 11.13 mag"
+  },
+  {
+   "service": "Gaia DR3 vari_cepheid (I/358) and Gaia DR4 vari_cepheid",
+   "query": "position; source number",
+   "result": "DCEP, first overtone, 1.638017 d (DR3), 1.63825 +- 0.00013 d (DR4); one swing each (DR4: 0.122 mag in G); not in the DR3 lists of rotating, eclipsing or RR Lyrae stars"
+  },
+  {
+   "service": "ASAS-SN variable stars (VizieR II/366)",
+   "query": "5 arcsec",
+   "result": "ASASSN-V J083357.47-383140.3, type L (irregular), 0.36 mag, no period"
+  },
+  {
+   "service": "Bochum Galactic Disk Survey (J/AN/336/590)",
+   "query": "5 arcsec",
+   "result": "GDS_J0833573-383140, in the list of measured stars; no type or period"
+  },
+  {
+   "service": "Gavras et al. (J/A+A/674/A22), Maiz Apellaniz et al. (J/A+A/677/A137)",
+   "query": "5 arcsec",
+   "result": "repeat VSX (RS) and Gaia (Cepheid)"
+  },
+  {
+   "service": "GCVS, ASAS-SN II/366 other tables, J/A+A/674/A17, J/A+A/618/A30, J/AcA/71/205 (VizieR)",
+   "query": "5 arcsec",
+   "result": "not listed or table not served"
+  },
+  {
+   "service": "arXiv",
+   "query": "exact phrases, 11 seconds apart: TYC 7662-1647-1; TIC 185024046; ASAS J083357-3831.7; J083357-3831.7; 083357-3831.7; 5529523007785725824; J08335737-3831400; GSC 07662-01647 (control V473 Lyr: 5 papers)",
+   "result": "0 hits each"
+  },
+  {
+   "service": "arXiv",
+   "query": "Cepheid with amplitude modulation and Galactic; strong modulation; Blazhko and overtone; variable amplitude; amplitude and disappear: titles read",
+   "result": "V473 Lyrae papers; this search does not find every such star (ASAS J103158-5814.7 stands in the text of arXiv:2405.19840)"
+  },
+  {
+   "service": "VELOCE Cepheids: Anderson et al. 2024 (J/A+A/686/A177, all tables), Shetye et al. 2024 (J/A+A/690/A284, all tables, and the text of arXiv:2405.19840)",
+   "query": "whole tables by number, name and position (controls ASAS J103158-5814.7 and V473 Lyr: found)",
+   "result": "our star not listed. ASAS J103158-5814.7 = Gaia 5351436724362450304 has strongly changing swings, reminiscent of V473 Lyrae in the words of the paper"
+  },
+  {
+   "service": "arXiv:2510.05017 (overtone Cepheids with TESS) and arXiv:2612.03559 (Gaia DR4 Cepheids), full text and printed tables",
+   "query": "TYC, TIC, Gaia and ASAS numbers",
+   "result": "star not named; the electronic tables of the Gaia paper were not opened"
+  },
+  {
+   "service": "OGLE list of classical Cepheids in the Milky Way (allGalCep.listID)",
+   "query": "whole list by position and Gaia number (control: V473 Lyr, found)",
+   "result": "not listed"
+  },
+  {
+   "service": "Crossref",
+   "query": "title search for ASAS 160125-5150.3",
+   "result": "ASAS 160125-5150.3, Berdnikov et al. 2017, doi:10.1007/s10509-017-3088-x; abstract at the publisher: first overtone, cycle of 1242 +- 10 days"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: TYC 7662-1647-1; TYC 7662-01647-1; GSC 07662-01647; TIC 185024046; 5529523007785725824; J083357-3831.7; 083357-3831.7; J08335737-3831400; J083357.38-383140.0; J083357.47-383140.3; 258-030804; 0514-0151211; J0833573-383140 (control RR Lyrae: 205 hits)",
+   "result": "0 hits each"
+  },
+  {
+   "service": "Skydex main, copy of 2026-12-23",
+   "query": "position in 14,390 text files (control: TIC 272824008, found)",
+   "result": "no entry"
+  },
+  {
+   "service": "Not searched yet",
+   "query": "ASAS-SN light curve",
+   "result": ""
+  },
+  {
+   "service": "Not reached",
+   "query": "SIMBAD, KELT and SuperWASP light curves",
+   "result": "no answer from the servers"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"TYC 7662-1647-1\" OR full:\"TYC 7662-01647-1\" OR full:\"ASAS J083357-3831.7\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J083357\" OR full:\"J08335737\" OR full:\"J083357.38\" OR full:\"J083357.47\" OR full:\"J0833573\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J0833-3831\" OR full:\"J0834-3832\") OR (full:J083357* AND full:3831*) OR (full:\"08 33 57\" AND full:\"38 31 40\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"ASAS J103158-5814.7\" OR full:\"103158-5814.7\" OR full:\"TYC 8613-2416-1\" OR full:\"5351436724362450304\")",
+    "papers": 4
+   },
+   {
+    "query": "(full:\"J103158\" OR full:\"J103157\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "((full:\"J1031-5814\" OR full:\"J1032-5815\") OR (full:J103158* AND full:5814*) OR (full:J103157* AND full:5814*) OR (full:\"10 31 58\" AND full:\"58 14 42\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(abs:\"Cepheid\" OR abs:\"Cepheids\") AND (abs:\"modulated amplitude\" OR abs:\"amplitude modulation\" OR abs:\"strongly modulated\" OR abs:\"amplitude changes\" OR abs:\"amplitude variations\" OR abs:\"variable amplitude\" OR abs:\"Blazhko\" OR abs:\"modulated pulsation\" OR abs:\"amplitude growth\") AND year:2005-2027",
+    "papers": 163
+   },
+   {
+    "query": "(full:\"V473 Lyr\" OR full:\"V473 Lyrae\") AND year:2012-2027",
+    "papers": 53
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1406.0494\") OR identifier:\"arXiv:1406.0494\")",
+    "papers": 29
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2405.19840\") OR identifier:\"arXiv:2405.19840\")",
+    "papers": 17
+   },
+   {
+    "query": "(full:\"160125-5150.3\" OR full:\"J160125-5150\")",
+    "papers": 4
+   },
+   {
+    "query": "(full:\"TIC 185024046\" OR full:\"TIC185024046\" OR full:\"185024046\" OR full:\"5529523007785725824\" OR full:\"2MASS J08335737-3831400\" OR full:\"AllWISE J083357.38-383140.0\" OR full:\"ASASSN-V J083357.47-383140.3\" OR full:\"UCAC4 258-030804\" OR full:\"0514-0151211\" OR full:\"GSC 07662-01647\" OR full:\"083357-3831.7\" OR full:\"J08335737-3831400\")",
+    "papers": 0
+   }
+  ]
+ }
+}

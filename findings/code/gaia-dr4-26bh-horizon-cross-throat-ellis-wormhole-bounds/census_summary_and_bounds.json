@@ -1,0 +1,748 @@
+{
+  "horizon_absence_xray_stack": {
+    "n_bhs": 26,
+    "n_controls": 260,
+    "n_bhs_xray_detected": 1,
+    "detected_bhs": [
+      {
+        "name": "Gaia-BH10",
+        "source_id": 2047645660063606144,
+        "ra": 297.72719,
+        "dec": 35.6969,
+        "P_d": 1820.084,
+        "e": 0.146,
+        "m1_msun": 0.45,
+        "m2_msun": 8.877,
+        "G_mag": 16.44,
+        "bp_rp": 0.169,
+        "stype": "sdB/stripped",
+        "dist_pc": 2609.39,
+        "M_G": 3.95,
+        "teff": 15027.0,
+        "R_star": 1.312,
+        "L_star": 78.947,
+        "a_au": 6.141,
+        "rp_au": 5.2447,
+        "mdot_wind_msun_yr": 1e-11,
+        "v_wind_kms": 1200.0,
+        "mdot_bhl_msun_yr": 7.235420318150802e-16,
+        "mdot_bhl_peri_msun_yr": 7.235420318150802e-16,
+        "L_surf_eta0057_erg_s": 2.3355819095850517e+30,
+        "T_obs_K": 91684.0,
+        "kT_keV": 0.0079,
+        "detected": true,
+        "fx_cgs": 3.0999999999999994e-14,
+        "xray_src": "2SXPS",
+        "xray_sep": 0.35,
+        "in_erass1_west": false,
+        "gal_l": 70.98,
+        "gal_b": 4.62,
+        "L_x_erg_s": 2.5255189733317792e+31,
+        "log_Lx_Lbol": -4.078,
+        "eta_surf_limit": 0.6163542408387935,
+        "eta_surf_peri_limit": 0.6163542408387935,
+        "W1": null,
+        "W2": null,
+        "W3": null,
+        "J_2mass": "16.104",
+        "K_2mass": "15.096",
+        "FUV": null,
+        "NUV": null
+      }
+    ],
+    "coronal_control_table": {
+      "tight_P_lt_10d": {
+        "bh": {
+          "n_total": 1,
+          "n_detected": 0,
+          "det_frac": 0.0,
+          "med_Lx_det": null,
+          "med_log_Lx_Lbol_det": null
+        },
+        "ctrl": {
+          "n_total": 10,
+          "n_detected": 8,
+          "det_frac": 0.8,
+          "med_Lx_det": 6.31486089131196e+29,
+          "med_log_Lx_Lbol_det": -3.099
+        }
+      },
+      "med_P_10_100d": {
+        "bh": {
+          "n_total": 1,
+          "n_detected": 0,
+          "det_frac": 0.0,
+          "med_Lx_det": null,
+          "med_log_Lx_Lbol_det": null
+        },
+        "ctrl": {
+          "n_total": 10,
+          "n_detected": 0,
+          "det_frac": 0.0,
+          "med_Lx_det": null,
+          "med_log_Lx_Lbol_det": null
+        }
+      },
+      "wide_P_ge_100d": {
+        "bh": {
+          "n_total": 24,
+          "n_detected": 1,
+          "det_frac": 0.0417,
+          "med_Lx_det": 2.5255189733317792e+31,
+          "med_log_Lx_Lbol_det": -4.078
+        },
+        "ctrl": {
+          "n_total": 240,
+          "n_detected": 0,
+          "det_frac": 0.0,
+          "med_Lx_det": null,
+          "med_log_Lx_Lbol_det": null
+        }
+      },
+      "all_periods": {
+        "bh": {
+          "n_total": 26,
+          "n_detected": 1,
+          "det_frac": 0.0385,
+          "med_Lx_det": 2.5255189733317792e+31,
+          "med_log_Lx_Lbol_det": -4.078
+        },
+        "ctrl": {
+          "n_total": 260,
+          "n_detected": 8,
+          "det_frac": 0.0308,
+          "med_Lx_det": 6.31486089131196e+29,
+          "med_log_Lx_Lbol_det": -3.099
+        }
+      }
+    },
+    "eta_95_stack_all_undet_bhl": 1.6521415608436914e-06,
+    "eta_95_stack_wide_mean_bhl": 1.6589785877790328e-06,
+    "eta_95_stack_peri_bhl": 1.3587349370446585e-06,
+    "mdot_bhl_dex_span": 6.86,
+    "top_5_tightest_eta": [
+      {
+        "name": "Gaia-BH15",
+        "eta_surf_limit": 1.7381400863869211e-06,
+        "mdot_bhl": 2.4035653299979398e-09,
+        "Lx": 2.365904381954512e+32,
+        "src": "RASS_2RXS_UL"
+      },
+      {
+        "name": "Gaia-BH2",
+        "eta_surf_limit": 7.613538563914448e-05,
+        "mdot_bhl": 6.261057360165807e-14,
+        "Lx": 2.6995459015296904e+29,
+        "src": "Chandra_20ks_Rodriguez24"
+      },
+      {
+        "name": "Gaia-BH3",
+        "eta_surf_limit": 9.02960873255616e-05,
+        "mdot_bhl": 2.7320452455029243e-14,
+        "Lx": 1.3970543484168695e+29,
+        "src": "Chandra_10ks_Cappelluti24"
+      },
+      {
+        "name": "Gaia-BH4",
+        "eta_surf_limit": 0.0004008858674011816,
+        "mdot_bhl": 1.64879885957282e-13,
+        "Lx": 3.743216154721171e+30,
+        "src": "eRASS1_UL"
+      },
+      {
+        "name": "Gaia-BH1",
+        "eta_surf_limit": 0.0008624506184387328,
+        "mdot_bhl": 6.929720677174968e-16,
+        "Lx": 3.3845929800212904e+28,
+        "src": "Chandra_40ks_Rodriguez24"
+      }
+    ],
+    "gaia_bh10_swift_2sxps_notes": {
+      "source_name": "2SXPS J195054.5+354149",
+      "sep_arcsec": 0.35,
+      "exposure_ks": 23.0,
+      "detect_flag": 0,
+      "hr1": 0.735,
+      "soft_0p3_1kev_counts": 0,
+      "flux_erg_cm2_s": 3.39e-14,
+      "flux_err_erg_cm2_s": 1.45e-14,
+      "p_chance_across_26_bhs": 0.0012
+    }
+  },
+  "dai_stojkovic_26bh_orbits": {
+    "n_bhs_fitted": 26,
+    "n_controls_fitted": 45,
+    "prior_work_context": "First valid stellar-mass Dai-Stojkovic bound; supersedes Simonetti+2021 HR 6819 bound (debunked by Frost+2022 arXiv:2203.01359: no BH).",
+    "bh_vs_control_stats": {
+      "bh_med_dchi2_sec": 2.04,
+      "ctrl_med_dchi2_sec": 1.09,
+      "ctrl_p95_dchi2_sec": 6.5,
+      "ctrl_p99_dchi2_sec": 8.59,
+      "n_bh_gt_ctrl_p99_sec": 2,
+      "ks_sec_p": 0.1157,
+      "mw_sec_p_greater": 0.045,
+      "bh_med_dchi2_per": 5.56,
+      "ctrl_med_dchi2_per": 5.4,
+      "ctrl_p95_dchi2_per": 11.7,
+      "ctrl_p99_dchi2_per": 16.59,
+      "n_bh_gt_ctrl_p99_per": 1,
+      "ks_per_p": 0.183,
+      "mw_per_p_greater": 0.2296,
+      "bh_med_peri_apa_ratio": 0.906,
+      "ctrl_med_peri_apa_ratio": 0.894,
+      "ks_peri_p": 0.7385
+    },
+    "catalog_gof_audit": {
+      "n_bh": 26,
+      "n_ctrl": 250,
+      "bh_med_gof": 0.198,
+      "ctrl_med_gof": 0.178,
+      "ks_gof_p": 0.4504
+    },
+    "bounds_external_dipole_da_over_akep": {
+      "tightest_single_bh": "Gaia-BH4",
+      "tightest_single_bh_95ul": 2.592623583694195e-07,
+      "top_5_tightest_bhs": [
+        {
+          "name": "Gaia-BH4",
+          "da_akep_95ul": 2.592623583694195e-07,
+          "channel": "AL_ASTRO",
+          "P_d": 1.8778
+        },
+        {
+          "name": "Gaia-BH17",
+          "da_akep_95ul": 5.391095304756188e-06,
+          "channel": "AL_ASTRO",
+          "P_d": 21.6467
+        },
+        {
+          "name": "Gaia-BH22",
+          "da_akep_95ul": 7.767603858226021e-05,
+          "channel": "AL_ASTRO",
+          "P_d": 104.1797
+        },
+        {
+          "name": "Gaia-BH1",
+          "da_akep_95ul": 9.894612268837976e-05,
+          "channel": "AL_ASTRO",
+          "P_d": 185.3367
+        },
+        {
+          "name": "Gaia-BH11",
+          "da_akep_95ul": 0.0002153383401541263,
+          "channel": "AL_ASTRO",
+          "P_d": 164.2059
+        }
+      ],
+      "median_26bh_95ul": 0.006920526282334775,
+      "population_combined_95ul": 1.3839329354499843e-07,
+      "median_periodic_95ul": 0.6829903516317777
+    },
+    "bounds_radial_monopole_da_over_akep": {
+      "tightest_single_bh": "Gaia-BH4",
+      "tightest_single_bh_95ul": 0.000167454175333078,
+      "top_5_tightest_bhs": [
+        {
+          "name": "Gaia-BH4",
+          "da_rad_95ul": 0.000167454175333078,
+          "P_d": 1.8778
+        },
+        {
+          "name": "Gaia-BH17",
+          "da_rad_95ul": 0.001314215511487909,
+          "P_d": 21.6467
+        },
+        {
+          "name": "Gaia-BH12",
+          "da_rad_95ul": 0.004008414018848986,
+          "P_d": 1788.6911
+        },
+        {
+          "name": "Gaia-BH22",
+          "da_rad_95ul": 0.0046246279798373945,
+          "P_d": 104.1797
+        },
+        {
+          "name": "Gaia-BH1",
+          "da_rad_95ul": 0.004734015570445478,
+          "P_d": 185.3367
+        }
+      ],
+      "median_26bh_95ul": 0.01885837328716862,
+      "population_combined_95ul": 0.00010939330804899125
+    },
+    "synthetic_injections": {
+      "1e-04": {
+        "eps_injected": 0.0001,
+        "n_bhs_tested": 26,
+        "sec_recovered_dchi2_ge_16": 2,
+        "sec_recovery_frac": 0.0769,
+        "per_recovered_dchi2_ge_20": 0,
+        "per_recovery_frac": 0.0,
+        "median_recovered_da_akep": 0.0010953091158509695
+      },
+      "1e-03": {
+        "eps_injected": 0.001,
+        "n_bhs_tested": 26,
+        "sec_recovered_dchi2_ge_16": 6,
+        "sec_recovery_frac": 0.2308,
+        "per_recovered_dchi2_ge_20": 0,
+        "per_recovery_frac": 0.0,
+        "median_recovered_da_akep": 0.0012144252574252151
+      },
+      "1e-02": {
+        "eps_injected": 0.01,
+        "n_bhs_tested": 26,
+        "sec_recovered_dchi2_ge_16": 13,
+        "sec_recovery_frac": 0.5,
+        "per_recovered_dchi2_ge_20": 0,
+        "per_recovery_frac": 0.0,
+        "median_recovered_da_akep": 0.008629460475212295
+      }
+    }
+  },
+  "galactic_ellis_repulsive_microlensing": {
+    "total_ogle_ews_alerts": 22218,
+    "eligible_catalog_sample": 3668,
+    "fetched_light_curves": 3643,
+    "analyzed_clean_baseline": 2918,
+    "dual_wing_covered": 1423,
+    "initial_stiff_baseline_ellis_triggers": 16,
+    "forensic_vetted_ellis_survivors": 0,
+    "repulsive_survivors": 0,
+    "wing_null_controls": {
+      "real_z_sym_ge_2p5": 170,
+      "inverted_z_sym_ge_2p5": 54,
+      "shifted_z_sym_ge_2p5": 44
+    },
+    "stiff_baseline_injections": {
+      "ellis_n": 792,
+      "ellis_recovered": 606,
+      "ellis_eff": 0.7652,
+      "ellis_eff_fs_ge_0p6": 0.8065,
+      "ellis_eff_fs_lt_0p6": 0.6959,
+      "rep_n": 334,
+      "rep_recovered": 328,
+      "rep_eff": 0.982,
+      "pspl_n": 396,
+      "pspl_fpr_ellis": 0.0,
+      "pspl_fpr_rep": 0.0,
+      "var_n": 395,
+      "var_fpr_ellis": 0.03797
+    },
+    "free_local_baseline_end_to_end_injections": {
+      "n_injected_with_seasonal_offset": 400,
+      "seasonal_offset_range_pct": 1.5,
+      "ellis_eff_all": 0.33,
+      "ellis_eff_fs_ge_0p6": 0.3771
+    },
+    "bounds": {
+      "f_ellis_90_ul": 0.004903,
+      "f_ellis_95_ul": 0.006379,
+      "f_repulsive_90_ul": 0.000804,
+      "f_repulsive_95_ul": 0.001045
+    },
+    "gaia_dr4_vari_microlensing_crosscheck": {
+      "total_gaia_vari_microlensing": 1359,
+      "ogle_gaia_overlaps": 406,
+      "pilot_joint_events": 5,
+      "joint_ellis_survivors": 0,
+      "med_dchi2_phot": -5.76,
+      "med_dchi2_ast": -0.03
+    }
+  },
+  "cosmological_ellis_strong_lensing": {
+    "euclid_dr1_eclipse": {
+      "n_total": 15071,
+      "n_grade_a": 6073,
+      "n_grade_b": 8998,
+      "n_missing_vis_lp": 62,
+      "n_missing_sersic": 103,
+      "n_union_missing": 103,
+      "n_recovered_in_euclid_mer": 101,
+      "n_recovered_in_allwise": 83,
+      "n_truly_dark_ellis_survivors": 0,
+      "theta_e_median": 0.9261,
+      "theta_e_p05": 0.4835,
+      "theta_e_p95": 2.3265,
+      "truly_dark_list": []
+    },
+    "gaia_dr4_grav_lens": {
+      "input_sources_total": 4583376,
+      "known_lens_recovery": "7/8",
+      "known_details": [
+        {
+          "name": "Q0957+561",
+          "recovered_components": 4,
+          "recovered": true
+        },
+        {
+          "name": "PG1115+080",
+          "recovered_components": 4,
+          "recovered": true
+        },
+        {
+          "name": "HE0435-1223",
+          "recovered_components": 5,
+          "recovered": true
+        },
+        {
+          "name": "RXJ1131-1231",
+          "recovered_components": 5,
+          "recovered": true
+        },
+        {
+          "name": "SDSSJ1001+5027",
+          "recovered_components": 2,
+          "recovered": true
+        },
+        {
+          "name": "WFI2033-4723",
+          "recovered_components": 5,
+          "recovered": true
+        },
+        {
+          "name": "B1608+656",
+          "recovered_components": 0,
+          "recovered": false
+        },
+        {
+          "name": "HE1104-1805",
+          "recovered_components": 2,
+          "recovered": true
+        }
+      ],
+      "top_qso_doublets_fetched": 400,
+      "clean_high_b_doublets": 41,
+      "legacy_footprint_checked": 22,
+      "legacy_with_extended_galaxy": 16,
+      "legacy_psf_only": 6,
+      "psf_only_pm_vetted_stars": 3,
+      "psf_only_followup_candidates": [
+        "DR4Gaia024848.715+191330.49",
+        "DR4Gaia013542.849+190547.79",
+        "DR4Gaia024856.072+061312.66"
+      ]
+    },
+    "cosmo_bounds_takahashi_asada_2013": {
+      "formula": "theta_E^3 = (pi a^2 / 4) D_LS / (D_L^2 D_S) (Takahashi & Asada 2013)",
+      "units_a": "h^-1 pc",
+      "units_n": "h^3 Mpc^-3 (95% CL)",
+      "euclid_sep_range_arcsec": [
+        1.0,
+        4.7
+      ],
+      "gaia_sep_range_arcsec": [
+        0.5,
+        6.0
+      ],
+      "sqls_sep_range_arcsec": [
+        1.0,
+        20.0
+      ],
+      "N_sqls": 50836.0,
+      "N_gaia_eff_assumed": 1200000.0,
+      "N_euclid_eff_assumed": 5000000.0,
+      "validation_ratio_to_published_sqls": [
+        1.078,
+        2.188
+      ],
+      "curves": [
+        {
+          "a_hinv_pc": 0.1,
+          "n95_sqls_2013": 1105.1138095660485,
+          "n95_gaia_dr4": 1.5681905787463282,
+          "n95_euclid_dr1": 2.21785287858405
+        },
+        {
+          "a_hinv_pc": 0.1334,
+          "n95_sqls_2013": 495.84928989129673,
+          "n95_gaia_dr4": 0.6519464287696971,
+          "n95_euclid_dr1": 0.9218468794223917
+        },
+        {
+          "a_hinv_pc": 0.1778,
+          "n95_sqls_2013": 200.1437103057421,
+          "n95_gaia_dr4": 0.270575261543407,
+          "n95_euclid_dr1": 0.3911344980199632
+        },
+        {
+          "a_hinv_pc": 0.2371,
+          "n95_sqls_2013": 83.98164208818578,
+          "n95_gaia_dr4": 0.11178299833715745,
+          "n95_euclid_dr1": 0.1630409338710716
+        },
+        {
+          "a_hinv_pc": 0.3162,
+          "n95_sqls_2013": 35.027034851837925,
+          "n95_gaia_dr4": 0.045988012546731065,
+          "n95_euclid_dr1": 0.0683196903373919
+        },
+        {
+          "a_hinv_pc": 0.4217,
+          "n95_sqls_2013": 14.64651984348005,
+          "n95_gaia_dr4": 0.018733575407480656,
+          "n95_euclid_dr1": 0.028454861738194347
+        },
+        {
+          "a_hinv_pc": 0.5623,
+          "n95_sqls_2013": 6.0815627394215195,
+          "n95_gaia_dr4": 0.007563548492723337,
+          "n95_euclid_dr1": 0.011798869443754273
+        },
+        {
+          "a_hinv_pc": 0.7499,
+          "n95_sqls_2013": 2.513676000947215,
+          "n95_gaia_dr4": 0.003019708047391561,
+          "n95_euclid_dr1": 0.004878263087400693
+        },
+        {
+          "a_hinv_pc": 1.0,
+          "n95_sqls_2013": 1.0341410902960702,
+          "n95_gaia_dr4": 0.001193498393646583,
+          "n95_euclid_dr1": 0.0020031991615039185
+        },
+        {
+          "a_hinv_pc": 1.3335,
+          "n95_sqls_2013": 0.42200857182913637,
+          "n95_gaia_dr4": 0.00047038324949551713,
+          "n95_euclid_dr1": 0.0008163984076108728
+        },
+        {
+          "a_hinv_pc": 1.7783,
+          "n95_sqls_2013": 0.17074196285203005,
+          "n95_gaia_dr4": 0.00018940976722526498,
+          "n95_euclid_dr1": 0.00033001005830701985
+        },
+        {
+          "a_hinv_pc": 2.3714,
+          "n95_sqls_2013": 0.06838460708472742,
+          "n95_gaia_dr4": 8.206735278435204e-05,
+          "n95_euclid_dr1": 0.00013235431501399148
+        },
+        {
+          "a_hinv_pc": 3.1623,
+          "n95_sqls_2013": 0.027177641329055032,
+          "n95_gaia_dr4": 4.06651661273791e-05,
+          "n95_euclid_dr1": 5.291117272568521e-05
+        },
+        {
+          "a_hinv_pc": 4.217,
+          "n95_sqls_2013": 0.010810101146281295,
+          "n95_gaia_dr4": 2.323425911151277e-05,
+          "n95_euclid_dr1": 2.142575965679234e-05
+        },
+        {
+          "a_hinv_pc": 5.6234,
+          "n95_sqls_2013": 0.004417467706984362,
+          "n95_gaia_dr4": 1.460419415851244e-05,
+          "n95_euclid_dr1": 9.111783180646418e-06
+        },
+        {
+          "a_hinv_pc": 7.4989,
+          "n95_sqls_2013": 0.001954919175683949,
+          "n95_gaia_dr4": 9.632861962414575e-06,
+          "n95_euclid_dr1": 4.300238848869594e-06
+        },
+        {
+          "a_hinv_pc": 10.0,
+          "n95_sqls_2013": 0.0009908616388312978,
+          "n95_gaia_dr4": 6.494586871547939e-06,
+          "n95_euclid_dr1": 2.3324700437529902e-06
+        },
+        {
+          "a_hinv_pc": 13.3352,
+          "n95_sqls_2013": 0.0005751987270448835,
+          "n95_gaia_dr4": 4.425890362361083e-06,
+          "n95_euclid_dr1": 1.4256445542254997e-06
+        },
+        {
+          "a_hinv_pc": 17.7828,
+          "n95_sqls_2013": 0.00036428116541916,
+          "n95_gaia_dr4": 3.0384278338593895e-06,
+          "n95_euclid_dr1": 9.408513562946329e-07
+        },
+        {
+          "a_hinv_pc": 23.7137,
+          "n95_sqls_2013": 0.00024080119848906293,
+          "n95_gaia_dr4": 2.103736931836103e-06,
+          "n95_euclid_dr1": 6.526841747095278e-07
+        },
+        {
+          "a_hinv_pc": 31.6228,
+          "n95_sqls_2013": 0.0001621966634474417,
+          "n95_gaia_dr4": 1.4766255466579478e-06,
+          "n95_euclid_dr1": 4.747192093950856e-07
+        },
+        {
+          "a_hinv_pc": 42.1697,
+          "n95_sqls_2013": 0.00011014404020478126,
+          "n95_gaia_dr4": 1.0627063190251227e-06,
+          "n95_euclid_dr1": 3.6989466587739677e-07
+        },
+        {
+          "a_hinv_pc": 56.2341,
+          "n95_sqls_2013": 7.510101693023305e-05,
+          "n95_gaia_dr4": 8.025647715907708e-07,
+          "n95_euclid_dr1": 3.2362400008749785e-07
+        },
+        {
+          "a_hinv_pc": 74.9894,
+          "n95_sqls_2013": 5.13601937301114e-05,
+          "n95_gaia_dr4": 6.646164707871095e-07,
+          "n95_euclid_dr1": 3.3706436846851895e-07
+        },
+        {
+          "a_hinv_pc": 100.0,
+          "n95_sqls_2013": 3.524977850464866e-05,
+          "n95_gaia_dr4": 6.45164238923379e-07,
+          "n95_euclid_dr1": 4.2707133030021884e-07
+        },
+        {
+          "a_hinv_pc": 133.3521,
+          "n95_sqls_2013": 2.4329543964090494e-05,
+          "n95_gaia_dr4": 7.711050906695411e-07,
+          "n95_euclid_dr1": 6.30440722677435e-07
+        },
+        {
+          "a_hinv_pc": 177.8279,
+          "n95_sqls_2013": 1.695779925341574e-05,
+          "n95_gaia_dr4": 1.1049477929488187e-06,
+          "n95_euclid_dr1": 1.0179019299316544e-06
+        },
+        {
+          "a_hinv_pc": 237.1374,
+          "n95_sqls_2013": 1.2034518445188017e-05,
+          "n95_gaia_dr4": 1.7658007734955336e-06,
+          "n95_euclid_dr1": 1.721059675297941e-06
+        },
+        {
+          "a_hinv_pc": 316.2278,
+          "n95_sqls_2013": 8.83653798035877e-06,
+          "n95_gaia_dr4": 2.979075374232087e-06,
+          "n95_euclid_dr1": 2.9800695388849647e-06
+        },
+        {
+          "a_hinv_pc": 421.6965,
+          "n95_sqls_2013": 6.925971526758492e-06,
+          "n95_gaia_dr4": 5.155196909221354e-06,
+          "n95_euclid_dr1": 5.223878329307457e-06
+        },
+        {
+          "a_hinv_pc": 562.3413,
+          "n95_sqls_2013": 6.122805495223605e-06,
+          "n95_gaia_dr4": 9.041192754018559e-06,
+          "n95_euclid_dr1": 9.243830671161336e-06
+        },
+        {
+          "a_hinv_pc": 749.8942,
+          "n95_sqls_2013": 6.521402176671209e-06,
+          "n95_gaia_dr4": 1.59615342523362e-05,
+          "n95_euclid_dr1": 1.6433986907649526e-05
+        },
+        {
+          "a_hinv_pc": 1000.0,
+          "n95_sqls_2013": 8.516321664709952e-06,
+          "n95_gaia_dr4": 2.843302221398749e-05,
+          "n95_euclid_dr1": 2.992566779388074e-05
+        },
+        {
+          "a_hinv_pc": 1333.5214,
+          "n95_sqls_2013": 1.2888561522948122e-05,
+          "n95_gaia_dr4": 5.097551559728756e-05,
+          "n95_euclid_dr1": 5.471312952712451e-05
+        },
+        {
+          "a_hinv_pc": 1778.2794,
+          "n95_sqls_2013": 2.1133439697228726e-05,
+          "n95_gaia_dr4": 9.44715105039368e-05,
+          "n95_euclid_dr1": 0.0001053734838908115
+        },
+        {
+          "a_hinv_pc": 2371.3737,
+          "n95_sqls_2013": 3.60544047279508e-05,
+          "n95_gaia_dr4": 0.0001783935865219689,
+          "n95_euclid_dr1": 0.0002794955906648949
+        },
+        {
+          "a_hinv_pc": 3162.2777,
+          "n95_sqls_2013": 6.271824395476186e-05,
+          "n95_gaia_dr4": 0.0006726596482367199,
+          "n95_euclid_dr1": 0.0003282371498889966
+        },
+        {
+          "a_hinv_pc": 4216.965,
+          "n95_sqls_2013": 0.00011038919956901,
+          "n95_gaia_dr4": 0.0005100310966717289,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 5623.4133,
+          "n95_sqls_2013": 0.00019614115534316508,
+          "n95_gaia_dr4": 0.003865444942643033,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 7498.9421,
+          "n95_sqls_2013": 0.00034785658614902305,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 10000.0,
+          "n95_sqls_2013": 0.0006342781609494,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 13335.2143,
+          "n95_sqls_2013": 0.0010642455798082968,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 17782.7941,
+          "n95_sqls_2013": 0.0015559252458078173,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 23713.7371,
+          "n95_sqls_2013": 0.005599077515455339,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 31622.7766,
+          "n95_sqls_2013": 0.0038146071053204774,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 42169.6503,
+          "n95_sqls_2013": null,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 56234.1325,
+          "n95_sqls_2013": null,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 74989.4209,
+          "n95_sqls_2013": null,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        },
+        {
+          "a_hinv_pc": 100000.0,
+          "n95_sqls_2013": null,
+          "n95_gaia_dr4": null,
+          "n95_euclid_dr1": null
+        }
+      ]
+    }
+  }
+}

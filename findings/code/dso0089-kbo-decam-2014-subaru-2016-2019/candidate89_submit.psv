@@ -1,0 +1,59 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2014A-0608 (HiTS; 160 s and 174 s, g;
+! line field at RA 167.6, Dec 0.0), NOIRLab Community Pipeline calibrated images (public;
+! line fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line The row of code T09 in the second block of this file is the same object in 2019.
+! line The isolated tracklet H345989 (T09, 2016 March 7 and 9) is the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0089|CCD|W84|2014-03-01T06:57:06.1Z|167.039173|-0.619315|0.12|0.12|Gaia3|24.10|0.17|g|PS1_DR1|174|0.82||DECam exp 289036 CCD N20; g 174s; S/N 6.6
+DSO0089|CCD|W84|2014-03-03T03:58:20.7Z|167.007960|-0.606350|0.14|0.14|Gaia3|24.26|0.20|g|PS1_DR1|160|0.73||DECam exp 289429 CCD N20; g 160s; S/N 5.3
+DSO0089|CCD|W84|2014-03-03T06:22:48.1Z|167.006289|-0.605609|0.14|0.14|Gaia3|24.13|0.19|g|PS1_DR1|160|0.76||DECam exp 289471 CCD N20; g 160s; S/N 5.8
+DSO0089|CCD|W84|2014-03-03T08:51:20.0Z|167.004518|-0.604889|0.18|0.18|Gaia3|23.76|0.19|g|PS1_DR1|160|0.75||DECam exp 289514 CCD N20; g 160s; S/N 5.7
+DSO0089|CCD|W84|2014-03-04T04:02:39.9Z|166.991177|-0.599385|0.12|0.12|Gaia3|23.93|0.16|g|PS1_DR1|160|0.83||DECam exp 289635 CCD N20; g 160s; S/N 6.7
+DSO0089|CCD|W84|2014-03-04T06:13:12.1Z|166.989604|-0.598775|0.13|0.13|Gaia3|24.18|0.18|g|PS1_DR1|160|0.77||DECam exp 289676 CCD N20; g 160s; S/N 5.9
+DSO0089|CCD|W84|2014-03-04T08:42:39.6Z|166.987834|-0.597942|0.18|0.18|Gaia3|23.81|0.20|g|PS1_DR1|160|0.73||DECam exp 289717 CCD N20; g 160s; S/N 5.4
+DSO0089|CCD|W84|2014-03-05T04:15:19.9Z|166.974239|-0.592316|0.16|0.16|Gaia3|23.94|0.19|g|PS1_DR1|160|0.75||DECam exp 289849 CCD N20; g 160s; S/N 5.6
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single exposure (visit) of the Hyper Suprime-Cam Subaru Strategic Program
+! line (HSC-SSP), Wide layer, Public Data Release 3.
+! line obsTime is the UTC mid-exposure time from the image header (DATE-AVG, which is TAI,
+! line minus 37 s).
+! line Position measured by me on the single-visit resampled ('warp') image, on the HSC
+! line pipeline astrometry (calibrated on Pan-STARRS1 DR1; its catalogue rows agree with Gaia
+! line DR3 to 0.01 arcsec).
+! line Magnitude: flux on the same image with an aperture correction calibrated on catalogue
+! line objects (Pan-STARRS1 scale).
+! line remarks give the visit number. Same object as the W84 rows above and as the isolated
+! line tracklet H345989.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0089|CCD|T09|2019-03-30T11:56:25.5Z|171.760602|-2.341378|0.08|0.08|PS1_DR1|23.40|0.09|z|PS1_DR1|200|1.11||HSC visit 171382; z 200s; S/N 12.8; warp

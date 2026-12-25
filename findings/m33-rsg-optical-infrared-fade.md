@@ -17,9 +17,18 @@ github:
 discovered_date: '2026-12-22'
 viewer: figure
 images:
-  cutout: null
-  figure: findings/assets/m33-rsg-optical-infrared-fade/figure.png
-  figure_caption: ZTF nightly points and annual medians above, NEOWISE pass medians below. The bands use their own early baselines.
+  cutouts:
+    - src: findings/assets/m33-rsg-optical-infrared-fade/m33gal.webp
+      label: "M33 · Legacy Surveys DR10 grz · 57.6′"
+      crosshair: [0.650535, 0.652719]
+    - src: findings/assets/m33-rsg-optical-infrared-fade/m33mid.webp
+      label: "Local field · Legacy Surveys DR10 grz · 12.8′"
+      crosshair: [0.5, 0.5]
+    - src: findings/assets/m33-rsg-optical-infrared-fade/m33.webp
+      label: "LGGS J013310.71+302714.9 · DR10 grz · 3.07′"
+      crosshair: [0.5, 0.5]
+  figure: findings/assets/m33-rsg-optical-infrared-fade/m33-fade.webp
+  figure_caption: "The crosshair marks the same source at three scales. The curves compare flux with each band’s early baseline."
 coords:
   ra_deg: 23.29445833
   dec_deg: 30.45408333
@@ -34,6 +43,8 @@ viewer_data: {}
 reproduce:
   command: cd findings/code/m33-rsg-optical-infrared-fade && python3 replay.py && python3 figure.py
   files:
+  - path: findings/code/m33-rsg-optical-infrared-fade/presentation.py
+    label: "Recreate three views of M33 and the optical and infrared light curves"
   - path: findings/code/m33-rsg-optical-infrared-fade/README.md
     label: README.md
   - path: findings/code/m33-rsg-optical-infrared-fade/replay.py
@@ -87,12 +98,12 @@ reproduce:
   - path: findings/code/m33-rsg-optical-infrared-fade/ztf_sources.csv
     label: ztf_sources.csv
 credit:
-  observed_by: Zwicky Transient Facility, NASA NEOWISE and Pan-STARRS
+  observed_by: Zwicky Transient Facility, NASA NEOWISE, Pan-STARRS and DESI Legacy Imaging Surveys
   measured_by: ZTF and NEOWISE pipelines. Multiband measurements and matched controls by Wentao Li with AI assistance.
-  found_by: Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+  found_by: Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 data:
-  survey: ZTF, NEOWISE-R, Pan-STARRS, LGGS, Gaia
-  release: ZTF DR24, NEOWISE-R single exposures through 2024, Pan-STARRS DR2, Gaia DR3 and Massey et al. 2021
+  survey: ZTF, NEOWISE-R, Pan-STARRS, LGGS, Gaia, DESI Legacy Imaging Surveys
+  release: ZTF DR24, NEOWISE-R single exposures through 2024, Pan-STARRS DR2, Gaia DR3 and Massey et al. 2021. Legacy Surveys DR10 for sky context.
   usage_rules: Public archival observations. Attached tables are derived measurements. See README.md for survey acknowledgements.
 known_check:
   date: '2026-12-22'
@@ -111,6 +122,10 @@ reported_to: not yet
 
 A red supergiant in the Triangulum Galaxy was about half as bright in red light in 2024 and 2025 as it had been during our early observations. An infrared telescope also saw the light at that position grow redder, although its view includes nearby sources.
 
+The sky images zoom in on LGGS J013310.71+302714.9 in the Triangulum Galaxy. Each shows the same position at a different scale. The small optical dots show individual nights and the larger symbols mark annual medians. A drop to 50% means the measured flux halved in that band.
+
+The optical images come from the [DESI Legacy Imaging Surveys DR10](https://www.legacysurvey.org/dr10/). They combine g, r and z with north up and east left. See the [survey acknowledgments](https://www.legacysurvey.org/acknowledgment/).
+
 ## Introduction
 
 [Massey et al.](https://doi.org/10.26093/cds/vizier.51610079) list M33 object 1675 as a red supergiant with an estimated luminosity of 100,000 Suns. [Pinho 2026](https://doi.org/10.5281/zenodo.25243217) listed this star in the input catalog as 2MASS J01331067+3027146. We tested whether the faint state of LGGS J013310.71+302714.9 persisted across wavelengths and exceeded earlier variability.
@@ -120,6 +135,8 @@ A red supergiant in the Triangulum Galaxy was about half as bright in red light 
 We screened 14,906 positions with sufficient ZTF r coverage in M31 and M33, requiring two usable late years with annual medians at least 0.60 magnitude fainter than the 2018–20 baseline and bright quartiles at least 0.35 magnitude fainter. We checked the target against 104 similar M33 stars and fitted a sinusoid to 117 early i-band nights, reserving 47 later nights for comparison. We grouped 283 measurements from the independent NEOWISE survey within two arcseconds into 22 passes, weighting each pass equally.
 
 ## Results
+
+![ZTF nightly measurements and annual medians with the NEOWISE pass medians in magnitudes.](findings/assets/m33-rsg-optical-infrared-fade/figure.png)
 
 Both r hits also faded in i. The other hit is a [known luminous blue variable candidate](https://doi.org/10.3847/2515-5172/acd54d). None of the 104 comparison stars passed either band’s test, and all 47 late i measurements of the red supergiant were fainter than the early sinusoidal prediction.
 
@@ -139,3 +156,5 @@ The star remained visible, and the 2025 r change falls to 0.438 mag if 2018 alon
 ## Corrections
 
 2026-12-22 — Added the earlier catalog match and clarified the scope of the priority search. The measurements are unchanged.
+
+2026-12-24 — Added three views of M33 and a flux animation. Kept the magnitude plot in Results. Updated the AI acknowledgment. The science results are unchanged.

@@ -1,0 +1,20 @@
+table,column,value,remark
+gaiadr4.gaia_source,phot_g_mean_mag,11.2458,mean magnitude
+gaiadr4.gaia_source,parallax,0.3981,"mas, error 0.009"
+gaiadr4.gaia_source,tentative_parallax_bias,-0.0567,"mas, to be subtracted"
+gaiadr4.gaia_source,distance_gspphot,2201.5,parsec
+gaiadr4.gaia_source,ruwe,1.0546,"fit quality, 1 is normal"
+gaiadr4.gaia_source,teff,20080,"kelvin, one star assumed"
+gaiadr4.gaia_source,ag,2.17,magnitudes of dust in front
+gaiadr4.vari_eclipsing_binary,frequency,0.8377749313699919,"per day, error 0.0000016"
+gaiadr4.vari_eclipsing_binary,derived_primary_ecl_depth,0.321,"mag, error 0.008"
+gaiadr4.vari_eclipsing_binary,derived_secondary_ecl_depth,0.297,"mag, error 0.004"
+gaiadr4.vari_eclipsing_binary,derived_primary_ecl_phase,0.7487,error 0.0007
+gaiadr4.vari_eclipsing_binary,derived_secondary_ecl_phase,0.2501,error 0.0009
+gaiadr4.vari_eclipsing_binary,reference_time,2804.9672,days after BJD 2455197.5
+gaiadr4.nss_two_body_orbit,solution_type,EclipsingBinary,the only row for this star
+gaiadr4.nss_two_body_orbit,period,1.193638,days
+gaiadr4.nss_two_body_orbit,inclination,76.5,"degrees, error 1.8"
+gaiadr4.nss_two_body_orbit,temperature_primary,22785,"kelvin, error 194"
+gaiadr4.nss_two_body_orbit,temperature_secondary,22154,kelvin
+gaiadr4.nss_two_body_orbit,r_sphere_sum,0.563,"both radii together, in units of the distance between the stars"

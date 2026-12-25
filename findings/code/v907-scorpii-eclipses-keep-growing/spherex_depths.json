@@ -1,0 +1,32 @@
+[
+ {
+  "season": "September 2025",
+  "year": 2025.68,
+  "visits": 1,
+  "eclipses": "one second eclipse",
+  "depth_mag": 0.267,
+  "depth_image_fit_mag": 0.309,
+  "error": 0.05,
+  "our_orbit_mag": 0.294
+ },
+ {
+  "season": "March 2026",
+  "year": 2026.23,
+  "visits": 3,
+  "eclipses": "one main eclipse, two second",
+  "depth_mag": 0.352,
+  "depth_image_fit_mag": 0.334,
+  "error": 0.05,
+  "our_orbit_mag": 0.346
+ },
+ {
+  "season": "August and September 2026",
+  "year": 2026.69,
+  "visits": 2,
+  "eclipses": "two second eclipses",
+  "depth_mag": 0.333,
+  "depth_image_fit_mag": 0.408,
+  "error": 0.05,
+  "our_orbit_mag": 0.379
+ }
+]

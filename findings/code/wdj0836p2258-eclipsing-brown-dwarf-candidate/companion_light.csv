@@ -1,0 +1,6 @@
+band,source,measured_ujy,error_ujy,lone_white_dwarf_ujy
+J,"UKIRT Hemisphere Survey, 2013.1",25.7,3.9,28.6
+H,"UKIRT Hemisphere Survey, 2022.2",25.3,5.2,19.2
+K,"UKIRT Hemisphere Survey, 2018.0",24.1,5.9,11.4
+W1,"Legacy Surveys DR10, forced on WISE images; a galaxy 6.8 arcsec away was modelled out",9.3,2.0,5.5
+y,Pan-STARRS,46.5,3.0,40.4

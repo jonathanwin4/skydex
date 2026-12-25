@@ -1,0 +1,101 @@
+{
+ "objects": "18 VIRAC2 stars, see stars.csv. The same searches were made for all 28 candidates; results are given for the 18",
+ "date": "2026-12-23 (UTC)",
+ "question": "Has anyone reported that these stars have faded, or listed them as variable?",
+ "answer": "No report of the fading found. 12 of the 18 are listed as long-period variables of small amplitude in VIVACE, one as a young-star candidate in SPICY.",
+ "searches": [
+  {
+   "service": "SIMBAD (IDIA copy)",
+   "query": "position, 5 arcsec, all 28 candidates",
+   "result": "One match: SPICY 61095 at 0.4 arcsec from 13575124015605. Within 5 arcsec of 13538264002560 lie an X-ray source (3.9 arcsec) and a Wolf-Rayet star candidate (4.1 arcsec), neither of them our star. Control: a variable of Matsunaga et al. (2009) found at its place"
+  },
+  {
+   "service": "VSX (live API and the copy B/vsx at the VizieR mirror)",
+   "query": "position, 2 arcsec, all 28",
+   "result": "no match. The live list does not contain our control star from arXiv:2401.14471, so an absence there says little"
+  },
+  {
+   "service": "Most variable VVV sources with 21 dipping giants, arXiv:2401.14471, table of 222 stars",
+   "query": "position, all 28",
+   "result": "no match; nearest star 64 arcsec away"
+  },
+  {
+   "service": "VIVACE, J/MNRAS/509/2566",
+   "query": "position, 0.7 arcsec, all 28",
+   "result": "12 of the 18 stars are listed, all in class LPV (long-period variable); numbers in stars.csv. The listed periods (310 to 1246 days) come from data before the fading"
+  },
+  {
+   "service": "VIRAC2 Miras, J/MNRAS/530/2972 and J/MNRAS/517/257",
+   "query": "position, 2 arcsec, all 28",
+   "result": "no match. Control: Mira 0 found at its place"
+  },
+  {
+   "service": "Galactic Centre variables: J/MNRAS/399/1709, J/MNRAS/429/385, J/MNRAS/321/77, J/MNRAS/470/3427 (Hubble)",
+   "query": "position, 2 arcsec, all 28",
+   "result": "no match. Control: found at 0.3 arcsec"
+  },
+  {
+   "service": "OGLE bulge long-period variables J/AcA/63/21 and Miras J/ApJS/260/46",
+   "query": "position, 2 arcsec, all 28",
+   "result": "no match"
+  },
+  {
+   "service": "SPICY, J/ApJS/254/33",
+   "query": "position, 0.7 arcsec, all 28",
+   "result": "61095 = 13575124015605, a young-star candidate of class 'uncertain'"
+  },
+  {
+   "service": "Young stars near the Galactic Centre: J/ApJ/736/133, J/ApJ/702/178",
+   "query": "position, 2 arcsec, all 28",
+   "result": "no match"
+  },
+  {
+   "service": "OH masers J/A+A/582/A68, X-ray sources J/ApJS/235/26 and J/ApJS/181/110, Gaia DR3 variables I/358",
+   "query": "position, 2 arcsec, all 28",
+   "result": "no match"
+  },
+  {
+   "service": "UKIDSS Galactic Plane Survey DR6, II/316",
+   "query": "position, 0.5 arcsec, all 28",
+   "result": "17 of the 18 have a K magnitude from 2006 or 2007, the other only H; values in stars.csv"
+  },
+  {
+   "service": "GALACTICNUCLEUS, J/A+A/631/A20 and the pictures at CDS",
+   "query": "position, 1 arcsec, all 28",
+   "result": "9 of the 18 are covered; Ks values in stars.csv"
+  },
+  {
+   "service": "2MASS, II/246, and Spitzer Galactic Centre catalogue, II/295",
+   "query": "position, 2 arcsec, all 28",
+   "result": "three of the 18 match 2MASS within 0.4 arcsec"
+  },
+  {
+   "service": "NASA ADS",
+   "query": "'dipping giants'; VVV or VIRAC with Roman; Roman with Galactic Centre since October 2026; fading or dust events of giants near the centre; papers citing the dipping-giants paper since 2025; full text for CAR-910 and SPICY 61095",
+   "result": "no report on these stars. The Roman catalogue of the same images is arXiv:2612.19240; it gives brightnesses, no search for faded stars"
+  },
+  {
+   "service": "arXiv listing",
+   "query": "six searches (Roman with Galactic Centre, dipping giants, VIRAC with Roman, bulge with Roman and fading, Early GBTDS, VVV with faded)",
+   "result": "only arXiv:2612.19240 and an unrelated paper on displaying images"
+  },
+  {
+   "service": "Zenodo",
+   "query": "'dipping giants'; Roman VVV fading stars; VIRAC2 Roman giants",
+   "result": "nothing relevant"
+  },
+  {
+   "service": "Skydex, entries and open pull requests on 23 December 2026",
+   "query": "positions of all 28 against the tables of 118 files on Roman, VVV and the Galactic Centre, and against all files of a copy from 18 December; star numbers by code search; titles of open pull requests",
+   "result": "no match within 4 arcsec. vvv-virac2-six-gc-great-dimmers-and-wc9d lists six other fading stars from VISTA data; vvv-galactic-centre-star-faded-roman (ours, submitted separately) covers 13538264018360"
+  },
+  {"service": "arXiv", "query": "2611.24110, full text (proposal for multi-epoch JWST imaging of the Galactic Centre, 18 November 2026)", "result": "reports 37 high-amplitude variables, confirmed by eye, in 81 square arcminutes with several JWST epochs, and expects about 650; names no star and gives no positions, so an overlap can't be checked"}
+ ],
+ "not_covered": [
+  "The main VizieR and SIMBAD sites at CDS were down; the copies at Harvard and IDIA were used",
+  "A search of all VizieR catalogues at once timed out, so only the lists above were checked",
+  "The tables of J/MNRAS/528/1789, J/MNRAS/465/3011, J/MNRAS/513/1015, J/ApJ/920/132 and J/A+A/609/A109 returned no star near the Galactic Centre at the Harvard copy; the first was replaced by the table in the arXiv source, the others were not checked",
+  "Variable-star lists that are not in VizieR",
+  "Unpublished work of others on the same public images"
+ ]
+}

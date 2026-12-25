@@ -1,0 +1,13 @@
+cohort,stack_mode,n_events,sum_snr_ring_sq,r0_90,r0_95,max_lnB_const,gammaB_90,gammaB_95,max_lnB_boltz,p_boltz_le_1
+clean_O1_O4c_mirror_vetoed,cavity_marginalized,228,14750.2,0.1791,0.2063,0.0,0.5578,0.6707,0.1741,0.996365
+clean_O1_O4c_excl_GW250114,cavity_marginalized,227,13050.3,0.2263,0.2527,0.0,0.6316,0.7701,0.234,0.988643
+clean_O4c_heldout_GWTC6,cavity_marginalized,51,2882.7,0.3282,0.3744,0.0255,1.2744,1.488,0.5031,0.783073
+full_O1_O4c,universal_cavity,231,14909.5,0.2262,0.24,2.2014,0.7326,0.7727,2.3533,0.999918
+O1_O4c_minus_GW250114,universal_cavity,230,13209.6,0.2418,0.259,2.188,0.9082,0.9697,2.5576,0.974588
+top30_loud_ringdown,universal_cavity,30,7516.8,0.1549,0.1753,0.0274,0.5445,0.5924,0.5107,0.99999
+O1_O3_only,universal_cavity,51,2777.1,0.2814,0.3201,-0.0,1.1652,1.2931,0.1887,0.817218
+O4_all,universal_cavity,180,12132.3,0.2323,0.2444,2.2897,0.7107,0.761,1.8788,0.99983
+O4a_only,universal_cavity,48,3202.2,0.3776,0.4032,2.9994,1.7855,1.8966,2.3066,0.196475
+O4b_only,universal_cavity,80,6040.5,0.1879,0.2151,0.171,0.7319,0.8141,-0.0,0.992658
+O4c_heldout,universal_cavity,52,2889.6,0.3763,0.413,0.7996,1.6153,1.811,3.8009,0.3649
+GW250114_only,universal_cavity,1,1699.9,0.2102,0.2402,-0.0,0.9829,1.1487,-0.0,0.908853

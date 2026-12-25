@@ -1,0 +1,11 @@
+quantity,tess_alone,error,all_data,error
+size of the star hidden at the main eclipse (in mean distances),0.1404,0.0024,0.1420,0.0019
+size of the other star relative to it,0.7140,0.0294,0.7056,0.0239
+surface brightness of the other star relative to it,1.0010,0.0524,1.0367,0.0340
+tilt of the orbit (deg),80.3917,0.0545,80.3756,0.0443
+ovalness (eccentricity),0.4302,0.0057,0.4368,0.0023
+angle of the long axis on 2019-11-15 (deg),56.3626,0.6446,57.0595,0.2420
+turning rate (deg per year),0.8130,0.0257,0.8041,0.0102
+shift of the clock (d),0.0016,0.0001,0.0016,0.0001
+shift of the period (1e-5 d),14.1841,0.5103,13.9428,0.1893
+common shift of both eclipses (d per century squared),0.0000,0.0000,-0.0642,0.0058

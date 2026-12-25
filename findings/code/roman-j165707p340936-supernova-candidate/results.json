@@ -1,0 +1,101 @@
+{
+ "f062": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": -84,
+  "early_err": 141,
+  "late_njy": 53,
+  "late_err": 70,
+  "added_njy": 136,
+  "added_err": 170
+ },
+ "f087": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 123,
+  "early_err": 65,
+  "late_njy": 417,
+  "late_err": 31,
+  "added_njy": 294,
+  "added_err": 68
+ },
+ "f106": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 374,
+  "early_err": 56,
+  "late_njy": 564,
+  "late_err": 31,
+  "added_njy": 188,
+  "added_err": 63
+ },
+ "f129": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 593,
+  "early_err": 55,
+  "late_njy": 721,
+  "late_err": 25,
+  "added_njy": 131,
+  "added_err": 58
+ },
+ "f146": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 605,
+  "early_err": 35,
+  "late_njy": 747,
+  "late_err": 17,
+  "added_njy": 139,
+  "added_err": 34
+ },
+ "f158": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 654,
+  "early_err": 39,
+  "late_njy": 797,
+  "late_err": 20,
+  "added_njy": 142,
+  "added_err": 44
+ },
+ "f184": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 902,
+  "early_err": 26,
+  "late_njy": 983,
+  "late_err": 15,
+  "added_njy": 82,
+  "added_err": 28
+ },
+ "f213": {
+  "visits": [
+   12,
+   8
+  ],
+  "early_njy": 1080,
+  "early_err": 31,
+  "late_njy": 1100,
+  "late_err": 21,
+  "added_njy": 19,
+  "added_err": 34
+ },
+ "combined_significance_sigma": 7.1,
+ "offset_from_galaxy_centre_arcsec": 0.14,
+ "offset_err_per_axis_arcsec": 0.01
+}

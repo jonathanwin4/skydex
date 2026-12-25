@@ -1,0 +1,98 @@
+{
+ "galex": {
+  "negative_result": "no certified new flare on white dwarfs",
+  "white_dwarf_visits": 140953,
+  "mean_visit_hours": 0.342,
+  "positive_controls": "47/50 published flares recovered",
+  "null_controls": "0/1559 quiet A/F/G visits, 0/1564 empty-sky apertures (the detector was tuned on this same null sample)",
+  "injections": {
+   "1 mag": "1/107",
+   "2 mag": "68/106",
+   "3 mag": "94/105",
+   "4 mag": "109/113",
+   "5 mag": "110/117"
+  },
+  "not_included": "2 events already in Berger et al. (2024) and 8 events with weak or incomplete flare shapes",
+  "open_check": "no per-star list was available for Jackman et al. (2023)"
+ },
+ "tess": {
+  "light_curves_searched": 162085,
+  "targets": 65935,
+  "positive_controls": "46/47 published 20 s superflares recovered",
+  "null_controls": "0/2500 quiet A/F star-sectors, 0/2500 inverted light curves (totals only, standard threshold only)",
+  "injections": "500/720 recovered",
+  "selection_note": "final host and event cuts were set after the sweep",
+  "literature_boundary": "Zhang et al. (2024) and Lin et al. (2024), through Sector 72",
+  "open_checks": [
+   "SIMBAD (service unavailable 2026-12-24)",
+   "Pietras et al. (2022)"
+  ]
+ },
+ "desi": {
+  "targets": 42216,
+  "spectra": 243912,
+  "reversed_order_nights": 7,
+  "mirror_ratio_95pct_upper": {
+   "vetted": 0.258,
+   "gold": 0.194
+  },
+  "novelty": "not established for individual stars"
+ },
+ "swift_uvot": {
+  "usable_event_files": 46998,
+  "exposure_Ms": 24.68,
+  "stellar_flares": 80,
+  "stars": 23,
+  "rows_released": 76,
+  "rows_only_in_totals": 4,
+  "failed_background_test": "66/34767 files (0.190%) against a 0.10% limit",
+  "xrt_stack": {
+   "flares": 47,
+   "stars": 14,
+   "observed": 1581,
+   "expected": 1132.2735390318712,
+   "ratio_0_150s": 1.3963057030828467,
+   "ratio_30s_bins_from_minus300s": [
+    0.9352774789065298,
+    0.9897495918587331,
+    1.0371539485185832,
+    0.990354323427458,
+    0.9925175430440751,
+    1.0798211741673882,
+    0.9818453113984399,
+    0.9914372346447906,
+    1.0174194168838906,
+    1.068292834229658,
+    1.2145047856646545,
+    1.4935063456976316,
+    1.523804851781806,
+    1.3596578673391158,
+    1.4053408498107376,
+    1.3213091355235673,
+    1.2636195131143142,
+    1.3672246098096272,
+    1.337952618874334,
+    1.2605164334295953,
+    1.3211528100765468,
+    1.1133810726688866,
+    1.1656619427668395,
+    1.151046280170208,
+    1.1372000253397612,
+    0.9736402553585107,
+    1.0178626518869875,
+    0.9037179314811566,
+    1.008692718086204,
+    1.118378554047587
+   ]
+  }
+ },
+ "kepler": {
+  "definition": "bright = delivered peak at least 64 sigma",
+  "strict_match": {
+   "GJ 1243": "51/109",
+   "GJ 1245AB": "34/61"
+  },
+  "median_peak_loss_strict_bright": 0.215,
+  "median_flare_light_loss_strict_bright": 0.058
+ }
+}

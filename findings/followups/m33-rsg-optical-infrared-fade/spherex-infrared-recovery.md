@@ -12,11 +12,13 @@ evidence:
 - label: Near 1 μm
   value: 18 of 19 pairs brighter in winter and all 19 brighter in the next summer
 images:
-  figure: findings/followups/m33-rsg-optical-infrared-fade/assets/spherex-infrared-recovery/recovery.png
-  figure_caption: SPHEREx brightening relative to summer 2025 across five detectors, with the band near 1 μm compared against nearby control stars.
+  figure: findings/followups/m33-rsg-optical-infrared-fade/assets/spherex-infrared-recovery/infrared-visits.webp
+  figure_caption: "Three SPHEREx visits at the unresolved source. The bars show the change from summer 2025 in five wavelength bands."
 reproduce:
   command: cd findings/followups/m33-rsg-optical-infrared-fade/code/spherex-infrared-recovery && python3 replay.py
   files:
+  - path: findings/followups/m33-rsg-optical-infrared-fade/code/spherex-infrared-recovery/presentation.py
+    label: "Rebuild the three infrared stacks and five-band comparison"
   - path: findings/followups/m33-rsg-optical-infrared-fade/code/spherex-infrared-recovery/replay.py
     label: replay.py
   - path: findings/followups/m33-rsg-optical-infrared-fade/code/spherex-infrared-recovery/figure.py
@@ -96,8 +98,16 @@ Near 1 μm the position brightened in **18 of 19 pairs** by winter and **19 of 1
 
 Positive numbers give brightening in magnitudes relative to July–August 2025. The first row was the primary test. The other rows are exploratory. These are medians across wavelength pairs, with exposures on different dates across detectors. The primary signal persists on interpolating to equal wavelengths, changing the sky fit and using the second summer with nearly the same detector orientation. Simpler apertures give smaller increases of 0.19 and 0.18 mag.
 
+The brackets show the catalog position in three infrared stacks. Each combines 19 first-detector images on the same sky grid. Nearby sources blend here. The bars come from the individual image fits with nearby stars included in the model. The first wavelength range was the primary check.
+
+![Original detector comparisons, individual matched changes near one micrometre and comparison stars.](findings/followups/m33-rsg-optical-infrared-fade/assets/spherex-infrared-recovery/recovery.png)
+
 ## Limits
 
 A 6.15″ pixel blends the star, faint neighbors and local emission. Model residuals exceed the expected pixel noise. The controls measure sensitivity to local conditions and do not give a discovery probability. The small changes at longer wavelengths in winter and larger ones the following summer merit resolved monitoring. Three visits cannot establish a time delay or distinguish dust clearing from intrinsic variability. These bands differ from NEOWISE W1 and W2, so the earlier color change remains an open question.
 
-Wentao Li (@VictorLiwentao), with AI assistance from GPT-Astra 6.3.
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
+
+## Corrections
+
+2026-12-24 — Added three infrared stacks and retained the full detector and control plots. Updated the AI acknowledgment. The science results are unchanged.

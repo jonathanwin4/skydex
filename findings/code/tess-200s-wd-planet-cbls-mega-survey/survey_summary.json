@@ -1,0 +1,599 @@
+{
+  "survey_footprint": {
+    "mission": "NASA TESS Cycles 5-8 Full Frame Images (200s cadence)",
+    "sectors": "S56-S110",
+    "astrocut_cubes_processed": 880,
+    "astrocut_cubes_total": 880,
+    "target_selection": {
+      "white_dwarfs": "Gentile Fusillo et al. (2021) Pwd >= 0.75, G <= 20.2",
+      "hot_subdwarfs": "Culpan et al. (2022) G <= 19.0",
+      "embedded_blind_controls": 7
+    }
+  },
+  "survey_totals": {
+    "n_catalog_total": 291195,
+    "n_wd_catalog": 254648,
+    "n_sdb_catalog": 36540,
+    "n_controls_embedded": 7,
+    "n_stars_analyzed": 265739,
+    "n_wd_analyzed": 231719,
+    "n_sdb_analyzed": 34013,
+    "n_lcs_analyzed": 561462,
+    "total_wd_days": 12989204.0,
+    "total_wd_years": 35562.5,
+    "wd_g_hist": {
+      "19.0": 48836,
+      "18.5": 28548,
+      "20.0": 39175,
+      "19.5": 78021,
+      "17.5": 9361,
+      "15.0": 476,
+      "18.0": 16322,
+      "16.5": 2837,
+      "16.0": 1512,
+      "17.0": 5261,
+      "12.5": 14,
+      "14.5": 246,
+      "14.0": 126,
+      "15.5": 852,
+      "13.5": 71,
+      "13.0": 42,
+      "12.0": 10,
+      "11.0": 3,
+      "9.5": 1,
+      "11.5": 4,
+      "8.5": 1
+    },
+    "wd_g_days": {
+      "19.0": 2968526.9,
+      "18.5": 1861268.0,
+      "20.0": 1887091.6,
+      "19.5": 3734539.3,
+      "17.5": 635107.1,
+      "15.0": 31437.6,
+      "18.0": 1122764.4,
+      "16.5": 193731.4,
+      "16.0": 103656.6,
+      "17.0": 357007.2,
+      "12.5": 1033.5,
+      "14.5": 15723.6,
+      "14.0": 8381.5,
+      "15.5": 59274.9,
+      "13.5": 5127.6,
+      "13.0": 2982.7,
+      "12.0": 833.1,
+      "11.0": 263.4,
+      "9.5": 51.9,
+      "11.5": 339.3,
+      "8.5": 52.5
+    },
+    "ra_wedge_shards": [
+      {
+        "node": 0,
+        "stars": 28474,
+        "wds": 27024,
+        "sdbs": 1449,
+        "lcs": 61364,
+        "raw_trig": 6556,
+        "kept_trig": 2215
+      },
+      {
+        "node": 1,
+        "stars": 29055,
+        "wds": 27749,
+        "sdbs": 1305,
+        "lcs": 64450,
+        "raw_trig": 8752,
+        "kept_trig": 3133
+      },
+      {
+        "node": 2,
+        "stars": 38366,
+        "wds": 35044,
+        "sdbs": 3321,
+        "lcs": 84274,
+        "raw_trig": 12497,
+        "kept_trig": 4520
+      },
+      {
+        "node": 3,
+        "stars": 27854,
+        "wds": 24886,
+        "sdbs": 2968,
+        "lcs": 61766,
+        "raw_trig": 6398,
+        "kept_trig": 2693
+      },
+      {
+        "node": 4,
+        "stars": 26304,
+        "wds": 22195,
+        "sdbs": 4108,
+        "lcs": 50934,
+        "raw_trig": 5753,
+        "kept_trig": 2780
+      },
+      {
+        "node": 5,
+        "stars": 30833,
+        "wds": 24924,
+        "sdbs": 5907,
+        "lcs": 63228,
+        "raw_trig": 8573,
+        "kept_trig": 4158
+      },
+      {
+        "node": 6,
+        "stars": 49978,
+        "wds": 38289,
+        "sdbs": 11688,
+        "lcs": 100448,
+        "raw_trig": 13341,
+        "kept_trig": 5984
+      },
+      {
+        "node": 7,
+        "stars": 34875,
+        "wds": 31608,
+        "sdbs": 3267,
+        "lcs": 74998,
+        "raw_trig": 7156,
+        "kept_trig": 2812
+      }
+    ]
+  },
+  "vetting_funnel": {
+    "raw_gpu_triggers": 69026,
+    "killed_5x5_offpixel": 40731,
+    "unique_kept_triggers": 28288,
+    "mode_counts": {
+      "CBLS_SINGLE": 8989,
+      "NUFFT_SINGLE": 14292,
+      "CBLS_MULTI": 2150,
+      "NUFFT_MULTI": 2035,
+      "SINGLE_DIP": 822
+    },
+    "stage1_cbls_narrow_wd": 654,
+    "stage1_cbls_other": 1044,
+    "stage1_single_dip": 30,
+    "stage1_nufft_2_24h": 1010,
+    "stage2_screened": 240,
+    "stage2_vsx_120_blends_killed": 51,
+    "stage2_known_variables": 93,
+    "stage2_uncataloged": 96,
+    "stage3_4_finalists_audited": 46,
+    "tier1_bulletproof": 6,
+    "tier2_caveated": 12,
+    "stage3_4_killed": 28,
+    "n_embedded_blind_controls": 7,
+    "post_audit_tier1_count": 6,
+    "post_audit_tier2_count": 11,
+    "post_audit_rejected_count": 29,
+    "post_audit_note": "Post-audit demoted TIC 47354042 (M_G = -0.69 SPB pulsator) from initial Tier-1 and promoted TIC 124573902 via 13.93-sigma ZTF r-band confirmation, 2.07 yr O-C = 0.0167 cyc, and DESI WD+MS spectroscopy."
+  },
+  "occurrence_limit_calibrated": {
+    "model": "Isolated TESS 200s FFI photon+sky+1.25x red-noise + 0.85x crowding factor, 1.0 R_J planet (56% depth) around 0.60 M_sun WD",
+    "bins": [
+      {
+        "period_bin": "0.3 - 1.0 d",
+        "p_min_d": 0.3,
+        "p_max_d": 1.0,
+        "n_wds_searched": 231719,
+        "n_eff_transiting_probed": 5369.0,
+        "n_eff_g_le_185": 1828.6,
+        "n_known_in_bin": 0,
+        "ul95_new_pct": 0.056,
+        "ul95_total_pct": 0.056
+      },
+      {
+        "period_bin": "1.0 - 3.0 d",
+        "p_min_d": 1.0,
+        "p_max_d": 3.0,
+        "n_wds_searched": 231719,
+        "n_eff_transiting_probed": 1685.0,
+        "n_eff_g_le_185": 841.4,
+        "n_known_in_bin": 1,
+        "ul95_new_pct": 0.178,
+        "ul95_total_pct": 0.282
+      },
+      {
+        "period_bin": "3.0 - 7.0 d",
+        "p_min_d": 3.0,
+        "p_max_d": 7.0,
+        "n_wds_searched": 231719,
+        "n_eff_transiting_probed": 611.4,
+        "n_eff_g_le_185": 414.6,
+        "n_known_in_bin": 0,
+        "ul95_new_pct": 0.49,
+        "ul95_total_pct": 0.49
+      },
+      {
+        "period_bin": "7.0 - 14.0 d",
+        "p_min_d": 7.0,
+        "p_max_d": 14.0,
+        "n_wds_searched": 231719,
+        "n_eff_transiting_probed": 259.5,
+        "n_eff_g_le_185": 199.9,
+        "n_known_in_bin": 0,
+        "ul95_new_pct": 1.155,
+        "ul95_total_pct": 1.155
+      },
+      {
+        "period_bin": "0.3 - 14.0 d (All)",
+        "p_min_d": 0.3,
+        "p_max_d": 14.0,
+        "n_wds_searched": 231719,
+        "n_eff_transiting_probed": 2396.5,
+        "n_eff_g_le_185": 949.9,
+        "n_known_in_bin": 1,
+        "ul95_new_pct": 0.125,
+        "ul95_total_pct": 0.198
+      }
+    ]
+  },
+  "validation_gates": {
+    "benchmark": {
+      "n_periods_cbls": 100840,
+      "p_range_d": [
+        0.033,
+        14.0
+      ],
+      "m_grid": 12288,
+      "v0_naive_dense_bls_lc_s": 68.76,
+      "v0_naive_ms_per_lc": 14.54,
+      "v1_sparse_dip_cbls_lc_s": 1984.6,
+      "v2_acf_comb_fp32_lc_s": 42560.17,
+      "v3_acf_comb_fp16_core_lc_s": 100204.51,
+      "v3_full_end2end_lc_s": 14925.47,
+      "speedup_v3_core_vs_v0": 1457.2,
+      "speedup_v3_full_vs_v0": 217.1,
+      "v31_final_core_lc_s": 100451.0,
+      "v31_final_end2end_lc_s": 15475.0,
+      "v31_final_speedup_end2end": 224.0
+    },
+    "wd1856_blind_recovery": {
+      "p_true_d": 1.4079405,
+      "dilution_corrected_depth_pct": 55.6,
+      "sectors": [
+        {
+          "sector": 56,
+          "bls_p_d": 1.407927,
+          "p_err_s": 1.17,
+          "bls_snr": 12.04,
+          "raw_depth_pct": 1.12,
+          "bls_dur_min": 6.67,
+          "bls_recovered": true
+        },
+        {
+          "sector": 59,
+          "bls_p_d": 1.407968,
+          "p_err_s": 2.38,
+          "bls_snr": 9.88,
+          "raw_depth_pct": 0.85,
+          "bls_dur_min": 6.67,
+          "bls_recovered": true
+        },
+        {
+          "sector": 73,
+          "bls_p_d": 1.407967,
+          "p_err_s": 2.29,
+          "bls_snr": 10.8,
+          "raw_depth_pct": 2.82,
+          "bls_dur_min": 6.67,
+          "bls_recovered": true
+        },
+        {
+          "sector": 74,
+          "bls_p_d": 10.13411,
+          "p_err_s": 753941.04,
+          "bls_snr": 13.77,
+          "raw_depth_pct": 1.95,
+          "bls_dur_min": 20.0,
+          "bls_recovered": false
+        }
+      ],
+      "s73_live_bls_snr": 12.2
+    },
+    "validation_controls": [
+      {
+        "name": "WD 1856+534 b",
+        "class": "WD+GiantPlanet",
+        "p_true_d": 1.4079405,
+        "best_sec": 74,
+        "bls_p_d": 10.13411,
+        "harm_p_err": 0.86107,
+        "bls_snr": 13.77,
+        "bls_depth_pct": 1.9,
+        "bls_dur_min": 20.0,
+        "recovered": true
+      },
+      {
+        "name": "WD 1202-024",
+        "class": "WD+BD_Ecl",
+        "p_true_d": 0.049468,
+        "best_sec": 91,
+        "bls_p_d": 0.049466,
+        "harm_p_err": 4e-05,
+        "bls_snr": 11.41,
+        "bls_depth_pct": 44.9,
+        "bls_dur_min": 6.67,
+        "recovered": true
+      },
+      {
+        "name": "SDSS J1755+5409",
+        "class": "HWVir_Ecl",
+        "p_true_d": 0.363694,
+        "best_sec": 58,
+        "bls_p_d": 0.363665,
+        "harm_p_err": 8e-05,
+        "bls_snr": 30.86,
+        "bls_depth_pct": 25.4,
+        "bls_dur_min": 20.0,
+        "recovered": true
+      },
+      {
+        "name": "Gaia14aae",
+        "class": "AMCVn_Ecl",
+        "p_true_d": 0.0345195,
+        "best_sec": 58,
+        "bls_p_d": 0.03452,
+        "harm_p_err": 1e-05,
+        "bls_snr": 10.68,
+        "bls_depth_pct": 6.8,
+        "bls_dur_min": 6.67,
+        "recovered": true
+      },
+      {
+        "name": "RR Cae",
+        "class": "WD+dM_Ecl",
+        "p_true_d": 0.3037036,
+        "best_sec": 98,
+        "bls_p_d": 0.303691,
+        "harm_p_err": 4e-05,
+        "bls_snr": 179.91,
+        "bls_depth_pct": 20.8,
+        "bls_dur_min": 13.33,
+        "recovered": true
+      },
+      {
+        "name": "QS Vir",
+        "class": "WD+dM_Ecl",
+        "p_true_d": 0.1507575,
+        "best_sec": 91,
+        "bls_p_d": 0.075376,
+        "harm_p_err": 4e-05,
+        "bls_snr": 36.48,
+        "bls_depth_pct": 12.2,
+        "bls_dur_min": 20.0,
+        "recovered": true
+      },
+      {
+        "name": "HS 0705+6700",
+        "class": "HWVir_Ecl",
+        "p_true_d": 0.0956466,
+        "best_sec": 60,
+        "bls_p_d": 0.095647,
+        "harm_p_err": 0.0,
+        "bls_snr": 126.88,
+        "bls_depth_pct": 32.9,
+        "bls_dur_min": 13.33,
+        "recovered": true
+      },
+      {
+        "name": "2M 1938+4603",
+        "class": "HWVir_Ecl",
+        "p_true_d": 0.1257653,
+        "best_sec": 75,
+        "bls_p_d": 0.125772,
+        "harm_p_err": 5e-05,
+        "bls_snr": 34.68,
+        "bls_depth_pct": 7.9,
+        "bls_dur_min": 20.0,
+        "recovered": true
+      },
+      {
+        "name": "NLTT 11748",
+        "class": "DWD_Ecl",
+        "p_true_d": 0.2350606,
+        "best_sec": 71,
+        "bls_p_d": 2.067829,
+        "harm_p_err": 0.88632,
+        "bls_snr": 5.41,
+        "bls_depth_pct": 3.6,
+        "bls_dur_min": 20.0,
+        "recovered": false
+      },
+      {
+        "name": "SDSS J0857+0342",
+        "class": "WD+dM_Ecl",
+        "p_true_d": 0.0650965,
+        "best_sec": 88,
+        "bls_p_d": 0.065096,
+        "harm_p_err": 1e-05,
+        "bls_snr": 22.97,
+        "bls_depth_pct": 22.9,
+        "bls_dur_min": 6.67,
+        "recovered": true
+      },
+      {
+        "name": "NY Vir",
+        "class": "HWVir_Ecl",
+        "p_true_d": 0.101016,
+        "best_sec": 91,
+        "bls_p_d": 0.101016,
+        "harm_p_err": 0.0,
+        "bls_snr": 80.7,
+        "bls_depth_pct": 39.2,
+        "bls_dur_min": 13.33,
+        "recovered": true
+      },
+      {
+        "name": "DE CVn",
+        "class": "WD+dM_Ecl",
+        "p_true_d": 0.3641393,
+        "best_sec": 76,
+        "bls_p_d": 0.182083,
+        "harm_p_err": 7e-05,
+        "bls_snr": 34.68,
+        "bls_depth_pct": 2.9,
+        "bls_dur_min": 20.0,
+        "recovered": true
+      },
+      {
+        "name": "EC 10246-2707",
+        "class": "HWVir_Ecl",
+        "p_true_d": 0.118508,
+        "best_sec": 63,
+        "bls_p_d": 0.118502,
+        "harm_p_err": 5e-05,
+        "bls_snr": 96.28,
+        "bls_depth_pct": 28.4,
+        "bls_dur_min": 13.33,
+        "recovered": true
+      },
+      {
+        "name": "ZTF J0038+2030",
+        "class": "WD+BD_Ecl",
+        "p_true_d": 0.431921,
+        "best_sec": 57,
+        "bls_p_d": 0.431914,
+        "harm_p_err": 2e-05,
+        "bls_snr": 28.11,
+        "bls_depth_pct": 68.1,
+        "bls_dur_min": 6.67,
+        "recovered": true
+      }
+    ],
+    "live_blind_controls": [
+      {
+        "name": "ZTF J0038+2030",
+        "class": "WD_BD",
+        "p_true_d": 0.431921,
+        "best_sector": 57,
+        "n_sectors": 2,
+        "bls_p_d": 0.431914,
+        "bls_snr": 28.11,
+        "bls_depth_pct": 68.07,
+        "bls_dur_min": 6.67,
+        "in_core_2x2": true
+      },
+      {
+        "name": "RR Cae",
+        "class": "WD_dM",
+        "p_true_d": 0.3037036,
+        "best_sector": 98,
+        "n_sectors": 2,
+        "bls_p_d": 0.303691,
+        "bls_snr": 179.91,
+        "bls_depth_pct": 20.79,
+        "bls_dur_min": 13.33,
+        "in_core_2x2": true
+      },
+      {
+        "name": "SDSS J0857+0342",
+        "class": "WD_dM",
+        "p_true_d": 0.0650965,
+        "best_sector": 88,
+        "n_sectors": 2,
+        "bls_p_d": 0.065096,
+        "bls_snr": 22.97,
+        "bls_depth_pct": 22.92,
+        "bls_dur_min": 6.67,
+        "in_core_2x2": true
+      },
+      {
+        "name": "WD 1202-024",
+        "class": "WD_BD",
+        "p_true_d": 0.049468,
+        "best_sector": 91,
+        "n_sectors": 1,
+        "bls_p_d": 0.049466,
+        "bls_snr": 11.41,
+        "bls_depth_pct": 44.91,
+        "bls_dur_min": 6.67,
+        "in_core_2x2": true
+      },
+      {
+        "name": "Gaia14aae",
+        "class": "AMCVn",
+        "p_true_d": 0.0345195,
+        "best_sector": 81,
+        "n_sectors": 4,
+        "bls_p_d": 0.034518,
+        "bls_snr": 9.76,
+        "bls_depth_pct": 15.14,
+        "bls_dur_min": 3.33,
+        "in_core_2x2": true
+      },
+      {
+        "name": "SDSS J1755+5409",
+        "class": "HWVir",
+        "p_true_d": 0.363694,
+        "best_sector": 80,
+        "n_sectors": 4,
+        "bls_p_d": 0.363636,
+        "bls_snr": 25.84,
+        "bls_depth_pct": 24.8,
+        "bls_dur_min": 20.0,
+        "in_core_2x2": true
+      },
+      {
+        "name": "WD 1856+534 b",
+        "class": "WD_Planet",
+        "p_true_d": 1.4079405,
+        "best_sector": 56,
+        "n_sectors": 4,
+        "bls_p_d": 1.407927,
+        "bls_snr": 12.04,
+        "bls_depth_pct": 1.12,
+        "bls_dur_min": 6.67,
+        "in_core_2x2": true
+      }
+    ],
+    "injections": {
+      "n_total": 45,
+      "n_recovered": 29,
+      "n_detectable_exp10": 31,
+      "n_recovered_exp10": 29,
+      "g_le_175": [
+        4,
+        4
+      ],
+      "g_175_185": [
+        10,
+        13
+      ],
+      "single_dip_long_p_recovered": [
+        3,
+        10
+      ]
+    },
+    "negative_controls": {
+      "n_total": 50,
+      "max_bls_snr": 6.48,
+      "max_nufft_z": 12.14,
+      "max_sd_snr": 0.0,
+      "fp_bls_9": 0,
+      "fp_bls_10": 0,
+      "fp_nufft_22": 0,
+      "fp_sd_65": 0
+    }
+  },
+  "killed_and_demoted_audit": {
+    "stage3_4_auto_killed": 28,
+    "post_audit_demoted": 1,
+    "total_stage3_4_rejected": 29,
+    "post_audit_demotion_record": {
+      "tic_id": "47354042",
+      "gaia_dr3_id": "6623391147312657536",
+      "G": 14.105,
+      "bp_rp": -0.208,
+      "mg_abs": -0.686,
+      "bls_p_d": 0.948013,
+      "nufft_z_eff": 806.47,
+      "max_sky_snr": 9.96,
+      "n_indep_modes": 2,
+      "reason": "Luminous B-star SPB pulsator (M_G = -0.69, multi-mode 1.055 and 0.897 c/d, sky_snr = 9.96), not a compact subdwarf"
+    }
+  }
+}

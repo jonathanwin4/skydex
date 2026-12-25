@@ -1,0 +1,8 @@
+447960604: 94 of 94 field-of-view transits, extra noise 0.000 mas, parallax 3.259 mas; free orbit amplitude 14 uas; 10 MJ gives 15.7 uas
+   astrometry  best 9.0 MJ, improvement over no companion 2.8 in chi2, 3-sigma limit 26.0 MJ
+   velocities  best 18.0 MJ, improvement over no companion 0.3 in chi2, 3-sigma limit >90 MJ
+   both        best 9.4 MJ, improvement over no companion 3.1 in chi2, 3-sigma limit 26.0 MJ
+282901810: 79 of 79 field-of-view transits, extra noise 0.000 mas, parallax 3.209 mas; free orbit amplitude 6 uas; 10 MJ gives 5.6 uas
+   astrometry  best 10.6 MJ, improvement over no companion 0.2 in chi2, 3-sigma limit 84.0 MJ
+   velocities  best 0.0 MJ, improvement over no companion 0.0 in chi2, 3-sigma limit 34.800000000000004 MJ
+   both        best 1.4 MJ, improvement over no companion 0.0 in chi2, 3-sigma limit 33.4 MJ

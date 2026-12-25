@@ -1,0 +1,6 @@
+control,ra_deg,dec_deg,chi2_gain_from_lens,clear_second_image_predicted,predicted_f158_ab,measured_there_f158_ab,outcome
+1,36.490645,-23.520485,1,yes,19.94,26.49,clear image predicted; nothing there
+2,37.951688,-22.869205,338,yes,21.96,25.61,clear image predicted; nothing there
+3,37.252645,-18.490423,-9,no,,,no usable prediction
+4,37.19463,-18.181268,44,no,,,no usable prediction: falls on the neighbour itself
+5,36.326103,-17.477925,2,no,,,no usable prediction

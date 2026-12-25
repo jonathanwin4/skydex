@@ -1,0 +1,11 @@
+star,kind,distance_deg,known_period_d,years,plates,scatter_mag,strongest_period_d,its_share_of_scatter,share_at_known_period,swing_at_known_period_mag
+VY Oct,this star,0,0.46123,1935-1941,283,0.185,0.23335,0.07,0.03,0.09
+VY Oct,this star,0,0.46123,1942-1951,202,0.378,0.46122,0.52,0.52,0.77
+WW Oct,slow beat (RRab),0.94,0.46845,1935-1941,212,0.443,0.46844,0.38,0.38,0.77
+WW Oct,slow beat (RRab),0.94,0.46845,1942-1951,113,0.465,0.46846,0.57,0.57,1.0
+FG Oct,slow beat (RRab),1.56,0.553665,1935-1941,182,0.438,0.55367,0.56,0.56,0.92
+FG Oct,slow beat (RRab),1.56,0.553665,1942-1951,109,0.39,0.55366,0.35,0.35,0.65
+ASAS J192639-7438.6,fast beat (RRc),1.69,0.31672,1935-1941,280,0.205,0.31672,0.76,0.76,0.5
+ASAS J192639-7438.6,fast beat (RRc),1.69,0.31672,1942-1951,202,0.246,0.31672,0.59,0.59,0.53
+YY Oct,slow beat (RRab),1.92,0.57302,1935-1941,271,0.297,0.57301,0.56,0.56,0.63
+YY Oct,slow beat (RRab),1.92,0.57302,1942-1951,196,0.303,0.57302,0.61,0.61,0.67

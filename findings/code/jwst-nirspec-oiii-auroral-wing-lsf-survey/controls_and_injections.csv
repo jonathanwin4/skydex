@@ -1,0 +1,13 @@
+kind,label,f_wing_inj,contrast_inj,n_total,n_stage1,n_z_ge_3,value_primary,value_err_or_ref,notes
+smacs0723_control,SMACS 10612,,,1,1,0,0.0277,0.0032,"z=7.65928, 5007/4959=3.047, dchi2_diff=0.35"
+smacs0723_control,SMACS 4590,,,1,0,0,0.0419,0.0075,"z=8.49326, 5007/4959=3.078, dchi2_diff=3.27"
+smacs0723_control,SMACS 6355,,,1,1,0,0.0141,0.0022,"z=7.66508, 5007/4959=2.902, dchi2_diff=1.68"
+synthetic_injection,fw=5% C=1.0x,0.05,1.0,112,90,0,0.01037,0.0,"rec_z3=0.0%, med_C=1.30"
+synthetic_injection,fw=5% C=2.0x,0.05,2.0,112,87,4,0.03727,0.035,"rec_z3=3.6%, med_C=2.05"
+synthetic_injection,fw=5% C=4.0x,0.05,4.0,112,90,15,0.10631,0.105,"rec_z3=13.4%, med_C=4.13"
+synthetic_injection,fw=15% C=1.0x,0.15,1.0,112,107,1,-0.0004,0.0,"rec_z3=0.9%, med_C=0.99"
+synthetic_injection,fw=15% C=2.0x,0.15,2.0,112,107,19,0.03582,0.035,"rec_z3=17.0%, med_C=2.01"
+synthetic_injection,fw=15% C=4.0x,0.15,4.0,112,104,45,0.10599,0.105,"rec_z3=40.2%, med_C=4.03"
+synthetic_injection,fw=30% C=1.0x,0.3,1.0,112,111,0,0.00191,0.0,"rec_z3=0.0%, med_C=1.06"
+synthetic_injection,fw=30% C=2.0x,0.3,2.0,112,112,35,0.0343,0.035,"rec_z3=31.2%, med_C=1.98"
+synthetic_injection,fw=30% C=4.0x,0.3,4.0,112,112,65,0.10385,0.105,"rec_z3=58.0%, med_C=3.90"

@@ -1,0 +1,145 @@
+{
+  "survey_id": "sdss-dr20-compact-binaries-vlass41-racs-radio-transients",
+  "date": "2026-12-22",
+  "sdss_dr20": {
+    "release": "SDSS-V DR20 (v6_2_1)",
+    "spall_coadds_total": 8656670,
+    "spall_coadds_apo": 4898812,
+    "spall_coadds_lco": 3757858,
+    "gaia_compact_manifest_total": 109775,
+    "gaia_manifest_wd": 79322,
+    "gaia_manifest_wd_lco": 27864,
+    "gaia_manifest_sdb_elm": 30453,
+    "gaia_manifest_sdb_elm_lco": 11420,
+    "specfull_files_downloaded": 7491,
+    "specfull_files_targeted": 7494,
+    "priority_targets_analyzed": 2668,
+    "frozen_cuts": {
+      "min_drv_kms": 80.0,
+      "min_sig_drv": 6.0,
+      "min_r_pair": 0.55,
+      "sky_calibration_lines_angstrom": [
+        5577,
+        6300
+      ]
+    },
+    "null_controls": {
+      "n_quiet_afg_stars": 109,
+      "n_false_positives": 0,
+      "fp_rate": 0.0,
+      "median_drv_kms": 11.64,
+      "p95_drv_kms": 60.93,
+      "median_sig": 0.91,
+      "max_sig": 5.17,
+      "median_abs_dsky_kms": 0.05,
+      "p90_abs_dsky_kms": 3.44
+    },
+    "catalog_rows_total": 105,
+    "tier_counts": {
+      "TIER1_UNPUBLISHED": 9,
+      "TIER2_CANDIDATE": 2,
+      "POSITIVE_CONTROL": 10,
+      "CATALOG_UNAUDITED": 70,
+      "LOW_PLX_UNAUDITED": 8,
+      "KILLED_MAGNETIC_WD": 1,
+      "KILLED_SKY_DRIFT": 2,
+      "KILLED_ARTIFACT": 3
+    },
+    "surviving_non_killed": 99,
+    "surviving_by_obs": {
+      "LCO": 68,
+      "APO": 31
+    },
+    "surviving_by_class": {
+      "sdB": 27,
+      "WD": 72
+    },
+    "surviving_plx_snr_ge_3p5": 91,
+    "tier1_unpublished_by_obs": {
+      "LCO": 6,
+      "APO": 3
+    },
+    "headline_known_binary_recoveries": 6,
+    "visual_reclassified_magnetic_wd": 1,
+    "visual_artifact_kills": 5
+  },
+  "vlass41_racs": {
+    "vlass_obscore_rows_total": 156199,
+    "vlass_ep41_tiles_staged": 16410,
+    "vlass_ep41_tiles_swept": 2320,
+    "vlass_ep41_wave1_tiles_ok": 884,
+    "vlass_ep41_wave2_tiles_ok": 1436,
+    "vlass_ep41_peaks_total": 277424,
+    "vlass_prev_peaks_total": 208506,
+    "vlass_typical_rms_mJy": 0.155,
+    "injection_recovery": {
+      "total_recovered": 99,
+      "total_injected": 99,
+      "by_flux_mJy": {
+        "1.5": [
+          25,
+          25
+        ],
+        "2.5": [
+          25,
+          25
+        ],
+        "4.0": [
+          25,
+          25
+        ],
+        "7.0": [
+          24,
+          24
+        ]
+      }
+    },
+    "racs_low1_compact_sources": 195512,
+    "racs_low2_compact_sources": 87923,
+    "racs_ra_slices": 24,
+    "racs_calibrator_pairs": 328426,
+    "vetted_catalog_rows": 13,
+    "tier_counts": {
+      "TIER1_EXTRAGAL_TRANSIENT": 2,
+      "TIER1_STELLAR_SUPERFLARE": 1,
+      "TIER1_STELLAR_FLARE": 3,
+      "TIER2_AGN_BLAZAR": 4,
+      "PLANET_POSITIVE_CONTROL": 2,
+      "KILLED_ARTIFACT": 1
+    },
+    "racs_low2_catalog_omission_kills": 8,
+    "solar_system_controls": {
+      "V03": {
+        "body": "Neptune",
+        "utc": "2025-09-09 08:00",
+        "sep_arcsec": 1.78,
+        "flux_mJy": 4.022,
+        "snr": 21.6
+      },
+      "RF01": {
+        "body": "Saturn",
+        "utc": "2020-03-26 23:11",
+        "sep_arcsec": 2.04,
+        "flux_mJy": 23.39,
+        "racs_img_mJy": 17.05
+      }
+    },
+    "extragalactic_luminosity_checks": {
+      "V04_AT2023cmt": {
+        "flux_3ghz_mJy": 2.857,
+        "glade_dL_Mpc": 138.396,
+        "L_nu_glade_erg_s_Hz": 6.55e+28,
+        "ls_zphot": 0.053,
+        "L_nu_ls_erg_s_Hz": 1.81e+29,
+        "prior_skydex_report": "at-2023cmt-radio-brightening (2026-12-17, @JMRLudan; Type II SN per Hall et al. 2026)"
+      },
+      "V07_orphan_dwarf": {
+        "flux_3ghz_mJy": 1.99,
+        "sdss_zphot": 0.1258,
+        "L_nu_sdss_erg_s_Hz": 7.34e+29,
+        "ls_zphot": 0.137,
+        "L_nu_ls_erg_s_Hz": 8.81e+29
+      }
+    }
+  }
+}

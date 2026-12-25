@@ -1,0 +1,4 @@
+name,ra_deg,dec_deg,desi_targetid,z_galaxy,z_quasar,galaxy_strength,next_best_strength,near_image_east_arcsec,near_image_north_arcsec,far_image_east_arcsec,far_image_north_arcsec,separation_arcsec,near_g,far_g,near_r,far_r,near_z,far_z,near_far_ratio_g,near_far_ratio_r,near_far_ratio_z,lens_velocity_dispersion_kms,galaxy_velocity_dispersion_from_brightness_kms,simple_model_delay_days
+J0219+1451,34.94962,14.85712,2790100551335936,0.544,2.839,14.0,4.9,-0.27,-0.79,-0.02,1.26,2.06,22.03,21.93,21.60,21.46,21.23,21.41,0.91,0.87,1.18,232,280,38
+J1254-0345,193.55013,-3.76571,39627697399268128,0.459,1.304,10.3,3.4,0.72,0.10,-1.15,0.10,1.87,22.96,22.93,22.74,22.87,22.57,22.76,0.98,1.13,1.19,241,243,35
+J0223+0651,35.77405,6.85047,2789910570336256,0.597,2.365,9.9,3.4,0.67,-0.03,-1.24,0.16,1.92,23.19,22.01,23.57,22.43,22.85,21.81,0.34,0.35,0.38,233,242,56

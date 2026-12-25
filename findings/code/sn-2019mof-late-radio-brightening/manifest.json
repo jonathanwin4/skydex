@@ -1,0 +1,56 @@
+{
+ "files": {
+  "findings/code/sn-2019mof-late-radio-brightening/archive.json": {
+   "bytes": 2976,
+   "sha256": "977f8f756983c74f0551843adbcd66219e6f4a5fdfbf3c8f374705d7016be8fe"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/blank_fits.csv": {
+   "bytes": 147047,
+   "sha256": "d6809d8ed0985a75b0a96aa07e79669b2cf7d3f20b5a975cffe914b7fc7b2507"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/field_flux_pairs.csv": {
+   "bytes": 5511,
+   "sha256": "381f0290498919366d7372d209521a3471630018159b68e07fec971139a9b9b6"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/frame_ties.csv": {
+   "bytes": 8273,
+   "sha256": "73b029adbbdec96318977c15ddf5d026e7b7686474686336dd3cd97359f40c55"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/measurements.json": {
+   "bytes": 5502,
+   "sha256": "0bbf30cde6be6275c2eef389b9d20adfa36f9633d5d71420fba7c785bd7fcc9a"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/radio_photometry.csv": {
+   "bytes": 2289,
+   "sha256": "4c49cfbd76b6d1b29a079e1085c918965e50f7f0b0326190292e72839ce92d55"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/searches.json": {
+   "bytes": 5451,
+   "sha256": "d771acb789d80a90d11a1a5f7aa5214112773e65e05e3c3f9045b66ab6ed1536"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/verify.py": {
+   "bytes": 10149,
+   "sha256": "22e2697cbf79876e845b4fad20ad2be71926800ce7ca841241acdef055fa23ec"
+  },
+  "findings/code/sn-2019mof-late-radio-brightening/wise_light_curve.csv": {
+   "bytes": 750,
+   "sha256": "b84702401344b5369f7f7e9b25a171e85eab3f6ffa8c28ab08c156163b8a53bd"
+  },
+  "findings/assets/sn-2019mof-late-radio-brightening/epoch-2019.webp": {
+   "bytes": 10416,
+   "sha256": "1b21ec02e99a4152be0f9a819b71d3f3983210cb518393b5acdbd8323bc4b3ca"
+  },
+  "findings/assets/sn-2019mof-late-radio-brightening/epoch-2022.webp": {
+   "bytes": 10986,
+   "sha256": "d44849b679edfa476f0309918a7af5f189fb8a2c5520be8920c5e6ceb5e9b2f1"
+  },
+  "findings/assets/sn-2019mof-late-radio-brightening/epoch-2024.webp": {
+   "bytes": 10898,
+   "sha256": "fa93536b0989079e8e7197d8e8e09356a4337c3d62642367a9ad39016659993b"
+  },
+  "findings/assets/sn-2019mof-late-radio-brightening/figure.webp": {
+   "bytes": 68060,
+   "sha256": "f97cd44d88b9a7a38b6c2ef813e7fada9aa68bfe50158b9618580e65cfd0e547"
+  }
+ }
+}
